@@ -1,0 +1,21 @@
+{
+  "title": "Safari Tarangire dan Ngorongoro, 2 hari",
+  "summary": "Safari singkat dari Moshi atau Arusha dengan safari berkendara setengah hari di Tarangire National Park dan setengah hari di dasar Kawah Ngorongoro.",
+  "overview": "Safari singkat ini memadukan dua taman dalam dua hari. Setelah malam kedatangan Anda, Anda berkendara ke Tarangire National Park untuk safari berkendara setengah hari dan bermalam di Mto wa Mbu atau Karatu.\n\nKeesokan paginya Anda singgah di bibir Kawah Ngorongoro, lalu turun ke dasar kawah untuk safari berkendara setengah hari, dengan peluang besar melihat badak dan singa, sebelum kembali ke Moshi.",
+  "days": {
+    "1": {
+      "title": "Kedatangan dan penjemputan di bandara",
+      "text": "Sopir kami menjemput Anda di bandara dan mengantar Anda ke lodge. Di sana Anda mendapatkan semua informasi yang diperlukan tentang perjalanan Anda, makan malam, dan bermalam.",
+      "stay": "Moshi atau Arusha"
+    },
+    "2": {
+      "title": "Moshi atau Arusha – Tarangire National Park",
+      "text": "Setelah sarapan pagi-pagi Anda berkendara dari Moshi atau Arusha ke Tarangire National Park. Banyak satwa berkumpul di sekitar air Sungai Tarangire yang mengalir sepanjang tahun. Anda melakukan safari berkendara setengah hari dan makan siang piknik di taman, dan menjelang sore Anda melanjutkan perjalanan ke kemah di Mto wa Mbu atau Karatu untuk makan malam dan bermalam.",
+      "stay": "Mto wa Mbu atau Karatu"
+    },
+    "3": {
+      "title": "Kawah Ngorongoro dan kembali ke Moshi",
+      "text": "Setelah sarapan pagi-pagi Anda berkendara dari Mto wa Mbu atau Karatu melalui Ngorongoro Conservation Area. Anda berhenti di bibir kawah untuk menikmati pemandangan, lalu turun ke dasar kawah untuk safari berkendara setengah hari.\n\nNgorongoro adalah salah satu dari sedikit tempat di dunia di mana Anda bisa melihat badak yang langka, juga kawanan singa, termasuk singa bersurai hitam. Anda juga kemungkinan besar melihat banyak satwa dan burung lain, seperti macan tutul, kuda nil, flamingo, antelop, dan mamalia kecil. Setelah makan siang Anda kembali ke Moshi."
+    }
+  }
+}

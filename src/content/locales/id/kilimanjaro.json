@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaro adalah gunung tertinggi di Afrika, dengan ketinggian 5.895 m. Anda dapat mencapai puncaknya melalui beberapa jalur, masing-masing dengan titik awal, pemandangan, dan jumlah hari sendiri. Setiap pendakian dimulai dan berakhir di Moshi, dengan satu malam di hotel sebelum dan sesudah pendakian. Bandingkan jalur-jalurnya di bawah ini, lalu buka salah satunya untuk melihat rencana lengkap hari demi hari.",
+  "arrival": "Seseorang dari Maua Adventures menjemput Anda di Kilimanjaro International Airport (JRO) dan mengantar Anda ke hotel di Moshi. Pemandu Anda memberi pengarahan tentang pendakian dan memeriksa perlengkapan Anda untuk memastikan Anda memiliki semua yang dibutuhkan di gunung. Pada hari ini Anda bisa menyewa apa pun yang masih kurang.",
+  "departure": "Hari ini bebas untuk beristirahat setelah pendakian sebelum penerbangan pulang. Tergantung jadwal penerbangan, Anda bisa menjelajahi Moshi dan membeli suvenir sebelum berangkat ke bandara.\n\nJika Anda ingin melihat lebih banyak dari Tanzania, Anda bisa menambahkan safari atau menginap di Zanzibar.",
+  "inclusions": [
+    "Transfer pribadi antara Kilimanjaro International Airport dan akomodasi Anda di Moshi",
+    "2 malam akomodasi di Moshi",
+    "Transportasi pulang-pergi ke gerbang taman nasional",
+    "Biaya masuk taman nasional",
+    "Biaya berkemah",
+    "Biaya penyelamatan Team Kilimanjaro",
+    "PPN 18% atas biaya tur dan layanan",
+    "Tenda gunung 4 musim",
+    "Matras tidur dua lapis",
+    "3 kali makan hangat setiap hari selama di gunung",
+    "Air minum yang sudah diolah dan disaring, cukup untuk seluruh pendakian",
+    "Air panas untuk mandi dan cuci muka",
+    "Upah yang layak bagi kru gunung, sesuai ketetapan Kilimanjaro National Park Authority (KINAPA) dan Kilimanjaro Association of Tour Operators (KIATO)",
+    "Pajak pemerintah",
+    "Tabung oksigen portabel dan oksimeter",
+    "Kotak P3K darurat"
+  ],
+  "exclusions": [
+    "Makan siang, makan malam, dan minuman di hotel sebelum dan sesudah pendakian",
+    "Asuransi perjalanan",
+    "Toilet siram portabel dengan tenda toilet (tersedia dengan biaya tambahan USD 70 untuk seluruh trekking)",
+    "Penerbangan",
+    "Binatu (tersedia di hotel)",
+    "Barang pribadi dan perlengkapan mandi",
+    "Tip untuk pemandu, porter, dan juru masak"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Dari barat, melalui Londorossi Gate",
+      "difficulty": "Sepi dan indah, dengan aklimatisasi bertahap",
+      "success": "Tingkat keberhasilan mencapai puncak tinggi; 8 hari lebih baik untuk aklimatisasi"
+    },
+    "machame": {
+      "approach": "Dari barat daya, melalui Machame Gate",
+      "difficulty": "Lebih berat daripada Marangu: jalur lebih curam dan hari lebih panjang",
+      "success": "Termasuk yang tingkat keberhasilannya tertinggi, berkat profil naik tinggi, tidur rendah"
+    },
+    "marangu": {
+      "approach": "Dari tenggara, melalui Marangu Gate",
+      "difficulty": "Tidak semudah reputasinya; satu-satunya jalur dengan pondok",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Dari barat, dimulai tinggi di Dataran Tinggi Shira, sekitar 3.600 m",
+      "difficulty": "Kurang ideal tanpa pengalaman di ketinggian, karena dimulai dari titik yang tinggi",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Dari timur laut, dekat perbatasan Kenya",
+      "difficulty": "Jalur berkemah termudah menuju Uhuru Peak",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Dari selatan, melalui Umbwe Gate",
+      "difficulty": "Jalur paling curam dan paling menantang; hanya untuk pendaki yang kuat",
+      "success": "Tingkat keberhasilan lebih rendah, karena pendakian yang cepat menyisakan sedikit waktu untuk aklimatisasi"
+    },
+    "northern-circuit": {
+      "approach": "Dari barat, melalui Londorossi Gate, lalu memutari lereng utara",
+      "difficulty": "Sedang; panjang, tetapi memberi waktu aklimatisasi paling banyak",
+      "success": "Aklimatisasi terbaik dan tingkat keberhasilan mencapai puncak tertinggi"
+    }
+  },
+  "hotelNote": "Anggaran lebih terbatas? Anda dapat meminta akomodasi yang lebih murah, atau paket tanpa akomodasi.",
+  "tipping": "Kilimanjaro Porters Assistance Project menerbitkan panduan tip untuk pemandu, porter, dan juru masak.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

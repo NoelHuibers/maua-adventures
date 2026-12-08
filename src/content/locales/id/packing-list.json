@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaro hanya 3 derajat di selatan khatulistiwa, tetapi cuacanya sangat berubah seiring ketinggian. Pada siang hari cuaca bisa cerah dan lembap, sementara di tempat yang lebih tinggi suhu bisa turun jauh di bawah titik beku bahkan sebelum matahari terbenam. Pada hari pertama Anda hanya perlu pakaian ringan, tetapi pada hari pendakian puncak banyak pendaki memakai semua lapisan pakaian yang mereka punya dan tetap merasa kedinginan.\n\nDaftar ini berlaku untuk Kilimanjaro maupun Mount Meru. Anda dapat menyewa sebagian besar perlengkapan di toko perlengkapan pendakian di Tanzania, tetapi kami menyarankan membawa perlengkapan sendiri agar paling nyaman. Daftar ini hanya panduan: begitu pendakian Anda dikonfirmasi, kami mengirimkan daftar periksa lengkap.\n\nPorter membawa tas duffel Anda. Harap jaga berat tas beserta isinya tidak lebih dari 15 kg (32 lb). Anda dapat meninggalkan barang bawaan tambahan, seperti pakaian bersih untuk setelah pendakian, di hotel Anda di Moshi.",
+  "categories": [
+    {
+      "title": "Pakaian teknis",
+      "items": [
+        {
+          "name": "Jaket tahan air, bernapas, dengan tudung",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Jaket berinsulasi, sintetis atau bulu angsa",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Jaket lembut, fleece atau soft-shell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kaus lengan panjang, ringan, dari bahan penyerap keringat",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Kaus lengan pendek, ringan, dari bahan penyerap keringat",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Celana tahan air, bernapas (disarankan dengan ritsleting samping)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Celana hiking (disarankan yang bisa diubah menjadi celana pendek)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Celana fleece",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Celana pendek",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Pakaian dalam panjang (disarankan dari bahan penyerap keringat)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pakaian dalam (disarankan dari bahan penyerap keringat)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Bra olahraga (untuk perempuan)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Aksesori",
+      "items": [
+        {
+          "name": "Kacamata hitam atau goggle",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Penutup ransel, tahan air",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Ponco, untuk musim hujan",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Botol air (Nalgene, disarankan 32 oz)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kantong air jenis CamelBak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Handuk ringan yang cepat kering",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Botol buang air kecil, agar Anda tidak perlu keluar tenda pada malam hari (sangat disarankan)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Kantong barang atau dry bag dalam berbagai ukuran, agar perlengkapan Anda tetap kering dan terpisah",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Lainnya",
+      "items": [
+        {
+          "name": "Perlengkapan mandi",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Obat resep",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Tabir surya",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pelembap bibir",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Losion antiserangga yang mengandung DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kotak P3K",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Hand sanitizer",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Tisu toilet",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Tisu basah (disarankan)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Camilan ringan, tinggi kalori dan tinggi energi",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Buku catatan kecil dan pensil, untuk catatan perjalanan",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Kamera, dengan baterai cadangan",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Alas kaki",
+      "items": [
+        {
+          "name": "Sepatu hiking yang hangat, tahan air, dan sudah sering dipakai, dengan tali cadangan",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sepatu olahraga, untuk dipakai di kemah",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Kaus kaki tebal, wol atau sintetis",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Kaus kaki dalam tipis, ketat, dan sintetis, dipakai di bawah kaus kaki untuk mencegah lecet",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Gaiter tahan air",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Perlengkapan",
+      "items": [
+        {
+          "name": "Kantong tidur hangat untuk empat musim",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Lapisan dalam kantong tidur, untuk kehangatan tambahan",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Matras tidur, yang mengembang sendiri atau busa sel tertutup (tidak diperlukan di jalur Marangu)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Tongkat trekking (sangat disarankan)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Senter kepala, dengan baterai cadangan",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Tas duffel, untuk dibawakan porter berisi perlengkapan Anda",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Ransel harian, untuk Anda bawa sendiri berisi barang pribadi",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Dokumen",
+      "items": [
+        {
+          "name": "Kuitansi perjalanan",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Paspor",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Visa",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sertifikat vaksinasi",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Dokumen asuransi",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Penutup kepala",
+      "items": [
+        {
+          "name": "Topi bertepi lebar, untuk perlindungan dari matahari",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kupluk rajut, untuk kehangatan",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Balaclava, untuk menutup wajah",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Pelindung tangan",
+      "items": [
+        {
+          "name": "Sarung tangan hangat (disarankan yang tahan air)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sarung tangan dalam, tipis dan sintetis, dipakai di bawah sarung tangan untuk kehangatan tambahan",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

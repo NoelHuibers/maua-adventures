@@ -1,0 +1,35 @@
+{
+  "title": "Safari Tarangire, Serengeti, dan Ngorongoro, 5 hari",
+  "summary": "Safari lima hari melalui Tarangire National Park, dua hari di Serengeti dengan peluang melihat migrasi besar, dan Kawah Ngorongoro.",
+  "overview": "Safari ini dimulai di Tarangire National Park, yang terkenal dengan pohon baobab dan gajahnya. Dari sana Anda melintasi dataran tinggi Ngorongoro ke kawasan Seronera di Serengeti tengah dan menghabiskan sehari penuh untuk safari berkendara, dengan peluang melihat migrasi besar, tergantung musim.\n\nSetelah pagi terakhir di Serengeti, Anda berkendara ke Ngorongoro Conservation Area. Pada hari terakhir Anda turun ke Kawah Ngorongoro, tempat Anda, jika beruntung, bisa melihat Big Five dalam beberapa jam.",
+  "days": {
+    "1": {
+      "title": "Kedatangan dan penjemputan di bandara",
+      "text": "Sopir kami menjemput Anda di bandara dan mengantar Anda ke lodge. Di sana Anda mendapatkan semua informasi yang diperlukan tentang perjalanan Anda, makan malam, dan bermalam.",
+      "stay": "Moshi atau Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Kami menjemput Anda di hotel di Moshi atau Arusha pukul 07.00 dan berkendara ke Tarangire National Park untuk safari berkendara pertama Anda. Taman ini terkenal dengan pohon baobab, mamalia besar, dan banyak spesies burungnya, dan memiliki salah satu konsentrasi gajah terbesar di negara ini. Setelah safari berkendara, Anda menuju area perkemahan atau lodge untuk bermalam."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti",
+      "text": "Setelah sarapan Anda berkendara menuju Serengeti National Park, melewati ladang hijau dataran tinggi Karatu dan Ngorongoro Conservation Area. Meninggalkan dataran tinggi, Anda turun ke Serengeti, dengan dataran tanpa batasnya yang membentang hingga cakrawala.\n\nAnda menuju kawasan Seronera di tengah taman, salah satu habitat satwa liar terkaya di sana. Sungai Seronera adalah sumber air yang berharga, sehingga kawasan ini menarik sebagian besar spesies Serengeti. Anda tiba tepat waktu untuk makan siang, melakukan safari berkendara sore, lalu menuju area perkemahan atau lodge untuk bermalam.",
+      "stay": "Serengeti Tengah"
+    },
+    "4": {
+      "title": "Sehari penuh di Serengeti",
+      "text": "Setelah sarapan Anda menghabiskan sepanjang hari untuk safari berkendara di Serengeti National Park, dengan makan siang piknik di perjalanan. Tergantung waktu dalam setahun, Anda mungkin melihat migrasi besar, dengan ratusan ribu wildebeest, zebra, dan gazel Thomson.\n\nSelama musim hujan pendek pada Oktober dan November, kawanan biasanya berpindah dari Maasai Mara di Kenya melalui barat laut Serengeti ke dataran di selatan. Setelah musim hujan panjang pada April, Mei, dan Juni, mereka perlahan kembali melalui Serengeti barat dan barat laut. Curah hujan berbeda-beda, sehingga waktu dan rutenya bisa berubah dari tahun ke tahun.\n\nPemandu Anda akan berusaha sebaik mungkin menemukan satwa dan tempat terbaik untuk mengamatinya. Migrasi juga menarik predator, dan jika beruntung Anda mungkin menyaksikan perburuan.",
+      "stay": "Serengeti Tengah"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Fajar adalah waktu yang baik untuk mengamati satwa liar, jadi Anda bangun pagi untuk safari berkendara pagi. Anda kembali ke kemah untuk sarapan lalu berangkat lagi untuk safari berkendara berikutnya. Di kawasan Seronera Anda sering melihat wildebeest dan zebra di dekat singa dan predator lain seperti macan tutul dan cheetah. Setelah makan siang piknik Anda melanjutkan perjalanan ke Ngorongoro Conservation Area untuk bermalam.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Kawah Ngorongoro dan kembali ke Moshi",
+      "text": "Setelah sarapan pagi-pagi Anda menuruni jalan yang curam dan sempit ke dalam kawah. Lerengnya berhutan, tetapi bentang alamnya segera terbuka menjadi sabana. Dengan sedikit keberuntungan Anda bisa melihat Big Five (singa, gajah, kerbau, badak, dan macan tutul) hanya dalam beberapa jam. Anda juga semestinya melihat babi hutan, wildebeest, zebra, kuda nil, dan sebagian dari lebih dari 500 spesies burung di kawasan ini. Setelah pagi yang diisi pengamatan satwa dan makan siang piknik, Anda meninggalkan kawah pada awal sore dan kembali ke Moshi atau Arusha, tiba pada awal malam."
+    }
+  }
+}

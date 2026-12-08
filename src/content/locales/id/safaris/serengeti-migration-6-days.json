@@ -1,0 +1,36 @@
+{
+  "title": "Safari migrasi Serengeti, 6 hari",
+  "summary": "Safari berkemah enam hari dari Arusha melalui Tarangire, Lake Manyara, Serengeti, dan Kawah Ngorongoro, berakhir di Kilimanjaro Airport.",
+  "overview": "Safari ini dimulai di Arusha dan mengunjungi empat taman dalam enam hari, dengan bermalam di area perkemahan di sepanjang perjalanan. Anda memulai dengan Tarangire National Park dan Lake Manyara National Park, keduanya dijangkau dari Twiga Campsite.\n\nKemudian Anda melintasi bibir Kawah Ngorongoro ke Serengeti untuk dua hari safari berkendara, dengan singgah opsional di Olduvai Gorge dalam perjalanan kembali. Hari terakhir dihabiskan di dasar Kawah Ngorongoro sebelum Anda berkendara ke Arusha dan Kilimanjaro Airport.",
+  "days": {
+    "1": {
+      "title": "Arusha – Tarangire National Park",
+      "text": "Kami menjemput Anda di hotel di Arusha pada waktu yang disepakati dan berkendara ke Tarangire National Park (2.850 km²) untuk safari berkendara sehari penuh. Pada musim kemarau, kawanan hingga 300 gajah menggali dasar sungai yang kering untuk mencari air tanah, sementara wildebeest, zebra, kerbau, impala, gazel, hartebeest, dan eland yang bermigrasi berkerumun di sekitar laguna yang menyusut. Inilah konsentrasi satwa liar terbesar di luar ekosistem Serengeti, dan satu-satunya tempat di Tanzania di mana antelop daerah kering seperti oryx bertelinga rumbai dan gerenuk berleher panjang terlihat secara rutin.\n\nPengamat burung bisa mencari kawanan riuh lovebird kerah kuning yang berwarna cerah, serta rufous-tailed weaver dan ashy starling yang warnanya lebih polos, semuanya endemik di sabana kering Tanzania bagian utara-tengah.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Setelah sarapan Anda berkendara ke Lake Manyara National Park (330 km²) di kaki Lembah Rift Besar untuk safari berkendara sehari penuh. Taman ini membentang 50 km di sepanjang kaki tebing curam Lembah Rift yang berwarna karat setinggi 600 m. Ernest Hemingway menyebutnya “yang terindah yang pernah saya lihat di Afrika”.\n\nDari gerbang masuk, jalan berkelok melewati hutan air tanah yang rimbun, tempat kawanan babun bersantai di pinggir jalan, monyet biru melompat di antara pohon mahoni tua, bushbuck bergerak hati-hati di keremangan, dan rangkong besar berseru dari tajuk pohon. Manyara adalah perkenalan yang baik dengan burung-burung Tanzania.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite – Serengeti",
+      "text": "Setelah sarapan Anda berkendara melalui bibir Kawah Ngorongoro ke Serengeti National Park (14.763 km²) untuk safari berkendara. Taman nasional tertua dan terpopuler di Tanzania ini adalah Situs Warisan Dunia, terkenal dengan migrasi tahunannya, ketika lebih dari 200.000 zebra dan 300.000 gazel Thomson bergabung dengan wildebeest mencari padang rumput segar.\n\nBahkan saat migrasi sedang sepi, Serengeti menawarkan sebagian pengamatan satwa terbaik di Afrika. Kawanan singa memangsa banyak satwa yang merumput, macan tutul beristirahat di pohon akasia di sepanjang Sungai Seronera, dan banyak cheetah berburu di dataran tenggara.",
+      "stay": "Seronera atau Lobo Campsite"
+    },
+    "4": {
+      "title": "Sehari penuh di Serengeti",
+      "text": "Anda memulai dengan safari berkendara pagi-pagi sekali dan sarapan di area perkemahan sekitar pukul 09.00. Kemudian Anda melanjutkan dengan safari berkendara pagi dan sore di Serengeti. Sama berkesannya dengan satwa liar adalah rasa lapangnya: dataran membentang melintasi sabana yang terbakar matahari hingga cakrawala keemasan.\n\nSetelah hujan, rumputnya berubah menjadi karpet hijau berhias bunga liar. Ada juga bukit berhutan, gundukan rayap yang tinggi, sungai yang diapit pohon ara, dan hutan akasia. Serengeti begitu luas sehingga Anda mungkin satu-satunya orang yang menyaksikan sekawanan singa merencanakan perburuan berikutnya.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti – bibir Kawah Ngorongoro",
+      "text": "Anda bangun pagi untuk safari berkendara pagi, kembali ke area perkemahan untuk brunch, lalu melanjutkan pengamatan satwa dalam perjalanan ke bibir Kawah Ngorongoro, tempat Anda bermalam.\n\nDi perjalanan Anda bisa singgah di Olduvai Gorge (opsional), tempat Louis dan Mary Leakey memimpin penggalian perintis. Sebagian bukti arkeologis tertua tentang evolusi manusia ditemukan di sini pada tahun 1960-an, dan sebuah museum kecil mendokumentasikan temuan tersebut. Jika ada waktu, Anda juga bisa mengunjungi Shifting Sands.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Kawah Ngorongoro – Arusha",
+      "text": "Setelah sarapan Anda berkendara ke Kawah Ngorongoro (berdiameter 19,2 km, sedalam 610 m, seluas 304 km²) dan turun ke dasar kawah untuk safari berkendara. Kawah ini sering disebut “Taman Eden Afrika”. Padang rumput, mata air tawar, dan danau soda yang besar menghidupi predator maupun mangsanya.\n\nSeluruh Big Five (badak, singa, macan tutul, kerbau, dan gajah) hidup di kawah ini, bersama banyak mamalia lain. Burung-burungnya antara lain flamingo di danau soda, angsa, bangau, dan burung nasar. Setelah safari berkendara Anda kembali ke Arusha melalui jalan beraspal, dan kami mengantar Anda ke Kilimanjaro Airport sebelum pukul 17.00 untuk penerbangan pulang atau ke Zanzibar."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Safari Lake Manyara, Ngorongoro, dan Tarangire, 3 hari",
+  "summary": "Safari tiga hari dengan sehari penuh di Lake Manyara National Park, safari berkendara di dasar Kawah Ngorongoro, dan setengah hari di Tarangire National Park.",
+  "overview": "Dalam safari ini Anda mengunjungi tiga taman dalam tiga hari. Anda menghabiskan sehari penuh di Lake Manyara National Park, yang terkenal dengan hutannya, singa pemanjat pohon, dan flamingo. Keesokan harinya Anda menjelajahi dasar Kawah Ngorongoro dan bermalam di Karatu.\n\nPada hari terakhir Anda berkendara ke Tarangire National Park, yang terkenal dengan pohon baobab dan kawanan gajah yang besar, untuk safari berkendara setengah hari sebelum kembali ke Arusha.",
+  "days": {
+    "1": {
+      "title": "Kedatangan dan penjemputan di bandara",
+      "text": "Sopir kami menjemput Anda di bandara dan mengantar Anda ke lodge. Di sana Anda mendapatkan semua informasi yang diperlukan tentang perjalanan Anda, makan malam, dan bermalam.",
+      "stay": "Moshi atau Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Kami menjemput Anda di hotel di Moshi atau Arusha pukul 08.00 dan berkendara ke Lake Manyara National Park untuk safari berkendara sehari penuh, dengan makan siang piknik di perjalanan. Saat memasuki taman, hutan akasia dan mahoni yang rimbun menyambut Anda. Perhatikan kerbau, jerapah, impala, babun, dan monyet biru.\n\nTaman ini juga terkenal dengan singa pemanjat pohon, tetapi melihatnya perlu keberuntungan. Pada musim yang tepat, garis pantainya berubah merah muda oleh flamingo. Setelah safari berkendara Anda menuju kemah atau lodge, tempat makan malam sudah menunggu."
+    },
+    "3": {
+      "title": "Kawah Ngorongoro",
+      "text": "Setelah sarapan pagi-pagi Anda turun ke dasar kawah untuk safari berkendara selama 3–5 jam. Anda bisa berharap melihat singa, gajah, zebra, kuda nil, flamingo, jakal, badak, antelop, dan banyak burung, seperti elang, burung nasar, bangau, ibis suci, kori bustard, blacksmith plover, dan cangak.\n\nSetelah makan siang piknik di Hippo Pool, Anda naik melalui jalan curam keluar dari kawah. Dari sana sekitar dua jam ke akomodasi Anda di Karatu, tempat makan malam yang baru dimasak sudah menunggu. Beristirahatlah dengan baik: besok adalah hari terakhir safari Anda.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "Hari terakhir dimulai pukul 08.00 setelah sarapan. Anda berkendara ke Tarangire National Park untuk safari berkendara setengah hari. Taman ini terkenal dengan pohon baobab yang tersebar di bentang alamnya dan membuat satwa yang makan di bawahnya tampak kecil.\n\nSungai Tarangire mengalir melalui jantung taman, yang terkenal dengan sebagian kawanan gajah terbesar di Afrika. Anda mungkin juga melihat singa, macan tutul, cheetah, kudu kecil, kerbau, oryx, eland, jerapah, dan zebra. Pada pertengahan sore Anda menuju Arusha, tempat kami mengantar Anda ke lokasi pilihan Anda sekitar pukul 18.00 dan berpamitan."
+    }
+  }
+}

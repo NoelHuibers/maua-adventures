@@ -1,0 +1,44 @@
+{
+  "intro": "Kami menyelenggarakan safari satwa liar di Tanzania utara, dari perjalanan dua hari ke Tarangire dan Kawah Ngorongoro hingga delapan hari mengikuti migrasi wildebeest melintasi Serengeti. Anda memilih cara menginap yang Anda inginkan, dari berkemah sederhana hingga lodge bintang lima, dan sopir-pemandu lokal yang berpengalaman mengantar Anda berkeliling dengan Land Cruiser 4x4 beratap yang bisa dinaikkan.",
+  "categories": [
+    {
+      "name": "Berkemah hemat",
+      "description": "Berkemah hemat cocok bagi Anda yang tidak keberatan hidup sedikit sederhana. Anda tidur di tenda pop-up yang luas untuk dua orang, dengan kasur di atas alas tenda yang terjahit dan kasa antiserangga di jendela, serta berbagi kamar mandi sederhana di area perkemahan umum. Fasilitasnya sederhana, dan Anda sedekat mungkin dengan alam liar dalam sebuah safari."
+    },
+    {
+      "name": "Menengah",
+      "description": "Dalam safari kelas menengah, Anda menginap di lodge dan kadang di kemah tenda, dengan kamar atau pondok pribadi, kamar mandi pribadi, restoran, dan ruang santai; beberapa punya kolam renang. Layanannya setara bintang dua hingga tiga: kebutuhan pokok dengan tingkat kenyamanan yang baik."
+    },
+    {
+      "name": "Mewah",
+      "description": "Dalam safari mewah, Anda menginap di lodge dan kemah tenda dengan layanan lengkap, kamar mandi pribadi, restoran, dan ruang santai, sebagian dengan kolam renang. Layanannya setara bintang empat, dengan fasilitas yang lebih beragam, desain berkualitas tinggi, dan staf yang berfokus membuat Anda nyaman."
+    },
+    {
+      "name": "Super mewah",
+      "description": "Super mewah adalah tingkat tertinggi kami, dengan lodge dan kemah bintang lima. Anda mendapatkan layanan pribadi, beragam fasilitas, dan akomodasi paling istimewa."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Kendaraan safari kami adalah Toyota Land Cruiser 4x4 dengan atap yang bisa dinaikkan, sehingga Anda bisa berdiri dan menikmati pemandangan 360°. Kami memasang kursi berukuran penuh agar nyaman. Ada tempat untuk hingga 7 penumpang, tetapi rata-rata hanya ada 5 orang dalam satu kendaraan, sehingga Anda punya cukup ruang. Tidak ada batas jarak tempuh: Anda pergi ke mana pun satwa berada.",
+    "guides": "Sopir-pemandu kami rata-rata berpengalaman 7 tahun. Semuanya warga lokal Tanzania yang berbahasa Inggris, Prancis, dan Spanyol, dan sebagian besar memiliki sertifikat satwa liar tingkat lanjut dari sekolah satwa liar di Tanzania."
+  },
+  "inclusions": [
+    "Transfer pulang-pergi antara bandara internasional dan Moshi",
+    "Satu malam menginap di hotel di Moshi atau Arusha",
+    "Kendaraan safari 4x4 versi panjang dengan atap yang bisa dinaikkan untuk pengamatan satwa",
+    "Pemandu safari profesional",
+    "Biaya masuk ke semua taman nasional",
+    "Tur budaya Maasai, jika Anda berminat",
+    "Biaya Kawah Ngorongoro",
+    "PPN 18% atas biaya masuk",
+    "Semua makanan dan air minum dingin selama safari",
+    "Pajak pemerintah, PPN, dan biaya layanan untuk akomodasi dan makanan yang termasuk",
+    "Semua perlengkapan berkemah dasar, seperti tenda, kursi, meja, dan matras tidur"
+  ],
+  "exclusions": [
+    "Visa Tanzania: USD 50 per orang saat kedatangan, USD 100 untuk pemegang paspor AS dan Kanada",
+    "Pengeluaran pribadi (misalnya binatu, telepon, dan minuman)",
+    "Tur opsional (misalnya naik balon udara, USD 570 per orang)",
+    "Tip untuk pemandu safari dan juru masak"
+  ]
+}
