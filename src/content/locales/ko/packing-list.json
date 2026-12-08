@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaro는 적도에서 남쪽으로 3도밖에 떨어져 있지 않지만, 날씨는 고도에 따라 크게 달라집니다. 낮에는 맑고 후텁지근할 수 있지만, 높은 곳에서는 해가 지기 전부터 기온이 영하로 크게 떨어지기도 합니다. 첫날에는 가벼운 옷이면 충분하지만, 정상 등정일에는 가진 옷을 모두 껴입고도 추위를 느끼는 등반객이 많습니다.\n\n이 목록은 Kilimanjaro와 Mount Meru 모두에 쓸 수 있습니다. 대부분의 장비는 탄자니아의 등산용품점에서 빌릴 수 있지만, 가장 편하게 지내려면 자신의 장비를 가져오시기를 권합니다. 이 목록은 참고용입니다. 등반이 확정되면 전체 체크리스트를 보내 드립니다.\n\n더플백은 포터가 나릅니다. 내용물을 포함해 15kg(32lb) 이하로 맞춰 주세요. 등반 후에 입을 깨끗한 옷 같은 여분의 짐은 Moshi의 호텔에 맡겨 둘 수 있습니다.",
+  "categories": [
+    {
+      "title": "기능성 의류",
+      "items": [
+        {
+          "name": "방수 재킷(투습, 후드 포함)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "보온 재킷(합성 충전재 또는 다운)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "소프트 재킷(플리스 또는 소프트셸)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "긴소매 셔츠(가볍고 땀이 잘 마르는 소재)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "반소매 셔츠(가볍고 땀이 잘 마르는 소재)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "방수 바지(투습, 옆 지퍼 있는 것 추천)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "등산 바지(반바지로 바꿀 수 있는 것 추천)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "플리스 바지",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "반바지",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "내복 상하의(땀이 잘 마르는 소재 추천)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "속옷(땀이 잘 마르는 소재 추천)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "스포츠 브라(여성용)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "소품",
+      "items": [
+        {
+          "name": "선글라스 또는 고글",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "방수 배낭 커버",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "판초(우기용)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "물병(Nalgene, 32oz 추천)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "물주머니(CamelBak 타입)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "가볍고 빨리 마르는 수건",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "밤에 텐트 밖으로 나가지 않아도 되도록 소변용 병(적극 추천)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "장비를 젖지 않게 나누어 담을 다양한 크기의 수납 주머니나 방수 주머니",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "기타",
+      "items": [
+        {
+          "name": "세면도구",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "처방약",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "자외선 차단제",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "립밤",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "DEET 성분이 든 벌레 퇴치제",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "구급상자",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "손 소독제",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "화장지",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "물티슈(추천)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "가볍고 열량과 에너지가 높은 간식",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "여행 기록용 작은 수첩과 연필",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "카메라(여분 배터리 포함)",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "신발",
+      "items": [
+        {
+          "name": "따뜻하고 방수되며 길이 든 등산화(여분 끈 포함)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "캠프에서 신을 운동화",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "두꺼운 양말(울 또는 합성 소재)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "물집을 막기 위해 양말 안에 신는 얇고 몸에 붙는 합성 소재 라이너 양말",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "방수 게이터",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "장비",
+      "items": [
+        {
+          "name": "따뜻한 사계절용 침낭",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "보온을 더해 주는 침낭 라이너",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "슬리핑 매트(자충식 또는 발포 매트, Marangu 루트에서는 필요 없음)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "등산 스틱(적극 추천)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "헤드램프(여분 배터리 포함)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "포터가 장비를 나를 더플백",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "개인 물품을 직접 멜 데이팩",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "서류",
+      "items": [
+        {
+          "name": "여행 영수증",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "여권",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "비자",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "예방접종 증명서",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "보험 서류",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "모자",
+      "items": [
+        {
+          "name": "햇빛 가리개용 챙 모자",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "보온용 니트 모자",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "얼굴을 가리는 발라클라바",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "반다나",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "장갑",
+      "items": [
+        {
+          "name": "따뜻한 장갑(방수 추천)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "보온을 더하기 위해 장갑 안에 끼는 얇은 합성 소재 라이너 장갑",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaro는 해발 5,895m로 아프리카에서 가장 높은 산입니다. 정상까지는 여러 루트가 있으며, 루트마다 출발점, 풍경, 일수가 다릅니다. 모든 등반은 Moshi에서 시작해 Moshi에서 끝나며, 산에 오르기 전과 내려온 뒤에 호텔에서 하룻밤씩 묵습니다. 아래에서 루트를 비교하고, 하나를 열면 날짜별 상세 일정을 볼 수 있습니다.",
+  "arrival": "Kilimanjaro International Airport(JRO)에서 Maua Adventures 직원이 맞이해 Moshi의 호텔까지 모셔다 드립니다. 가이드가 등반에 대해 설명하고, 산에서 필요한 장비를 모두 갖추었는지 확인합니다. 빠진 것이 있으면 이날 빌릴 수 있습니다.",
+  "departure": "이날은 귀국 항공편 전까지 등반 후 쉬는 자유일입니다. 비행 시간에 따라 공항에 가기 전에 Moshi를 둘러보고 기념품을 살 수 있습니다.\n\n탄자니아를 더 보고 싶다면 사파리나 Zanzibar 체류를 추가할 수 있습니다.",
+  "inclusions": [
+    "Kilimanjaro International Airport와 Moshi 숙소 간 전용 차량 이동",
+    "Moshi 숙박 2박",
+    "공원 게이트 왕복 이동",
+    "국립공원 입장료",
+    "캠핑 요금",
+    "Team Kilimanjaro 구조 비용",
+    "투어 요금과 서비스에 대한 부가가치세(VAT) 18%",
+    "사계절용 산악 텐트",
+    "이중 구조 슬리핑 매트",
+    "산행 중 매일 따뜻한 식사 3끼",
+    "등반 내내 충분한 양의 정수·여과된 식수",
+    "세면용 온수",
+    "Kilimanjaro National Park Authority(KINAPA)와 Kilimanjaro Association of Tour Operators(KIATO)가 승인한 산악 팀의 공정한 임금",
+    "정부 세금",
+    "휴대용 산소통과 산소포화도 측정기",
+    "응급 구급상자"
+  ],
+  "exclusions": [
+    "등반 전후 호텔에서의 점심, 저녁, 음료",
+    "여행자 보험",
+    "텐트가 딸린 휴대용 수세식 화장실(전체 트레킹에 USD 70 추가)",
+    "항공권",
+    "세탁(호텔에서 이용 가능)",
+    "개인 물품과 세면도구",
+    "가이드, 포터, 요리사 팁"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "서쪽, Londorossi Gate 경유",
+      "difficulty": "조용하고 경치가 좋으며 천천히 고소 적응",
+      "success": "정상 등정률이 높음. 고소 적응에는 8일이 더 좋음"
+    },
+    "machame": {
+      "approach": "남서쪽, Machame Gate 경유",
+      "difficulty": "Marangu보다 힘듦. 길이 가파르고 하루 일정이 김",
+      "success": "높이 오르고 낮게 자는 일정 덕분에 등정률이 가장 높은 편"
+    },
+    "marangu": {
+      "approach": "남동쪽, Marangu Gate 경유",
+      "difficulty": "알려진 것만큼 쉽지 않음. 산장을 이용하는 유일한 루트",
+      "success": ""
+    },
+    "shira": {
+      "approach": "서쪽, 해발 약 3,600m의 Shira 고원 높은 곳에서 출발",
+      "difficulty": "높은 곳에서 출발하므로 고산 경험이 없다면 적합하지 않음",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "북동쪽, 케냐 국경 근처",
+      "difficulty": "Uhuru Peak까지 가는 캠핑 루트 중 가장 쉬움",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "남쪽, Umbwe Gate 경유",
+      "difficulty": "가장 가파르고 힘든 루트. 체력이 좋은 사람만",
+      "success": "빠르게 올라 고소 적응 시간이 적어 등정률이 낮은 편"
+    },
+    "northern-circuit": {
+      "approach": "서쪽, Londorossi Gate를 거쳐 북쪽 사면을 돌아감",
+      "difficulty": "중간. 길지만 고소 적응 시간이 가장 많음",
+      "success": "고소 적응 조건이 가장 좋고 정상 등정률도 가장 높음"
+    }
+  },
+  "hotelNote": "예산을 줄이고 싶으십니까? 더 저렴한 숙소를 요청하거나 패키지에서 숙박을 빼실 수 있습니다.",
+  "tipping": "Kilimanjaro Porters Assistance Project가 가이드, 포터, 요리사에 대한 팁 권장액을 공개하고 있습니다.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

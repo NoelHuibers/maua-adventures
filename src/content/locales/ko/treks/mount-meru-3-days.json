@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru 3일",
+  "summary": "Momella Gate에서 산장에 묵으며 Mount Meru를 오르는 짧은 트레킹으로, 밤에 정상에 오르고 Moshi로 돌아오는 길에 Momella 호수에서 동물을 관찰합니다.",
+  "overview": "이 짧은 트레킹은 Momella Gate에서 Mount Meru를 오르며, Miriakamba Hut과 Saddle Hut에서 묵습니다. 둘째 날 오후에는 원하면 Little Meru에도 오를 수 있습니다.\n\n자정 무렵 정상을 향해 출발하고, Saddle Hut으로 돌아와 아침을 먹은 뒤 같은 날 Momella Gate까지 내내 걸어 내려갑니다. Moshi로 돌아오는 차 안에서 Momella 호수를 지나며 동물을 관찰합니다.",
+  "days": {
+    "1": {
+      "title": "Moshi → Miriakamba Hut",
+      "text": "아침 식사 후 오전 8시 30분쯤 Moshi를 출발해 Momella Gate로 갑니다. 등록을 마치면 첫 번째 산장인 Miriakamba Hut까지 걷기 시작하며, 도중에 피크닉 점심을 먹습니다.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut → Saddle Hut",
+      "text": "아침 식사 후 두 번째 산장인 Saddle Hut까지 오릅니다. 첫날보다 훨씬 가파른 구간입니다. 오후에는 원하면 Little Meru에 올랐다가 돌아올 수 있습니다.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "정상, 그리고 Momella Gate로",
+      "text": "자정 무렵 일어나 차를 한 잔 마신 뒤 Mount Meru 정상으로 출발하며, 오르는 길에 바위 지대를 지납니다. 그 뒤 Saddle Hut으로 돌아와 든든한 아침을 먹고 잠시 쉽니다.\n\n그다음 Miriakamba Hut을 거쳐 Momella Gate로 내려갑니다. Moshi로 돌아오는 차 안에서 Momella 호수를 지나며 동물을 관찰합니다."
+    }
+  },
+  "inclusions": [
+    "영어를 하는 전문 가이드와 공원 레인저",
+    "산악 팀(요리사와 포터)",
+    "일정표에 적힌 식사",
+    "식수",
+    "산장 숙박",
+    "모든 국립공원 요금",
+    "일정표에 적힌 모든 차량 이동"
+  ],
+  "exclusions": [
+    "침낭",
+    "항공권",
+    "선택 활동",
+    "주류와 청량음료",
+    "비자 수수료",
+    "팁",
+    "기념품 등 개인 용돈",
+    "여행자 보험"
+  ]
+}
