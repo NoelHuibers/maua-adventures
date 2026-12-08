@@ -16,5 +16,10 @@
   "error_retry": "Thử lại",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "Ngôn ngữ",
-  "theme_dark": "Chế độ tối"
+  "theme_dark": "Chế độ tối",
+  "legal_imprint": "Thông tin pháp lý",
+  "legal_privacy": "Quyền riêng tư",
+  "legal_english_version": "Bản tiếng Anh",
+  "legal_updated": "Cập nhật lần cuối: {date}",
+  "legal_binding": "Chỉ bản tiếng Đức có giá trị pháp lý."
 }

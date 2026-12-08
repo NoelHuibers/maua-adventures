@@ -16,5 +16,10 @@
   "error_retry": "Спробувати ще раз",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "Мова",
-  "theme_dark": "Темна тема"
+  "theme_dark": "Темна тема",
+  "legal_imprint": "Вихідні дані",
+  "legal_privacy": "Конфіденційність",
+  "legal_english_version": "Англійська версія",
+  "legal_updated": "Останнє оновлення: {date}",
+  "legal_binding": "Юридичну силу має лише німецька версія."
 }

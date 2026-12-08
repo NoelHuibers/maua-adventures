@@ -16,5 +16,10 @@
   "error_retry": "다시 시도",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "언어",
-  "theme_dark": "다크 모드"
+  "theme_dark": "다크 모드",
+  "legal_imprint": "법적 고지",
+  "legal_privacy": "개인정보 처리방침",
+  "legal_english_version": "영어 버전",
+  "legal_updated": "최종 업데이트: {date}",
+  "legal_binding": "법적 효력은 독일어판에만 있습니다."
 }

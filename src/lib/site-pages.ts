@@ -1,7 +1,7 @@
 import { locales, localizeHref } from "#/paraglide/runtime.js";
 
 /** The pages of the site by their path in the base locale. */
-export const sitePages = ["/"] as const;
+export const sitePages = ["/", "/impressum", "/datenschutz"] as const;
 
 /** A page path in the base locale, such as `/` or `/impressum`. */
 export type SitePage = (typeof sitePages)[number];

@@ -16,5 +16,10 @@
   "error_retry": "Ponów próbę",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "Język",
-  "theme_dark": "Tryb ciemny"
+  "theme_dark": "Tryb ciemny",
+  "legal_imprint": "Nota prawna",
+  "legal_privacy": "Prywatność",
+  "legal_english_version": "Wersja angielska",
+  "legal_updated": "Ostatnia aktualizacja: {date}",
+  "legal_binding": "Wiążąca prawnie jest wyłącznie wersja niemiecka."
 }
