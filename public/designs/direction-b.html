@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survey sheet comp</title>
+<meta name="color-scheme" content="light dark">
+<script>
+// Theme boot before first paint: ?theme=dark|light wins (for screenshots), else the OS.
+(() => {
+	const q = new URLSearchParams(location.search).get("theme");
+	const dark = q ? q === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+	document.documentElement.dataset.theme = dark ? "dark" : "light";
+})();
+</script>
+<style>
+@font-face {
+	font-family: "Geologica";
+	src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/geologica@5.3.1/files/geologica-latin-full-normal.woff2") format("woff2-variations");
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+:root {
+	color-scheme: light;
+	--paper: oklch(0.985 0.004 100);
+	--ink: oklch(0.2 0.01 250);
+	--ink-2: oklch(0.42 0.012 250);
+	--rule: oklch(0.2 0.01 250 / 0.85);
+	--grid: oklch(0.2 0.01 250 / 0.09);
+	--contour: oklch(0.52 0.08 55);
+	--contour-index: oklch(0.45 0.085 55);
+	--glacier: oklch(0.55 0.11 235);
+	--route: oklch(0.56 0.22 27);
+	--route-ink: oklch(0.99 0.005 27);
+	--route-muted: oklch(0.56 0.22 27 / 0.32);
+	--route-hover: oklch(0.5 0.22 27);
+	--zone-cultivation: oklch(0.95 0.03 125);
+	--zone-forest: oklch(0.93 0.045 140);
+	--zone-moorland: oklch(0.93 0.05 85);
+	--zone-desert: oklch(0.92 0.01 60);
+	--zone-ice: oklch(0.95 0.025 230);
+	--switch-track: oklch(0.93 0.008 100);
+	--switch-thumb: oklch(0.995 0.003 100);
+	--switch-edge: oklch(0.2 0.01 250 / 0.25);
+	--focus: oklch(0.55 0.11 235);
+	--model-side: oklch(0.9 0.008 90);
+	--model-base: oklch(0.82 0.01 90);
+	--s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
+	--margin: 16px;
+}
+:root[data-theme="dark"] {
+	color-scheme: dark;
+	--paper: oklch(0.19 0.015 160);
+	--ink: oklch(0.93 0.01 90);
+	--ink-2: oklch(0.76 0.012 90);
+	--rule: oklch(0.93 0.01 90 / 0.7);
+	--grid: oklch(0.93 0.01 90 / 0.07);
+	--contour: oklch(0.6 0.06 60);
+	--contour-index: oklch(0.7 0.065 60);
+	--glacier: oklch(0.74 0.09 230);
+	--route: oklch(0.68 0.19 28);
+	--route-ink: oklch(0.16 0.02 28);
+	--route-muted: oklch(0.68 0.19 28 / 0.35);
+	--route-hover: oklch(0.74 0.17 28);
+	--zone-cultivation: oklch(0.21 0.022 130);
+	--zone-forest: oklch(0.22 0.03 150);
+	--zone-moorland: oklch(0.23 0.03 80);
+	--zone-desert: oklch(0.22 0.008 60);
+	--zone-ice: oklch(0.24 0.025 235);
+	--switch-track: oklch(0.25 0.015 160);
+	--switch-thumb: oklch(0.36 0.015 160);
+	--switch-edge: oklch(0.93 0.01 90 / 0.25);
+	--focus: oklch(0.74 0.09 230);
+	--model-side: oklch(0.27 0.014 160);
+	--model-base: oklch(0.15 0.012 160);
+}
+@media (min-width: 768px) { :root { --margin: 32px; } }
+@media (min-width: 1200px) { :root { --margin: 48px; } }
+
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body {
+	margin: 0;
+	background: var(--paper);
+	color: var(--ink);
+	font-family: "Geologica", "Noto Sans", system-ui, sans-serif;
+	font-variation-settings: "SHRP" 0, "CRSV" 0;
+	font-size: 16px;
+	line-height: 1.55;
+	-webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--route); color: var(--route-ink); }
+a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------------------------------------------------------------- header: the sheet's top margin */
+.top {
+	display: flex; align-items: center; gap: var(--s4);
+	height: 60px; padding-inline: var(--margin);
+	border-bottom: 1.5px solid var(--rule);
+	position: relative; z-index: 5;
+	background: var(--paper);
+}
+.brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; font-weight: 800; font-size: 18px; letter-spacing: -0.01em; white-space: nowrap; }
+.brand-mark { width: 22px; height: 22px; align-self: center; }
+.brand small { font-weight: 400; font-size: 13px; color: var(--ink-2); letter-spacing: 0; }
+.nav { display: none; gap: var(--s5); margin-inline-start: auto; font-size: 15px; }
+.nav a { text-decoration: none; padding-block: 6px; }
+.nav a[aria-current] { box-shadow: inset 0 -2px 0 var(--route); }
+.tools { display: flex; align-items: center; gap: var(--s2); margin-inline-start: auto; }
+.nav + .tools { margin-inline-start: var(--s5); }
+.lang {
+	height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+	border: 1.5px solid var(--rule); background: transparent; color: var(--ink); border-radius: 8px;
+	font: 700 12px/1 "Geologica", sans-serif; padding-inline: 8px; cursor: pointer;
+}
+.lang span { display: none; }
+.lang svg, .menu svg { width: 18px; height: 18px; }
+.switch { width: 72px; height: 50px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink); }
+.switch .track {
+	position: relative; width: 64px; height: 32px; border-radius: 16px;
+	background: var(--switch-track); border: 1.5px solid var(--switch-edge);
+	box-shadow: inset 0 1px 2px oklch(0 0 0 / 0.12);
+	display: flex; align-items: center; justify-content: space-between; padding-inline: 8px;
+	transition: border-color 0.2s;
+}
+.switch:hover .track { border-color: var(--ink); }
+.switch .track svg { width: 16px; height: 16px; opacity: 0.6; }
+.switch .thumb {
+	position: absolute; top: 1.5px; inset-inline-start: 2px; width: 26px; height: 26px; border-radius: 50%;
+	background: var(--switch-thumb); box-shadow: 0 1px 2px oklch(0 0 0 / 0.25), 0 0 0 1px var(--switch-edge);
+	transition: transform 200ms cubic-bezier(0.34, 1.45, 0.64, 1);
+	display: grid; place-items: center;
+}
+.switch .thumb svg { width: 14px; height: 14px; opacity: 1; }
+[data-theme="dark"] .switch .thumb { transform: translateX(32px); }
+.switch .thumb .moon, [data-theme="dark"] .switch .thumb .sun { display: none; }
+[data-theme="dark"] .switch .thumb .moon { display: block; }
+.menu { width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; color: var(--ink); }
+@media (min-width: 640px) { .lang span { display: inline; } }
+@media (min-width: 1024px) { .nav { display: flex; } .menu { display: none; } .top { height: 64px; } }
+
+/* ---------------------------------------------------------------- hero: the sheet */
+.sheet { position: relative; }
+.margin { padding: var(--s5) var(--margin) var(--s4); }
+.title {
+	font-weight: 850; font-variation-settings: "SHRP" 100;
+	font-size: clamp(34px, 9.4vw, 44px); line-height: 0.98; letter-spacing: -0.035em;
+	margin: 0; text-wrap: balance;
+}
+.title em { font-style: normal; color: var(--route); }
+.lede { margin: var(--s4) 0 0; font-size: clamp(16px, 1.25vw, 18px); max-width: 38ch; color: var(--ink-2); }
+.lede strong { color: var(--ink); font-weight: 600; }
+
+.face { position: relative; }
+.face svg.map { display: block; width: 100%; height: auto; overflow: visible; }
+.map .minor { stroke: var(--contour); stroke-width: 0.55; opacity: 0.55; vector-effect: non-scaling-stroke; }
+.map .index { stroke: var(--contour-index); stroke-width: 1.15; opacity: 0.85; vector-effect: non-scaling-stroke; }
+.map #routes .walk { stroke: var(--route); stroke-width: 2.6; vector-effect: non-scaling-stroke; transition: opacity 0.25s, stroke-width 0.25s; }
+.map #routes .drive { stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 1 4; vector-effect: non-scaling-stroke; opacity: 0.6; }
+.map[data-active] #routes g { opacity: 0.18; }
+.map[data-active] #routes g.on { opacity: 1; }
+.map[data-active] #routes g.on .walk { stroke-width: 3.6; }
+.map .neat { fill: none; stroke: var(--rule); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.map .tick { stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.map .gridline { stroke: var(--grid); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.map text { font-family: "Geologica", sans-serif; fill: var(--ink); }
+.map .region { font-weight: 600; letter-spacing: 0.42em; font-size: 17px; fill: var(--ink-2); }
+.map .region.big { font-weight: 750; font-size: 26px; letter-spacing: 0.5em; fill: var(--ink); }
+.map .ice { font-style: oblique 12deg; font-variation-settings: "slnt" -12; fill: var(--glacier); font-size: 12.5px; font-weight: 500; letter-spacing: 0.04em; }
+.map .spot { font-size: 13.5px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.map .gate { font-size: 13.5px; font-weight: 500; }
+.map .coord { font-size: 11.5px; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.map .scale rect { stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.map .scale text { font-size: 12px; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.map .peak { fill: var(--ink); }
+.map .halo { paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
+@media (max-width: 1023px) {
+	.face .map .gate, .face .map .spot { font-size: 23px; }
+	.face .map .region { font-size: 26px; }
+	.face .map .region.big { font-size: 40px; }
+	.face .map .ice, .face .map .g-londorossi, .face .map .scale, .face .map .hm text { display: none; }
+	.face .map .halo { stroke-width: 8px; }
+}
+
+/* legend: the route picker */
+.legend { margin: 0; padding: 0; list-style: none; border-top: 1.5px solid var(--rule); }
+.legend h2 { font-size: 13px; font-weight: 700; margin: 0; padding: var(--s3) 0 var(--s2); display: flex; justify-content: space-between; }
+.legend h2 span { font-weight: 400; color: var(--ink-2); }
+.legend ol { list-style: none; margin: 0; padding: 0; }
+.legend li a {
+	display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: var(--s3);
+	min-height: 46px; padding-block: 6px; text-decoration: none; border-bottom: 1px solid var(--grid);
+}
+.legend li a:hover .swatch, .legend li a:focus-visible .swatch { height: 5px; }
+.legend li a:hover .name { color: var(--route); }
+.swatch { display: block; height: 3px; background: var(--route); border-radius: 2px; transition: height 0.15s; }
+.legend .name { font-weight: 650; font-size: 17px; letter-spacing: -0.01em; }
+.legend .meta { font-size: 13px; color: var(--ink-2); text-align: end; line-height: 1.3; }
+.legend .meta b { color: var(--ink); font-weight: 600; }
+
+.actions { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s5); }
+.mail { font-size: 14px; color: var(--ink-2); align-self: center; }
+.dock { display: none; }
+@media (max-width: 1023px) {
+	.margin .actions { display: none; }
+	.dock {
+		display: flex; gap: var(--s2); position: fixed; z-index: 20; inset-inline: 0; bottom: 0;
+		padding: var(--s2) var(--margin) calc(var(--s2) + env(safe-area-inset-bottom));
+		background: var(--paper); border-top: 1.5px solid var(--rule);
+		transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+	}
+	.dock .btn { flex: 1; justify-content: center; }
+	.dock.away { transform: translateY(110%); }
+	body { padding-bottom: 72px; }
+}
+.btn {
+	display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px;
+	font: 650 16px/1 "Geologica", sans-serif; text-decoration: none; border-radius: 6px; cursor: pointer;
+	transition: background-color 0.15s, transform 0.15s;
+}
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn-red { background: var(--route); color: var(--route-ink); border: 0; }
+.btn-red:hover { background: var(--route-hover); }
+.btn-red:active { transform: translateY(1px); }
+.btn-line { border: 1.5px solid var(--rule); color: var(--ink); background: transparent; }
+.btn-line:hover { background: var(--grid); }
+
+.sheetinfo { display: flex; flex-wrap: wrap; align-items: end; gap: var(--s4) var(--s6); margin-top: var(--s4); font-size: 12px; color: var(--ink-2); line-height: 1.4; }
+.scalebar { display: grid; gap: 4px; }
+.scalebar svg { width: 192px; height: 14px; display: block; overflow: visible; }
+.scalebar svg rect { stroke: var(--ink); stroke-width: 1; }
+.scalebar svg text { fill: var(--ink-2); font-size: 10px; font-family: "Geologica", sans-serif; }
+
+/* mobile: title, then the face full-bleed, then legend, then the sheet notes */
+.face-wrap { margin-inline: 0; overflow: hidden; border-block: 1.5px solid var(--rule); }
+.legend-wrap { padding: var(--s5) var(--margin) var(--s4); }
+.face-notes { padding: 0 var(--margin) var(--s6); }
+@media (max-width: 1023px) {
+	.sheet { display: flex; flex-direction: column; }
+	.lhs { display: contents; }
+	.margin { order: 1; }
+	.face-wrap { order: 2; }
+	.legend-wrap { order: 3; }
+	.face-notes { order: 4; }
+	.brand small { display: none; }
+	.face svg.map .coord { display: none; }
+}
+
+@media (min-width: 1024px) {
+	.sheet {
+		display: grid; grid-template-columns: minmax(360px, 30%) 1fr;
+		min-height: calc(100vh - 64px); min-height: calc(100svh - 64px);
+	}
+	.lhs { display: flex; flex-direction: column; padding: var(--s6) var(--s6) var(--s5) var(--margin); border-inline-end: 1.5px solid var(--rule); }
+	.margin { padding: 0; }
+	.legend-wrap { padding: 0; margin-top: var(--s5); }
+	.face-wrap { display: flex; flex-direction: column; justify-content: start; padding: var(--s7) var(--s7) var(--s4) var(--s7); grid-row: 1 / span 2; grid-column: 2; }
+	.face-notes { grid-column: 2; padding: 0 var(--s7) var(--s5); }
+	.legend .name { font-size: 18px; }
+}
+@media (min-width: 1024px) { .title { font-size: clamp(44px, 3.7vw, 60px); } }
+
+/* ---------------------------------------------------------------- cross-section band */
+.section-band { border-top: 1.5px solid var(--rule); border-bottom: 1.5px solid var(--rule); }
+.profile { position: relative; padding: var(--s5) var(--margin) var(--s4); }
+.profile h2 { margin: 0 0 var(--s2); font-size: clamp(22px, 3vw, 34px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; max-width: 28ch; font-variation-settings: "SHRP" 100; }
+.profile p { margin: 0 0 var(--s4); max-width: 60ch; color: var(--ink-2); }
+.profile svg { display: block; width: 100%; height: auto; overflow: visible; }
+.profile .band-forest { fill: var(--zone-forest); }
+.profile .band-cultivation { fill: var(--zone-cultivation); }
+.profile .band-moorland { fill: var(--zone-moorland); }
+.profile .band-desert { fill: var(--zone-desert); }
+.profile .band-ice { fill: var(--zone-ice); }
+.profile .hatch { stroke: var(--contour); stroke-width: 1; opacity: 0.5; vector-effect: non-scaling-stroke; }
+.profile .skyline { fill: none; stroke: var(--ink); stroke-width: 1.6; vector-effect: non-scaling-stroke; }
+.profile text { font-family: "Geologica", sans-serif; fill: var(--ink); font-size: 13px; }
+@media (max-width: 1023px) { .profile text { font-size: 30px; } }
+.profile .zl { font-weight: 600; }
+.profile .za { fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.zones { list-style: none; margin: var(--s4) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); font-size: 13px; color: var(--ink-2); }
+.zones b { color: var(--ink); font-weight: 600; }
+.zones i { display: inline-block; width: 14px; height: 14px; border: 1px solid var(--rule); vertical-align: -2px; margin-inline-end: 6px; }
+.zones .band-cultivation { background: var(--zone-cultivation); } .zones .band-forest { background: var(--zone-forest); }
+.zones .band-moorland { background: var(--zone-moorland); } .zones .band-desert { background: var(--zone-desert); } .zones .band-ice { background: var(--zone-ice); }
+.profile .axis { stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
+
+/* ---------------------------------------------------------------- routes stage */
+.stage { position: relative; height: 100vh; height: 100svh; overflow: hidden; background: var(--zone-moorland); transition: background-color 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+.stage[data-zone="cultivation"] { background: var(--zone-cultivation); }
+.stage[data-zone="forest"] { background: var(--zone-forest); }
+.stage[data-zone="moorland"] { background: var(--zone-moorland); }
+.stage[data-zone="desert"] { background: var(--zone-desert); }
+.stage[data-zone="ice"] { background: var(--zone-ice); }
+.stage .still, .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage .still { display: grid; place-items: center; transition: opacity 0.8s; }
+.stage .still svg { width: 92%; height: auto; max-height: 70%; }
+.stage canvas { opacity: 0; transition: opacity 0.8s; }
+.stage.live canvas { opacity: 1; }
+.stage.live .still { opacity: 0; }
+.labels { position: absolute; inset: 0; pointer-events: none; }
+.labels svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.labels line { stroke: var(--ink); stroke-width: 1; }
+.labels circle { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+.labels circle.head { fill: var(--route); stroke: var(--paper); stroke-width: 2; }
+.lab {
+	position: absolute; transform: translate(-50%, -100%); white-space: nowrap;
+	font-size: 12.5px; line-height: 1.2; font-weight: 600; padding: 3px 6px 4px;
+	background: var(--paper); border: 1px solid var(--rule); border-radius: 3px;
+	transition: opacity 0.25s;
+}
+.lab .num { display: block; font-weight: 400; color: var(--ink-2); font-size: 11.5px; }
+
+.ruler { position: absolute; inset-block: 12% 22%; inset-inline-start: var(--margin); width: 46px; z-index: 2; pointer-events: none; }
+.ruler .bar { position: absolute; inset-block: 0; inset-inline-start: 0; width: 6px; border: 1px solid var(--rule); display: flex; flex-direction: column-reverse; }
+.ruler .bar i { display: block; border-top: 1px solid var(--rule); }
+.ruler .bar i:first-child { border-top: 0; }
+.ruler .z-cultivation { background: var(--zone-cultivation); }
+.ruler .z-forest { background: var(--zone-forest); }
+.ruler .z-moorland { background: var(--zone-moorland); }
+.ruler .z-desert { background: var(--zone-desert); }
+.ruler .z-ice { background: var(--zone-ice); }
+.ruler .t { position: absolute; inset-inline-start: 10px; font-size: 10.5px; color: var(--ink-2); transform: translateY(50%); font-variant-numeric: tabular-nums; }
+.ruler .mark { position: absolute; inset-inline-start: -4px; height: 0; width: 14px; border-top: 2px solid var(--route); transform: translateY(-1px); }
+.ruler .mark b { position: absolute; inset-inline-start: 54px; top: -10px; font-size: 13px; font-weight: 700; color: var(--route); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.switcher { position: absolute; z-index: 3; inset-inline: 0; top: 0; display: flex; gap: 2px; overflow-x: auto; padding: 8px var(--margin); scrollbar-width: none; background: var(--paper); border-bottom: 1.5px solid var(--rule); }
+.switcher::-webkit-scrollbar { display: none; }
+.switcher button {
+	flex: none; min-height: 40px; padding: 0 12px; border-radius: 20px; border: 1.5px solid transparent;
+	background: transparent; color: var(--ink-2); font: 600 14px/1 "Geologica", sans-serif; cursor: pointer;
+}
+.switcher button[aria-current="true"] { color: var(--ink); border-color: var(--ink); background: var(--paper); }
+.switcher button.done { color: var(--ink); }
+.switcher button.done::before { content: ""; display: inline-block; width: 10px; height: 2px; background: var(--route); margin-inline-end: 6px; vertical-align: middle; }
+
+.card {
+	position: absolute; z-index: 3; inset-inline: var(--margin); bottom: var(--margin);
+	background: var(--paper); border: 1.5px solid var(--rule); border-radius: 4px;
+	padding: var(--s4);
+}
+.card h3 { margin: 0; font-size: clamp(30px, 8vw, 56px); font-weight: 850; letter-spacing: -0.035em; line-height: 0.95; font-variation-settings: "SHRP" 100; }
+.card h3 a { text-decoration: none; }
+.card h3 a:hover { color: var(--route); }
+.card .desc { margin: var(--s2) 0 var(--s3); font-size: 15px; color: var(--ink-2); max-width: 44ch; line-height: 1.45; }
+.card dl { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0 var(--s5); margin: 0 0 var(--s3); }
+.card dt { font-size: 12px; color: var(--ink-2); grid-row: 1; }
+.card dd { margin: 0; font-size: 18px; font-weight: 700; grid-row: 2; letter-spacing: -0.01em; }
+.card .variants { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.card .variants a { font-size: 14px; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border: 1.5px solid var(--rule); border-radius: 6px; text-decoration: none; }
+.card .variants a:hover { border-color: var(--route); color: var(--route); }
+.card .variants .btn { min-height: 44px; font-size: 14px; padding: 0 14px; }
+.card .fine { font-size: 12px; color: var(--ink-2); margin: var(--s3) 0 0; }
+.card .desc, .card dl { transition: opacity 0.2s; }
+
+@media (max-width: 1023px) {
+	.lab.minor { display: none; }
+	.ruler { width: auto; inset-block: 72px auto; height: 24px; }
+	.ruler .t, .ruler .bar { display: none; }
+	.ruler .mark { bottom: auto !important; top: 10px; border: 0; }
+	.ruler .mark b { inset-inline-start: 0; }
+	.ruler .mark b::before { content: "Altitude "; color: var(--ink-2); font-weight: 500; }
+	.card { padding: var(--s3) var(--s4) var(--s4); }
+	.card .desc { display: none; }
+}
+@media (min-width: 1024px) {
+	.switcher { top: auto; bottom: var(--s5); inset-inline: auto var(--margin); justify-content: flex-end; flex-wrap: nowrap; max-width: 64%; border: 1.5px solid var(--rule); border-radius: 26px; padding: 4px; }
+	.card { inset-inline: var(--margin) auto; bottom: auto; top: 50%; transform: translateY(-50%); width: 400px; padding: var(--s5); margin-inline-start: 116px; }
+	.ruler { inset-block: 14% 14%; }
+}
+
+/* static stage: reduced motion or no capable GPU */
+.stage.static { height: auto; overflow: visible; padding: var(--s6) var(--margin); }
+.stage.static canvas, .stage.static .labels, .stage.static .ruler, .stage.static .switcher, .stage.static .card { display: none; }
+.stage.static .still { position: static; opacity: 1; }
+.stage.static .still svg { width: 100%; max-height: none; }
+.static-list { display: none; }
+.stage.static .static-list { display: block; margin-top: var(--s5); }
+
+/* ---------------------------------------------------------------- foot: sheet margin */
+.foot { padding: var(--s6) var(--margin) var(--s7); display: grid; gap: var(--s5); font-size: 13px; color: var(--ink-2); border-top: 1.5px solid var(--rule); }
+.foot strong { color: var(--ink); }
+@media (min-width: 1024px) { .foot { grid-template-columns: 2fr 1fr 1fr; } }
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after { transition: none !important; animation: none !important; }
+}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js"}}</script>
+<script src="terrain-data.js"></script>
+<script src="terrain-scene.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<header class="top">
+	<a class="brand" href="#" aria-label="Maua Adventures, home">
+		<svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 16.5 9 9.5l2.6 3 3.4-5.5 5.5 9.5" fill="none" stroke="var(--route)" stroke-width="2" stroke-linejoin="round"/></svg>
+		Maua Adventures <small>Moshi, Tanzania</small>
+	</a>
+	<nav class="nav" aria-label="Main">
+		<a href="#" aria-current="page">Kilimanjaro</a>
+		<a href="#">Safaris</a>
+		<a href="#">Meru &amp; Lengai</a>
+		<a href="#">Day trips</a>
+		<a href="#">About us</a>
+	</nav>
+	<div class="tools">
+		<button class="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language" title="Language">
+			<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.5 9h17M3.5 15h17"/></svg>
+			<span>EN</span>
+		</button>
+		<button class="switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Dark mode" id="theme">
+			<span class="track">
+				<svg viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="44" fill="none" stroke="currentColor" stroke-width="20"/><path d="M128 20v20M128 216v20M52 52l14 14M190 190l14 14M20 128h20M216 128h20M52 204l14-14M190 66l14-14" stroke="currentColor" stroke-width="20" stroke-linecap="round"/></svg>
+				<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M216 156A92 92 0 0 1 100 40a92 92 0 1 0 116 116Z" fill="none" stroke="currentColor" stroke-width="20" stroke-linejoin="round"/></svg>
+				<span class="thumb">
+					<svg class="sun" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="44" fill="none" stroke="currentColor" stroke-width="22"/><path d="M128 20v20M128 216v20M52 52l14 14M190 190l14 14M20 128h20M216 128h20M52 204l14-14M190 66l14-14" stroke="currentColor" stroke-width="22" stroke-linecap="round"/></svg>
+					<svg class="moon" viewBox="0 0 256 256" aria-hidden="true"><path d="M216 156A92 92 0 0 1 100 40a92 92 0 1 0 116 116Z" fill="none" stroke="currentColor" stroke-width="22" stroke-linejoin="round"/></svg>
+				</span>
+			</span>
+		</button>
+		<button class="menu" type="button" aria-label="Menu"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M40 72h176M40 128h176M40 184h176" stroke="currentColor" stroke-width="20" stroke-linecap="round"/></svg></button>
+	</div>
+</header>
+
+<main>
+<section class="sheet" aria-labelledby="sheet-title">
+	<div class="lhs">
+		<div class="margin">
+			<h1 class="title" id="sheet-title">Seven routes up Kilimanjaro. <em>Pick one on the&nbsp;map.</em></h1>
+			<p class="lede">Climbs from Moshi, at the foot of the mountain. <strong>Every price includes park and rescue fees, guide, cook and porters, and two nights in Moshi.</strong></p>
+			<div class="actions">
+				<a class="btn btn-red" id="wa-hero" href="#" rel="noopener">
+					<svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 24A104 104 0 0 0 36.8 178l-11.3 37.6a12 12 0 0 0 14.9 14.9L78 219.2A104 104 0 1 0 128 24Zm0 192a87.9 87.9 0 0 1-44.1-11.9 8 8 0 0 0-6.4-.7L41.6 214l10.7-35.9a8 8 0 0 0-.7-6.4A88 88 0 1 1 128 216Zm45.6-66.3-16.4-8.2a8 8 0 0 0-8 .5l-10.6 7.1a40.4 40.4 0 0 1-18.2-18.2l7.1-10.6a8 8 0 0 0 .5-8l-8.2-16.4a8 8 0 0 0-7.2-4.4 32 32 0 0 0-32 32 88.1 88.1 0 0 0 88 88 32 32 0 0 0 32-32 8 8 0 0 0-4.4-7.2Z"/></svg>
+					Ask about dates on WhatsApp
+				</a>
+				<a class="mail" href="mailto:info@mauaadventures.com?subject=Kilimanjaro%20climb">or email info@mauaadventures.com</a>
+			</div>
+		</div>
+		<div class="legend-wrap">
+			<div class="legend" id="legend">
+				<h2>Routes <span>Click a line or a name</span></h2>
+				<ol id="legend-list"></ol>
+			</div>
+		</div>
+	</div>
+	<div class="face-wrap">
+		<div class="face" id="face"></div>
+	</div>
+	<div class="face-notes">
+		<div class="sheetinfo">
+			<div><strong>Kilimanjaro</strong> · contours every 100 m, index contours every 500 m · heights in metres · grid 5 km, ticks 1 km</div>
+			<div>Elevation: Terrain Tiles (SRTM, GMTED2010, ETOPO1). Trails: © OpenStreetMap contributors.</div>
+		</div>
+	</div>
+</section>
+
+<section class="section-band" aria-labelledby="profile-title">
+	<div class="profile">
+		<h2 id="profile-title">From coffee farms to glacier in five climate zones.</h2>
+		<p>A west–east section through the Shira Plateau, Kibo and Mawenzi, drawn from the same elevation data as the map. Every route crosses all five zones; the longer ones give your body more nights to adjust on the way up.</p>
+		<div id="profile"></div>
+	</div>
+</section>
+
+<section class="stage" id="stage" data-zone="moorland" aria-labelledby="stage-title">
+	<h2 class="vh" id="stage-title">The routes, one after another</h2>
+	<div class="still" id="still" aria-hidden="true"></div>
+	<canvas id="gl" aria-hidden="true"></canvas>
+	<div class="labels" id="labels" aria-hidden="true"><svg id="leaders"></svg></div>
+	<div class="ruler" id="ruler" aria-hidden="true"></div>
+	<nav class="switcher" id="switcher" aria-label="Routes"></nav>
+	<article class="card" id="card" aria-live="polite"></article>
+	<div class="static-list" id="static-list"></div>
+</section>
+</main>
+
+<div class="dock" id="dock"><a class="btn btn-red" id="wa-dock" href="#" rel="noopener">Ask about dates on WhatsApp</a></div>
+
+<footer class="foot">
+	<div><strong>Maua Adventures Ltd</strong>, Shanti Town, Moshi, Tanzania. Registered 23 November 2016, No. 131414. WhatsApp +255 764 572 961 · info@mauaadventures.com</div>
+	<div>Elevation: Terrain Tiles (Mapzen/Tilezen) from SRTM, GMTED2010 and ETOPO1.<br>Trails: © OpenStreetMap contributors, ODbL.</div>
+	<div>Design comp, direction B “Survey sheet”. Copy is a draft; prices from the current site.</div>
+</footer>
+
+<script>
+// ------------------------------------------------------------------ data shared by the page
+const D = window.MAUA_TERRAIN;
+const WA = "255764572961";
+// Cheapest tier per variant (6 or more climbers) and the solo price, from content/data/kilimanjaro-routes.json.
+const PRICES = {
+	"lemosho-8-days": [1805, 2155], "lemosho-7-days": [1700, 1955],
+	"machame-7-days": [1755, 1905], "machame-6-days": [1755, 1905],
+	"marangu-5-days": [1555, 1705], "shira-7-days": [1745, 2100], "rongai-7-days": [1805, 1955],
+	"umbwe-6-days": [1745, 2100], "northern-circuit-8-days": [2005, 2355], "northern-circuit-9-days": [2005, 2355],
+};
+const DESC = {
+	lemosho: "From the west through rainforest and across the Shira Plateau, then round the south side of Kibo and down to Mweka.",
+	machame: "From the south-west, steep from the first day, over Lava Tower and the Barranco Wall. Maua’s favourite.",
+	marangu: "The only route with huts instead of tents. Up and down the same way, from Marangu village in the south-east.",
+	shira: "Starts by car high on the Shira Plateau, at about 3,600 m, then joins Lemosho at Shira 2 Camp.",
+	rongai: "From the north, near the Kenyan border: drier and quieter. Up past Mawenzi, down by Marangu.",
+	umbwe: "Short and steep, straight up the south side from Umbwe Gate. For climbers who have been high before.",
+	"northern-circuit": "The longest route: Lemosho’s start, then right round the quiet northern side of Kibo.",
+};
+const SHORT = { "northern-circuit": "Northern Circuit" };
+const fmt = (n) => n.toLocaleString("en-US");
+const routesBySlug = new Map();
+for (const r of D.routes) {
+	if (!routesBySlug.has(r.routeSlug)) routesBySlug.set(r.routeSlug, []);
+	routesBySlug.get(r.routeSlug).push(r);
+}
+const GROUPS = [...routesBySlug.entries()].map(([slug, variants]) => ({
+	slug,
+	name: SHORT[slug] ?? variants[0].name.replace(" Route", ""),
+	variants: [...variants].sort((a, b) => a.days - b.days),
+	main: variants[0],
+}));
+const waLink = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
+document.getElementById("wa-dock").href = document.getElementById("wa-hero").href = waLink("Hello Maua Adventures, I would like to climb Kilimanjaro. Route: not sure yet. Month: . Number of climbers: .");
+
+// ------------------------------------------------------------------ hero map: contours + lettering
+const W = 1024, H = 768;
+const bbox = { west: 37.085483, east: 37.564517, north: -2.919415, south: -3.280585 };
+const px = (lon) => ((lon - bbox.west) / (bbox.east - bbox.west)) * W;
+const py = (lat) => ((bbox.north - lat) / (bbox.north - bbox.south)) * H;
+const KM = W / 53.248;
+
+function lettering() {
+	const t = [];
+	const under = [];
+	// 5 km grid and 1 km ticks on the neatline (the one measured grid everything aligns to).
+	for (let k = 5; k * KM < W; k += 5) under.push(`<line class="gridline" x1="${k * KM}" y1="0" x2="${k * KM}" y2="${H}"/>`);
+	for (let k = 5; k * KM < H; k += 5) under.push(`<line class="gridline" x1="0" y1="${k * KM}" x2="${W}" y2="${k * KM}"/>`);
+	for (let k = 1; k * KM < W; k++) { const l = k % 5 ? 5 : 10; t.push(`<line class="tick" x1="${k * KM}" y1="0" x2="${k * KM}" y2="${l}"/><line class="tick" x1="${k * KM}" y1="${H}" x2="${k * KM}" y2="${H - l}"/>`); }
+	for (let k = 1; k * KM < H; k++) { const l = k % 5 ? 5 : 10; t.push(`<line class="tick" x1="0" y1="${k * KM}" x2="${l}" y2="${k * KM}"/><line class="tick" x1="${W}" y1="${k * KM}" x2="${W - l}" y2="${k * KM}"/>`); }
+	t.push(`<rect class="neat" x="0" y="0" width="${W}" height="${H}"/>`);
+	// Scale bar in map units, so it stays true at any size.
+	const sx = 24, sy = H - 34;
+	t.push(`<g class="scale">${[0, 1, 2, 3, 4].map((k) => `<rect x="${sx + k * 2 * KM}" y="${sy}" width="${2 * KM}" height="5" fill="${k % 2 ? "none" : "var(--ink)"}"/>`).join("")}<text x="${sx}" y="${sy + 20}">0</text><text x="${sx + 10 * KM}" y="${sy + 20}" text-anchor="end">10 km</text></g>`);
+	for (const lon of [37.1667, 37.25, 37.3333, 37.4167, 37.5]) {
+		const m = Math.round((lon - 37) * 60);
+		t.push(`<text class="coord" x="${px(lon)}" y="-8" text-anchor="middle">37°${String(m).padStart(2, "0")}′E</text>`);
+	}
+	for (const lat of [-3.0, -3.0833, -3.1667, -3.25]) {
+		const m = Math.round((-lat - 3) * 60);
+		t.push(`<text class="coord" x="${W + 8}" y="${py(lat) + 3}">3°${String(m).padStart(2, "0")}′S</text>`);
+	}
+	// Place names in map convention: regions in spaced caps, ice slanted in blue, spot heights.
+	t.push(`<text class="region big halo" x="${px(37.352)}" y="${py(-3.048)}" text-anchor="middle">KIBO</text>`);
+	t.push(`<text class="region halo" x="${px(37.468)}" y="${py(-3.128)}" text-anchor="middle">MAWENZI</text>`);
+	t.push(`<text class="region halo" x="${px(37.215)}" y="${py(-3.045)}" text-anchor="middle" transform="rotate(-14 ${px(37.215)} ${py(-3.045)})">SHIRA PLATEAU</text>`);
+	t.push(`<text class="ice halo" x="${px(37.352)}" y="${py(-3.062)}" text-anchor="middle">Northern Icefield</text>`);
+	t.push(`<text class="ice halo" x="${px(37.347)}" y="${py(-3.093)}" text-anchor="middle">Rebmann Glacier</text>`);
+	const peak = (lon, lat, name, h, anchor = "start", dx = 9) => {
+		const x = px(lon), y = py(lat);
+		t.push(`<path class="peak" d="M${x} ${y - 5}l5 8.5h-10z"/>`);
+		t.push(`<text class="spot halo" x="${x + (anchor === "end" ? -dx : dx)}" y="${y + 4}" text-anchor="${anchor}">${name} <tspan font-weight="400">${h}</tspan></text>`);
+	};
+	peak(37.354, -3.0764, "Uhuru Peak", "5895", "start", 10);
+	t.push(`<g class="hm">`);
+	peak(37.4555, -3.0954, "Hans Meyer Pk", "5148", "start");
+	t.push(`</g>`);
+	// Gates where the walking starts and ends.
+	const gates = [
+		["Lemosho Glades", -3.00195, 37.14463, "start", 6, 16], ["Machame Gate", -3.17347, 37.23922, "end", -6, 14],
+		["Umbwe Gate", -3.18983, 37.27957, "start", 6, 16], ["Mweka Gate", -3.21954, 37.34156, "start", 6, 14],
+		["Marangu Gate", -3.24365, 37.51765, "end", -8, 12], ["Nalemoru Gate", -2.97035, 37.46694, "end", -8, -8],
+		["Londorossi Gate", -2.96188, 37.13514, "start", 6, -8],
+	];
+	for (const [name, lat, lon, anchor, dx, dy] of gates) {
+		t.push(`<g class="g-${name.split(" ")[0].toLowerCase()}"><circle cx="${px(lon)}" cy="${py(lat)}" r="3.2" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.4" vector-effect="non-scaling-stroke"/>`);
+		t.push(`<text class="gate halo" x="${px(lon) + dx}" y="${py(lat) + dy}" text-anchor="${anchor}">${name}</text></g>`);
+	}
+	return { under: under.join(""), over: t.join("") };
+}
+
+function mapSvg(viewBox, withLettering = true) {
+	const inner = D.contoursSvg.replace(/^[\s\S]*?<svg[^>]*>/, "").replace(/<\/svg>\s*$/, "").replace(/<title>[^<]*<\/title>/, "");
+	const l = withLettering ? lettering() : { under: "", over: "" };
+	return `<svg class="map" viewBox="${viewBox}" fill="none" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="Contour map of Kilimanjaro with the climbing routes in red">${l.under}${inner}${l.over}</svg>`;
+}
+
+const mobile = matchMedia("(max-width: 1023px)");
+const face = document.getElementById("face");
+face.innerHTML = mapSvg(mobile.matches ? "92 70 860 640" : "-20 -24 1112 816");
+document.getElementById("still").innerHTML = mapSvg("80 60 880 660", false);
+
+// Routes on the map are links: clicking a line opens the route.
+for (const g of face.querySelectorAll("#routes g")) {
+	g.style.cursor = "pointer";
+	g.addEventListener("click", () => { location.hash = g.dataset.href; });
+}
+
+// Legend = route picker.
+const list = document.getElementById("legend-list");
+list.innerHTML = GROUPS.map((g) => {
+	const days = g.variants.map((v) => v.days).join(" or ");
+	const from = Math.min(...g.variants.map((v) => PRICES[v.slug][0]));
+	return `<li><a href="${g.main.href}" data-route="${g.slug}"><span class="swatch" aria-hidden="true"></span><span class="name">${g.name}</span><span class="meta"><b class="num">${days} days</b><br><span class="num">from USD ${fmt(from)}</span></span></a></li>`;
+}).join("");
+const faceMap = face.querySelector("svg.map");
+for (const a of list.querySelectorAll("a")) {
+	const on = () => {
+		faceMap.dataset.active = a.dataset.route;
+		for (const g of faceMap.querySelectorAll("#routes g")) g.classList.toggle("on", g.id.startsWith(a.dataset.route + "-"));
+	};
+	const off = () => { delete faceMap.dataset.active; };
+	a.addEventListener("mouseenter", on); a.addEventListener("focus", on);
+	a.addEventListener("mouseleave", off); a.addEventListener("blur", off);
+}
+
+// ------------------------------------------------------------------ cross-section profile
+(function profile() {
+	const fr = window.MauaTerrain.frame(D, 1);
+	const pts = [[0.02, 0.27], [0.3, 0.3], [0.56, 0.434], [0.77, 0.486], [0.98, 0.52]];
+	const samples = [];
+	let dist = 0;
+	for (let s = 0; s < pts.length - 1; s++) {
+		const [a, b] = [pts[s], pts[s + 1]];
+		const len = Math.hypot((b[0] - a[0]) * 53.248, (b[1] - a[1]) * 39.936);
+		const n = Math.ceil(len * 6);
+		for (let i = 0; i < n; i++) {
+			const t = i / n;
+			samples.push([dist + len * t, fr.at(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)]);
+		}
+		dist += len;
+	}
+	const PW = 1200, PH = mobile.matches ? 420 : 250, top = 6000, bottom = 700;
+	const X = (d) => (d / dist) * PW;
+	const Y = (m) => ((top - m) / (top - bottom)) * PH;
+	const sky = samples.map(([d, m], i) => `${i ? "L" : "M"}${X(d).toFixed(1)} ${Y(m).toFixed(1)}`).join("");
+	const ground = `${sky}L${PW} ${PH}L0 ${PH}Z`;
+	const zones = [["cultivation", 700, 1800, "Farms and villages", "800–1,800 m"], ["forest", 1800, 2800, "Rainforest", "1,800–2,800 m"], ["moorland", 2800, 4000, "Heath and moorland", "2,800–4,000 m"], ["desert", 4000, 5000, "Alpine desert", "4,000–5,000 m"], ["ice", 5000, 6000, "Arctic summit", "above 5,000 m"]];
+	let out = `<svg viewBox="0 0 ${PW} ${PH + 26}" role="img" aria-label="Cross-section of Kilimanjaro from west to east, coloured by climate zone"><defs><clipPath id="gclip"><path d="${ground}"/></clipPath></defs><g clip-path="url(#gclip)">`;
+	for (const [z, lo, hi] of zones) out += `<rect class="band-${z}" x="0" y="${Y(hi)}" width="${PW}" height="${Y(lo) - Y(hi)}"/>`;
+	for (let m = 800; m < top; m += 100) out += `<line class="hatch" x1="0" x2="${PW}" y1="${Y(m)}" y2="${Y(m)}" style="opacity:${m % 500 ? 0.28 : 0.6}"/>`;
+	out += `</g><path class="skyline" d="${sky}"/><line class="axis" x1="0" x2="${PW}" y1="${PH}" y2="${PH}"/>`;
+	const mark = (d, m, name) => out += `<text x="${X(d)}" y="${Y(m) - 10}" text-anchor="middle" font-weight="600">${name}</text>`;
+	const peakOf = (from, to) => samples.filter(([d]) => d > from && d < to).reduce((a, b) => (b[1] > a[1] ? b : a));
+	const shira = peakOf(5, 20), kibo = peakOf(20, 33), maw = peakOf(33, 45);
+	mark(shira[0], shira[1] + 200, "Shira Plateau");
+	mark(kibo[0], kibo[1], "Kibo 5,895 m");
+	mark(maw[0], maw[1], "Mawenzi");
+	out += `<text class="za" x="0" y="${PH + 18}">West</text><text class="za" x="${PW}" y="${PH + 18}" text-anchor="end">East · ${Math.round(dist)} km</text></svg>`;
+	out += `<ul class="zones">${zones.slice().reverse().map(([z, , , name, range]) => `<li><i class="band-${z}"></i><b>${name}</b> <span class="num">${range}</span></li>`).join("")}</ul>`;
+	document.getElementById("profile").innerHTML = out;
+})();
+
+// ------------------------------------------------------------------ theme switch
+const themeBtn = document.getElementById("theme");
+const syncSwitch = () => themeBtn.setAttribute("aria-checked", String(document.documentElement.dataset.theme === "dark"));
+syncSwitch();
+themeBtn.addEventListener("click", () => {
+	const dark = document.documentElement.dataset.theme !== "dark";
+	document.documentElement.dataset.theme = dark ? "dark" : "light";
+	try { localStorage.setItem("maua-theme", dark ? "dark" : "light"); } catch {}
+	syncSwitch();
+	window.dispatchEvent(new Event("themechange"));
+});
+</script>
+
+<script type="module">
+import * as THREE from "three";
+const D = window.MAUA_TERRAIN, T = window.MauaTerrain;
+const stage = document.getElementById("stage");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const saveData = navigator.connection?.saveData === true;
+const PRICES = {
+	"lemosho-8-days": [1805, 2155], "lemosho-7-days": [1700, 1955], "machame-7-days": [1755, 1905], "machame-6-days": [1755, 1905],
+	"marangu-5-days": [1555, 1705], "shira-7-days": [1745, 2100], "rongai-7-days": [1805, 1955], "umbwe-6-days": [1745, 2100],
+	"northern-circuit-8-days": [2005, 2355], "northern-circuit-9-days": [2005, 2355],
+};
+const DESC = {
+	lemosho: "From the west through rainforest and across the Shira Plateau, then round the south side of Kibo and down to Mweka.",
+	machame: "From the south-west, steep from the first day, over Lava Tower and the Barranco Wall. Maua’s favourite.",
+	marangu: "The only route with huts instead of tents. Up and down the same way, from Marangu village in the south-east.",
+	shira: "Starts by car high on the Shira Plateau, at about 3,600 m, then joins Lemosho at Shira 2 Camp.",
+	rongai: "From the north, near the Kenyan border: drier and quieter. Up past Mawenzi, down by Marangu.",
+	umbwe: "Short and steep, straight up the south side from Umbwe Gate. For climbers who have been high before.",
+	"northern-circuit": "The longest route: Lemosho’s start, then right round the quiet northern side of Kibo.",
+};
+const fmt = (n) => n.toLocaleString("en-US");
+const groups = [];
+for (const r of D.routes) {
+	let g = groups.find((x) => x.slug === r.routeSlug);
+	if (!g) groups.push((g = { slug: r.routeSlug, name: r.routeSlug === "northern-circuit" ? "Northern Circuit" : r.name.replace(" Route", ""), variants: [] }));
+	g.variants.push(r);
+}
+for (const g of groups) { g.variants.sort((a, b) => b.days - a.days); g.main = g.variants[0]; }
+const waText = (g) => `Hello Maua Adventures, I would like to ask about the ${g.name} route (${g.variants.map((v) => v.days).join(" or ")} days). Month: . Number of climbers: .`;
+
+// Card: the route's facts and its two actions.
+const card = document.getElementById("card");
+function renderCard(g) {
+	const minKm = Math.min(...g.variants.map((v) => v.walkedKm));
+	const from = Math.min(...g.variants.map((v) => PRICES[v.slug][0]));
+	const solo = Math.min(...g.variants.map((v) => PRICES[v.slug][1]));
+	card.innerHTML = `<h3><a href="${g.main.href}">${g.name}</a></h3>
+	<p class="desc">${DESC[g.slug]}</p>
+	<dl><dt>On the mountain</dt><dd class="num">${g.variants.map((v) => v.days).sort().join(" or ")} days</dd>
+	<dt>Walked</dt><dd class="num">${Math.round(minKm)} km</dd>
+	<dt>Per person</dt><dd class="num">USD ${fmt(from)}</dd></dl>
+	<div class="variants">${g.variants.slice().sort((a, b) => a.days - b.days).map((v) => `<a href="${v.href}">${v.days} days</a>`).join("")}
+	<a class="btn btn-red" href="https://wa.me/255764572961?text=${encodeURIComponent(waText(g))}" rel="noopener">Ask on WhatsApp</a></div>
+	<p class="fine">USD ${fmt(from)} each for 6 or more climbers; USD ${fmt(solo)} climbing alone.</p>`;
+}
+
+// Static stage: reduced motion, Save-Data, or no WebGL2. Production also refuses software
+// renderers and weak devices (Entwirren stage-choice); this comp lets SwiftShader through so
+// the headless screenshots show the 3D stage.
+const gl2 = (() => { try { return !!document.createElement("canvas").getContext("webgl2"); } catch { return false; } })();
+const forceStatic = new URLSearchParams(location.search).has("static");
+if (reduce || saveData || !gl2 || forceStatic) {
+	stage.classList.add("static");
+	stage.querySelector(".still").innerHTML = document.getElementById("face").innerHTML;
+	document.getElementById("static-list").innerHTML = document.getElementById("legend").outerHTML.replace('id="legend"', "");
+} else {
+	start();
+}
+
+function css(name) {
+	const probe = document.createElement("i");
+	probe.style.color = `var(${name})`;
+	document.body.appendChild(probe);
+	const rgb = getComputedStyle(probe).color;
+	probe.remove();
+	return new THREE.Color().setStyle(rgb.startsWith("oklch") ? rgbFromOklch(rgb) : rgb);
+}
+// getComputedStyle may hand back oklch(); convert to sRGB for three.js.
+function rgbFromOklch(s) {
+	const [L, C, h] = s.match(/[\d.]+/g).map(Number);
+	const a = C * Math.cos((h * Math.PI) / 180), b = C * Math.sin((h * Math.PI) / 180);
+	const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3, m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3, s2 = (L - 0.0894841775 * a - 1.291485548 * b) ** 3;
+	const lin = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s2, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s2, -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s2];
+	const g = (x) => Math.round(255 * Math.min(1, Math.max(0, x <= 0.0031308 ? 12.92 * x : 1.055 * x ** (1 / 2.4) - 0.055)));
+	return `rgb(${lin.map(g).join(",")})`;
+}
+
+function start() {
+	const EX = 2.4;
+	const fr = T.frame(D, EX);
+	const canvas = document.getElementById("gl");
+	const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+	renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+	const scene = new THREE.Scene();
+	const camera = new THREE.PerspectiveCamera(26, 1, 0.1, 200);
+
+	// Relief model: hypsometric tint, NW light at 45 degrees, 100 m contours, 500 m index.
+	const geo = T.terrainGeometry(THREE, D, fr, 2);
+	const uniforms = {
+		uLight: { value: new THREE.Vector3(-1, 1.414, -1).normalize() },
+		uContour: { value: new THREE.Color() },
+		uDark: { value: 0 },
+		uC0: { value: new THREE.Color("#e3e8d6") }, uC1: { value: new THREE.Color("#cddfc3") }, uC2: { value: new THREE.Color("#eee2c0") },
+		uC3: { value: new THREE.Color("#e2ddd4") }, uC4: { value: new THREE.Color("#ffffff") },
+	};
+	const mat = new THREE.ShaderMaterial({
+		uniforms,
+		vertexShader: `attribute float elevation; varying float vE; varying vec3 vN;
+			void main(){ vE = elevation; vN = normal; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+		fragmentShader: `uniform vec3 uLight, uContour, uC0, uC1, uC2, uC3, uC4; uniform float uDark; varying float vE; varying vec3 vN;
+			vec3 ramp(float e){ vec3 c = mix(uC0, uC1, smoothstep(1700., 1900., e)); c = mix(c, uC2, smoothstep(2700., 2950., e));
+				c = mix(c, uC3, smoothstep(3900., 4100., e)); return mix(c, uC4, smoothstep(5000., 5300., e)); }
+			float line(float e, float step, float w){ float f = e / step; float d = abs(fract(f - 0.5) - 0.5); return 1. - smoothstep(0., fwidth(f) * w, d); }
+			void main(){
+				vec3 n = normalize(vN);
+				float diff = max(dot(n, uLight), 0.0);
+				float shade = mix(0.56, 1.06, diff);
+				vec3 c = ramp(vE) * shade;
+				if (uDark > 0.5) c = mix(vec3(0.07, 0.09, 0.085), ramp(vE) * 0.42, 0.75) * shade;
+				float minor = vE > 1300. ? line(vE, 100., 1.0) : 0.;
+				float idx = vE > 1300. ? line(vE, 500., 1.4) : 0.;
+				c = mix(c, uContour, minor * (uDark > 0.5 ? 0.16 : 0.3));
+				c = mix(c, uContour, idx * (uDark > 0.5 ? 0.42 : 0.6));
+				gl_FragColor = vec4(c, 1.0);
+			}`,
+	});
+	const terrain = new THREE.Mesh(geo, mat);
+	scene.add(terrain);
+
+	// Plaster model sides down to a base, so it reads as a model on the table.
+	const base = -0.18;
+	const sideMat = new THREE.MeshBasicMaterial({ color: css("--model-side") });
+	const sideMatDark = new THREE.MeshBasicMaterial({ color: css("--model-base") });
+	function wall(points, mat) {
+		const pos = [];
+		for (let i = 0; i < points.length - 1; i++) {
+			const [a, b] = [points[i], points[i + 1]];
+			pos.push(a.x, a.y, a.z, a.x, base, a.z, b.x, b.y, b.z, b.x, b.y, b.z, a.x, base, a.z, b.x, base, b.z);
+		}
+		const g = new THREE.BufferGeometry();
+		g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+		const m = new THREE.Mesh(g, mat);
+		m.material.side = THREE.DoubleSide;
+		scene.add(m);
+	}
+	const P = geo.attributes.position, cols = Math.floor((fr.W - 1) / 2) + 1, rows = Math.floor((fr.H - 1) / 2) + 1;
+	const v = (r, c) => new THREE.Vector3().fromBufferAttribute(P, r * cols + c);
+	wall(Array.from({ length: cols }, (_, c) => v(rows - 1, c)), sideMat);
+	wall(Array.from({ length: rows }, (_, r) => v(r, cols - 1)), sideMatDark);
+	wall(Array.from({ length: rows }, (_, r) => v(r, 0)), sideMatDark);
+	wall(Array.from({ length: cols }, (_, c) => v(0, c)), sideMatDark);
+
+	// Routes: one drawable tube per route, plus where each camp sits along it.
+	const red = new THREE.MeshBasicMaterial({ color: css("--route") });
+	const redDone = new THREE.MeshBasicMaterial({ color: css("--route"), transparent: true, opacity: 0.38 });
+	const tubes = groups.map((g) => {
+		const pts = T.routePoints(THREE, g.main, fr, 0.03);
+		const tube = T.drawableTube(THREE, pts, 0.022, red, 6);
+		scene.add(tube);
+		const cum = [0];
+		for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + pts[i].distanceTo(pts[i - 1]));
+		const total = cum[cum.length - 1];
+		const seen = new Set();
+		const stops = [];
+		for (const w of g.main.waypoints) {
+			if (seen.has(w.key) || w.role.includes("registration")) continue;
+			seen.add(w.key);
+			const [x, y, z] = fr.world(w.x, w.z);
+			const p = new THREE.Vector3(x, y + 0.03, z);
+			let best = 0, bd = Infinity;
+			pts.forEach((q, i) => { const d = q.distanceToSquared(p); if (d < bd) { bd = d; best = i; } });
+			const alt = w.altitudeMaua ?? w.altitudeReference;
+			const key = /uhuru|barafu|kibo_hut|school_hut|barranco|gate|glades|trailhead|lava|crater_camp|horombo|mawenzi_tarn/.test(w.key);
+			const name = w.name.replace(/ \(.*\)/, "").replace(/ \/ .*/, "").replace("Lemosho Glades trailhead", "Lemosho Glades");
+			stops.push({ name, alt, p, t: cum[best] / total, key });
+		}
+		return { tube, stops, curve: tube.userData.curve };
+	});
+	const head = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 12), red);
+	scene.add(head);
+
+	function applyTheme() {
+		const dark = document.documentElement.dataset.theme === "dark";
+		uniforms.uDark.value = dark ? 1 : 0;
+		uniforms.uContour.value = css(dark ? "--contour-index" : "--contour");
+		red.color = css("--route"); redDone.color = css("--route"); redDone.opacity = dark ? 0.28 : 0.38;
+		sideMat.color = css("--model-side"); sideMatDark.color = css("--model-base");
+		render();
+	}
+	window.addEventListener("themechange", applyTheme);
+	applyTheme();
+
+	// Camera: oblique from the south (35 degrees up on desktop, 42 on phones). The distance is
+	// solved so the whole model fits the free part of the stage, then a view offset slides it
+	// there: right of the card on desktop, above the card on phones.
+	const target = new THREE.Vector3(0, 0.7, 0);
+	// Fit the part of the model the routes use; the model's outer plains may run off the stage.
+	let corners = [];
+	const fitBox = (hx, hz) => {
+		corners = [];
+		for (const x of [-hx, hx]) for (const z of [-hz, hz]) for (const y of [0.2, fr.y(D.maxM)]) corners.push(new THREE.Vector3(x + 0.25, y, z));
+	};
+	function ndcBox() {
+		camera.updateMatrixWorld();
+		let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+		for (const c of corners) { const p = c.clone().project(camera); x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y); }
+		return { x0, x1, y0, y1 };
+	}
+	function layout() {
+		const w = stage.clientWidth, h = stage.clientHeight;
+		renderer.setSize(w, h, false);
+		camera.aspect = w / h;
+		camera.clearViewOffset();
+		camera.updateProjectionMatrix();
+		const narrow = w < 1024;
+		if (narrow) fitBox(3.4, 2.5); else fitBox(4.4, 3.2);
+		// Free area as fractions of the stage: [left, right, top, bottom].
+		const area = narrow ? [0.01, 0.99, 0.14, 0.7] : [0.4, 0.99, 0.06, 0.88];
+		const el = (narrow ? 42 : 34) * (Math.PI / 180);
+		const yaw = -8 * (Math.PI / 180);
+		const place = (d) => {
+			camera.position.set(target.x + d * Math.cos(el) * Math.sin(yaw), target.y + d * Math.sin(el), target.z + d * Math.cos(el) * Math.cos(yaw));
+			camera.lookAt(target);
+		};
+		let lo = 4, hi = 80;
+		for (let k = 0; k < 30; k++) {
+			const d = (lo + hi) / 2;
+			place(d);
+			const b = ndcBox();
+			const fits = b.x1 - b.x0 <= 2 * (area[1] - area[0]) && b.y1 - b.y0 <= 2 * (area[3] - area[2]);
+			if (fits) hi = d; else lo = d;
+		}
+		place(hi);
+		const b = ndcBox();
+		const want = { x: (area[0] + area[1]) - 1, y: 1 - (area[2] + area[3]) };
+		const have = { x: (b.x0 + b.x1) / 2, y: (b.y0 + b.y1) / 2 };
+		camera.setViewOffset(w, h, ((have.x - want.x) * w) / 2, (-(have.y - want.y) * h) / 2, w, h);
+		camera.updateProjectionMatrix();
+	}
+
+	// Labels with leader lines, pinned to the camp they name.
+	const labels = document.getElementById("labels");
+	const leaders = document.getElementById("leaders");
+	const ruler = document.getElementById("ruler");
+	const ZONES = [["cultivation", 800, 1800], ["forest", 1800, 2800], ["moorland", 2800, 4000], ["desert", 4000, 5000], ["ice", 5000, 6000]];
+	ruler.innerHTML = `<div class="bar">${ZONES.map(([z, lo, hi]) => `<i class="z-${z}" style="flex:${hi - lo}"></i>`).join("")}</div>` +
+		[1000, 2000, 3000, 4000, 5000, 6000].map((m) => `<span class="t num" style="bottom:${((m - 800) / 5200) * 100}%">${fmt(m)}</span>`).join("") +
+		`<span class="mark" id="mark"><b class="num"></b></span><span class="vh">Altitude of the line being drawn</span>`;
+	const mark = document.getElementById("mark");
+	const switcher = document.getElementById("switcher");
+	switcher.innerHTML = groups.map((g, i) => `<button type="button" data-i="${i}">${g.name}</button>`).join("");
+
+	const tmp = new THREE.Vector3();
+	const toScreen = (p) => { tmp.copy(p).project(camera); return [(tmp.x * 0.5 + 0.5) * stage.clientWidth, (-tmp.y * 0.5 + 0.5) * stage.clientHeight]; };
+	let current = -1;
+	let state = { i: 0, t: 0 };
+	function render() { renderer.render(scene, camera); }
+
+	function update(progress) {
+		const n = groups.length;
+		const seg = Math.min(n - 1, Math.floor(progress * n));
+		const local = progress * n - seg;
+		const t = Math.min(1, local / 0.78);
+		state = { i: seg, t };
+		tubes.forEach((r, k) => {
+			r.tube.material = k === seg ? red : redDone;
+			r.tube.userData.reveal(k < seg ? 1 : k === seg ? t : 0);
+		});
+		const r = tubes[seg];
+		const hp = r.curve.getPointAt(Math.max(0.0001, t));
+		head.position.copy(hp);
+		head.visible = t < 1;
+		const metres = ((hp.y - 0.03) / EX) * fr.metresPerUnit + D.minM;
+		const zone = ZONES.find(([, lo, hi]) => metres < hi) ?? ZONES[4];
+		stage.dataset.zone = zone[0];
+		mark.style.bottom = `${Math.max(0, Math.min(100, ((metres - 800) / 5200) * 100))}%`;
+		mark.querySelector("b").textContent = `${fmt(Math.round(metres / 10) * 10)} m`;
+		if (seg !== current) {
+			current = seg;
+			renderCard(groups[seg]);
+			switcher.querySelectorAll("button").forEach((b, k) => { b.setAttribute("aria-current", String(k === seg)); b.classList.toggle("done", k < seg); });
+			if (window.gsap) gsap.fromTo(card.children, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out", stagger: 0.03 });
+		}
+		placeLabels();
+		render();
+	}
+
+	function placeLabels() {
+		const r = tubes[state.i];
+		const narrow = stage.clientWidth < 1024;
+		for (const el of labels.querySelectorAll(".lab")) el.remove();
+		let lines = "";
+		let k = 0;
+		for (const s of r.stops) {
+			if (s.t > state.t + 0.002) continue;
+			const [x, y] = toScreen(s.p);
+			lines += `<circle cx="${x}" cy="${y}" r="3.2"/>`;
+			const isSummit = s.name.startsWith("Uhuru");
+			if (!s.key && !isSummit) continue;
+			const up = isSummit ? 70 : 34 + (k % 2) * 26;
+			const dx = isSummit ? 0 : (k % 2 ? 1 : -1) * 18;
+			k++;
+			const shown = isSummit || !narrow || /Gate|Glades|Barafu|Kibo Hut|School/.test(s.name);
+			if (!shown) continue;
+			lines += `<line x1="${x}" y1="${y}" x2="${x + dx}" y2="${y - up}"/>`;
+			const el = document.createElement("div");
+			el.className = "lab";
+			el.style.left = `${x + dx}px`; el.style.top = `${y - up}px`;
+			el.innerHTML = `${s.name}<span class="num">${s.alt ? fmt(s.alt) + " m" : ""}</span>`;
+			labels.appendChild(el);
+			// Keep labels inside the stage; the leader line still points at the camp.
+			const half = el.offsetWidth / 2 + 8;
+			el.style.left = `${Math.min(stage.clientWidth - half, Math.max(half, x + dx))}px`;
+		}
+		const [hx, hy] = toScreen(head.position);
+		if (head.visible) lines += `<circle class="head" cx="${hx}" cy="${hy}" r="5"/>`;
+		leaders.innerHTML = lines;
+	}
+
+	layout();
+	update(0);
+	requestAnimationFrame(() => stage.classList.add("live"));
+	addEventListener("resize", () => { layout(); update(st ? st.progress : 0); });
+
+	// Clicking the model opens the route that is drawn now.
+	canvas.style.cursor = "pointer";
+	canvas.addEventListener("click", () => { location.hash = groups[state.i].main.href; });
+
+	// Scroll: pin the stage; each route gets an equal share, drawing in the first 78 % of it.
+	gsap.registerPlugin(ScrollTrigger);
+	const st = ScrollTrigger.create({
+		trigger: stage,
+		start: "top top",
+		end: () => `+=${groups.length * (innerWidth < 1024 ? 70 : 85)}%`,
+		pin: true,
+		scrub: 0.6,
+		onUpdate: (self) => update(self.progress),
+	});
+	ScrollTrigger.create({ trigger: stage, start: "top bottom", end: () => st.end + innerHeight, toggleClass: { targets: "#dock", className: "away" } });
+	switcher.addEventListener("click", (e) => {
+		const b = e.target.closest("button");
+		if (!b) return;
+		const i = +b.dataset.i;
+		const y = st.start + (st.end - st.start) * ((i + 0.78) / groups.length);
+		scrollTo({ top: y, behavior: "smooth" });
+	});
+}
+</script>
+</body>
+</html>

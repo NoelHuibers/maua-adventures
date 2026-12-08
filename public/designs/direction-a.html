@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maua Adventures · Kanga</title>
+<meta name="color-scheme" content="light dark">
+<script>
+	// Theme before first paint: ?theme= wins (for screenshots), then the OS.
+	(() => {
+		const q = new URLSearchParams(location.search).get("theme");
+		const dark = q ? q === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+		document.documentElement.dataset.theme = dark ? "dark" : "light";
+		const rm = new URLSearchParams(location.search).get("motion") === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches;
+		if (rm) document.documentElement.classList.add("rm");
+	})();
+</script>
+<style>
+@font-face { font-family: "Unbounded"; font-style: normal; font-display: swap; font-weight: 200 900;
+	src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/unbounded@5.3.1/files/unbounded-latin-wght-normal.woff2) format("woff2-variations");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Unbounded"; font-style: normal; font-display: swap; font-weight: 200 900;
+	src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/unbounded@5.3.1/files/unbounded-latin-ext-wght-normal.woff2) format("woff2-variations");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900;
+	src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5.3.2/files/onest-latin-wght-normal.woff2) format("woff2-variations");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900;
+	src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5.3.2/files/onest-latin-ext-wght-normal.woff2) format("woff2-variations");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+	color-scheme: light;
+	/* Kanga inks. Light: the cloth is turmeric, printed in indigo, red reserved for the route and the action. */
+	--manjano: oklch(0.83 0.15 85);
+	--manjano-deep: oklch(0.76 0.15 78);
+	--nili: oklch(0.24 0.06 268);
+	--nili-soft: oklch(0.36 0.07 268);
+	--wekundu: oklch(0.52 0.21 27);
+	--majani: oklch(0.55 0.13 145);
+	--nguo: oklch(0.975 0.012 95);
+
+	--background: var(--manjano);
+	--foreground: var(--nili);
+	--card: var(--nguo);
+	--card-foreground: var(--nili);
+	--muted: oklch(0.93 0.04 90);
+	--muted-foreground: oklch(0.38 0.05 268);
+	--primary: var(--wekundu);
+	--primary-foreground: var(--nguo);
+	--accent: var(--majani);
+	--border: var(--nili);
+	--ring: var(--nili);
+	--route: var(--wekundu);
+	--route-muted: oklch(0.36 0.07 268 / 0.55);
+	--pindo-ground: var(--nili);
+	--pindo-ink: var(--manjano);
+	--pindo-light: var(--nguo);
+	--terrain-paper: var(--manjano);
+	--terrain-ink: var(--nili);
+	--terrain-snow: var(--nguo);
+	--terrain-shadow: var(--nili);
+	--selection: oklch(0.24 0.06 268 / 0.9);
+	--selection-foreground: var(--manjano);
+
+	--font-display: "Unbounded", "Noto Kufi Arabic", system-ui, sans-serif;
+	--font-body: "Onest", "Noto Sans Arabic", system-ui, sans-serif;
+	--pindo: 44px;
+	--pindo-top: 64px;
+	--gutter: clamp(16px, 2.4vw, 32px);
+	--switch-track: oklch(0.24 0.06 268 / 0.12);
+	--switch-thumb: var(--nguo);
+	--switch-edge: var(--nili);
+}
+:root[data-theme="dark"] {
+	color-scheme: dark;
+	--background: oklch(0.22 0.06 268);
+	--foreground: var(--nguo);
+	--card: oklch(0.27 0.065 268);
+	--card-foreground: var(--nguo);
+	--muted: oklch(0.3 0.06 268);
+	--muted-foreground: oklch(0.84 0.04 90);
+	--primary: oklch(0.68 0.2 30);
+	--primary-foreground: oklch(0.2 0.06 268);
+	--accent: oklch(0.7 0.13 145);
+	--border: var(--manjano);
+	--ring: var(--manjano);
+	--route: oklch(0.68 0.2 30);
+	--route-muted: oklch(0.83 0.15 85 / 0.5);
+	--pindo-ground: oklch(0.17 0.05 268);
+	--pindo-ink: var(--manjano);
+	--pindo-light: var(--nguo);
+	--terrain-paper: oklch(0.22 0.06 268);
+	--terrain-ink: var(--manjano);
+	--terrain-snow: var(--nguo);
+	--terrain-shadow: oklch(0.17 0.05 268);
+	--selection: var(--manjano);
+	--selection-foreground: oklch(0.2 0.06 268);
+	--switch-track: oklch(0.97 0.01 95 / 0.14);
+	--switch-thumb: var(--manjano);
+	--switch-edge: var(--manjano);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--background); }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; font-feature-settings: "tnum" 0; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--selection); color: var(--selection-foreground); }
+a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; border-radius: 4px; }
+button { font: inherit; color: inherit; }
+img { display: block; max-width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------------------------------------------------------------- the cloth */
+.cloth { position: relative; background: var(--background); }
+.stage { height: 100svh; min-height: 560px; overflow: hidden; }
+.pindo { position: absolute; background-color: var(--pindo-ground); background-repeat: round; z-index: 3; }
+.pindo.top { inset: 0 0 auto 0; height: var(--pindo-top); background-image: var(--unit-h); background-size: auto calc(var(--pindo-top) - 20px); background-position: center; background-origin: content-box; padding: 10px var(--pindo); }
+.pindo.bottom { inset: auto 0 0 0; height: var(--pindo); background-image: var(--unit-h); background-size: auto calc(var(--pindo) - 14px); background-origin: content-box; padding: 7px var(--pindo); }
+.pindo.left, .pindo.right { top: var(--pindo-top); bottom: var(--pindo); width: var(--pindo); background-image: var(--unit-v); background-size: calc(var(--pindo) - 14px) auto; background-origin: content-box; padding: 7px; }
+.pindo.left { left: 0; } .pindo.right { right: 0; }
+.corner { position: absolute; width: var(--pindo); height: var(--pindo); z-index: 4; background: var(--pindo-ground) var(--corner) center / 78% no-repeat; }
+.corner.bl { left: 0; bottom: 0; } .corner.br { right: 0; bottom: 0; }
+.mji { position: absolute; top: var(--pindo-top); bottom: var(--pindo); left: var(--pindo); right: var(--pindo); overflow: hidden; }
+.mji::before { /* thin printed rule where field meets border */ content: ""; position: absolute; inset: 6px; border: 1.5px solid var(--foreground); opacity: 0.55; pointer-events: none; z-index: 2; }
+
+/* header set into the top border */
+.bar { position: absolute; inset: 0 0 auto 0; height: var(--pindo-top); z-index: 6; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 calc(var(--pindo) - 8px); }
+.plate { background: var(--card); color: var(--card-foreground); display: flex; align-items: center; gap: 4px; height: 44px; padding: 0 6px; border-radius: 3px; box-shadow: 0 0 0 1.5px var(--pindo-ground); }
+.mark { display: flex; align-items: center; gap: 10px; text-decoration: none; padding: 0 12px 0 6px; }
+.mark svg { width: 30px; height: 30px; flex: none; }
+.mark span { font-family: var(--font-display); font-weight: 800; font-size: 15px; letter-spacing: -0.01em; text-transform: uppercase; line-height: 1; }
+.mark span small { display: block; font-weight: 500; font-size: 11px; letter-spacing: 0.1em; margin-top: 3px; }
+.nav { gap: 0; }
+.nav a { font-weight: 600; font-size: 14.5px; text-decoration: none; padding: 0 14px; height: 44px; display: flex; align-items: center; border-radius: 2px; }
+.nav a:hover { background: var(--muted); }
+.nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.controls { gap: 4px; }
+.icon-btn { height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; background: transparent; border: 0; border-radius: 2px; cursor: pointer; padding: 0 8px; font-weight: 700; font-size: 12px; letter-spacing: 0.04em; }
+.icon-btn:hover { background: var(--muted); }
+.icon-btn svg { width: 20px; height: 20px; }
+.switch { position: relative; width: 72px; height: 44px; border: 0; background: transparent; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.switch .track { width: 64px; height: 32px; border-radius: 16px; background: var(--switch-track); box-shadow: inset 0 0 0 1.5px var(--switch-edge); position: relative; display: flex; align-items: center; justify-content: space-between; padding: 0 8px; }
+.switch .track svg { width: 16px; height: 16px; opacity: 0.6; }
+.switch .thumb { position: absolute; left: 3px; top: 3px; width: 26px; height: 26px; border-radius: 13px; background: var(--switch-thumb); box-shadow: 0 0 0 1.5px var(--switch-edge), 0 2px 4px oklch(0.2 0.05 268 / 0.25); transition: transform 200ms cubic-bezier(0.34, 1.45, 0.64, 1); display: grid; place-items: center; }
+.switch .thumb svg { width: 14px; height: 14px; opacity: 1; }
+[data-theme="dark"] .switch .thumb { transform: translateX(32px); }
+.menu-btn { display: none; }
+
+/* terrain layers inside the field */
+.still, canvas.terrain, svg.marks { position: absolute; inset: 0; width: 100%; height: 100%; }
+.still { opacity: 1; transition: opacity 600ms ease-out; }
+.still .minor { stroke: var(--foreground); stroke-width: 0.5; opacity: 0.28; }
+.still .index { stroke: var(--foreground); stroke-width: 1.1; opacity: 0.5; }
+.still #routes { display: none; }
+.rm .still #routes { display: inline; }
+.still #routes .walk { stroke: var(--route); stroke-width: 2.6; }
+.still #routes .drive { display: none; }
+canvas.terrain { opacity: 0; transition: opacity 700ms ease-out; touch-action: pan-y; }
+.ready canvas.terrain { opacity: 1; }
+.ready .still { opacity: 0; }
+svg.marks { pointer-events: none; z-index: 1; overflow: visible; }
+svg.marks .stamp { fill: var(--card); stroke: var(--route); stroke-width: 2.5; }
+svg.marks .stamp.summit { fill: var(--route); stroke: var(--card); }
+svg.marks line { stroke: var(--foreground); stroke-width: 1.25; }
+svg.marks rect { fill: var(--card); stroke: var(--foreground); stroke-width: 1.25; }
+svg.marks text { font-family: var(--font-body); font-size: 12.5px; font-weight: 650; fill: var(--card-foreground); }
+svg.marks text tspan.alt { font-weight: 500; font-feature-settings: "tnum" 1; }
+
+/* jina: the hero strip printed across the lower field */
+.jina { position: absolute; left: var(--gutter); right: var(--gutter); bottom: var(--gutter); z-index: 2; background: var(--card); color: var(--card-foreground); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 48px); align-items: end; padding: clamp(20px, 2.6vw, 36px) clamp(20px, 3vw, 44px); border-radius: 3px; box-shadow: 0 0 0 1.5px var(--foreground), 0 0 0 7px var(--card), 0 0 0 8.5px var(--foreground); }
+.jina h1 { margin: 0; font-family: var(--font-display); font-weight: 820; text-transform: uppercase; font-size: clamp(2.05rem, 0.9rem + 4.1vw, 5.1rem); line-height: 0.94; letter-spacing: -0.025em; text-wrap: balance; }
+.jina h1 .tr { display: block; font-family: var(--font-body); text-transform: none; font-weight: 520; font-size: clamp(1rem, 0.86rem + 0.5vw, 1.3rem); letter-spacing: 0; line-height: 1.3; margin-top: 0.7em; color: var(--muted-foreground); }
+.offer p { margin: 0 0 20px; font-size: clamp(1.02rem, 0.95rem + 0.3vw, 1.2rem); line-height: 1.5; max-width: 40ch; text-wrap: pretty; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; border-radius: 3px; font-weight: 700; font-size: 16px; text-decoration: none; cursor: pointer; border: 0; transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms; }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn.primary { background: var(--primary); color: var(--primary-foreground); }
+.btn.primary:hover { background: color-mix(in oklch, var(--primary), black 12%); }
+.btn.secondary { background: transparent; color: var(--card-foreground); box-shadow: inset 0 0 0 1.5px currentColor; }
+.btn.secondary:hover { background: var(--muted); }
+.btn:active { transform: translateY(1px) scale(0.99); }
+
+/* the border plate that names what the cloth shows, like a jina in the border */
+.name-plate { position: absolute; z-index: 5; bottom: 5px; left: 50%; transform: translateX(-50%); height: calc(var(--pindo) - 10px); display: flex; align-items: center; gap: 12px; padding: 0 18px; background: var(--card); color: var(--card-foreground); border-radius: 2px; box-shadow: 0 0 0 1.5px var(--pindo-ground); font-family: var(--font-display); font-weight: 750; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+.name-plate .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--route); }
+.name-plate .count { font-family: var(--font-body); font-weight: 600; letter-spacing: 0.04em; font-feature-settings: "tnum" 1; opacity: 0.7; }
+
+/* ledger: the reading field for the routes */
+.ledger { position: absolute; z-index: 2; top: var(--gutter); bottom: var(--gutter); right: var(--gutter); width: min(36%, 500px); background: var(--card); color: var(--card-foreground); border-radius: 3px; box-shadow: 0 0 0 1.5px var(--foreground), 0 0 0 7px var(--card), 0 0 0 8.5px var(--foreground); visibility: hidden; opacity: 0; }
+.chapter { position: absolute; inset: 0; padding: clamp(22px, 2.4vw, 36px); display: flex; flex-direction: column; visibility: hidden; opacity: 0; overflow: hidden; }
+.chapter h2 { font-family: var(--font-display); font-weight: 820; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.95; margin: 0; font-size: clamp(2rem, 1.2rem + 2.8vw, 4.1rem); }
+.chapter h2 .tr { display: block; font-family: var(--font-body); font-weight: 520; text-transform: none; letter-spacing: 0; font-size: 1.05rem; line-height: 1.3; margin-top: 0.7em; color: var(--muted-foreground); }
+.chapter .lede { font-size: 1.05rem; margin: 18px 0 0; max-width: 42ch; text-wrap: pretty; }
+.chapter .days { display: flex; gap: 8px; margin-top: 14px; align-items: center; font-weight: 650; }
+.chapter .days span { font-family: var(--font-display); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; padding: 6px 10px; border-radius: 2px; box-shadow: inset 0 0 0 1.5px currentColor; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 14px 0 0; }
+.facts div { padding: 12px 0; border-top: 1.5px solid color-mix(in oklch, var(--card-foreground), transparent 80%); }
+.facts div:nth-child(odd) { padding-right: 14px; }
+.facts dt { font-size: 13px; font-weight: 600; color: var(--muted-foreground); }
+.facts dd { margin: 2px 0 0; font-weight: 700; font-size: 1.02rem; font-feature-settings: "tnum" 1; }
+.chapter .actions { margin-top: 18px; }
+.nw { white-space: nowrap; }
+.length { display: flex; gap: 8px; margin-top: auto; padding-top: 18px; }
+.length button { min-height: 44px; padding: 0 16px; border: 0; border-radius: 2px; background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; font-family: var(--font-display); font-weight: 700; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; }
+.length button[aria-pressed="true"] { background: var(--card-foreground); color: var(--card); }
+.length button:hover:not([aria-pressed="true"]) { background: var(--muted); }
+.btn .short { display: none; }
+.nights { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 0; font-size: 14px; font-weight: 650; }
+.nights li { display: inline-flex; align-items: baseline; gap: 5px; }
+.nights li span { font-weight: 500; color: var(--muted-foreground); font-feature-settings: "tnum" 1; }
+.nights li + li::before { content: ""; width: 18px; height: 1.5px; background: var(--route); margin: 0 7px; align-self: center; }
+.chapter .btn { min-height: 48px; font-size: 15px; padding: 0 18px; }
+.index-list { list-style: none; padding: 0; margin: 22px 0 0; columns: 2; column-gap: 18px; }
+.index-list li { break-inside: avoid; }
+.index-list a { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 11px 0; border-top: 1.5px solid color-mix(in oklch, var(--card-foreground), transparent 80%); text-decoration: none; font-weight: 650; }
+.index-list a:hover { color: var(--primary); }
+.index-list a span { font-size: 13px; font-weight: 550; color: var(--muted-foreground); font-feature-settings: "tnum" 1; white-space: nowrap; }
+.note { font-size: 13px; color: var(--muted-foreground); margin: 14px 0 0; }
+
+/* second cloth: who walks with you */
+.guides { padding: 0; }
+.guides .cloth-frame { position: relative; margin: 0; padding: calc(var(--pindo) + clamp(28px, 5vw, 80px)) calc(var(--pindo) + var(--gutter)); }
+.guides .pindo.top { height: var(--pindo); padding: 7px var(--pindo); background-size: auto calc(var(--pindo) - 14px); }
+.guides .pindo.left, .guides .pindo.right { top: var(--pindo); }
+.guides .corner.tl { left: 0; top: 0; } .guides .corner.tr { right: 0; top: 0; }
+.guides-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr) minmax(0, 0.9fr); gap: clamp(20px, 3vw, 48px); align-items: start; }
+.guides h2 { margin: 0; font-family: var(--font-display); font-weight: 820; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.95; font-size: clamp(2rem, 1rem + 2.8vw, 3.5rem); }
+.guides h2 .tr { display: block; font-family: var(--font-body); font-weight: 520; text-transform: none; letter-spacing: 0; font-size: 1.1rem; line-height: 1.3; margin-top: 0.7em; color: var(--muted-foreground); }
+.guides p { max-width: 44ch; font-size: 1.08rem; text-wrap: pretty; }
+figure { margin: 0; }
+.print { background: var(--card); padding: 10px; border-radius: 3px; box-shadow: 0 0 0 1.5px var(--foreground); }
+.print img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1px; }
+.print.wide img { aspect-ratio: 3 / 2; }
+figcaption { font-size: 14px; padding: 10px 2px 2px; color: var(--card-foreground); }
+figcaption b { display: block; font-weight: 700; }
+.guides-grid .late { margin-top: clamp(0px, 14vw, 220px); }
+footer { padding: 28px calc(var(--pindo) + var(--gutter)) 48px; display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; }
+footer p { margin: 0; }
+.status { position: fixed; left: 50%; bottom: 72px; transform: translateX(-50%); z-index: 20; background: var(--foreground); color: var(--background); padding: 10px 16px; border-radius: 3px; font-weight: 600; font-size: 14px; opacity: 0; pointer-events: none; transition: opacity 200ms; }
+.status.on { opacity: 1; }
+
+/* ---------------------------------------------------------------- phones */
+@media (max-width: 760px) {
+	:root { --pindo: 22px; --pindo-top: 60px; --gutter: 12px; }
+	.bar { padding: 0 8px; }
+	.nav { display: none; }
+	.menu-btn { display: inline-flex; }
+	.mark span { font-size: 13px; }
+	.mark span small { font-size: 11px; letter-spacing: 0.04em; }
+	.plate { height: 44px; }
+	.switch { width: 66px; }
+	.lang-code { display: none; }
+	.jina { grid-template-columns: 1fr; gap: 14px; padding: 20px 18px 18px; bottom: 12px; box-shadow: 0 0 0 1.5px var(--foreground), 0 0 0 5px var(--card), 0 0 0 6.5px var(--foreground); }
+	.jina h1 { font-size: clamp(1.9rem, 1rem + 5.6vw, 2.6rem); }
+	.jina h1 .tr { margin-top: 0.55em; font-size: 1rem; }
+	.offer p { font-size: 1rem; margin-bottom: 14px; }
+	.actions .btn { flex: 1 1 auto; justify-content: center; min-height: 50px; padding: 0 16px; font-size: 15.5px; }
+	.ledger { left: var(--gutter); right: var(--gutter); width: auto; top: auto; height: 50%; box-shadow: 0 0 0 1.5px var(--foreground), 0 0 0 5px var(--card), 0 0 0 6.5px var(--foreground); }
+	.chapter { padding: 18px 18px 16px; }
+	.chapter h2 { font-size: clamp(1.6rem, 0.9rem + 4.4vw, 2.1rem); }
+	.chapter h2 .tr { font-size: 0.95rem; margin-top: 0.45em; }
+	.chapter .lede { font-size: 0.95rem; margin-top: 10px; }
+	.chapter .days { margin-top: 10px; }
+	.chapter .days span { font-size: 10.5px; padding: 5px 8px; }
+	.facts { padding-top: 8px; }
+	.facts div { padding: 8px 0; }
+	.facts dt { font-size: 12px; }
+	.facts dd { font-size: 0.95rem; }
+	.chapter .actions { margin-top: 10px; gap: 8px; }
+	.chapter .btn { min-height: 46px; font-size: 14.5px; padding: 0 14px; flex: 1 1 auto; justify-content: center; }
+	.index-list { columns: 1; margin-top: 10px; }
+	.index-list a { padding: 8px 0; }
+	.chapter.intro .lede { display: none; }
+	.nights, .facts .opt { display: none; }
+	.length { padding-top: 10px; }
+	.length button { min-height: 40px; font-size: 11px; padding: 0 12px; }
+	.length { padding-top: 8px; margin-top: 12px; }
+	.facts { margin-top: 8px; }
+	.btn .long { display: none; } .btn .short { display: inline; }
+	.chapter .btn.primary { flex: 1.6 1 auto; }
+	.chapter .actions { flex-wrap: nowrap; }
+	.name-plate { font-size: 10px; height: calc(var(--pindo) - 4px); bottom: 2px; padding: 0 10px; gap: 8px; letter-spacing: 0.1em; }
+	.guides-grid { grid-template-columns: 1fr; }
+	.guides-grid .late { margin-top: 0; }
+	.corner { background-size: 70%; }
+}
+@media (max-width: 760px) and (max-height: 700px) { .chapter .lede { display: none; } }
+
+/* ---------------------------------------------------------------- reduced motion: no pin, no canvas, a plain cloth */
+.rm .stage { height: auto; min-height: 0; overflow: visible; }
+.rm .stage .mji { position: relative; inset: auto; margin: var(--pindo-top) var(--pindo) var(--pindo); padding: var(--gutter); display: grid; gap: var(--gutter); }
+.rm .stage .still { position: relative; height: auto; aspect-ratio: 4 / 3; }
+.rm .jina, .rm .ledger { position: relative; inset: auto; width: auto; height: auto; visibility: visible; opacity: 1; }
+.rm .chapter { position: relative; visibility: visible; opacity: 1; }
+.rm .chapter + .chapter { border-top: 1.5px solid var(--foreground); }
+.rm canvas.terrain, .rm svg.marks { display: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js" } }</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"></script>
+<script src="terrain-data.js"></script>
+<script src="terrain-scene.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	<defs>
+		<symbol id="i-chat" viewBox="0 0 256 256"><path fill="currentColor" d="M128 24a104 104 0 0 0-91.8 152.9l-11.4 34.1a16 16 0 0 0 20.2 20.2l34.1-11.4A104 104 0 1 0 128 24Zm0 192a87.9 87.9 0 0 1-44.1-11.8 8 8 0 0 0-4-1.1 8.3 8.3 0 0 0-2.5.4L40 216l12.5-37.4a8 8 0 0 0-.7-6.6A88 88 0 1 1 128 216Zm52-108a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm-40 0a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm-40 0a12 12 0 1 1-12-12 12 12 0 0 1 12 12Z"/></symbol>
+		<symbol id="i-down" viewBox="0 0 256 256"><path fill="currentColor" d="M205.7 149.7l-72 72a8 8 0 0 1-11.4 0l-72-72a8 8 0 0 1 11.4-11.4L120 196.7V40a8 8 0 0 1 16 0v156.7l58.3-58.4a8 8 0 0 1 11.4 11.4Z"/></symbol>
+		<symbol id="i-right" viewBox="0 0 256 256"><path fill="currentColor" d="M221.7 133.7l-72 72a8 8 0 0 1-11.4-11.4L196.7 136H40a8 8 0 0 1 0-16h156.7l-58.4-58.3a8 8 0 0 1 11.4-11.4l72 72a8 8 0 0 1 0 11.4Z"/></symbol>
+		<symbol id="i-globe" viewBox="0 0 256 256"><path fill="currentColor" d="M128 24a104 104 0 1 0 104 104A104.2 104.2 0 0 0 128 24Zm87.6 96h-39.8c-1.4-28.5-10.3-55.5-25.4-77.5A88.2 88.2 0 0 1 215.6 120ZM128 215.4c-18.7-20.3-30.1-48.3-31.8-79.4h63.6c-1.7 31.1-13.1 59.1-31.8 79.4ZM96.2 120c1.7-31.1 13.1-59.1 31.8-79.4 18.7 20.3 30.1 48.3 31.8 79.4Zm-10.6-77.5C70.5 64.5 61.6 91.5 60.2 120H40.4a88.2 88.2 0 0 1 45.2-77.5ZM40.4 136h19.8c1.4 28.5 10.3 55.5 25.4 77.5A88.2 88.2 0 0 1 40.4 136Zm130 77.5c15.1-22 24-49 25.4-77.5h19.8a88.2 88.2 0 0 1-45.2 77.5Z"/></symbol>
+		<symbol id="i-sun" viewBox="0 0 256 256"><path fill="currentColor" d="M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0Zm72 88a64 64 0 1 1-64-64 64.1 64.1 0 0 1 64 64Zm-16 0a48 48 0 1 0-48 48 48 48 0 0 0 48-48ZM58.3 69.7a8 8 0 0 0 11.4-11.4l-16-16a8 8 0 0 0-11.4 11.4Zm0 116.6-16 16a8 8 0 0 0 11.4 11.4l16-16a8 8 0 0 0-11.4-11.4ZM192 72a8 8 0 0 0 5.7-2.3l16-16a8 8 0 0 0-11.4-11.4l-16 16A8 8 0 0 0 192 72Zm5.7 114.3a8 8 0 0 0-11.4 11.4l16 16a8 8 0 0 0 11.4-11.4ZM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8Zm80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8Zm112-88h-24a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16Z"/></symbol>
+		<symbol id="i-moon" viewBox="0 0 256 256"><path fill="currentColor" d="M233.5 137.8a8 8 0 0 0-8-2 88.1 88.1 0 0 1-110-110 8 8 0 0 0-10-10 104.8 104.8 0 0 0-52.9 37A104 104 0 0 0 198 219.3a104.8 104.8 0 0 0 37-52.9 8 8 0 0 0-1.5-28.6ZM188.9 206.4A88 88 0 0 1 49.6 67.1a89 89 0 0 1 31.4-26 106 106 0 0 0-8.6 42.3A104.1 104.1 0 0 0 176.6 187.5a106 106 0 0 0 42.3-8.6 89 89 0 0 1-30 27.5Z"/></symbol>
+		<symbol id="i-list" viewBox="0 0 256 256"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8H40a8 8 0 0 1 0-16h176a8 8 0 0 1 8 8ZM40 72h176a8 8 0 0 0 0-16H40a8 8 0 0 0 0 16Zm176 112H40a8 8 0 0 0 0 16h176a8 8 0 0 0 0-16Z"/></symbol>
+		<symbol id="maua" viewBox="0 0 40 40"><g fill="currentColor"><circle cx="20" cy="9" r="7"/><circle cx="31" cy="20" r="7"/><circle cx="20" cy="31" r="7"/><circle cx="9" cy="20" r="7"/></g><circle cx="20" cy="20" r="5.5" fill="var(--accent)"/></symbol>
+	</defs>
+</svg>
+
+<main>
+<section class="cloth stage" id="stage" aria-labelledby="hero-title">
+	<div class="pindo top" aria-hidden="true"></div>
+	<div class="pindo left" aria-hidden="true"></div>
+	<div class="pindo right" aria-hidden="true"></div>
+	<div class="pindo bottom" aria-hidden="true"></div>
+	<div class="corner bl" aria-hidden="true"></div>
+	<div class="corner br" aria-hidden="true"></div>
+
+	<header class="bar">
+		<a class="plate mark" href="#" aria-label="Maua Adventures, home">
+			<svg aria-hidden="true" style="color:var(--manjano-deep)"><use href="#maua"/></svg>
+			<span>Maua<small>Adventures</small></span>
+		</a>
+		<nav class="plate nav" aria-label="Main">
+			<a href="#routes" aria-current="page">Kilimanjaro</a>
+			<a href="#">Safaris</a>
+			<a href="#">Meru &amp; Lengai</a>
+			<a href="#">Day trips</a>
+			<a href="#guides">About us</a>
+		</nav>
+		<div class="plate controls">
+			<button class="icon-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language" title="Language"><svg aria-hidden="true"><use href="#i-globe"/></svg><span class="lang-code">EN</span></button>
+			<button class="switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Dark mode" id="theme-switch">
+				<span class="track" aria-hidden="true"><svg><use href="#i-sun"/></svg><svg><use href="#i-moon"/></svg><span class="thumb"><svg class="t-sun"><use href="#i-sun"/></svg></span></span>
+			</button>
+			<button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true"><use href="#i-list"/></svg></button>
+		</div>
+	</header>
+
+	<div class="name-plate" aria-hidden="true"><span class="dot"></span><span id="plate-text">Kilimanjaro · 5,895 m</span><span class="count" id="plate-count"></span></div>
+
+	<div class="mji" id="mji">
+		<div class="still" id="still" role="img" aria-label="Map of Kilimanjaro with the seven climbing routes drawn in red"></div>
+		<canvas class="terrain" id="terrain" aria-hidden="true"></canvas>
+		<svg class="marks" id="marks" aria-hidden="true"></svg>
+
+		<div class="jina" id="jina">
+			<h1 id="hero-title"><span lang="sw">Pole pole ndio mwendo.</span><span class="tr">Slowly, slowly is the way.</span></h1>
+			<div class="offer">
+				<p>Kilimanjaro climbs and safaris from Moshi, with guides who started out as porters on this mountain.</p>
+				<div class="actions">
+					<a class="btn primary" href="https://wa.me/255764572961?text=Hello%20Maua%2C%20I%20would%20like%20to%20climb%20Kilimanjaro.%20Route%3A%20%0ADates%3A%20%0AClimbers%3A%20" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Plan your climb on WhatsApp</a>
+					<a class="btn secondary" href="#routes" id="to-routes"><svg aria-hidden="true"><use href="#i-down"/></svg>Choose a route</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="ledger" id="routes" aria-label="Climbing routes">
+			<article class="chapter intro" data-route="-1">
+				<h2><span lang="sw">Njia saba, mlima mmoja.</span><span class="tr">Seven routes, one mountain.</span></h2>
+				<p class="lede">Each line is a route we guide, drawn on the real mountain from open elevation data and OpenStreetMap. Keep scrolling and they print one by one; tap a line to open it.</p>
+				<ol class="index-list" id="index-list"></ol>
+			</article>
+		</div>
+	</div>
+</section>
+
+<section class="cloth guides" id="guides" aria-labelledby="guides-title">
+	<div class="cloth-frame">
+		<div class="pindo top" aria-hidden="true"></div>
+		<div class="pindo left" aria-hidden="true" style="bottom:0"></div>
+		<div class="pindo right" aria-hidden="true" style="bottom:0"></div>
+		<div class="corner tl" aria-hidden="true"></div>
+		<div class="corner tr" aria-hidden="true"></div>
+		<div class="guides-grid">
+			<div>
+				<h2 id="guides-title"><span lang="sw">Tuko pamoja.</span><span class="tr">We go up together.</span></h2>
+				<p>Jackson Charles carried loads on Kilimanjaro as a porter, ran camps, then led climbs as a guide. In 2016 he registered Maua Adventures in Moshi, at the foot of the mountain. Maua is Swahili for flower.</p>
+				<p>The guides in these pictures are the people who walk with you. Omary has guided on Kilimanjaro for ten years, Justine for eight.</p>
+				<a class="btn secondary" href="#">Meet the team<svg aria-hidden="true"><use href="#i-right"/></svg></a>
+			</div>
+			<figure class="print"><img src="/media/guide-omary-1024.webp" alt="Guide Omary Mduli pointing up the trail, the summit of Kibo behind him" loading="eager" width="1024" height="768"><figcaption><b>Omary Mduli</b>Senior mountain guide, ten years on the mountain</figcaption></figure>
+			<figure class="print late"><img src="/media/climber-journal-tent-1600.webp" alt="A climber writes in a notebook outside his tent on a stony slope below snow" loading="eager" width="2000" height="1333" style="aspect-ratio:3/2"><figcaption><b>Evening at a high camp</b>Notes before dinner</figcaption></figure>
+		</div>
+	</div>
+	<footer>
+		<p>Maua Adventures Ltd · Shanti Town, Moshi, Tanzania · Reg. No. 131414</p>
+		<p><a href="mailto:info@mauaadventures.com">info@mauaadventures.com</a> · <a href="https://wa.me/255764572961">+255 764 572 961</a></p>
+		<p>Elevation: Terrain Tiles (Mapzen/Tilezen) from SRTM, GMTED2010 and ETOPO1. Trails: © OpenStreetMap contributors.</p>
+	</footer>
+</section>
+</main>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+
+<script>
+// ---------------------------------------------------------------- border units, drawn once per theme
+// One horizontal unit: a flat-topped Kibo with its snow, then a four-petal maua. The vertical unit is
+// the same drawing turned a quarter. background-repeat: round fits a whole number of units.
+function inkOf(name) {
+	const c = document.createElement("canvas"); c.width = c.height = 1;
+	const x = c.getContext("2d"); x.fillStyle = getComputedStyle(document.documentElement).getPropertyValue(name).trim(); x.fillRect(0, 0, 1, 1);
+	const d = x.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2]];
+}
+const hex = (rgb) => "#" + rgb.map((v) => v.toString(16).padStart(2, "0")).join("");
+function drawUnits() {
+	const ink = hex(inkOf("--pindo-ink")), light = hex(inkOf("--pindo-light")), green = hex(inkOf("--accent")), ground = hex(inkOf("--pindo-ground"));
+	const unit = (rot) => `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 30' width='72' height='30'${rot}>` +
+		`<path d='M2 27 L14 11 L19 9.5 L27 9.5 L32 11 L44 27 Z' fill='${ink}'/>` +
+		`<path d='M14 11 L19 9.5 L27 9.5 L32 11 L29 14.5 L26 12.5 L23 15 L20 12.5 L17 14.5 Z' fill='${light}'/>` +
+		`<g fill='${light}'><circle cx='58' cy='10.5' r='4.2'/><circle cx='63.5' cy='16' r='4.2'/><circle cx='58' cy='21.5' r='4.2'/><circle cx='52.5' cy='16' r='4.2'/></g>` +
+		`<circle cx='58' cy='16' r='2.8' fill='${green}'/><circle cx='58' cy='16' r='1.1' fill='${ground}'/></svg>`;
+	const vert = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 72' width='30' height='72'><g transform='rotate(90 15 15)'>` +
+		unit("").replace(/^<svg[^>]*>/, "").replace(/<\/svg>$/, "") + `</g></svg>`;
+	const corner = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><g fill='${ink}'><circle cx='20' cy='9.5' r='7.5'/><circle cx='30.5' cy='20' r='7.5'/><circle cx='20' cy='30.5' r='7.5'/><circle cx='9.5' cy='20' r='7.5'/></g><circle cx='20' cy='20' r='5' fill='${light}'/><circle cx='20' cy='20' r='2.2' fill='${green}'/></svg>`;
+	const url = (s) => `url("data:image/svg+xml,${encodeURIComponent(s)}")`;
+	const st = document.documentElement.style;
+	st.setProperty("--unit-h", url(unit("")));
+	st.setProperty("--unit-v", url(vert));
+	st.setProperty("--corner", url(corner));
+}
+drawUnits();
+
+// ---------------------------------------------------------------- content
+const D = window.MAUA_TERRAIN;
+const COPY = {
+	lemosho: { sw: "Lemosho", line: "From the far west, through quiet rainforest onto the Shira Plateau, then round the south side to the top.", days: [7, 8], camp: "Camping", price: "USD 1,805 to 2,155", priceFor: "8 days, per person" },
+	machame: { sw: "Machame", line: "A Maua favourite. Steep out of the south-west forest, across Shira, under the Barranco Wall.", days: [6, 7], camp: "Camping", price: "USD 1,755 to 1,905", priceFor: "7 days, per person" },
+	marangu: { sw: "Marangu", line: "The only route with huts instead of tents. Up and down the same way, through every zone.", days: [5], camp: "Huts", price: "USD 1,555 to 1,705", priceFor: "5 days, per person" },
+	shira: { sw: "Shira", line: "Starts high on the Shira Plateau, reached by car, then joins Lemosho at Shira 2.", days: [7], camp: "Camping", price: "USD 1,745 to 2,100", priceFor: "7 days, per person" },
+	rongai: { sw: "Rongai", line: "From the north, close to the Kenyan border. Quiet trail, a night by Mawenzi Tarn.", days: [7], camp: "Camping", price: "USD 1,805 to 1,955", priceFor: "7 days, per person" },
+	umbwe: { sw: "Umbwe", line: "Short, steep and direct from the south. For climbers who have been high before.", days: [6], camp: "Camping", price: "USD 1,745 to 2,100", priceFor: "6 days, per person" },
+	"northern-circuit": { sw: "Northern Circuit", line: "The longest way: almost all the way round the mountain on its empty northern slopes.", days: [8, 9], camp: "Camping", price: "USD 2,005 to 2,355", priceFor: "8 or 9 days, per person" },
+};
+// Lowest (6+ climbers) and highest (solo) price per person from content/data/kilimanjaro-routes.json.
+const PRICES = { "lemosho-8-days": [2155, 1805], "lemosho-7-days": [1955, 1700], "machame-7-days": [1905, 1755], "machame-6-days": [1905, 1755], "marangu-5-days": [1705, 1555], "shira-7-days": [2100, 1745], "rongai-7-days": [1955, 1805], "umbwe-6-days": [2100, 1745], "northern-circuit-8-days": [2355, 2005], "northern-circuit-9-days": [2355, 2005] };
+const seen = new Set();
+const ROUTES = D.routes.filter((r) => !seen.has(r.routeSlug) && seen.add(r.routeSlug));
+const alt = (w) => w.altitudeMaua ?? w.altitudeReference;
+const fmt = (n) => n.toLocaleString("en-US");
+
+const ledger = document.getElementById("routes");
+const indexList = document.getElementById("index-list");
+ROUTES.forEach((r, i) => {
+	const c = COPY[r.routeSlug];
+	const start = r.waypoints.find((w) => /trailhead/.test(w.role));
+	const clean = (n) => n.replace(/ \/ .*| \(.*| trailhead.*/i, "");
+	const nights = []; const seenK = new Set();
+	for (const w of r.waypoints) { if (/^(camp|hut)/.test(w.role) && !seenK.has(w.key)) { seenK.add(w.key); nights.push(w); } }
+	const high = r.waypoints.find((w) => /summit base|camp \/ summit|hut \/ summit/.test(w.role)) ?? r.waypoints.find((w) => /Crater/.test(w.name));
+	const variants = D.routes.filter((v) => v.routeSlug === r.routeSlug).sort((a, b) => a.days - b.days);
+	const wa = (v) => `https://wa.me/255764572961?text=${encodeURIComponent(`Hello Maua, I am interested in the ${v.title}.\nDates: \nClimbers: `)}`;
+	const price = (v) => `USD ${fmt(PRICES[v.slug][1])} to ${fmt(PRICES[v.slug][0])}`;
+	const art = document.createElement("article");
+	art.className = "chapter"; art.dataset.route = i;
+	art.innerHTML = `<h2>${c.sw}<span class="tr">${c.days.join(" or ")} days · ${c.camp.toLowerCase()} · ${r.approach.replace(/ \(.*|,.*/, "")}</span></h2>
+		<p class="lede">${c.line}</p>
+		<ol class="nights" aria-label="Camps on the way up">${nights.map((w) => `<li>${clean(w.name).replace(/ Camp$/, "")} <span>${fmt(alt(w))}</span></li>`).join("")}</ol>
+		<div class="length" role="group" aria-label="Length">${variants.map((v) => `<button type="button" data-slug="${v.slug}" aria-pressed="${v.slug === r.slug}">${v.days} days</button>`).join("")}</div>
+		<dl class="facts">
+			<div><dt>Starts at</dt><dd>${clean(start.name)}, <span class="nw">${fmt(alt(start))} m</span></dd></div>
+			<div class="opt"><dt>Summit night from</dt><dd>${clean(high.name)}, <span class="nw">${fmt(alt(high))} m</span></dd></div>
+			<div class="opt"><dt>Walked, about</dt><dd>${Math.round(r.walkedKm)} km</dd></div>
+			<div><dt>Per person, 6+ to solo</dt><dd class="price">${price(r)}</dd></div>
+		</dl>
+		<div class="actions"><a class="btn primary wa" href="${wa(r)}" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Ask about dates</a><a class="btn secondary more" href="${r.href}"><span class="long">See the route</span><span class="short">Details</span><svg aria-hidden="true"><use href="#i-right"/></svg></a></div>`;
+	art.querySelectorAll(".length button").forEach((b) => b.addEventListener("click", () => {
+		const v = variants.find((x) => x.slug === b.dataset.slug);
+		art.querySelectorAll(".length button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+		art.querySelector(".price").textContent = price(v);
+		art.querySelector(".wa").href = wa(v);
+		art.querySelector(".more").href = v.href;
+	}));
+	ledger.appendChild(art);
+	const li = document.createElement("li");
+	li.innerHTML = `<a href="${r.href}">${c.sw}<span>${c.days.join("/")} days</span></a>`;
+	indexList.appendChild(li);
+});
+
+// the still: the contour SVG, framed like the 3D plan view
+const still = document.getElementById("still");
+still.innerHTML = D.contoursSvg.replace(/<svg /, `<svg preserveAspectRatio="xMidYMid meet" width="100%" height="100%" `);
+</script>
+
+<script type="module">
+import * as THREE from "three";
+const root = document.documentElement;
+const reduced = root.classList.contains("rm");
+const D = window.MAUA_TERRAIN, T = window.MauaTerrain;
+const mji = document.getElementById("mji");
+const canvas = document.getElementById("terrain");
+const marks = document.getElementById("marks");
+const plateText = document.getElementById("plate-text");
+const plateCount = document.getElementById("plate-count");
+const status = document.getElementById("status");
+const seen = new Set();
+const ROUTES = D.routes.filter((r) => !seen.has(r.routeSlug) && seen.add(r.routeSlug));
+const NAMES = { lemosho: "Lemosho", machame: "Machame", marangu: "Marangu", shira: "Shira", rongai: "Rongai", umbwe: "Umbwe", "northern-circuit": "Northern Circuit" };
+const phone = () => innerWidth <= 760;
+
+// the still matches whichever framing the 3D would start with
+function frameStill() {
+	const svg = document.querySelector("#still svg");
+	const s = phone() ? { x0: 0.04, y0: 0.03, x1: 0.96, y1: 0.42 } : { x0: 0.05, y0: 0.04, x1: 0.95, y1: 0.6 };
+	if (reduced) { svg.setAttribute("viewBox", "60 50 940 690"); return; }
+	const W = mji.clientWidth, H = mji.clientHeight;
+	// mountain box in heightmap pixels: x 0.08..0.96, z 0.1..0.92 of 1024x768
+	const bx = 0.07 * 1024, bw = 0.9 * 1024, by = 0.097 * 768, bh = 0.827 * 768;
+	const rw = (s.x1 - s.x0) * W, rh = (s.y1 - s.y0) * H;
+	const k = Math.min(rw / bw, rh / bh) * (innerWidth <= 760 ? 1.05 : 1.3);
+	const cx = (s.x0 + s.x1) / 2 * W, cy = (s.y0 + s.y1) / 2 * H;
+	const vw = W / k, vh = H / k;
+	svg.setAttribute("viewBox", `${bx + bw / 2 - (cx / k)} ${by + bh / 2 - (cy / k)} ${vw} ${vh}`);
+	svg.setAttribute("preserveAspectRatio", "none");
+}
+frameStill();
+addEventListener("resize", frameStill);
+
+// theme switch
+const sw = document.getElementById("theme-switch");
+const syncSwitch = () => { const dark = root.dataset.theme === "dark"; sw.setAttribute("aria-checked", String(dark)); sw.querySelector(".thumb use").setAttribute("href", dark ? "#i-moon" : "#i-sun"); };
+syncSwitch();
+sw.addEventListener("click", () => { root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"; try { localStorage.setItem("maua-theme", root.dataset.theme); } catch {} syncSwitch(); drawUnits(); scene3d?.recolour(); });
+
+// ---------------------------------------------------------------- stage choice (Entwirren rules, simplified for the comp)
+function canRun3D() {
+	if (reduced) return false;
+	if (navigator.connection?.saveData) return false;
+	const gl = document.createElement("canvas").getContext("webgl2");
+	return !!gl;
+}
+
+let scene3d = null;
+const HERO_ZOOM = () => (innerWidth <= 760 ? 1.05 : 1.3);
+const st = { phi: 0.02, theta: 0, x0: 0.05, y0: 0.04, x1: 0.95, y1: 0.6, zoom: HERO_ZOOM() };
+const draws = ROUTES.map(() => ({ v: 0 }));
+let active = -1;
+
+function startScene() {
+	const EXAG = 2.5;
+	const fr = T.frame(D, EXAG);
+	const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });
+	const dpr = Math.min(devicePixelRatio, 2);
+	renderer.setPixelRatio(dpr);
+	const scene = new THREE.Scene();
+	const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 100);
+	const target = new THREE.Vector3(0.2, 0.7, 0.05);
+
+	const rgb = (name) => { const c = document.createElement("canvas"); c.width = c.height = 1; const x = c.getContext("2d"); x.fillStyle = getComputedStyle(root).getPropertyValue(name).trim(); x.fillRect(0, 0, 1, 1); const d = x.getImageData(0, 0, 1, 1).data; return [d[0] / 255, d[1] / 255, d[2] / 255]; };
+	const v3 = (a) => new THREE.Vector3(...a);
+	const uniforms = {
+		uPaper: { value: new THREE.Vector3() }, uInk: { value: new THREE.Vector3() }, uSnow: { value: new THREE.Vector3() }, uShadow: { value: new THREE.Vector3() },
+		uL: { value: new THREE.Vector3(-0.55, 0.62, -0.55).normalize() }, uInvert: { value: 0 }, uCell: { value: phone() ? 4.2 : 5.2 }, uDpr: { value: dpr },
+	};
+	const material = new THREE.ShaderMaterial({
+		uniforms,
+		vertexShader: `attribute float elevation; varying vec3 vN; varying float vE; varying vec2 vUv;
+			void main(){ vN = normal; vE = elevation; vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+		fragmentShader: `uniform vec3 uPaper, uInk, uSnow, uShadow, uL; uniform float uInvert, uCell, uDpr;
+			varying vec3 vN; varying float vE; varying vec2 vUv;
+			// printed halftone: a 45-degree dot screen whose dot area follows the tone
+			float screen(float cov){
+				vec2 p = gl_FragCoord.xy / (uCell * uDpr);
+				p = mat2(0.7071, -0.7071, 0.7071, 0.7071) * p;
+				vec2 f = fract(p) - 0.5;
+				float r = sqrt(cov) * 0.64;
+				float d = length(f);
+				float aa = 0.9 / (uCell * uDpr);
+				return 1.0 - smoothstep(r - aa, r + aa, d);
+			}
+			float poster(float x){ return x < 0.16 ? 0.0 : x < 0.38 ? 0.16 : x < 0.62 ? 0.42 : 1.0; }
+			void main(){
+				vec3 n = normalize(vN);
+				vec3 L = normalize(uL);
+				float ndl = dot(n, L);
+				// tone is measured against flat ground, so the plains stay bare cloth and only slopes print
+				float dark = clamp((L.y - ndl) / (L.y + 0.25), 0.0, 1.0);
+				float lit = clamp((ndl - L.y) / (1.0 - L.y), 0.0, 1.0);
+				vec2 e = min(vUv, 1.0 - vUv);
+				float mask = smoothstep(1900.0, 2700.0, vE) * smoothstep(0.0, 0.07, min(e.x, e.y));
+				float snow = smoothstep(4900.0, 5100.0, vE);
+				// light mode prints the shadows in indigo; dark mode prints the sunlit faces in turmeric
+				float tone = poster(mix(dark * 1.15, lit * 1.6, uInvert) * mask);
+				float ink = tone >= 0.99 ? 1.0 : screen(tone);
+				vec3 col = mix(uPaper, uInk, ink);
+				// snow is printed in cloth white with indigo dots for its shadow side, in both themes
+				float stone = poster(dark * 1.2);
+				float sInk = stone >= 0.99 ? 1.0 : screen(stone * 0.85);
+				vec3 snowCol = mix(uSnow, uShadow, sInk);
+				col = mix(col, snowCol, snow);
+				gl_FragColor = vec4(col, 1.0);
+			}`,
+	});
+	const terrain = new THREE.Mesh(T.terrainGeometry(THREE, D, fr, phone() ? 2 : 1), material);
+	scene.add(terrain);
+
+	// routes: red while drawing, then printed back in the field ink so only one line is red
+	const tubes = ROUTES.map((r) => {
+		const pts = T.routePoints(THREE, r, fr, 0.03);
+		const mat = new THREE.MeshBasicMaterial({ color: 0xff0000, transparent: true });
+		const t = T.drawableTube(THREE, pts, phone() ? 0.05 : 0.04, mat, 6);
+		const hit = new THREE.Mesh(new THREE.TubeGeometry(t.userData.curve, 300, 0.16, 5, false), new THREE.MeshBasicMaterial({ visible: false }));
+		hit.userData.route = r;
+		scene.add(t, hit);
+		return { mesh: t, hit, mat };
+	});
+	let hover = -1;
+
+	function recolour() {
+		uniforms.uPaper.value = v3(rgb("--terrain-paper"));
+		uniforms.uInk.value = v3(rgb("--terrain-ink"));
+		uniforms.uSnow.value = v3(rgb("--terrain-snow"));
+		uniforms.uShadow.value = v3(rgb("--terrain-shadow"));
+		uniforms.uInvert.value = root.dataset.theme === "dark" ? 1 : 0;
+		render();
+	}
+
+	function size() {
+		const w = mji.clientWidth, h = mji.clientHeight;
+		renderer.setSize(w, h, false);
+		marks.setAttribute("viewBox", `0 0 ${w} ${h}`);
+	}
+
+	const red = () => rgb("--route"), muted = () => rgb(root.dataset.theme === "dark" ? "--pindo-ink" : "--foreground");
+	function render() {
+		const W = mji.clientWidth, H = mji.clientHeight;
+		const rx = st.x0 * W, ry = st.y0 * H, rw = (st.x1 - st.x0) * W, rh = (st.y1 - st.y0) * H;
+		const needW = 9.0, needH = 6.2 * Math.cos(st.phi) + 2.9 * Math.sin(st.phi);
+		const s = Math.max(needW / rw, needH / rh) / st.zoom;
+		const cx = rx + rw / 2, cy = ry + rh / 2;
+		cam.left = -cx * s; cam.right = (W - cx) * s; cam.top = cy * s; cam.bottom = -(H - cy) * s;
+		const R = 40;
+		cam.position.set(target.x + R * Math.sin(st.phi) * Math.sin(st.theta), target.y + R * Math.cos(st.phi), target.z + R * Math.sin(st.phi) * Math.cos(st.theta));
+		cam.up.set(0, 1, 0);
+		cam.lookAt(target);
+		cam.updateProjectionMatrix();
+		const r = red(), m = muted();
+		tubes.forEach((t, i) => {
+			t.mesh.userData.reveal(draws[i].v);
+			const on = i === active || i === hover;
+			t.mat.color.setRGB(...(on ? r : m), THREE.SRGBColorSpace);
+			t.mat.opacity = on ? 1 : (root.dataset.theme === "dark" ? 0.55 : 0.7);
+			t.mat.depthTest = !on;
+			t.mesh.renderOrder = on ? 2 : 1;
+		});
+		renderer.render(scene, cam);
+		drawMarks(W, H);
+	}
+
+	// stamps and leader-line labels for the active route's camps
+	function drawMarks(W, H) {
+		if (active < 0 || draws[active].v < 0.15) { marks.innerHTML = ""; return; }
+		const r = ROUTES[active];
+		const n = r.path.length / 3;
+		const shown = draws[active].v * (n - 1);
+		const reached = r.waypoints.filter((w) => w.pathIndex <= shown && !/drive|vehicle|registration/.test(w.role));
+		const head = [...reached].reverse().find((w) => /^(camp|hut)/.test(w.role));
+		const base = reached.find((w) => /summit base|\/ summit/.test(w.role));
+		const top = reached.find((w) => w.key === "uhuru_peak");
+		const first = reached.find((w) => /trailhead/.test(w.role));
+		const pick = phone() ? [head, top] : [first, head, base, top];
+		const keys = new Set();
+		const list = pick.filter((w) => w && !keys.has(w.key) && keys.add(w.key));
+		const v = new THREE.Vector3();
+		let out = "";
+		const placed = [];
+		const plates = [];
+		const overlaps = (r) => placed.some((q) => r.x < q.x + q.w + 4 && r.x + r.w + 4 > q.x && r.y < q.y + q.h + 3 && r.y + r.h + 3 > q.y);
+		const pts = list.map((w) => {
+			const [x, y, z] = fr.world(w.x, w.z, Math.max(w.elevationM, fr.at(w.x, w.z)));
+			v.set(x, y + 0.03, z).project(cam);
+			const p = [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H];
+			placed.push({ x: p[0] - 8, y: p[1] - 8, w: 16, h: 16 });
+			return p;
+		});
+		list.forEach((w, i) => {
+			const [px, py] = pts[i];
+			const summit = w.key === "uhuru_peak";
+			const name = w.name.replace(/ \(.*\)| \/ .*/, "");
+			const a = (w.altitudeMaua ?? w.altitudeReference).toLocaleString("en-US") + " m";
+			const tw = name.length * 7.3 + a.length * 6.7 + 22;
+			let left = summit ? false : px > W * (phone() ? 0.5 : 0.36);
+			if (!left && px + 30 + tw > W - 8) left = true;
+			if (left && px - 30 - tw < 8) left = false;
+			let ly = py + (summit ? -40 : (i % 2 ? 28 : -28));
+			const lx = px + (left ? -1 : 1) * 30;
+			let rect = { x: left ? lx - tw : lx, y: ly - 12, w: tw, h: 24 };
+			for (let k = 1; k < 6 && overlaps(rect); k++) { ly += (i % 2 ? 1 : -1) * 26; rect = { ...rect, y: ly - 12 }; }
+			placed.push(rect);
+			out += `<line x1="${px}" y1="${py}" x2="${lx}" y2="${ly}"/>`;
+			out += `<circle class="stamp${summit ? " summit" : ""}" cx="${px}" cy="${py}" r="${summit ? 6.5 : 5}"/>`;
+			plates.push(`<rect x="${rect.x}" y="${rect.y}" width="${tw}" height="24" rx="2"/><text x="${rect.x + 9}" y="${ly + 4.5}">${name} <tspan class="alt">${a}</tspan></text>`);
+		});
+		out += plates.join("");
+		marks.innerHTML = out;
+	}
+
+	// hover and click: the line is a link to the route
+	const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+	function pick(e) {
+		const b = canvas.getBoundingClientRect();
+		ptr.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1);
+		ray.setFromCamera(ptr, cam);
+		const hits = ray.intersectObjects(tubes.filter((t, i) => draws[i].v > 0.05).map((t) => t.hit));
+		return hits.length ? ROUTES.indexOf(hits[0].object.userData.route) : -1;
+	}
+	canvas.addEventListener("pointermove", (e) => { const h = pick(e); if (h !== hover) { hover = h; canvas.style.cursor = h >= 0 ? "pointer" : ""; render(); } });
+	canvas.addEventListener("click", (e) => {
+		const h = pick(e); if (h < 0) return;
+		const r = ROUTES[h];
+		status.textContent = `Opening ${NAMES[r.routeSlug]}: ${r.href}`; status.classList.add("on");
+		setTimeout(() => status.classList.remove("on"), 1800);
+	});
+
+	size(); recolour();
+	addEventListener("resize", () => { size(); render(); });
+	mji.classList.add("ready");
+	return { render, recolour, size };
+}
+
+// ---------------------------------------------------------------- choreography
+function setActive(i) {
+	if (i === active) return;
+	active = i;
+	if (i < 0) { plateText.textContent = "Njia saba · seven routes"; plateCount.textContent = ""; }
+	else {
+		const r = ROUTES[i];
+		plateText.textContent = `${NAMES[r.routeSlug]} · siku ${r.days}`;
+		plateCount.textContent = `${i + 1}/${ROUTES.length}`;
+	}
+}
+
+function choreograph() {
+	gsap.registerPlugin(ScrollTrigger);
+	const mobile = phone();
+	const heroRect = mobile ? { x0: 0.04, y0: 0.03, x1: 0.96, y1: 0.42 } : { x0: 0.05, y0: 0.04, x1: 0.95, y1: 0.6 };
+	const routeRect = mobile ? { x0: -0.06, y0: 0.0, x1: 1.06, y1: 0.5 } : { x0: 0.02, y0: 0.06, x1: 0.6, y1: 0.96 };
+	Object.assign(st, heroRect);
+	const chapters = [...document.querySelectorAll(".chapter")];
+	const render = () => scene3d && scene3d.render();
+	const per = mobile ? 0.85 : 1;
+	const tl = gsap.timeline({
+		defaults: { ease: "none" },
+		scrollTrigger: { trigger: "#stage", start: "top top", end: () => "+=" + innerHeight * (1.4 + ROUTES.length * per) * 0.9, pin: true, scrub: 0.7, anticipatePin: 1, invalidateOnRefresh: true },
+		onUpdate: () => {
+			let a = -2;
+			draws.forEach((d, i) => { if (d.v > 0) a = i; });
+			if (a === -2 && tl.time() > 0.9) a = -1;
+			if (a === -2) { if (active !== -9) { active = -9; plateText.textContent = "Kilimanjaro · 5,895 m"; plateCount.textContent = ""; } }
+			else setActive(a);
+			render();
+		},
+	});
+	tl.to({}, { duration: 0.35 });
+	tl.to("#jina", { autoAlpha: 0, y: -30, duration: 0.4, ease: "power2.in" }, 0.35);
+	tl.to(st, { phi: 0.86, theta: -0.22, zoom: mobile ? 1.12 : 1, ...routeRect, duration: 1.0, ease: "power2.inOut" }, 0.45);
+	tl.to(".ledger", { autoAlpha: 1, duration: 0.3 }, 0.95);
+	tl.to(chapters[0], { autoAlpha: 1, duration: 0.3 }, 1.0);
+	ROUTES.forEach((r, i) => {
+		const t0 = 1.45 + i * per;
+		tl.to(chapters[i] ?? {}, { autoAlpha: 0, duration: 0.1 }, t0 - 0.1);
+		tl.fromTo(chapters[i + 1], { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.18, ease: "power3.out" }, t0);
+		tl.to(draws[i], { v: 1, duration: per * 0.78 }, t0);
+	});
+	tl.to({}, { duration: 0.3 });
+	const at = new URLSearchParams(location.search).get("at");
+	if (at) requestAnimationFrame(() => { ScrollTrigger.refresh(); const t = tl.scrollTrigger; scrollTo(0, t.start + (t.end - t.start) * (+at / tl.duration())); });
+	document.getElementById("to-routes").addEventListener("click", (e) => {
+		e.preventDefault();
+		const stt = tl.scrollTrigger;
+		scrollTo({ top: stt.start + (stt.end - stt.start) * (1.5 / tl.duration()), behavior: "smooth" });
+	});
+}
+
+if (!reduced) {
+	choreograph();
+	// the still paints first; the 3D chunk starts after first paint and only when the stage qualifies
+	const go = () => { if (canRun3D()) { scene3d = startScene(); scene3d.render(); } };
+	if ("requestIdleCallback" in window) requestIdleCallback(go, { timeout: 1200 }); else setTimeout(go, 300);
+} else {
+	document.querySelectorAll(".chapter").forEach((c) => { c.style.visibility = "visible"; c.style.opacity = 1; });
+}
+</script>
+</body>
+</html>

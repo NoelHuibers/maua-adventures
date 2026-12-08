@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maua Adventures: Summit night (direction C comp)</title>
+<meta name="color-scheme" content="light dark">
+<script>
+	// Theme before first paint: ?theme= for the comp's screenshots, else the stored pin, else the OS.
+	(() => {
+		const q = new URLSearchParams(location.search).get("theme");
+		let pinned = null;
+		try { pinned = localStorage.getItem("maua-theme"); } catch {}
+		const os = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+		document.documentElement.dataset.theme = q === "light" || q === "dark" ? q : pinned === "light" || pinned === "dark" ? pinned : os;
+	})();
+</script>
+<style>
+@font-face {
+	font-family: "Anybody";
+	src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/anybody@5.3.1/files/anybody-latin-standard-normal.woff2") format("woff2-variations");
+	font-weight: 100 900;
+	font-stretch: 50% 150%;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Commissioner";
+	src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/commissioner@5.3.1/files/commissioner-latin-wght-normal.woff2") format("woff2-variations");
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+:root {
+	/* Time of day: fixed stops the page ground moves through. */
+	--night: oklch(0.16 0.035 275);
+	--night-violet: oklch(0.24 0.06 290);
+	--dawn-rose: oklch(0.44 0.12 15);
+	--dawn-apricot: oklch(0.79 0.12 62);
+	--morning: oklch(0.93 0.04 70);
+	--day: oklch(0.965 0.012 240);
+	--headlamp: oklch(0.96 0.03 85);
+	--snow: oklch(0.93 0.02 240);
+
+	--ink-on-night: oklch(0.95 0.02 85);
+	--ink-on-day: oklch(0.2 0.04 275);
+	--ink-muted-on-night: oklch(0.78 0.03 280);
+	--ink-muted-on-day: oklch(0.42 0.04 275);
+
+	--primary: oklch(0.52 0.2 27);
+	--primary-hover: oklch(0.47 0.19 27);
+	--primary-foreground: oklch(0.985 0.01 85);
+
+	--font-display: "Anybody", "Commissioner", system-ui, sans-serif;
+	--font-body: "Commissioner", system-ui, sans-serif;
+
+	--space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.5rem;
+	--space-6: 2rem; --space-7: 3rem; --space-8: 4.5rem; --space-9: 7rem;
+	--radius-sm: 2px; --radius: 4px; --radius-pill: 999px;
+	--gutter: clamp(16px, 4vw, 56px);
+	--ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+:root[data-theme="dark"] {
+	--ground: var(--night);
+	--foreground: var(--ink-on-night);
+	--muted-foreground: var(--ink-muted-on-night);
+	--border: oklch(0.95 0.02 85 / 0.18);
+	--route: oklch(0.64 0.22 27);
+	--route-muted: oklch(0.64 0.22 27 / 0.32);
+	--ring: oklch(0.85 0.12 70);
+	--switch-track: oklch(0.26 0.05 285);
+	--switch-thumb: oklch(0.95 0.02 85);
+	--switch-edge: oklch(0.95 0.02 85 / 0.3);
+	color-scheme: dark;
+}
+:root[data-theme="light"] {
+	--ground: var(--day);
+	--foreground: var(--ink-on-day);
+	--muted-foreground: var(--ink-muted-on-day);
+	--border: oklch(0.2 0.04 275 / 0.16);
+	--route: oklch(0.55 0.22 27);
+	--route-muted: oklch(0.55 0.22 27 / 0.3);
+	--ring: oklch(0.52 0.2 27);
+	--switch-track: oklch(0.9 0.02 240);
+	--switch-thumb: oklch(0.99 0.005 85);
+	--switch-edge: oklch(0.2 0.04 275 / 0.22);
+	color-scheme: light;
+}
+/* The ink flips where the ground passes the middle; the JS sets data-ink on <html>. */
+:root[data-ink="day"] { --foreground: var(--ink-on-day); --muted-foreground: var(--ink-muted-on-day); --border: oklch(0.2 0.04 275 / 0.16); }
+:root[data-ink="night"] { --foreground: var(--ink-on-night); --muted-foreground: var(--ink-muted-on-night); --border: oklch(0.95 0.02 85 / 0.18); }
+
+* { box-sizing: border-box; }
+html { background: var(--ground); -webkit-text-size-adjust: 100%; }
+body {
+	margin: 0;
+	background: var(--ground);
+	color: var(--foreground);
+	font: 400 1rem/1.6 var(--font-body);
+	transition: color 0.25s linear;
+	-webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--primary); color: var(--primary-foreground); }
+a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; border-radius: var(--radius-sm); }
+img { display: block; max-width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+svg.icon { width: 1.1em; height: 1.1em; flex: none; }
+
+/* ------------------------------------------------------------------ header */
+.site-header {
+	position: fixed; inset: 0 0 auto 0; z-index: 20;
+	display: flex; align-items: center; gap: var(--space-5);
+	padding: max(var(--space-3), env(safe-area-inset-top)) var(--gutter) var(--space-3);
+	transition: background-color 150ms linear;
+}
+/* Past the stage the header takes the ground, so page titles never run under it. */
+.site-header.solid { background: var(--ground); border-bottom: 1px solid var(--border); }
+/* Jump links ("Choose a route") land below the fixed header. */
+[id] { scroll-margin-top: 96px; }
+.wordmark {
+	font: 600 1rem/1 var(--font-display); font-stretch: 140%; letter-spacing: 0.08em; text-transform: uppercase;
+	text-decoration: none; display: flex; align-items: baseline; gap: 0.5em; margin-inline-end: auto; white-space: nowrap;
+}
+.wordmark small { font-weight: 400; font-stretch: 100%; letter-spacing: 0.06em; color: var(--muted-foreground); font-size: 0.72em; }
+.nav { display: flex; gap: var(--space-5); font-size: 0.9375rem; }
+.nav a { text-decoration: none; padding-block: var(--space-2); }
+.nav a:hover { text-decoration: underline; }
+.lang {
+	height: 40px; min-width: 40px; padding: 0 var(--space-2); display: inline-flex; align-items: center; gap: 6px;
+	border: 1px solid var(--border); border-radius: var(--radius); background: transparent; color: inherit;
+	font: 600 0.75rem/1 var(--font-body); letter-spacing: 0.04em; cursor: pointer;
+}
+.switch { width: 72px; height: 50px; display: grid; place-items: center; background: none; border: 0; padding: 0; color: inherit; cursor: pointer; }
+.switch .track {
+	position: relative; width: 64px; height: 32px; border-radius: var(--radius-pill);
+	background: var(--switch-track); border: 1px solid var(--switch-edge);
+	display: flex; align-items: center; justify-content: space-between; padding: 0 8px;
+	box-shadow: inset 0 1px 2px oklch(0 0 0 / 0.25);
+}
+.switch .track svg { width: 16px; height: 16px; opacity: 0.6; }
+.switch .thumb {
+	position: absolute; top: 2px; left: 2px; width: 26px; height: 26px; border-radius: 50%;
+	background: var(--switch-thumb); box-shadow: 0 1px 3px oklch(0 0 0 / 0.35);
+	transition: transform 200ms cubic-bezier(0.34, 1.45, 0.64, 1);
+}
+:root[data-theme="dark"] .switch .thumb { transform: translateX(32px); }
+.switch:hover .track { border-color: currentColor; }
+.menu-btn { display: none; }
+
+/* ------------------------------------------------------------------ stage */
+.stage { position: relative; height: 900vh; }
+.stage-sticky { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; }
+.stage.has-canvas .stage-still { display: none; }
+
+.hud {
+	position: absolute; z-index: 5; pointer-events: none;
+	font: 500 0.8125rem/1.2 var(--font-display); font-stretch: 70%; letter-spacing: 0.08em; text-transform: uppercase;
+	font-variant-numeric: tabular-nums; color: var(--foreground);
+}
+.hud b { display: block; font-weight: 600; font-stretch: 62%; font-size: clamp(1.5rem, 2.6vw, 2.25rem); letter-spacing: 0.02em; color: var(--foreground); line-height: 1; margin-top: 4px; }
+.hud-tl { top: 88px; left: var(--gutter); }
+.hud-tr { top: 88px; right: var(--gutter); text-align: end; }
+.hud-bl { bottom: var(--space-6); left: var(--gutter); }
+.hud-br { bottom: var(--space-6); right: var(--gutter); text-align: end; }
+.hud-tr b { font-stretch: 110%; font-weight: 400; font-size: clamp(1rem, 1.6vw, 1.375rem); letter-spacing: 0.08em; }
+
+.title-card {
+	position: absolute; z-index: 6; left: 50%; bottom: 13vh; transform: translateX(-50%);
+	width: min(1000px, calc(100% - 2 * var(--gutter))); text-align: center;
+}
+.title-card h1 {
+	margin: 0; font-family: var(--font-display); font-weight: 250; font-stretch: 150%;
+	font-size: clamp(2.1rem, 5.6vw, 5.25rem); line-height: 0.98; letter-spacing: 0.04em; text-transform: uppercase;
+	text-wrap: balance;
+}
+.title-card p {
+	margin: var(--space-5) auto 0; max-width: 34em; font-size: clamp(1rem, 1.25vw, 1.125rem); color: var(--muted-foreground);
+	text-wrap: pretty;
+}
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3); margin-top: var(--space-6); }
+.btn {
+	display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 22px;
+	border-radius: var(--radius); font: 600 1rem/1 var(--font-body); text-decoration: none; cursor: pointer;
+	border: 1px solid transparent; transition: background-color 150ms linear, border-color 150ms linear, transform 150ms var(--ease-out);
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--primary); color: var(--primary-foreground); }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-quiet { border-color: var(--border); color: var(--foreground); background: transparent; }
+.btn-quiet:hover { border-color: currentColor; }
+
+/* Chapters: one per route, shown while that route draws. */
+.chapter {
+	position: absolute; z-index: 6; left: var(--gutter); bottom: 12vh; width: min(430px, calc(100% - 2 * var(--gutter)));
+	visibility: hidden; opacity: 0;
+}
+.chapter h2 {
+	margin: 0; font: 300 clamp(2rem, 3.6vw, 3.25rem)/0.98 var(--font-display); font-stretch: 140%;
+	letter-spacing: 0.03em; text-transform: uppercase;
+}
+.chapter .meta { margin: var(--space-3) 0 0; color: var(--muted-foreground); font-size: 0.9375rem; }
+.chapter .meta strong { color: var(--foreground); font-weight: 600; }
+.profile { margin-top: var(--space-5); width: 100%; height: 72px; overflow: visible; }
+.profile .axis { stroke: var(--border); stroke-width: 1; }
+.profile .ghost { stroke: var(--muted-foreground); stroke-opacity: 0.4; stroke-width: 1.25; fill: none; }
+.profile .line { stroke: var(--route); stroke-width: 2; fill: none; }
+.profile text { fill: var(--muted-foreground); font: 500 10px/1 var(--font-display); font-stretch: 70%; letter-spacing: 0.06em; }
+.chapter .go { margin-top: var(--space-4); display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--route); padding-bottom: 2px; pointer-events: auto; }
+.chapter .go:hover { color: var(--route); }
+
+.dawn-card {
+	position: absolute; z-index: 6; left: var(--gutter); top: 18vh; width: min(560px, calc(100% - 2 * var(--gutter)));
+	visibility: hidden; opacity: 0;
+}
+.dawn-card h2 { margin: 0; font: 300 clamp(2rem, 3.8vw, 3.5rem)/1 var(--font-display); font-stretch: 140%; letter-spacing: 0.03em; text-transform: uppercase; text-wrap: balance; }
+.dawn-card p { margin: var(--space-4) 0 0; color: var(--foreground); max-width: 30em; }
+
+.tip {
+	position: absolute; z-index: 7; pointer-events: none; transform: translate(14px, -50%);
+	font: 500 0.8125rem/1.2 var(--font-body); padding: 6px 10px; border-radius: var(--radius);
+	background: var(--foreground); color: var(--ground); white-space: nowrap; opacity: 0; transition: opacity 120ms linear;
+}
+.toast {
+	position: fixed; z-index: 30; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0;
+	background: var(--foreground); color: var(--ground); padding: 10px 16px; border-radius: var(--radius);
+	font-size: 0.875rem; transition: opacity 200ms linear, transform 300ms var(--ease-out);
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ------------------------------------------------------------------ route index */
+.section { padding: var(--space-9) var(--gutter); position: relative; }
+.section-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 28rem); gap: var(--space-6); align-items: end; margin-bottom: var(--space-7); }
+.section h2.big { margin: 0; font: 250 clamp(2.4rem, 6vw, 5.5rem)/0.95 var(--font-display); font-stretch: 150%; letter-spacing: 0.03em; text-transform: uppercase; }
+.section-head p { margin: 0; color: var(--muted-foreground); max-width: 34em; }
+.routes { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
+.routes li { border-bottom: 1px solid var(--border); }
+.routes a {
+	display: grid; align-items: center; gap: var(--space-5);
+	grid-template-columns: minmax(0, 1.5fr) 7rem 5rem minmax(0, 1.2fr) 9rem minmax(120px, 1fr) 24px;
+	padding: var(--space-5) 0; text-decoration: none;
+}
+.routes .name { font: 400 clamp(1.4rem, 2.4vw, 2.1rem)/1 var(--font-display); font-stretch: 125%; letter-spacing: 0.02em; text-transform: uppercase; }
+.routes .cell { font-variant-numeric: tabular-nums; color: var(--muted-foreground); font-size: 0.9375rem; }
+.routes .cell strong { display: block; color: var(--foreground); font-weight: 600; font-size: 1rem; }
+.routes svg.mini { width: 100%; height: 36px; overflow: visible; }
+.routes svg.mini path { fill: none; stroke: var(--foreground); stroke-opacity: 0.45; stroke-width: 1.25; transition: stroke 150ms linear; }
+.routes a:hover svg.mini path, .routes a:focus-visible svg.mini path { stroke: var(--route); stroke-opacity: 1; stroke-width: 2; }
+.routes a:hover .name { color: var(--route); }
+.routes .arrow { width: 22px; height: 22px; }
+.routes-note { margin-top: var(--space-5); color: var(--muted-foreground); font-size: 0.875rem; max-width: 60em; }
+
+/* ------------------------------------------------------------------ frames */
+.frames { display: grid; grid-template-columns: 1.25fr 1fr 1fr; grid-template-rows: auto auto; gap: var(--space-5); }
+.frame { margin: 0; }
+.frame img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-sm); }
+.frame.tall { grid-row: span 2; }
+.frame.tall img { aspect-ratio: auto; height: 100%; min-height: 100%; }
+.frame figcaption { margin-top: var(--space-3); font-size: 0.875rem; color: var(--muted-foreground); }
+.frame figcaption b { color: var(--foreground); font-weight: 600; }
+
+/* ------------------------------------------------------------------ enquiry */
+.enquiry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-8); align-items: start; }
+.fields { display: grid; gap: var(--space-5); }
+.field label { display: block; font-weight: 600; margin-bottom: var(--space-2); }
+.field select, .field input {
+	width: 100%; min-height: 48px; padding: 0 14px; border-radius: var(--radius); border: 1px solid var(--border);
+	background: transparent; color: inherit; font: inherit;
+}
+.field select option { color: #111; }
+.sizes { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-2); }
+.sizes button {
+	min-height: 48px; border-radius: var(--radius); border: 1px solid var(--border); background: transparent; color: inherit;
+	font: 600 0.9375rem/1 var(--font-body); cursor: pointer;
+}
+.sizes button[aria-pressed="true"] { border-color: var(--route); box-shadow: inset 0 0 0 1px var(--route); }
+.price { font: 300 clamp(2rem, 4vw, 3.25rem)/1 var(--font-display); font-stretch: 130%; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; }
+.price-note { color: var(--muted-foreground); font-size: 0.875rem; margin: var(--space-2) 0 0; }
+.message {
+	margin: var(--space-5) 0; padding: var(--space-4); border-radius: var(--radius); border: 1px solid var(--border);
+	white-space: pre-wrap; font-size: 0.9375rem; line-height: 1.55;
+}
+
+.site-footer { padding: var(--space-7) var(--gutter) var(--space-8); border-top: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--space-6); font-size: 0.875rem; color: var(--muted-foreground); }
+.site-footer strong { color: var(--foreground); display: block; margin-bottom: var(--space-2); }
+.site-footer p { margin: 0; }
+
+/* ------------------------------------------------------------------ phones */
+@media (max-width: 760px) {
+	.nav, .site-header .lang span { display: none; }
+	.menu-btn { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: var(--radius); background: none; color: inherit; }
+	.site-header { gap: var(--space-2); }
+	.wordmark small { display: none; }
+	.stage { height: 820vh; }
+	.hud-tl, .hud-tr { top: 76px; }
+	.hud-bl, .hud-br { display: none; }
+	.hud b { font-size: 1.5rem; }
+	.hud-tr b { font-size: 0.9375rem; }
+	.title-card { bottom: max(28px, env(safe-area-inset-bottom)); }
+	.title-card h1 { font-size: clamp(1.9rem, 9.2vw, 2.6rem); font-stretch: 135%; }
+	.title-card p { font-size: 0.9375rem; margin-top: var(--space-4); }
+	.actions { flex-direction: column; align-items: stretch; margin-top: var(--space-5); }
+	.chapter { left: var(--gutter); right: var(--gutter); width: auto; bottom: max(24px, env(safe-area-inset-bottom)); }
+	.dawn-card { left: var(--gutter); right: var(--gutter); width: auto; top: 132px; }
+	.routes .arrow { justify-self: end; }
+	.chapter h2, .dawn-card h2 { font-size: 2rem; }
+	.profile { height: 56px; margin-top: var(--space-4); }
+	.section { padding-block: var(--space-8); }
+	.section-head { grid-template-columns: 1fr; gap: var(--space-4); }
+	.routes a { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name arrow" "days price" "mini mini"; gap: var(--space-2) var(--space-4); }
+	.routes .name { grid-area: name; }
+	.routes .arrow { grid-area: arrow; }
+	.routes .days { grid-area: days; }
+	.routes .price-cell { grid-area: price; text-align: end; }
+	.routes .km, .routes .start { display: none; }
+	.routes .mini-cell { grid-area: mini; }
+	.frames { grid-template-columns: 1fr 1fr; }
+	.frame.tall { grid-row: auto; grid-column: span 2; }
+	.frame.tall img { aspect-ratio: 4 / 5; height: auto; }
+	.enquiry { grid-template-columns: 1fr; gap: var(--space-6); }
+	.site-footer { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+/* Without scroll scrubbing the stage is one screen at dawn and the route list carries the routes. */
+:root.static .stage { height: auto; }
+:root.static .stage-sticky { position: relative; height: 100svh; }
+:root.static .chapter { display: none; }
+</style>
+<script type="importmap">{"imports":{"three":"https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js"}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"></script>
+<script src="terrain-data.js"></script>
+<script src="terrain-scene.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	<symbol id="i-wa" viewBox="0 0 256 256"><path fill="currentColor" d="M187.3,159.06A36.09,36.09,0,0,1,152,188a84.09,84.09,0,0,1-84-84A36.09,36.09,0,0,1,96.94,68.7,12,12,0,0,1,110,75.1l11.48,23a12,12,0,0,1-.75,12l-8.52,12.78a44.56,44.56,0,0,0,20.91,20.91l12.78-8.52a12,12,0,0,1,12-.75l23,11.48A12,12,0,0,1,187.3,159.06ZM236,128A108,108,0,0,1,78.770,224.15L46.34,235A20,20,0,0,1,21,209.66l10.81-32.43A108,108,0,1,1,236,128Zm-24,0A84,84,0,1,0,55.27,170.06a12,12,0,0,1,1,9.81l-9.93,29.79,29.79-9.930a12.1,12.1,0,0,1,3.8-.62,12,12,0,0,1,6,1.62A84,84,0,0,0,212,128Z"/></symbol>
+	<symbol id="i-globe" viewBox="0 0 256 256"><path fill="currentColor" d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm83.13,96H179.56a144.3,144.3,0,0,0-21.35-66.360A84.22,84.22,0,0,1,211.13,116ZM128,207c-9.36-10.81-24.46-33.13-27.45-67h54.94a119.74,119.74,0,0,1-17.11,52.77A108.61,108.61,0,0,1,128,207Zm-27.45-91a119.74,119.74,0,0,1,17.11-52.77A108.61,108.61,0,0,1,128,49c9.36,10.81,24.46,33.13,27.45,67ZM97.79,49.64A144.3,144.3,0,0,0,76.44,116H44.87A84.22,84.22,0,0,1,97.79,49.64ZM44.87,140H76.44a144.3,144.3,0,0,0,21.35,66.36A84.22,84.22,0,0,1,44.87,140Zm113.34,66.36A144.3,144.3,0,0,0,179.56,140h31.57A84.22,84.22,0,0,1,158.21,206.36Z"/></symbol>
+	<symbol id="i-arrow" viewBox="0 0 256 256"><path fill="currentColor" d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></symbol>
+	<symbol id="i-mail" viewBox="0 0 256 256"><path fill="currentColor" d="M224,44H32A12,12,0,0,0,20,56V192a20,20,0,0,0,20,20H216a20,20,0,0,0,20-20V56A12,12,0,0,0,224,44ZM193.15,68,128,127.72,62.85,68ZM44,188V83.28l75.89,69.570a12,12,0,0,0,16.22,0L212,83.28V188Z"/></symbol>
+	<symbol id="i-list" viewBox="0 0 256 256"><path fill="currentColor" d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"/></symbol>
+	<symbol id="i-sun" viewBox="0 0 256 256"><path fill="currentColor" d="M116,36V20a12,12,0,0,1,24,0V36a12,12,0,0,1-24,0Zm80,92a68,68,0,1,1-68-68A68.07,68.07,0,0,1,196,128Zm-24,0a44,44,0,1,0-44,44A44.05,44.05,0,0,0,172,128ZM51.51,68.49a12,12,0,1,0,17-17l-12-12a12,12,0,0,0-17,17Zm0,119-12,12a12,12,0,0,0,17,17l12-12a12,12,0,1,0-17-17ZM196,72a12,12,0,0,0,8.49-3.51l12-12a12,12,0,0,0-17-17l-12,12A12,12,0,0,0,196,72Zm8.49,115.51a12,12,0,0,0-17,17l12,12a12,12,0,0,0,17-17ZM48,128a12,12,0,0,0-12-12H20a12,12,0,0,0,0,24H36A12,12,0,0,0,48,128Zm80,80a12,12,0,0,0-12,12v16a12,12,0,0,0,24,0V220A12,12,0,0,0,128,208Zm108-92H220a12,12,0,0,0,0,24h16a12,12,0,0,0,0-24Z"/></symbol>
+	<symbol id="i-moon" viewBox="0 0 256 256"><path fill="currentColor" d="M236.37,139.4a12,12,0,0,0-12-3A84.07,84.07,0,0,1,119.6,31.59a12,12,0,0,0-15-15A108.86,108.86,0,0,0,49.69,55.07,108,108,0,0,0,136,228a107.09,107.09,0,0,0,64.93-21.69,108.86,108.86,0,0,0,38.44-54.94A12,12,0,0,0,236.37,139.4Zm-49.88,47.74A84,84,0,0,1,68.86,69.51,84.930,84.930,0,0,1,92.27,48.29Q92,52.13,92,56A108.12,108.12,0,0,0,200,164q3.87,0,7.71-.27A84.79,84.79,0,0,1,186.49,187.14Z"/></symbol>
+</svg>
+
+<header class="site-header">
+	<a class="wordmark" href="#top">Maua <small>Adventures · Moshi</small></a>
+	<nav class="nav" aria-label="Main">
+		<a href="#routes">Kilimanjaro</a>
+		<a href="#">Safaris</a>
+		<a href="#">Day trips</a>
+		<a href="#">About us</a>
+	</nav>
+	<button class="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language" title="Language"><svg class="icon"><use href="#i-globe"/></svg><span>EN</span></button>
+	<button class="switch" type="button" role="switch" aria-label="Dark mode" title="Dark mode" aria-checked="true">
+		<span class="track"><svg><use href="#i-sun"/></svg><svg><use href="#i-moon"/></svg><span class="thumb"></span></span>
+	</button>
+	<button class="menu-btn" type="button" aria-label="Menu"><svg class="icon"><use href="#i-list"/></svg></button>
+</header>
+
+<main id="top">
+	<section class="stage" aria-labelledby="hero-title">
+		<div class="stage-sticky">
+			<img class="stage-still" src="/terrain/kilimanjaro-contours.svg" alt="" fetchpriority="high">
+			<canvas aria-hidden="true"></canvas>
+
+			<div class="hud hud-tl" aria-hidden="true">Summit night <b data-hud="clock">23:40</b></div>
+			<div class="hud hud-tr" aria-hidden="true">Route <b data-hud="route">Barafu to Uhuru</b></div>
+			<div class="hud hud-bl" aria-hidden="true">Altitude <b data-hud="alt">4,640 m</b></div>
+			<div class="hud hud-br" aria-hidden="true"><span data-hud="note">Scroll to climb</span> <b data-hud="count">5,895 m</b></div>
+
+			<div class="title-card">
+				<h1 id="hero-title">We start at midnight.</h1>
+				<p>Kilimanjaro climbs and safaris from Moshi, guided by our own team. On summit night we leave camp around midnight and reach the crater rim as the first sun hits it.</p>
+				<div class="actions">
+					<a class="btn btn-primary" data-wa href="https://wa.me/255764572961"><svg class="icon"><use href="#i-wa"/></svg>Ask about your dates</a>
+					<a class="btn btn-quiet" href="#routes">Choose a route</a>
+				</div>
+			</div>
+
+			<div data-chapters></div>
+
+			<div class="dawn-card">
+				<h2>First light, Stella Point</h2>
+				<p>5,739 m on the crater rim. Another hour along the rim to Uhuru Peak, 5,895 m. Every route meets here; <span data-tap>click</span> a line to open it.</p>
+			</div>
+			<div class="tip" role="presentation"></div>
+		</div>
+	</section>
+
+	<section class="section" id="routes" aria-labelledby="routes-title">
+		<div class="section-head">
+			<h2 class="big" id="routes-title">Seven ways up</h2>
+			<p>Each line on the mountain is one of our routes. Longer routes give your body more nights to adjust to the altitude. Prices are per person for a group of six or more, park fees and two nights in Moshi included; smaller groups pay a little more.</p>
+		</div>
+		<ul class="routes" data-route-list></ul>
+		<p class="routes-note">Route lines follow OpenStreetMap footpaths between the camps. Elevation: Terrain Tiles (Mapzen/Tilezen) from SRTM, GMTED2010 and ETOPO1. Trails © OpenStreetMap contributors.</p>
+	</section>
+
+	<section class="section" aria-labelledby="frames-title">
+		<div class="section-head">
+			<h2 class="big" id="frames-title">The days before</h2>
+			<p>Summit night is one night. The days before it are slower: walking pole pole, eating well, getting used to the height.</p>
+		</div>
+		<div class="frames">
+			<figure class="frame tall"><img src="/media/guide-omary-1024.webp" alt="Omary, a Maua mountain guide, points along the trail with the snow-streaked slope of Kibo behind him" loading="lazy"><figcaption><b>Omary Mduli</b>, one of our senior mountain guides, on the trail below Kibo.</figcaption></figure>
+			<figure class="frame"><img src="/media/climber-journal-tent-1600.webp" alt="A climber in a blue jacket writes in a notebook beside a tent on stony ground below snow patches" loading="lazy"><figcaption><b>High camp.</b> Writing up the day before an early night.</figcaption></figure>
+			<figure class="frame"><img src="/media/climber-rock-cloud-1188.webp" alt="A climber with a large pack steps between dark volcanic rocks in cloud" loading="lazy" style="object-position:50% 40%"><figcaption><b>In the cloud.</b> Between the forest and the moorland.</figcaption></figure>
+			<figure class="frame" style="grid-column: span 2"><img src="/media/karanga-camp-sign-1600.webp" alt="Two climbers and a porter wave beside the Karanga Camp sign, with Kibo's snowy south face behind" loading="lazy" style="aspect-ratio: 21 / 9; object-position: 50% 40%"><figcaption><b>Karanga Camp</b>, 3,995 m on the park sign. Kibo's south face behind; Barafu is next.</figcaption></figure>
+		</div>
+	</section>
+
+	<section class="section" id="ask" aria-labelledby="ask-title">
+		<div class="enquiry">
+			<div>
+				<h2 class="big" id="ask-title">Ask about your dates</h2>
+				<p style="color:var(--muted-foreground);max-width:30em">Pick a route, a month and how many of you there are. We write back on WhatsApp or by email. Nothing is booked until we have agreed the plan; then a 10% deposit holds it.</p>
+			</div>
+			<form class="fields" data-enquiry onsubmit="return false">
+				<div class="field"><label for="f-route">Route</label><select id="f-route"></select></div>
+				<div class="field"><label for="f-month">Month</label><select id="f-month"></select></div>
+				<div class="field"><span id="size-label" style="display:block;font-weight:600;margin-bottom:var(--space-2)">Climbers</span>
+					<div class="sizes" role="group" aria-labelledby="size-label">
+						<button type="button" data-size="0" aria-pressed="false">1</button>
+						<button type="button" data-size="1" aria-pressed="true">2–3</button>
+						<button type="button" data-size="2" aria-pressed="false">4–5</button>
+						<button type="button" data-size="3" aria-pressed="false">6+</button>
+					</div>
+				</div>
+				<div><div class="price" data-price>USD 1,955</div><p class="price-note">per person, as listed for this group size</p></div>
+				<div class="message" data-message aria-live="polite"></div>
+				<div class="actions" style="justify-content:flex-start;margin-top:0">
+					<a class="btn btn-primary" data-send-wa href="#"><svg class="icon"><use href="#i-wa"/></svg>Send on WhatsApp</a>
+					<a class="btn btn-quiet" data-send-mail href="#"><svg class="icon"><use href="#i-mail"/></svg>Email instead</a>
+				</div>
+			</form>
+		</div>
+	</section>
+</main>
+
+<footer class="site-footer">
+	<div><strong>Maua Adventures Ltd</strong><p>Shanti Town, Moshi, Kilimanjaro, Tanzania. Registered 2016, No. 131414.</p></div>
+	<div><strong>Talk to us</strong><p>WhatsApp +255 764 572 961<br>info@mauaadventures.com</p></div>
+	<div><strong>Map data</strong><p>Elevation: Terrain Tiles (Mapzen/Tilezen) from SRTM, GMTED2010 and ETOPO1. Trails © OpenStreetMap contributors.</p></div>
+</footer>
+<div class="toast" role="status"></div>
+
+<script>
+// ------------------------------------------------------------------ content (from content/data)
+window.MAUA_ROUTES = [
+	{ slug: "lemosho", name: "Lemosho", start: "Londorossi Gate, west", variants: [{ days: 8, href: "/kilimanjaro/lemosho-8-days", tiers: [2155, 1955, 1855, 1805] }, { days: 7, href: "/kilimanjaro/lemosho-7-days", tiers: [1955, 1905, 1855, 1700] }] },
+	{ slug: "machame", name: "Machame", start: "Machame Gate, south-west", variants: [{ days: 7, href: "/kilimanjaro/machame-7-days", tiers: [1905, 1855, 1805, 1755] }, { days: 6, href: "/kilimanjaro/machame-6-days", tiers: [1905, 1855, 1805, 1755] }] },
+	{ slug: "marangu", name: "Marangu", start: "Marangu Gate, south-east", variants: [{ days: 5, href: "/kilimanjaro/marangu-5-days", tiers: [1705, 1655, 1605, 1555] }] },
+	{ slug: "shira", name: "Shira", start: "Shira Plateau, west", variants: [{ days: 7, href: "/kilimanjaro/shira-7-days", tiers: [2100, 1900, 1900, 1745] }] },
+	{ slug: "rongai", name: "Rongai", start: "Nalemoru Gate, north-east", variants: [{ days: 7, href: "/kilimanjaro/rongai-7-days", tiers: [1955, 1905, 1855, 1805] }] },
+	{ slug: "umbwe", name: "Umbwe", start: "Umbwe Gate, south", variants: [{ days: 6, href: "/kilimanjaro/umbwe-6-days", tiers: [2100, 1900, 1800, 1745] }] },
+	{ slug: "northern-circuit", name: "Northern Circuit", start: "Londorossi Gate, west", variants: [{ days: 9, href: "/kilimanjaro/northern-circuit-9-days", tiers: [2355, 2155, 2055, 2005] }, { days: 8, href: "/kilimanjaro/northern-circuit-8-days", tiers: [2355, 2155, 2055, 2005] }] },
+];
+</script>
+
+<script type="module">
+import * as THREE from "three";
+
+const D = window.MAUA_TERRAIN;
+const T = window.MauaTerrain;
+const ROUTES = window.MAUA_ROUTES;
+const root = document.documentElement;
+const params = new URLSearchParams(location.search);
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches || params.has("still");
+const phone = matchMedia("(max-width: 760px)").matches;
+const fmt = (n) => n.toLocaleString("en-US");
+const usd = (n) => `USD ${fmt(n)}`;
+
+// ------------------------------------------------------------------ OKLCH helpers
+function oklchToSrgb(L, C, h) {
+	const a = C * Math.cos((h * Math.PI) / 180);
+	const b = C * Math.sin((h * Math.PI) / 180);
+	const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3;
+	const m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3;
+	const s = (L - 0.0894841775 * a - 1.291485548 * b) ** 3;
+	const lin = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s, -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s];
+	return lin.map((v) => { v = Math.min(1, Math.max(0, v)); return v <= 0.0031308 ? 12.92 * v : 1.055 * v ** (1 / 2.4) - 0.055; });
+}
+function mixOklch(a, b, t) {
+	let dh = b[2] - a[2];
+	if (dh > 180) dh -= 360;
+	if (dh < -180) dh += 360;
+	return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + dh * t];
+}
+const C = {
+	night: [0.16, 0.035, 275], violet: [0.24, 0.06, 290], rose: [0.44, 0.12, 15], apricot: [0.79, 0.12, 62],
+	morning: [0.93, 0.04, 70], day: [0.965, 0.012, 240], dayWarm: [0.95, 0.03, 75],
+};
+const smooth = (e0, e1, x) => { const t = Math.min(1, Math.max(0, (x - e0) / (e1 - e0))); return t * t * (3 - 2 * t); };
+
+// ------------------------------------------------------------------ chapters and route list
+const drawRoutes = ROUTES.map((r) => {
+	const data = D.routes.filter((d) => d.routeSlug === r.slug).sort((a, b) => b.days - a.days)[0];
+	return { ...r, data, from: Math.min(...r.variants.flatMap((v) => v.tiers)) };
+});
+
+function profilePath(route, w, h, pad = 0) {
+	const p = route.path, n = p.length / 3;
+	const drive = new Set();
+	route.legs.forEach((leg, k) => { const end = route.legs[k + 1]?.startIndex ?? n - 1; if (leg.mode === "drive") for (let i = leg.startIndex; i < end; i++) drive.add(i); });
+	const pts = [];
+	let dist = 0, px = null, pz = null;
+	for (let i = 0; i < n; i++) {
+		if (drive.has(i)) continue;
+		const x = p[i * 3] * D.sizeMetres.width, z = p[i * 3 + 1] * D.sizeMetres.height;
+		if (px !== null) dist += Math.hypot(x - px, z - pz);
+		px = x; pz = z;
+		pts.push([dist, p[i * 3 + 2]]);
+	}
+	const total = dist || 1;
+	const lo = 1500, hi = 6000;
+	return { d: pts.map(([d, e], i) => `${i ? "L" : "M"}${((d / total) * w).toFixed(1)} ${(pad + (1 - (e - lo) / (hi - lo)) * (h - pad)).toFixed(1)}`).join(""), total };
+}
+
+const chaptersEl = document.querySelector("[data-chapters]");
+drawRoutes.forEach((r, i) => {
+	const days = r.variants.map((v) => v.days).sort((a, b) => a - b).join(" or ");
+	const prof = profilePath(r.data, 400, 64, 4);
+	const el = document.createElement("article");
+	el.className = "chapter";
+	el.innerHTML = `<h2>${r.name}</h2>
+		<p class="meta"><strong>${days} days</strong> · about ${Math.round(r.data.walkedKm)} km on foot · from ${r.start}<br>from <strong>${usd(r.from)}</strong> per person</p>
+		<svg class="profile" viewBox="0 0 400 72" preserveAspectRatio="none" aria-hidden="true">
+			<line class="axis" x1="0" x2="400" y1="${(4 + (1 - (5895 - 1500) / 4500) * 60).toFixed(1)}" y2="${(4 + (1 - (5895 - 1500) / 4500) * 60).toFixed(1)}" stroke-dasharray="2 4"/>
+			<text x="400" y="${(1 + (1 - (5895 - 1500) / 4500) * 60).toFixed(1)}" text-anchor="end">5,895 M</text>
+			<path class="ghost" d="${prof.d}"/>
+			<path class="line" d="${prof.d}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1"/>
+		</svg>
+		<a class="go" href="${r.variants[0].href}">See the ${r.name} route <svg class="icon"><use href="#i-arrow"/></svg></a>`;
+	chaptersEl.append(el);
+	r.chapter = el;
+});
+
+const list = document.querySelector("[data-route-list]");
+drawRoutes.forEach((r) => {
+	const days = r.variants.map((v) => v.days).sort((a, b) => a - b).join(" or ");
+	const prof = profilePath(r.data, 200, 36);
+	const li = document.createElement("li");
+	li.innerHTML = `<a href="${r.variants[0].href}" data-slug="${r.slug}">
+		<span class="name">${r.name}</span>
+		<span class="cell days"><strong>${days}</strong>days</span>
+		<span class="cell km"><strong>${Math.round(r.data.walkedKm)} km</strong>on foot</span>
+		<span class="cell start"><strong>${r.start.split(",")[0]}</strong>${r.start.split(",")[1]?.trim() ?? ""}</span>
+		<span class="cell price-cell"><strong>${usd(r.from)}</strong>from, per person</span>
+		<span class="mini-cell"><svg class="mini" viewBox="0 0 200 36" preserveAspectRatio="none" aria-hidden="true"><path d="${prof.d}" vector-effect="non-scaling-stroke"/></svg></span>
+		<svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+	</a>`;
+	list.append(li);
+});
+
+// ------------------------------------------------------------------ enquiry
+const routeSel = document.querySelector("#f-route");
+const monthSel = document.querySelector("#f-month");
+const variants = drawRoutes.flatMap((r) => r.variants.map((v) => ({ ...v, name: r.name })));
+variants.forEach((v, i) => routeSel.add(new Option(`${v.name}, ${v.days} days`, i)));
+routeSel.value = "0";
+const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+["Not sure yet", ...months.map((m, i) => `${m} ${i < 1 ? 2027 : 2027}`)].forEach((m) => monthSel.add(new Option(m, m)));
+monthSel.value = "February 2027";
+let size = 1;
+const sizeNames = ["1 climber", "2 to 3 climbers", "4 to 5 climbers", "6 or more climbers"];
+function updateEnquiry() {
+	const v = variants[+routeSel.value];
+	const price = v.tiers[size];
+	document.querySelector("[data-price]").textContent = usd(price);
+	const when = monthSel.value === "Not sure yet" ? "dates not fixed yet" : monthSel.value;
+	const msg = `Hello Maua Adventures,\nWe would like to climb Kilimanjaro on the ${v.name} route (${v.days} days), ${when}, ${sizeNames[size]}.\nYour listed price is ${usd(price)} per person. Could you tell us which dates are possible?`;
+	document.querySelector("[data-message]").textContent = msg;
+	document.querySelector("[data-send-wa]").href = `https://wa.me/255764572961?text=${encodeURIComponent(msg)}`;
+	document.querySelector("[data-send-mail]").href = `mailto:info@mauaadventures.com?subject=${encodeURIComponent(`${v.name} ${v.days} days, ${when}`)}&body=${encodeURIComponent(msg)}`;
+}
+routeSel.addEventListener("change", updateEnquiry);
+monthSel.addEventListener("change", updateEnquiry);
+document.querySelectorAll("[data-size]").forEach((b) => b.addEventListener("click", () => {
+	size = +b.dataset.size;
+	document.querySelectorAll("[data-size]").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+	updateEnquiry();
+}));
+updateEnquiry();
+const heroMsg = "Hello Maua Adventures, we are thinking about climbing Kilimanjaro. Could you help us choose a route and dates?";
+document.querySelectorAll("[data-wa]").forEach((a) => (a.href = `https://wa.me/255764572961?text=${encodeURIComponent(heroMsg)}`));
+if (matchMedia("(pointer: coarse)").matches) document.querySelector("[data-tap]").textContent = "tap";
+
+// ------------------------------------------------------------------ theme switch
+const sw = document.querySelector(".switch");
+function syncSwitch() { sw.setAttribute("aria-checked", String(root.dataset.theme === "dark")); }
+syncSwitch();
+sw.addEventListener("click", () => {
+	root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+	try { localStorage.setItem("maua-theme", root.dataset.theme); } catch {}
+	syncSwitch();
+	onScroll(true);
+});
+
+// ------------------------------------------------------------------ page ground: the night turns to day as you scroll
+const stage = document.querySelector(".stage");
+const routesSection = document.querySelector("#routes");
+let stops = [];
+function measure() {
+	const vh = innerHeight;
+	const top = stage.offsetTop;
+	const span = Math.max(1, stage.offsetHeight - vh);
+	const after = routesSection.offsetTop;
+	const dark = root.dataset.theme === "dark";
+	stops = dark
+		? [[0, C.night], [top + span * 0.3, C.night], [top + span * 0.8, C.violet], [top + span * 0.865, C.rose], [top + span * 0.9, C.apricot], [after + vh * 0.3, C.apricot], [after + vh * 1.2, C.morning], [after + vh * 2.2, C.day]]
+		: [[0, C.day], [top + span * 0.86, C.day], [top + span * 0.95, C.dayWarm], [after + vh * 1.4, C.dayWarm], [after + vh * 2.4, C.day]];
+}
+function groundAt(y) {
+	if (y <= stops[0][0]) return stops[0][1];
+	for (let i = 1; i < stops.length; i++) if (y <= stops[i][0]) return mixOklch(stops[i - 1][1], stops[i][1], smooth(stops[i - 1][0], stops[i][0], y));
+	return stops[stops.length - 1][1];
+}
+let ground = C.night;
+const siteHeader = document.querySelector(".site-header");
+function onScroll(force) {
+	if (force) measure();
+	siteHeader.classList.toggle("solid", stage.getBoundingClientRect().bottom < 80);
+	ground = reduced ? (root.dataset.theme === "dark" ? C.apricot : C.dayWarm) : groundAt(scrollY);
+	if (reduced && force) ground = root.dataset.theme === "dark" ? C.apricot : C.dayWarm;
+	root.style.setProperty("--ground", `oklch(${ground[0].toFixed(3)} ${ground[1].toFixed(3)} ${ground[2].toFixed(1)})`);
+	root.dataset.ink = ground[0] > 0.6 ? "day" : "night";
+}
+
+// ------------------------------------------------------------------ 3D stage
+const canvas = stage.querySelector("canvas");
+const hud = Object.fromEntries([...document.querySelectorAll("[data-hud]")].map((el) => [el.dataset.hud, el]));
+const EXAG = 2.1;
+const fr = T.frame(D, EXAG);
+const metres = (y) => (y / EXAG) * fr.metresPerUnit + D.minM;
+
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: !phone, alpha: true, powerPreference: "high-performance" });
+renderer.setPixelRatio(Math.min(devicePixelRatio, phone ? 1.5 : 2));
+renderer.setClearColor(0x000000, 0);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(26, 1, 0.1, 200);
+stage.classList.add("has-canvas");
+
+const uniforms = {
+	uMoonDir: { value: new THREE.Vector3(-0.55, 0.55, 0.6).normalize() },
+	uSunDir: { value: new THREE.Vector3(0.9, 0.05, 0.2).normalize() },
+	uDawn: { value: 0 },
+	uFog: { value: new THREE.Color() },
+	uFogNear: { value: 9 },
+	uFogFar: { value: 24 },
+	uLight: { value: 0 },
+};
+const terrainMat = new THREE.ShaderMaterial({
+	uniforms,
+	vertexShader: `
+		attribute float elevation;
+		varying vec3 vN; varying float vE; varying vec2 vUv; varying float vDepth;
+		void main() {
+			vN = normalize(normal); vE = elevation; vUv = uv;
+			vec4 mv = modelViewMatrix * vec4(position, 1.0);
+			vDepth = -mv.z;
+			gl_Position = projectionMatrix * mv;
+		}`,
+	fragmentShader: `
+		uniform vec3 uMoonDir, uSunDir, uFog; uniform float uDawn, uFogNear, uFogFar, uLight;
+		varying vec3 vN; varying float vE; varying vec2 vUv; varying float vDepth;
+		void main() {
+			vec3 n = normalize(vN);
+			float snow = max(smoothstep(5250.0, 5600.0, vE) * smoothstep(0.55, 0.85, n.y), smoothstep(5700.0, 5850.0, vE));
+			float forest = 1.0 - smoothstep(2500.0, 3300.0, vE);
+			vec3 nightAlb = mix(vec3(0.21, 0.22, 0.30), vec3(0.12, 0.15, 0.19), forest);
+			vec3 dayAlb = mix(vec3(0.50, 0.40, 0.33), vec3(0.25, 0.29, 0.19), forest);
+			vec3 alb = mix(nightAlb, dayAlb, uDawn);
+			alb = mix(alb, mix(vec3(0.70, 0.76, 0.92), vec3(1.0, 0.95, 0.90), uDawn), snow);
+			float moon = max(dot(n, uMoonDir), 0.0);
+			float sun = max(dot(n, uSunDir), 0.0);
+			vec3 amb = mix(vec3(0.12, 0.13, 0.25), vec3(0.50, 0.44, 0.46), uDawn);
+			vec3 col = alb * (amb + moon * vec3(0.66, 0.74, 1.05) * (1.0 - 0.55 * uDawn) + sun * vec3(1.25, 0.80, 0.52) * uDawn);
+			// Light theme, "the morning after": a pale relief in flat daylight so dark text reads over it.
+			vec3 dayAlbedo = mix(vec3(0.84, 0.83, 0.84), vec3(0.76, 0.81, 0.74), forest);
+			dayAlbedo = mix(dayAlbedo, vec3(0.99, 0.995, 1.0), snow);
+			vec3 dayCol = dayAlbedo * (vec3(0.70, 0.74, 0.82) + sun * vec3(0.42, 0.38, 0.34));
+			col = mix(col, dayCol, uLight);
+			float edge = smoothstep(0.0, 0.2, min(min(vUv.x, 1.0 - vUv.x), min(vUv.y, 1.0 - vUv.y)));
+			float fog = smoothstep(uFogNear, uFogFar, vDepth);
+			col = mix(col, uFog, max(fog, 1.0 - edge));
+			gl_FragColor = vec4(col, 1.0);
+		}`,
+});
+const terrain = new THREE.Mesh(T.terrainGeometry(THREE, D, fr, 2), terrainMat);
+scene.add(terrain);
+
+// Stars: small crisp points, fading out at dawn.
+const pointMat = (size) => new THREE.ShaderMaterial({
+	transparent: true, depthWrite: false,
+	uniforms: { uColor: { value: new THREE.Color() }, uOpacity: { value: 1 }, uSize: { value: size * renderer.getPixelRatio() } },
+	vertexShader: `uniform float uSize; attribute float aScale; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.); gl_PointSize = uSize * aScale; gl_Position = projectionMatrix*mv; }`,
+	fragmentShader: `uniform vec3 uColor; uniform float uOpacity; void main(){ float d = length(gl_PointCoord-0.5); if (d>0.5) discard; gl_FragColor = vec4(uColor, uOpacity*smoothstep(0.5,0.32,d)); }`,
+});
+{
+	const n = phone ? 500 : 1400;
+	const pos = new Float32Array(n * 3), sc = new Float32Array(n);
+	for (let i = 0; i < n; i++) {
+		const th = Math.random() * Math.PI * 2, ph = Math.random() * 0.9 + 0.08;
+		pos.set([Math.cos(th) * Math.cos(ph) * 60, Math.sin(ph) * 60 - 4, Math.sin(th) * Math.cos(ph) * 60], i * 3);
+		sc[i] = Math.random() < 0.08 ? 2.2 : 1 + Math.random() * 0.6;
+	}
+	const g = new THREE.BufferGeometry();
+	g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+	g.setAttribute("aScale", new THREE.BufferAttribute(sc, 1));
+	var stars = new THREE.Points(g, pointMat(1.4));
+	stars.material.uniforms.uColor.value.setRGB(...oklchToSrgb(0.94, 0.02, 250), THREE.SRGBColorSpace);
+	scene.add(stars);
+}
+
+// Routes: a red tube that reveals as it is walked, plus a fat invisible tube for pointing at.
+const red = new THREE.Color();
+const routeMats = [];
+const hitTargets = [];
+drawRoutes.forEach((r, i) => {
+	const pts = T.routePoints(THREE, r.data, fr, 0.02);
+	const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color(), transparent: true, opacity: 1 });
+	routeMats.push(mat);
+	const tube = T.drawableTube(THREE, pts, phone ? 0.0105 : 0.0095, mat);
+	scene.add(tube);
+	r.tube = tube;
+	const curve = tube.userData.curve;
+	r.curve = curve;
+	r.length = curve.getLength();
+	const hit = new THREE.Mesh(new THREE.TubeGeometry(curve, 300, 0.09, 5, false), new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false, transparent: true, opacity: 0 }));
+	hit.userData.route = r;
+	scene.add(hit);
+	hitTargets.push(hit);
+});
+
+// Headlamps: warm points walking a route. The hero loops the summit stretch from Barafu.
+const LAMPS = phone ? 10 : 16;
+const lampPos = new Float32Array(LAMPS * 3);
+const lampGeo = new THREE.BufferGeometry();
+lampGeo.setAttribute("position", new THREE.BufferAttribute(lampPos, 3));
+lampGeo.setAttribute("aScale", new THREE.BufferAttribute(new Float32Array(LAMPS).fill(1).map((_, i) => (i === 0 ? 1.4 : 1)), 1));
+const lamps = new THREE.Points(lampGeo, pointMat(phone ? 3.6 : 4.2));
+lamps.renderOrder = 3;
+scene.add(lamps);
+const summitRoute = drawRoutes[1].data; // Machame shares the Barafu to Stella Point climb
+const wp = (key) => summitRoute.waypoints.find((w) => w.key === key).pathIndex;
+const summitPts = [];
+for (let i = wp("barafu_camp"); i <= wp("uhuru_peak"); i++) {
+	const x = summitRoute.path[i * 3], z = summitRoute.path[i * 3 + 1];
+	const [wx, wy, wz] = fr.world(x, z, Math.max(summitRoute.path[i * 3 + 2], fr.at(x, z)));
+	summitPts.push(new THREE.Vector3(wx, wy + 0.025, wz));
+}
+const summitCurve = new THREE.CatmullRomCurve3(summitPts, false, "centripetal");
+
+// Camera keyframes: hero from the south-east at Kibo's south face, then up and back to see every route.
+const target = new THREE.Vector3();
+const K = phone
+	? [{ p: [3.7, 1.75, 6.0], t: [0.72, 1.2, -0.5], f: 24 }, { p: [0.4, 8.6, 7.4], t: [0.4, 0.4, -0.5], f: 40 }, { p: [3.5, 2.6, 7.4], t: [0.7, 0.95, -0.5], f: 34 }]
+	: [{ p: [4.4, 1.85, 6.6], t: [0.75, 1.45, -0.55], f: 24 }, { p: [0.95, 8.2, 10.2], t: [0.5, 0.3, -0.3], f: 28 }, { p: [3.7, 3.0, 8.4], t: [0.2, 1.0, -0.5], f: 26 }];
+const summitW = new THREE.Vector3(...fr.world(0.5605, 0.4347));
+drawRoutes.forEach((r) => {
+	const start = r.curve.getPointAt(0);
+	const dir = new THREE.Vector3(start.x - summitW.x, 0, start.z - summitW.z).normalize();
+	r.phoneCam = {
+		pos: summitW.clone().addScaledVector(dir, 7.4).add(new THREE.Vector3(0, 7.2, 0)),
+		tg: summitW.clone().lerp(start, 0.4).setY(0.9),
+	};
+});
+const orbit = { pos: drawRoutes[0].phoneCam.pos.clone(), tg: drawRoutes[0].phoneCam.tg.clone() };
+function cameraAt(P, lead) {
+	const a = smooth(0.06, 0.2, P), b = smooth(0.8, 0.95, P);
+	const lerp3 = (i) => [0, 1, 2].map((k) => K[0][i][k] + (K[1][i][k] - K[0][i][k]) * a + (K[2][i][k] - K[1][i][k]) * b);
+	const pos = lerp3("p"), tg = lerp3("t");
+	// On a phone the network does not fit across the screen. The camera stands behind each route's
+	// gate and looks up it at the summit, so the line runs up the portrait screen; it orbits Kibo
+	// from route to route.
+	if (phone) {
+		const k = Math.min(drawRoutes.length - 1, Math.max(0, Math.floor((P - R0) / SPAN)));
+		const want = drawRoutes[k].phoneCam;
+		orbit.pos.lerp(want.pos, 0.05);
+		orbit.tg.lerp(want.tg, 0.05);
+		const f = a * (1 - b);
+		for (let i = 0; i < 3; i++) {
+			pos[i] += ([orbit.pos.x, orbit.pos.y, orbit.pos.z][i] - pos[i]) * f;
+			tg[i] += ([orbit.tg.x, orbit.tg.y, orbit.tg.z][i] - tg[i]) * f;
+		}
+	}
+	camera.position.set(...pos);
+	target.set(...tg);
+	camera.fov = K[0].f + (K[1].f - K[0].f) * a + (K[2].f - K[1].f) * b;
+	if (phone) {
+		const w = canvas.clientWidth, h = canvas.clientHeight;
+		camera.setViewOffset(w, h, 0, h * 0.1 * a * (1 - b) - h * 0.1 * b, w, h);
+	}
+	camera.lookAt(target);
+	camera.updateProjectionMatrix();
+}
+
+function resize() {
+	const w = canvas.clientWidth, h = canvas.clientHeight;
+	renderer.setSize(w, h, false);
+	camera.aspect = w / h;
+	camera.updateProjectionMatrix();
+	measure();
+}
+addEventListener("resize", () => { resize(); onScroll(true); });
+
+// ------------------------------------------------------------------ scroll choreography
+const R0 = 0.16, R1 = 0.8, SPAN = (R1 - R0) / drawRoutes.length;
+let P = 0, shownP = reduced ? 1 : 0;
+const heroCard = document.querySelector(".title-card");
+const dawnCard = document.querySelector(".dawn-card");
+
+if (!reduced) {
+	gsap.registerPlugin(ScrollTrigger);
+	ScrollTrigger.create({ trigger: stage, start: "top top", end: "bottom bottom", onUpdate: (st) => (P = st.progress) });
+	// DOM chapters ride one scrubbed timeline so they stay in lock-step with the 3D.
+	const tl = gsap.timeline({ scrollTrigger: { trigger: stage, start: "top top", end: "bottom bottom", scrub: 0.4 } });
+	tl.to(heroCard, { autoAlpha: 0, y: -40, letterSpacing: "0.02em", duration: 0.06, ease: "power2.in" }, 0.07);
+	drawRoutes.forEach((r, i) => {
+		const s = R0 + i * SPAN;
+		const line = r.chapter.querySelector(".line");
+		tl.fromTo(r.chapter, { autoAlpha: 0, y: 24, clipPath: "inset(0 0 100% 0)" }, { autoAlpha: 1, y: 0, clipPath: "inset(0 0 0% 0)", duration: SPAN * 0.18, ease: "power3.out" }, s);
+		tl.fromTo(line, { attr: { "stroke-dashoffset": 1 } }, { attr: { "stroke-dashoffset": 0 }, duration: SPAN * 0.8, ease: "none" }, s);
+		tl.to(r.chapter, { autoAlpha: 0, y: -16, duration: SPAN * 0.14, ease: "power2.in" }, s + SPAN * 0.86);
+	});
+	tl.fromTo(dawnCard, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.04, ease: "power3.out" }, 0.93);
+	tl.set({}, {}, 1);
+} else {
+	root.classList.add("static");
+	heroCard.style.display = "";
+	gsap.set?.(dawnCard, { autoAlpha: 0 });
+}
+addEventListener("scroll", () => onScroll(false), { passive: true });
+
+const clockAt = (P) => {
+	const mins = 23 * 60 + 40 + P * (7 * 60 + 5); // 23:40 to about 06:45
+	const m = Math.floor(mins) % (24 * 60);
+	return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+};
+
+// ------------------------------------------------------------------ pointing at routes
+const ray = new THREE.Raycaster();
+const ptr = new THREE.Vector2();
+const tip = document.querySelector(".tip");
+let hover = null;
+function pick(e) {
+	const rect = canvas.getBoundingClientRect();
+	ptr.set(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1);
+	ray.setFromCamera(ptr, camera);
+	const hit = ray.intersectObjects(hitTargets, false)[0];
+	return hit && hit.object.userData.route.drawn > 0.98 ? hit.object.userData.route : null;
+}
+canvas.addEventListener("pointermove", (e) => {
+	hover = pick(e);
+	canvas.style.cursor = hover ? "pointer" : "";
+	if (hover) {
+		const days = hover.variants.map((v) => v.days).sort((a, b) => a - b).join(" or ");
+		tip.textContent = `${hover.name} · ${days} days`;
+		tip.style.left = `${e.clientX}px`;
+		tip.style.top = `${e.clientY}px`;
+		tip.style.opacity = 1;
+	} else tip.style.opacity = 0;
+});
+canvas.addEventListener("pointerleave", () => { hover = null; tip.style.opacity = 0; });
+canvas.addEventListener("click", (e) => {
+	const r = pick(e);
+	if (!r) return;
+	const toast = document.querySelector(".toast");
+	toast.textContent = `In the site this opens ${r.variants[0].href}`;
+	toast.classList.add("show");
+	setTimeout(() => toast.classList.remove("show"), 2200);
+});
+canvas.style.pointerEvents = "auto";
+stage.querySelector(".stage-sticky").style.pointerEvents = "auto";
+
+// ------------------------------------------------------------------ frame loop
+const clock = new THREE.Clock();
+let heroT = 0.45;
+const tmp = new THREE.Vector3();
+function frame() {
+	const dt = Math.min(clock.getDelta(), 0.1);
+	shownP = reduced ? 1 : shownP + (P - shownP) * (1 - Math.exp(-dt * 9));
+	if (Math.abs(P - shownP) > 0.25) shownP = P;
+	const dark = root.dataset.theme === "dark";
+	const p = shownP;
+
+	const dawn = dark ? smooth(0.84, 0.95, p) : 1;
+	uniforms.uDawn.value = reduced ? 1 : dawn;
+	uniforms.uLight.value = dark ? 0 : 1;
+	const sunUp = dark ? smooth(0.86, 0.98, p) : 1;
+	uniforms.uSunDir.value.set(0.92, -0.15 + 0.45 * sunUp, 0.25).normalize();
+	uniforms.uFog.value.setRGB(...oklchToSrgb(...ground), THREE.SRGBColorSpace);
+	// The shader writes display values directly, so it needs the encoded colour, not the linear one.
+	const enc = oklchToSrgb(...ground);
+	uniforms.uFog.value.setRGB(enc[0], enc[1], enc[2]);
+	stars.material.uniforms.uOpacity.value = dark ? 1 - smooth(0.82, 0.9, p) : 0;
+	stars.rotation.y = phone ? 0 : p * 0.25;
+
+	const routeRed = dark ? [0.64, 0.22, 27] : [0.55, 0.22, 27];
+	red.setRGB(...oklchToSrgb(...routeRed), THREE.SRGBColorSpace);
+	const lampC = dark ? [0.96, 0.03, 85] : [0.5, 0.2, 27];
+	lamps.material.uniforms.uColor.value.setRGB(...oklchToSrgb(...lampC), THREE.SRGBColorSpace);
+
+	let lead = null, active = -1;
+	drawRoutes.forEach((r, i) => {
+		const s = R0 + i * SPAN;
+		r.drawn = reduced ? 1 : Math.min(1, Math.max(0, (p - s) / (SPAN * 0.8)));
+		r.tube.userData.reveal(r.drawn);
+		const mat = routeMats[i];
+		mat.color.copy(red);
+		const isActive = p >= s && p < s + SPAN;
+		if (isActive) active = i;
+		mat.opacity = hover ? (hover === r ? 1 : 0.35) : active === -1 || isActive || p > R1 ? 1 : 0.55;
+		if (isActive && r.drawn > 0 && r.drawn < 1) lead = r;
+	});
+	if (hover) hover.tube.material.opacity = 1;
+
+	// Headlamps: in the hero they loop Barafu to Uhuru; while a route draws they lead its line.
+	if (!reduced) heroT = heroT > 1.2 ? 0 : heroT + dt * 0.006;
+	const heroVisible = p < 0.12;
+	for (let k = 0; k < LAMPS; k++) {
+		let v = null;
+		if (lead) {
+			const u = lead.drawn - k * 0.006;
+			if (u > 0) v = lead.curve.getPointAt(u, tmp);
+		} else if (heroVisible) {
+			const u = heroT - k * 0.016;
+			if (u > 0 && u < 0.96) v = summitCurve.getPointAt(u, tmp);
+		}
+		if (v) lampPos.set([v.x, v.y + 0.012, v.z], k * 3);
+		else lampPos.set([0, -99, 0], k * 3);
+	}
+	lampGeo.attributes.position.needsUpdate = true;
+	cameraAt(reduced ? 0.97 : p, lead ? lead.curve.getPointAt(Math.max(0.0001, lead.drawn)) : null);
+	lamps.visible = (dark || lead) && (heroVisible || lead);
+
+	// Corner readouts.
+	hud.clock.textContent = clockAt(p);
+	if (lead) {
+		const pt = lead.curve.getPointAt(Math.max(0.0001, lead.drawn));
+		hud.alt.textContent = `${fmt(Math.round(metres(pt.y - 0.02) / 10) * 10)} m`;
+		hud.route.textContent = `${lead.name}`;
+		hud.note.textContent = `Route ${active + 1} of ${drawRoutes.length}`;
+		hud.count.textContent = `${lead.variants.map((v) => v.days).sort((a, b) => a - b).join(" or ")} days`;
+	} else if (heroVisible) {
+		const pt = summitCurve.getPointAt(Math.min(0.96, Math.max(0, heroT)));
+		hud.alt.textContent = `${fmt(Math.round(metres(pt.y - 0.025) / 10) * 10)} m`;
+		hud.route.textContent = "Barafu to Uhuru";
+		hud.note.textContent = "Uhuru Peak";
+		hud.count.textContent = "5,895 m";
+	} else if (p >= R1) {
+		hud.alt.textContent = "5,739 m";
+		hud.route.textContent = "All seven routes";
+		hud.note.textContent = "Stella Point";
+		hud.count.textContent = "First light";
+	}
+
+	renderer.render(scene, camera);
+	requestAnimationFrame(frame);
+}
+
+resize();
+onScroll(true);
+if (params.has("y")) { scrollTo(0, +params.get("y")); onScroll(true); }
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
