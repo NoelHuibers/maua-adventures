@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru 4日間",
+  "summary": "Momella Gateから登る4日間のMount Meruトレッキング。Socialist Peakで日の出を見て、希望すればLittle Meruにも登れ、歩きながら野生動物に出会える可能性も高いトレッキングです。",
+  "overview": "武装したレンジャーと一緒に、Momella GateからMount Meruに登るトレッキングです。Miriakamba HutとSaddle Hutに泊まり、2日目の午後はLittle Meru（3,820 m）に登って、Arusha National ParkとKilimanjaroを見渡すこともできます。\n\n山頂アタックは真夜中すぎに始まるので、Kilimanjaroの上に昇る朝日に間に合うようにSocialist Peakに着きます。その日のうちにMiriakamba Hutまで下り、最終日の朝にMomella Gateまで歩きます。キリン、バッファロー、ゾウ、コロブスモンキーに出会うチャンスがもう一度あります。",
+  "days": {
+    "1": {
+      "title": "Moshi → Miriakamba Hut",
+      "text": "朝、ホテルでお迎えします。トレッキングについての説明のあと、Arusha National Parkへ向かいます。ゲートでガイドが登録を済ませてチームを集め、武装したレンジャーと一緒にMount Meruを登り始めます。南ルートでは草原を抜けてアカシアの森へ向かい、草を食むキリンやバッファローが見られるかもしれません。\n\n中間地点あたりでMaio Fallsに着きます。足を伸ばしてピクニックランチをとるのにちょうどよい場所です。道はその後、野生のイチジクFicus thonningiiがつくるめずらしい形の「イチジクの木のアーチ」をくぐります。Miriakamba Hutでは午後のお茶と軽食が待っていて、ここで1泊します。",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut → Saddle Hut",
+      "text": "朝食後、急な道に沿って木の階段を登ります。高度が上がるにつれて気温が下がり、歩くのが楽に感じられるかもしれません。低い雲が熱帯雨林を霧で包むことがよくあります。約2時間で標高3,200 mのMgongo wa Tembo（「ゾウの背中」）に着きます。休憩して景色を楽しむのにぴったりの場所で、その後Saddle Hut（3,550 m）へ向かいます。\n\n途中で熱帯雨林はヒースと荒れ地に変わります。Saddle Hutから1～1時間半のLittle Meru（3,820 m）に登ると、Arusha National Parkと約80 km先のKilimanjaroを見渡せます。Saddle Hutに戻ると温かい食事が待っていて、早めに休みます。真夜中すぎに起こされるからです。",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak、そしてMiriakamba Hutへ",
+      "text": "起きたら軽い食事と温かい紅茶をとり、ヘッドランプの明かりで最後の登りを始めます。道はやぶの中を抜けてRhino Point（3,821 m）へ続きます。そこから先は道が厳しくなり、ところどころよじ登る必要があります。凍った火山灰と岩の上をクレーターの縁に沿って進み、約4～5時間で山頂のSocialist Peakに着きます。\n\n山頂からは、Kilimanjaroの上に昇る朝日を眺め、切り立った壁と中央の灰の丘があるMount Meruのクレーターをのぞき込めます。その後同じ道を下ってSaddle Hut（3,550 m）に戻り、温かいスープと紅茶をとります。休憩のあと、Miriakamba Hut（2,500 m）まで下ると、夕食と、がんばったあとのぐっすり眠れる夜が待っています。",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut → Momella Gate",
+      "text": "朝食後、北ルートで最後の区間を歩いてMomella Gateへ戻ります。途中でキリン、バッファロー、ゾウ、アビシニアコロブスに出会うチャンスがもう一度あります。ゲートでスタッフに別れを告げ、車でMoshiへ戻ります。"
+    }
+  },
+  "inclusions": [
+    "英語を話すプロのガイドと国立公園のレンジャー",
+    "山のスタッフ（コックとポーター）",
+    "日程に記載の食事",
+    "飲料水",
+    "山小屋での宿泊",
+    "すべての国立公園の料金",
+    "日程に記載のすべての送迎"
+  ],
+  "exclusions": [
+    "寝袋",
+    "航空券",
+    "オプションのアクティビティ",
+    "アルコール類とソフトドリンク",
+    "ビザ代",
+    "チップ",
+    "おみやげ代などの個人的なお小遣い",
+    "旅行保険"
+  ]
+}

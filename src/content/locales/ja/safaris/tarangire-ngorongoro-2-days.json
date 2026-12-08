@@ -1,0 +1,21 @@
+{
+  "title": "Tarangire・Ngorongoroサファリ 2日間",
+  "summary": "MoshiまたはArusha発の短いサファリ。Tarangire National Parkで半日のゲームドライブ、Ngorongoroクレーターの底で半日を過ごします。",
+  "overview": "2日間で2つの国立公園を巡る短いサファリです。到着日の夜のあと、Tarangire National Parkへ向かって半日のゲームドライブをし、Mto wa MbuかKaratuで1泊します。\n\n翌朝はNgorongoroクレーターの縁に立ち寄ってから、クレーターの底へ下りて半日のゲームドライブをします。サイやライオンに出会える可能性が高く、その後Moshiへ戻ります。",
+  "days": {
+    "1": {
+      "title": "到着と空港でのお迎え",
+      "text": "ドライバーが空港でお迎えし、ロッジまでお送りします。ロッジで旅に必要な情報をすべてお伝えし、夕食をとって1泊します。",
+      "stay": "MoshiまたはArusha"
+    },
+    "2": {
+      "title": "MoshiまたはArusha → Tarangire National Park",
+      "text": "朝食を早めにとったら、MoshiまたはArushaからTarangire National Parkへ向かいます。一年中涸れないTarangire川の水の周りには、多くの動物が集まります。公園で半日のゲームドライブとピクニックランチを楽しみ、夕方遅くにMto wa MbuかKaratuのキャンプへ移動して、夕食をとり1泊します。",
+      "stay": "Mto wa MbuまたはKaratu"
+    },
+    "3": {
+      "title": "NgorongoroクレーターとMoshiへの帰路",
+      "text": "朝食を早めにとったら、Mto wa MbuまたはKaratuからNgorongoro Conservation Areaを通って進みます。クレーターの縁で景色を楽しんでから、クレーターの底へ下りて半日のゲームドライブをします。\n\nNgorongoroは、希少なサイや、たてがみの黒いライオンを含むライオンの群れを見られる、世界でも数少ない場所のひとつです。ヒョウ、カバ、フラミンゴ、レイヨウ、小型の哺乳類など、ほかにも多くの動物や鳥に出会えるでしょう。昼食後、Moshiへ戻ります。"
+    }
+  }
+}

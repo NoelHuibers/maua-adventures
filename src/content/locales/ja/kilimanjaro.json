@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaroは標高5,895 m、アフリカで最も高い山です。山頂へは複数のルートがあり、それぞれ出発地点、景色、日数が違います。どの登山もMoshiで始まりMoshiで終わり、山に入る前と下りたあとにホテルで1泊ずつします。下の表でルートを比べ、気になるルートを開くと日ごとの詳しい日程が見られます。",
+  "arrival": "Kilimanjaro International Airport（JRO）でMaua Adventuresのスタッフがお迎えし、Moshiのホテルまでお送りします。ガイドが登山について説明し、山で必要な装備がすべてそろっているか確認します。足りないものはこの日にレンタルできます。",
+  "departure": "この日は帰国便の前に、登山の疲れをいやす自由日です。フライトの時間によっては、空港へ向かう前にMoshiの町を歩いたり、おみやげを買ったりできます。\n\nタンザニアをもっと見たい方は、サファリやZanzibarでの滞在を追加できます。",
+  "inclusions": [
+    "Kilimanjaro International AirportとMoshiの宿泊先の間の専用送迎",
+    "Moshiでの宿泊2泊",
+    "登山口のゲートまでの往復送迎",
+    "国立公園入園料",
+    "キャンプ料",
+    "Team Kilimanjaroの救助費",
+    "ツアー料金とサービスにかかる18%の付加価値税（VAT）",
+    "4シーズン用の山岳テント",
+    "二層構造のスリーピングマット",
+    "山中では毎日3回の温かい食事",
+    "登山中ずっと足りる量の、処理・ろ過済みの飲料水",
+    "洗面用のお湯",
+    "Kilimanjaro National Park Authority（KINAPA）とKilimanjaro Association of Tour Operators（KIATO）が認めた、山のスタッフへの適正な賃金",
+    "税金",
+    "携帯用酸素ボンベとパルスオキシメーター",
+    "救急セット"
+  ],
+  "exclusions": [
+    "登山前後のホテルでの昼食、夕食、飲み物",
+    "旅行保険",
+    "テント付きの携帯用水洗トイレ（全行程で追加料金USD 70）",
+    "航空券",
+    "洗濯（ホテルで利用可能）",
+    "身の回り品と洗面用具",
+    "ガイド、ポーター、コックへのチップ"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "西側から、Londorossi Gate経由",
+      "difficulty": "静かで景色がよく、ゆるやかに高度順応できる",
+      "success": "登頂率が高い。高度順応には8日間のほうがよい"
+    },
+    "machame": {
+      "approach": "南西側から、Machame Gate経由",
+      "difficulty": "Maranguより厳しい。道が急で、1日の行程が長い",
+      "success": "高く登って低く寝る行程のおかげで、登頂率は最も高い部類"
+    },
+    "marangu": {
+      "approach": "南東側から、Marangu Gate経由",
+      "difficulty": "評判ほど楽ではない。山小屋に泊まる唯一のルート",
+      "success": ""
+    },
+    "shira": {
+      "approach": "西側から。Shira高原の標高約3,600 mの高い地点から歩き始める",
+      "difficulty": "出発地点が高いため、高所の経験がない人にはあまり向かない",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "北東側から、ケニア国境の近く",
+      "difficulty": "Uhuru Peakへのテント泊ルートの中でいちばん楽",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "南側から、Umbwe Gate経由",
+      "difficulty": "最も急で厳しいルート。体力のある人向け",
+      "success": "登るペースが速く高度順応の時間が少ないため、登頂率は低め"
+    },
+    "northern-circuit": {
+      "approach": "西側からLondorossi Gate経由で入り、北斜面を回る",
+      "difficulty": "中程度。長いが、高度順応の時間が最も多い",
+      "success": "高度順応の条件が最もよく、登頂率も最も高い"
+    }
+  },
+  "hotelNote": "予算を抑えたい方へ：より安い宿泊先にしたり、宿泊をパッケージから外したりすることもできます。",
+  "tipping": "Kilimanjaro Porters Assistance Projectが、ガイド、ポーター、コックへのチップの目安を公開しています。",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}
