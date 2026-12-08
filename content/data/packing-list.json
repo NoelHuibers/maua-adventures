@@ -1,0 +1,645 @@
+{
+  "_meta": {
+    "scraped_at": "2026-12-08",
+    "sources": [
+      "https://mauaadventures.com/kilimanjaro-packing-list.php",
+      "https://mauaadventures.com/mount-kilimanjaro-gear-list.php",
+      "https://mauaadventures.com/travelling-document.php"
+    ]
+  },
+  "intro": "Weather changes a lot with altitude; on summit day many climbers wear every item they have. Most equipment can be hired in Moshi, but owning your gear is recommended for comfort. Porter duffel limit 15 kg (32 lbs); extra luggage can be left at the hotel in Moshi.",
+  "porter_bag_weight_limit_kg": 15,
+  "kilimanjaro_packing_list": [
+    {
+      "category": "Technical Clothing",
+      "items": [
+        {
+          "item": "Waterproof Jacket, breathable with hood",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Insulated Jacket, synthetic or down",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Soft Jacket, fleece or soft-shell",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Long Sleeve Shirt, light-weight, moisture-wicking fabric",
+          "qty": 2,
+          "priority": "required"
+        },
+        {
+          "item": "Short Sleeve Shirt, light-weight, moisture-wicking fabric",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Waterproof Pants, breathable (side-zipper recommended)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Hiking Pants (convertible to shorts recommended)",
+          "qty": 2,
+          "priority": "required"
+        },
+        {
+          "item": "Fleece Pants",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Shorts (optional)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Long Underwear (moisture-wicking fabric recommended)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Underwear, briefs (moisture-wicking fabric recommended)",
+          "qty": 3,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Accessories",
+      "items": [
+        {
+          "item": "Sunglasses or Goggles",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Backpack Cover, waterproof (optional)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Poncho, during rainy season (optional)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Water Bottle (Nalgene, 32 oz. recommended)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Water Bladder, Camelback type (optional",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Towel, lightweight, quick-dry (optional)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Pee Bottle, to avoid leaving tent at night (highly recommended)",
+          "qty": 1,
+          "priority": "highly recommended"
+        },
+        {
+          "item": "Stuff Sacks or Plastic Bags, various sizes, to keep gear dry and separate",
+          "qty": null,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "item": "Toiletries",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Prescriptions",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Sunscreen",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Lip Balm",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Insect Repellent, containing DEET",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "First Aid Kit",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Hand Sanitizer",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Wet Wipes (recommended)",
+          "qty": null,
+          "priority": "recommended"
+        },
+        {
+          "item": "Snacks, light-weight, high calorie, high energy (optional)",
+          "qty": null,
+          "priority": "optional"
+        },
+        {
+          "item": "Pencil and Notebook, miniature, for trip log (optional)",
+          "qty": null,
+          "priority": "optional"
+        },
+        {
+          "item": "Camera, with extra batteries (optional)",
+          "qty": null,
+          "priority": "optional"
+        }
+      ]
+    },
+    {
+      "category": "Footwear",
+      "items": [
+        {
+          "item": "Hiking Boots, warm, waterproof, broken-in, with spare laces",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Gym Shoes, to wear at camp (optional)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Socks, thick, wool or synthetic",
+          "qty": 3,
+          "priority": "required"
+        },
+        {
+          "item": "Sock Liners, tight, thin, synthetic, worn under socks to prevent blisters (optional)",
+          "qty": 3,
+          "priority": "optional"
+        },
+        {
+          "item": "Gaiters, waterproof (optional)",
+          "qty": 1,
+          "priority": "optional"
+        }
+      ]
+    },
+    {
+      "category": "Equipment",
+      "items": [
+        {
+          "item": "Sleeping Bag, warm, four seasons",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Sleeping Bag Liner, for added warmth (optional)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Sleeping Pad, self-inflating or closed-cell foam (Not for marangu route)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Trekking Poles (highly recommended)",
+          "qty": 1,
+          "priority": "highly recommended"
+        },
+        {
+          "item": "Head lamp, with extra batteries",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Duffel bag, for porters to carry your equipment",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Daypack, for you to carry your personal gear",
+          "qty": 1,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Paperwork",
+      "items": [
+        {
+          "item": "Trip Receipt",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Passport",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Immunization Papers",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "Insurance Documents",
+          "qty": null,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Head Wear",
+      "items": [
+        {
+          "item": "Brimmed Hat, for sun protection",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Knit Hat, for warmth",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Balaclava, for face coverage (optional)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "Bandana (optional)",
+          "qty": 1,
+          "priority": "optional"
+        }
+      ]
+    },
+    {
+      "category": "Hand Wear",
+      "items": [
+        {
+          "item": "Gloves, warm (waterproof recommended)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "Glove Liners, thin, synthetic, worn under gloves for added warmth (optional)",
+          "qty": 1,
+          "priority": "optional"
+        }
+      ]
+    }
+  ],
+  "kilimanjaro_gear_list": [
+    {
+      "category": "Technical Clothing",
+      "items": [
+        {
+          "item": "WATERPROOF JACKET, BREATHABLE WITH HOOD",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "INSULATED JACKET, SYNTHETIC OR DOWN",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "SOFT JACKET, FLEECE OR SOFT-SHELL",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "LONG SLEEVE SHIRT, LIGHT-WEIGHT, MOISTURE-WICKING FABRIC",
+          "qty": 2,
+          "priority": "required"
+        },
+        {
+          "item": "SHORT SLEEVE SHIRT, LIGHT-WEIGHT, MOISTURE-WICKING FABRIC",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "WATERPROOF PANTS, BREATHABLE (SIDE-ZIPPER RECOMMENDED)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "HIKING PANTS (CONVERTIBLE TO SHORTS RECOMMENDED)",
+          "qty": 2,
+          "priority": "required"
+        },
+        {
+          "item": "FLEECE PANTS",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "SHORTS (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "LONG UNDERWEAR (MOISTURE-WICKING FABRIC RECOMMENDED)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "UNDERWEAR, BRIEFS (MOISTURE-WICKING FABRIC RECOMMENDED)",
+          "qty": 3,
+          "priority": "required"
+        },
+        {
+          "item": "SPORT BRA (WOMEN)",
+          "qty": 2,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Footwear",
+      "items": [
+        {
+          "item": "HIKING BOOTS, WARM, WATERPROOF, BROKEN-IN, WITH SPARE LACES",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "GYM SHOES, TO WEAR AT CAMP (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "SOCKS, THICK, WOOL OR SYNTHETIC",
+          "qty": 3,
+          "priority": "required"
+        },
+        {
+          "item": "SOCK LINERS, TIGHT, THIN, SYNTHETIC, WORN UNDER SOCKS TO PREVENT BLISTERS (OPTIONAL)",
+          "qty": 3,
+          "priority": "optional"
+        },
+        {
+          "item": "GAITERS, WATERPROOF (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        }
+      ]
+    },
+    {
+      "category": "Equipment",
+      "items": [
+        {
+          "item": "SLEEPING BAG, WARM, FOUR SEASONS",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "SLEEPING BAG LINER, FOR ADDED WARMTH (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "SLEEPING PAD, SELF-INFLATING OR CLOSED-CELL FOAM",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "TREKKING POLES (HIGHLY RECOMMENDED)",
+          "qty": 1,
+          "priority": "highly recommended"
+        },
+        {
+          "item": "HEAD LAMP, WITH EXTRA BATTERIES",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "DUFFEL BAG, FOR PORTERS TO CARRY YOUR EQUIPMENT",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "DAYPACK, FOR YOU TO CARRY YOUR PERSONAL GEAR",
+          "qty": 1,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Paperwork",
+      "items": [
+        {
+          "item": "TRIP RECEIPT",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "PASSPORT",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "VISA (AVAILABLE AT JRO)",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "IMMUNIZATION PAPERS",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "INSURANCE DOCUMENTS",
+          "qty": null,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Headwear",
+      "items": [
+        {
+          "item": "BRIMMED HAT, FOR SUN PROTECTION",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "KNIT HAT, FOR WARMTH",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "BALACLAVA, FOR FACE COVERAGE (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "BANDANA (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        }
+      ]
+    },
+    {
+      "category": "Handwear",
+      "items": [
+        {
+          "item": "GLOVES, WARM (WATERPROOF RECOMMENDED)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "GLOVE LINERS, THIN, SYNTHETIC, WORN UNDER GLOVES FOR ADDED WARMTH (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        }
+      ]
+    },
+    {
+      "category": "Accessories",
+      "items": [
+        {
+          "item": "SUNGLASSES OR GOGGLES",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "BACKPACK COVER, WATERPROOF (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "PONCHO, DURING RAINY SEASON (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "WATER BOTTLE (NALGENE, 32 OZ. RECOMMENDED)",
+          "qty": 1,
+          "priority": "required"
+        },
+        {
+          "item": "WATER BLADDER, CAMELBAK TYPE (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "TOWEL, LIGHTWEIGHT, QUICK-DRY (OPTIONAL)",
+          "qty": 1,
+          "priority": "optional"
+        },
+        {
+          "item": "PEE BOTTLE, TO AVOID LEAVING TENT AT NIGHT (HIGHLY RECOMMENDED)",
+          "qty": 1,
+          "priority": "highly recommended"
+        },
+        {
+          "item": "STUFF SACKS OR PLASTIC BAGS, VARIOUS SIZES, TO KEEP GEAR DRY AND SEPARATE",
+          "qty": null,
+          "priority": "required"
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "item": "TOILETRIES",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "PRESCRIPTIONS",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "SUNSCREEN",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "LIP BALM",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "INSECT REPELLENT, CONTAINING DEET",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "FIRST AID KIT",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "HAND SANITIZER",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "TOILET PAPER",
+          "qty": null,
+          "priority": "required"
+        },
+        {
+          "item": "WET WIPES (RECOMMENDED)",
+          "qty": null,
+          "priority": "recommended"
+        },
+        {
+          "item": "SNACKS, LIGHT-WEIGHT, HIGH CALORIE, HIGH ENERGY (OPTIONAL)",
+          "qty": null,
+          "priority": "optional"
+        },
+        {
+          "item": "PENCIL AND NOTEBOOK, MINIATURE, FOR TRIP LOG (OPTIONAL)",
+          "qty": null,
+          "priority": "optional"
+        },
+        {
+          "item": "CAMERA, WITH EXTRA BATTERIES (OPTIONAL)",
+          "qty": null,
+          "priority": "optional"
+        }
+      ]
+    }
+  ],
+  "travel_documents": [
+    "Valid passport and visa",
+    "Airline ticket",
+    "International health card with immunizations (yellow fever)",
+    "Travel insurance",
+    "Medical insurance",
+    "US$ cash / travellers cheques / credit card"
+  ],
+  "differences_between_lists": [
+    "Gear list adds 'Sport bra (women) x2', 'Toilet paper', 'Visa (available at JRO)'.",
+    "Packing list says sleeping pad 'Not for Marangu route'; gear list does not.",
+    "Packing list title is 'Packaging list' in the menu.",
+    "Travelling-documents page says 'print the Checklist below' and refers to 'Gear Rental' info that is not there; mentions travellers cheques (obsolete)."
+  ]
+}

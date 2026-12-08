@@ -1,0 +1,222 @@
+{
+  "_meta": {
+    "scraped_at": "2026-12-08",
+    "sources": [
+      "https://mauaadventures.com/",
+      "https://mauaadventures.com/about-us.php",
+      "https://mauaadventures.com/contact-us.php",
+      "footer of every page",
+      "JSON-LD on home page"
+    ]
+  },
+  "name": "Maua Adventures",
+  "legal_name": "Maua Adventures Limited",
+  "alternate_names": [
+    "Mauaadventures",
+    "Maua Adventures and Safaris",
+    "Maua Adventures Ltd"
+  ],
+  "meaning_of_name": "'maua' is Swahili for 'flower'",
+  "registration": {
+    "law": "CAP 212 of the United Republic of Tanzania (Companies Act)",
+    "registration_no": "131414",
+    "date": "2016-11-23"
+  },
+  "licences": {
+    "tanzania_tourism_licence_TALA": null,
+    "kinapa_or_kiato_membership": "Not stated. Route pages only say crew wages are 'as approved by' KINAPA and KIATO.",
+    "note": "No tour operator licence number, KATO/TATO/KPAP membership or insurance is mentioned anywhere on the site."
+  },
+  "description": "Responsible tour operator based on the slopes of Mt. Kilimanjaro in Moshi, Tanzania. 'Dedicated indigenous guides' offering Kilimanjaro climbing, Mount Meru and Ol Doinyo Lengai trekking, beach holidays, Tanzania cultural tourism programmes and wildlife game drives.",
+  "address": {
+    "street": "Shanti Town",
+    "city": "Moshi",
+    "region": "Kilimanjaro",
+    "country": "Tanzania",
+    "postal_code": null,
+    "geo": {
+      "lat": -3.3398187,
+      "lon": 37.3305319,
+      "source": "Google Maps place link on the site (place id 0xaae0cb30ca537270)"
+    },
+    "google_maps_url": "https://www.google.com/maps/place/Maua+Adventures/@-3.3398187,37.3305319,15z/data=!4m5!3m4!1s0x0:0xaae0cb30ca537270!8m2!3d-3.3398187!4d37.3305319?hl=en",
+    "google_maps_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.041894841254!2d37.3279569748863!3d-3.3398186966349344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1839d9b2e8e6dafb%3A0xaae0cb30ca537270!2sMaua%20Adventures!5e0!3m2!1sen!2stz!4v1697016889898!5m2!1sen!2stz"
+  },
+  "phones": [
+    {
+      "number": "+1 425 503 8886",
+      "e164": "+14255038886",
+      "label": "USA"
+    },
+    {
+      "number": "+255 764 572 961",
+      "e164": "+255764572961",
+      "label": "Tanzania"
+    }
+  ],
+  "whatsapp": {
+    "number": "+255764572961",
+    "widget": {
+      "header_title": "👋 Chat with us on WhatsApp!",
+      "popup_message": "Hi!👋\n\nType a message here. It will go straight to our phone! 🔥\n\nMaua Adventures Team",
+      "placeholder": "Type here",
+      "position": "left",
+      "header_color": "#39847a",
+      "background_color": "#e5ddd5",
+      "auto_open_timeout_s": 60,
+      "size": "65px",
+      "show_popup": true
+    },
+    "present_on_pages": "all pages except 8-days-lemosho-route.php and wildlife-safari-routes.html"
+  },
+  "emails": [
+    {
+      "address": "info@mauaadventures.com",
+      "use": "general / all contact blocks"
+    }
+  ],
+  "email_errors_on_site": [
+    {
+      "address": "info@mboniadventures.com",
+      "page": "https://mauaadventures.com/faqs.php",
+      "context": "special diet requests",
+      "note": "Wrong company (Mboni Adventures); copy-paste error."
+    }
+  ],
+  "opening_hours": null,
+  "opening_hours_note": "Not stated anywhere on the site.",
+  "social": {
+    "facebook": "https://www.facebook.com/mauaadventures/",
+    "instagram": "https://www.instagram.com/mauaadventurestz/",
+    "instagram_in_jsonld": "https://www.instagram.com/mauaadventures",
+    "note": "Site links use instagram.com/mauaadventurestz but the JSON-LD sameAs says instagram.com/mauaadventures; confirm which is right."
+  },
+  "reviews": {
+    "tripadvisor": {
+      "url": "https://www.tripadvisor.co.uk/Attraction_Review-g317084-d10359586-Reviews-Maua_Adventures-Moshi_Kilimanjaro_Region.html",
+      "claim_on_site": "Reviews 5 Stars",
+      "location_id": "d10359586"
+    },
+    "trustpilot": {
+      "url": "https://www.trustpilot.com/review/mauaadventures.com",
+      "claim_on_site": "Reviews 5 Stars"
+    },
+    "google": {
+      "url": "https://www.google.com/maps/place/Maua+Adventures/@-3.3398187,37.3305319,15z",
+      "claim_on_site": "Reviews 5 Stars"
+    },
+    "safaribookings": {
+      "url": "https://www.safaribookings.com/",
+      "claim_on_site": "We are representative of SafariBookings",
+      "note": "Links to the SafariBookings home page, not to a Maua profile."
+    },
+    "testimonials_on_site": null,
+    "note": "No review text, ratings counts or testimonials are shown on the site; review counts were not fetched (TripAdvisor/Trustpilot block automated requests)."
+  },
+  "team": [
+    {
+      "name": "Jackson Charles",
+      "role": "Managing Director / owner",
+      "photo": "/media/original/jackson-charles-2.jpeg",
+      "bio": "Locally owns Maua Adventures and Safaris; over seven years of experience on Mount Kilimanjaro, Mount Meru and Ol Doinyo Lengai, organising wildlife safaris and beach holidays. Started as a porter, then camp manager, then professional tour guide."
+    },
+    {
+      "name": "Lilian Kilenga",
+      "role": "Secretary / Reservationist",
+      "photo": "/media/original/lilian-3.jpeg",
+      "bio": "Looks after all airline, hotel and lodge bookings."
+    },
+    {
+      "name": "Chrispin Augustino",
+      "role": "Safari Guide",
+      "photo": "/media/original/maua-chrispin.jpeg",
+      "bio": "Sense of humour, storytelling, passionate about the bush."
+    },
+    {
+      "name": "Justine Valentino",
+      "role": "Mountain Guide (senior)",
+      "photo": "/media/original/maua-justine.jpeg",
+      "bio": "Guide for 8 years; several courses on HAS (high-altitude sickness); led challenging climbs, all successful."
+    },
+    {
+      "name": "Omary Mduli",
+      "role": "Mountain Guide (senior)",
+      "photo": "/media/original/omari.jpg",
+      "bio": "Guide for 10 years; HAS courses; more than 48 successful summits."
+    },
+    {
+      "name": "Fadhir Hamza",
+      "role": "Mountain Guide (senior)",
+      "photo": "/media/original/fadhil.jpeg",
+      "bio": "Guide for 12 years; HAS courses; challenging weather climbs and crater descents, all successful.",
+      "note": "Photo file is named 'fadhil'; spelling of the name (Fadhir/Fadhil) should be confirmed."
+    },
+    {
+      "name": "Emmanuel Magoma",
+      "role": "Safari Guide",
+      "photo": "/media/original/emmanuel-magoma.jpeg",
+      "bio": "Same bio text as Chrispin Augustino (copy-paste)."
+    }
+  ],
+  "team_claims": {
+    "guides_general": "Driver-guides average 7 years experience; local Tanzanians fluent in English, French and Spanish; most hold advanced wildlife certificates.",
+    "faq_guides": "Most experienced guide climbed Kilimanjaro 200+ times (18 years); most junior about 50 times (5 years).",
+    "contradiction": "MD has 'over seven years' experience while a guide has 18 years and the company was founded 2016."
+  },
+  "why_choose_us": [
+    "We pay attention: we listen to your ideas when putting together a personalised itinerary.",
+    "We take responsibility: we try to be part of the solution to problems faced in Tanzania.",
+    "Personalized service and competitive prices: small enough to care, big enough to offer competitive prices."
+  ],
+  "community": {
+    "page": "https://mauaadventures.com/education.php",
+    "partner": "Vision Trust Development Vulnerable and Orphanage Children centre, Moshi",
+    "summary": "Registered non-profit sending 45 disadvantaged children from nursery to university. Climbers can visit the centre for 1-2 hours before their climb, sponsor a child, volunteer, give gifts or do a charity climb."
+  },
+  "payment_and_booking": {
+    "source": "https://mauaadventures.com/terms-conditions.php",
+    "process": "Agree itinerary with Maua, then Maua sends bank details (US dollar account with Exim Bank Tanzania).",
+    "deposit": "10% within two weeks after booking",
+    "balance": "rest paid upon arrival",
+    "cancellation_refunds": [
+      {
+        "when": "after agreement but more than 6 weeks before start",
+        "refund_pct": 75
+      },
+      {
+        "when": "within 6 weeks but more than 1 week before start",
+        "refund_pct": 50
+      },
+      {
+        "when": "within 1 week but more than 24 hours before start",
+        "refund_pct": 25
+      },
+      {
+        "when": "within 24 hours",
+        "refund_pct": 0
+      }
+    ],
+    "other_terms": [
+      "Recommend cancellation insurance within travel insurance.",
+      "Not responsible for bad weather.",
+      "Park fee / government tax increases are passed on to the client."
+    ],
+    "online_payment": null,
+    "card_payment": "Not mentioned (FAQ says cards are accepted at some lodges with ~10% surcharge)."
+  },
+  "website_tech": {
+    "builder": "Mobirise v5.6.11 (static HTML exported as .php files)",
+    "server": "LiteSpeed, PHP/8.2.36, shared hosting (TLS cert *.web-hosting.com, likely Namecheap)",
+    "google_analytics": "G-4YF6P4JWY1 (GA4 gtag.js)",
+    "google_site_verification": "tju_opmgL8zmGEs30tXnX-sT01rGLht2-Be2wzEuTTQ",
+    "tawk_to": {
+      "property_id": "6359253cdaff0e1306d41591",
+      "widget_id": "default",
+      "embed_url": "https://embed.tawk.to/6359253cdaff0e1306d41591/default"
+    },
+    "forms": "Mobirise form service (POST https://mobirise.eu/, encrypted recipient token, reCAPTCHA hidden field)",
+    "fonts": "Google Fonts: Comfortaa 300-700",
+    "jsonld": "Organization only, home page only"
+  },
+  "copyright_line": "© Copyright 2023 Maua Adventures - All Rights Reserved"
+}

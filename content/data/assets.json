@@ -1,0 +1,6359 @@
+{
+  "_note": "Images downloaded from mauaadventures.com on 2026-12-08. 'pages' lists the page slugs (content/pages/<slug>.md) where the image appears; 'sections' are the Mobirise section ids or CSS cid classes. 'usage': img = <img> tag, css-background = background-image in assets/mobirise/css/mbr-additional.css for a section on that page, favicon = <link rel=icon>. Empty alt_texts means every occurrence has alt=\"\". og:image / twitter:image are empty on every page, and the JSON-LD logo URL https://mauaadventures.com/logo.png returns 404, so there are no Open Graph images to download.",
+  "count": 87,
+  "assets": [
+    {
+      "file": "public/media/original/1577503352409-1.jpeg",
+      "public_path": "/media/original/1577503352409-1.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/1577503352409-1.jpeg",
+      "format": "jpeg",
+      "width": 719,
+      "height": 810,
+      "bytes": 159782,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "apeople1-cm"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/1577503401158.jpg",
+      "public_path": "/media/original/1577503401158.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/1577503401158.jpg",
+      "format": "jpeg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 109963,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "features3-1c"
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "features3-7o"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "features3-9l"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "features3-7q"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/1577503410727.jpeg",
+      "public_path": "/media/original/1577503410727.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/1577503410727.jpeg",
+      "format": "jpeg",
+      "width": 1080,
+      "height": 764,
+      "bytes": 212926,
+      "alt_texts": [],
+      "usage": [
+        "css-background (nav dropdown panel image)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "16-december-2026-route-machame",
+          "url": "https://mauaadventures.com/16-december-2026-Route-machame.php",
+          "sections": [
+            "cid-tSosbqByj2"
+          ]
+        },
+        {
+          "slug": "4-types-of-wildlife-safaris-we-organize",
+          "url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+          "sections": [
+            "cid-tRUuj3vTHm"
+          ]
+        },
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4",
+            "features3-1c"
+          ]
+        },
+        {
+          "slug": "9-december-2026-route-lemosho",
+          "url": "https://mauaadventures.com/9-december-2026-Route-lemosho.php",
+          "sections": [
+            "cid-tSorv1Go92"
+          ]
+        },
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "cid-tRxITWoOXu"
+          ]
+        },
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "cid-tRTXc1jPn6"
+          ]
+        },
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "cid-tRUwpq26BL"
+          ]
+        },
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "cid-tSjQZl5jZ3"
+          ]
+        },
+        {
+          "slug": "contact-us",
+          "url": "https://mauaadventures.com/contact-us.php",
+          "sections": [
+            "cid-tSmMfwOGXj"
+          ]
+        },
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "cid-tSjKbozou4"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "cid-tRU0DzgAAg"
+          ]
+        },
+        {
+          "slug": "education",
+          "url": "https://mauaadventures.com/education.php",
+          "sections": [
+            "cid-tSkaaEsm29"
+          ]
+        },
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ7utMjMk"
+          ]
+        },
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "cid-tROP9QVeaR"
+          ]
+        },
+        {
+          "slug": "faqs",
+          "url": "https://mauaadventures.com/faqs.php",
+          "sections": [
+            "cid-tRURIfxm80"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "cid-tROBo439kk"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "cid-tRIJKATwtZ"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "cid-tRNSR2CzPL"
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "cid-tSi888VTR6"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "cid-tQTMtnjN7G"
+          ]
+        },
+        {
+          "slug": "how-many-days-to-climb-kilimanjaro",
+          "url": "https://mauaadventures.com/how-many-days-to-climb-kilimanjaro.php",
+          "sections": [
+            "cid-tTDKMXtAzs"
+          ]
+        },
+        {
+          "slug": "kilimanjaro-packing-list",
+          "url": "https://mauaadventures.com/kilimanjaro-packing-list.php",
+          "sections": [
+            "cid-tRUoycYHew"
+          ]
+        },
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "cid-tRUEhyVGGE"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "cid-tSjXi46cAL"
+          ]
+        },
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "cid-tRUBdpcsIq"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "cid-tR8PGyIPKS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "cid-tTDAHAiqVS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-gear-list",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-gear-list.php",
+          "sections": [
+            "cid-tTDLuYbYXN"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-join-group",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-join-group.php",
+          "sections": [
+            "cid-tSknGs35Ko"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-physical-training",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-physical-training.php",
+          "sections": [
+            "cid-tTDMIbVFZu"
+          ]
+        },
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "cid-tSi2Pge0is"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "cid-tSoeI3GTQG"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "cid-tSjUhLqSlb"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ2O04P3I"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "cid-tRM8Nzbess",
+            "features3-3h"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai",
+          "url": "https://mauaadventures.com/oldonyo-lengai.php",
+          "sections": [
+            "cid-tTNoWSUUyZ"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "cid-tTN8CB3igL",
+            "features3-de"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "cid-tTN8CB3igL",
+            "features3-de"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "cid-tRNA0KrzIO"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "cid-tRJ07X2lMd"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "cid-tRIQkGYIQO"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "cid-tRIX2agAL0"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "cid-tRKl5pwmC8"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "cid-tRIV1HRfoo"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "cid-tROJ75Gk5n"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "cid-tRKr7uKFCR"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "cid-tSjW6vXfww"
+          ]
+        },
+        {
+          "slug": "terms-conditions",
+          "url": "https://mauaadventures.com/terms-conditions.php",
+          "sections": [
+            "cid-tTDTAsuEx0"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "cid-tROWHFiof7"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "cid-tSi53cxsjG"
+          ]
+        },
+        {
+          "slug": "travelling-document",
+          "url": "https://mauaadventures.com/travelling-document.php",
+          "sections": [
+            "cid-tTDNvSgSz7"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "cid-tROHGyBIil"
+          ]
+        },
+        {
+          "slug": "when-to-go-to-mount-kilimanjaro",
+          "url": "https://mauaadventures.com/when-to-go-to-mount-kilimanjaro.php",
+          "sections": [
+            "cid-tTDJazDaAw"
+          ]
+        },
+        {
+          "slug": "which-mount-kilimanjaro-route",
+          "url": "https://mauaadventures.com/which-mount-kilimanjaro-route.php",
+          "sections": [
+            "cid-tTDK1pOf0t"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "agallery2-3b",
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "cid-tRU8ceFw8r"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/1577503416440.jpg",
+      "public_path": "/media/original/1577503416440.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/1577503416440.jpg",
+      "format": "jpeg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 115343,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "video01-d"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/1577611450552.jpg",
+      "public_path": "/media/original/1577611450552.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/1577611450552.jpg",
+      "format": "jpeg",
+      "width": 1080,
+      "height": 607,
+      "bytes": 63273,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features16-bn"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features16-bu"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features16-bo"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features16-bt"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features16-br"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features16-bp"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features16-bs"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features16-bv"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features16-bq"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features16-bw"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/1578043214924.jpg",
+      "public_path": "/media/original/1578043214924.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/1578043214924.jpg",
+      "format": "jpeg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 210916,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "features02-6y"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "cid-tROHGAjAaY"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/4e0a6284.jpg",
+      "public_path": "/media/original/4e0a6284.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/4e0a6284.jpg",
+      "format": "jpeg",
+      "width": 2000,
+      "height": 1333,
+      "bytes": 135062,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "16-december-2026-route-machame",
+          "url": "https://mauaadventures.com/16-december-2026-Route-machame.php",
+          "sections": [
+            "cid-tSosbsb3A1"
+          ]
+        },
+        {
+          "slug": "9-december-2026-route-lemosho",
+          "url": "https://mauaadventures.com/9-december-2026-Route-lemosho.php",
+          "sections": [
+            "cid-tSorv5Lr56"
+          ]
+        },
+        {
+          "slug": "contact-us",
+          "url": "https://mauaadventures.com/contact-us.php",
+          "sections": [
+            "cid-tSmOLG4hcR"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "features3-3h"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "features3-de"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "features3-de"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/4e0a6315.jpg",
+      "public_path": "/media/original/4e0a6315.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/4e0a6315.jpg",
+      "format": "jpeg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 749212,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "apeople1-cm"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/4e0a6844-3.jpeg",
+      "public_path": "/media/original/4e0a6844-3.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/4e0a6844-3.jpeg",
+      "format": "jpeg",
+      "width": 1226,
+      "height": 1331,
+      "bytes": 316951,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "apeople1-cm"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/4e0a6972-1.jpeg",
+      "public_path": "/media/original/4e0a6972-1.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/4e0a6972-1.jpeg",
+      "format": "jpeg",
+      "width": 1188,
+      "height": 1333,
+      "bytes": 279668,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "apeople1-cm"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/4e0a7253.jpg",
+      "public_path": "/media/original/4e0a7253.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/4e0a7253.jpg",
+      "format": "jpeg",
+      "width": 2000,
+      "height": 1333,
+      "bytes": 224499,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "kilimanjaro-packing-list",
+          "url": "https://mauaadventures.com/kilimanjaro-packing-list.php",
+          "sections": [
+            "cid-tRUoyfHW0u"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/bailey-torres-jboy-wekpos-unsplash.jpg",
+      "public_path": "/media/original/bailey-torres-jboy-wekpos-unsplash.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/bailey-torres-jboy-wekpos-unsplash.jpg",
+      "format": "jpeg",
+      "width": 3360,
+      "height": 2240,
+      "bytes": 612867,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "education",
+          "url": "https://mauaadventures.com/education.php",
+          "sections": [
+            "cid-tSkaaF7Dpd"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/budget1-1.jpeg",
+      "public_path": "/media/original/budget1-1.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/budget1-1.jpeg",
+      "format": "jpeg",
+      "width": 700,
+      "height": 500,
+      "bytes": 60989,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "gallery1-6a"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/budget4.jpeg",
+      "public_path": "/media/original/budget4.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/budget4.jpeg",
+      "format": "jpeg",
+      "width": 700,
+      "height": 500,
+      "bytes": 100968,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "gallery1-6a"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/budget7.jpeg",
+      "public_path": "/media/original/budget7.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/budget7.jpeg",
+      "format": "jpeg",
+      "width": 700,
+      "height": 500,
+      "bytes": 67466,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "gallery1-6a"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/deluxe-beach-apartments-1024x595.jpeg",
+      "public_path": "/media/original/deluxe-beach-apartments-1024x595.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/deluxe-beach-apartments-1024x595.jpeg",
+      "format": "jpeg",
+      "width": 1024,
+      "height": 595,
+      "bytes": 86832,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "features3-5t"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "cid-tRU0DBiR4Z",
+            "features3-5s"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "features3-5q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-1.jpg",
+      "public_path": "/media/original/dsc-1.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-1.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 1970136,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "faqs",
+          "url": "https://mauaadventures.com/faqs.php",
+          "sections": [
+            "cid-tRURIgsEEA"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-184.jpg",
+      "public_path": "/media/original/dsc-184.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-184.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 964648,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "features3-1c"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-191.jpg",
+      "public_path": "/media/original/dsc-191.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-191.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 378513,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "cid-tRKr7z4Ebb"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-284.jpg",
+      "public_path": "/media/original/dsc-284.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-284.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 6772270,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "cid-tRxK5fnuNZ"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-326.jpg",
+      "public_path": "/media/original/dsc-326.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-326.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 1047852,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "agallery2-7s"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-599.jpg",
+      "public_path": "/media/original/dsc-599.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-599.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 983523,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "header6-b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-604.jpg",
+      "public_path": "/media/original/dsc-604.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-604.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 979676,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "agallery1-6v"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-673.jpg",
+      "public_path": "/media/original/dsc-673.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-673.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 958513,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "cid-tS7Da6Mma1"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-695.jpg",
+      "public_path": "/media/original/dsc-695.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-695.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 717450,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "agallery2-7s"
+          ]
+        },
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "features3-cc"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "features3-c9"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "features3-c8"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "features3-8u"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "cid-tRNA0MU2AL"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "features3-cb"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "features3-cd"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "features3-ca"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-7.jpg",
+      "public_path": "/media/original/dsc-7.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-7.jpg",
+      "format": "jpeg",
+      "width": 4496,
+      "height": 3000,
+      "bytes": 2409743,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "4-types-of-wildlife-safaris-we-organize",
+          "url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+          "sections": [
+            "cid-tRUuj4bdD1"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/dsc-711.jpg",
+      "public_path": "/media/original/dsc-711.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/dsc-711.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 2317798,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "agallery2-7s"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/emmanuel-magoma.jpeg",
+      "public_path": "/media/original/emmanuel-magoma.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/emmanuel-magoma.jpeg",
+      "format": "jpeg",
+      "width": 3024,
+      "height": 3225,
+      "bytes": 2224038,
+      "alt_texts": [
+        "Emmanuel Magoma"
+      ],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "team2-6x"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/fadhil.jpeg",
+      "public_path": "/media/original/fadhil.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/fadhil.jpeg",
+      "format": "jpeg",
+      "width": 768,
+      "height": 719,
+      "bytes": 141669,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "team2-6x"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "people01-1q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/humphrey-muleba-e6drlbx6kg8-unsplash-1024x767.jpg",
+      "public_path": "/media/original/humphrey-muleba-e6drlbx6kg8-unsplash-1024x767.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/humphrey-muleba-e6drlbx6kg8-unsplash-1024x767.jpg",
+      "format": "jpeg",
+      "width": 1024,
+      "height": 767,
+      "bytes": 81249,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "features3-5t"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "features3-5s"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "features02-6y"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "cid-tRU8cg8Mex",
+            "features3-5q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7547.jpeg",
+      "public_path": "/media/original/img-7547.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7547.jpeg",
+      "format": "jpeg",
+      "width": 4032,
+      "height": 1977,
+      "bytes": 833029,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "cid-tTN8CDh3QV"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "cid-tTN8CDh3QV"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7547.jpg",
+      "public_path": "/media/original/img-7547.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7547.jpg",
+      "format": "jpeg",
+      "width": 4032,
+      "height": 3024,
+      "bytes": 681921,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "oldonyo-lengai",
+          "url": "https://mauaadventures.com/oldonyo-lengai.php",
+          "sections": [
+            "agallery2-di"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7564.jpg",
+      "public_path": "/media/original/img-7564.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7564.jpg",
+      "format": "jpeg",
+      "width": 4032,
+      "height": 3024,
+      "bytes": 444124,
+      "alt_texts": [],
+      "usage": [
+        "css-background (nav dropdown panel image)",
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "16-december-2026-route-machame",
+          "url": "https://mauaadventures.com/16-december-2026-Route-machame.php",
+          "sections": [
+            "cid-tSosbqByj2"
+          ]
+        },
+        {
+          "slug": "4-types-of-wildlife-safaris-we-organize",
+          "url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+          "sections": [
+            "cid-tRUuj3vTHm"
+          ]
+        },
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "9-december-2026-route-lemosho",
+          "url": "https://mauaadventures.com/9-december-2026-Route-lemosho.php",
+          "sections": [
+            "cid-tSorv1Go92"
+          ]
+        },
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "cid-tRxITWoOXu"
+          ]
+        },
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "cid-tRTXc1jPn6"
+          ]
+        },
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "cid-tRUwpq26BL"
+          ]
+        },
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "cid-tSjQZl5jZ3"
+          ]
+        },
+        {
+          "slug": "contact-us",
+          "url": "https://mauaadventures.com/contact-us.php",
+          "sections": [
+            "cid-tSmMfwOGXj"
+          ]
+        },
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "cid-tSjKbozou4"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "cid-tRU0DzgAAg"
+          ]
+        },
+        {
+          "slug": "education",
+          "url": "https://mauaadventures.com/education.php",
+          "sections": [
+            "cid-tSkaaEsm29"
+          ]
+        },
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ7utMjMk"
+          ]
+        },
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "cid-tROP9QVeaR"
+          ]
+        },
+        {
+          "slug": "faqs",
+          "url": "https://mauaadventures.com/faqs.php",
+          "sections": [
+            "cid-tRURIfxm80"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "cid-tROBo439kk"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "cid-tRIJKATwtZ"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "cid-tRNSR2CzPL"
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "cid-tSi888VTR6",
+            "features3-7o"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "agallery2-h",
+            "cid-tQTMtnjN7G"
+          ]
+        },
+        {
+          "slug": "how-many-days-to-climb-kilimanjaro",
+          "url": "https://mauaadventures.com/how-many-days-to-climb-kilimanjaro.php",
+          "sections": [
+            "cid-tTDKMXtAzs"
+          ]
+        },
+        {
+          "slug": "kilimanjaro-packing-list",
+          "url": "https://mauaadventures.com/kilimanjaro-packing-list.php",
+          "sections": [
+            "cid-tRUoycYHew"
+          ]
+        },
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "cid-tRUEhyVGGE"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "cid-tSjXi46cAL"
+          ]
+        },
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "cid-tRUBdpcsIq"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "cid-tR8PGyIPKS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "cid-tTDAHAiqVS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-gear-list",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-gear-list.php",
+          "sections": [
+            "cid-tTDLuYbYXN"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-join-group",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-join-group.php",
+          "sections": [
+            "cid-tSknGs35Ko"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-physical-training",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-physical-training.php",
+          "sections": [
+            "cid-tTDMIbVFZu"
+          ]
+        },
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "cid-tSi2Pge0is"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "cid-tSoeI3GTQG"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "cid-tSjUhLqSlb"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ2O04P3I"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "cid-tRM8NAxGqs",
+            "cid-tRM8Nzbess"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai",
+          "url": "https://mauaadventures.com/oldonyo-lengai.php",
+          "sections": [
+            "agallery2-di",
+            "cid-tTNoWSUUyZ"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "cid-tTN8CB3igL"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "cid-tTN8CB3igL"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "cid-tRNA0KrzIO"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "cid-tRJ07X2lMd"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "cid-tRIQkGYIQO"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "cid-tRIX2agAL0"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "cid-tRKl5pwmC8"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "cid-tRIV1HRfoo"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "cid-tROJ75Gk5n"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "cid-tRKr7uKFCR"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "cid-tSjW6vXfww"
+          ]
+        },
+        {
+          "slug": "terms-conditions",
+          "url": "https://mauaadventures.com/terms-conditions.php",
+          "sections": [
+            "cid-tTDTAsuEx0"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "cid-tROWHFiof7"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "cid-tSi53cxsjG",
+            "features3-7q"
+          ]
+        },
+        {
+          "slug": "travelling-document",
+          "url": "https://mauaadventures.com/travelling-document.php",
+          "sections": [
+            "cid-tTDNvSgSz7"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "cid-tROHGyBIil"
+          ]
+        },
+        {
+          "slug": "when-to-go-to-mount-kilimanjaro",
+          "url": "https://mauaadventures.com/when-to-go-to-mount-kilimanjaro.php",
+          "sections": [
+            "cid-tTDJazDaAw"
+          ]
+        },
+        {
+          "slug": "which-mount-kilimanjaro-route",
+          "url": "https://mauaadventures.com/which-mount-kilimanjaro-route.php",
+          "sections": [
+            "cid-tTDK1pOf0t"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "cid-tRU8ceFw8r"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7632.jpg",
+      "public_path": "/media/original/img-7632.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7632.jpg",
+      "format": "jpeg",
+      "width": 4898,
+      "height": 3265,
+      "bytes": 574766,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ7uuAtFD"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7767.jpg",
+      "public_path": "/media/original/img-7767.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7767.jpg",
+      "format": "jpeg",
+      "width": 4032,
+      "height": 3024,
+      "bytes": 772959,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "header6-b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7918.jpg",
+      "public_path": "/media/original/img-7918.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7918.jpg",
+      "format": "jpeg",
+      "width": 4032,
+      "height": 3024,
+      "bytes": 438888,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "cid-tSi889KESE"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "agallery2-h"
+          ]
+        },
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "agallery2-7a"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "features3-7q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7930.jpeg",
+      "public_path": "/media/original/img-7930.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7930.jpeg",
+      "format": "jpeg",
+      "width": 3024,
+      "height": 2898,
+      "bytes": 1185897,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "agallery2-7a"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7931.jpeg",
+      "public_path": "/media/original/img-7931.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7931.jpeg",
+      "format": "jpeg",
+      "width": 3024,
+      "height": 2506,
+      "bytes": 910404,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "cid-tSi53duncC"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-7933.jpeg",
+      "public_path": "/media/original/img-7933.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/img-7933.jpeg",
+      "format": "jpeg",
+      "width": 3024,
+      "height": 2443,
+      "bytes": 901818,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "features3-7o"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-797.jpg",
+      "public_path": "/media/original/img-797.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/img-797.jpg",
+      "format": "jpeg",
+      "width": 5328,
+      "height": 4000,
+      "bytes": 982194,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "features3-1c"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/img-817.jpg",
+      "public_path": "/media/original/img-817.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/img-817.jpg",
+      "format": "jpeg",
+      "width": 5328,
+      "height": 4000,
+      "bytes": 2326481,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "cid-tRIQkHEWsV"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/jackson-charles-2.jpeg",
+      "public_path": "/media/original/jackson-charles-2.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/jackson-charles-2.jpeg",
+      "format": "jpeg",
+      "width": 287,
+      "height": 372,
+      "bytes": 44206,
+      "alt_texts": [
+        "Jackson Charles"
+      ],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "apeople5-18"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/lilian-1.jpeg",
+      "public_path": "/media/original/lilian-1.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/lilian-1.jpeg",
+      "format": "jpeg",
+      "width": 614,
+      "height": 655,
+      "bytes": 76615,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "people01-1q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/lilian-3.jpeg",
+      "public_path": "/media/original/lilian-3.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/lilian-3.jpeg",
+      "format": "jpeg",
+      "width": 614,
+      "height": 552,
+      "bytes": 70706,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "team2-1d"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/line-12617859430335.jpg",
+      "public_path": "/media/original/line-12617859430335.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/line-12617859430335.jpg",
+      "format": "jpeg",
+      "width": 1478,
+      "height": 1108,
+      "bytes": 373520,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "cid-tRz0ibt4nv"
+          ]
+        },
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "cid-tRz0ibt4nv"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "header6-b",
+            "slider2-i"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/line-4668823439050.jpg",
+      "public_path": "/media/original/line-4668823439050.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/line-4668823439050.jpg",
+      "format": "jpeg",
+      "width": 1478,
+      "height": 1108,
+      "bytes": 317877,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "features3-cc"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "cid-tROBo52ff4"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "features3-c8"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "agallery2-h"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "cid-tSoeI4qCE2"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "features3-8u"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "features3-c7"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "features3-cb"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "features3-cd"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "features3-ca"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/line-7054713885066.jpg",
+      "public_path": "/media/original/line-7054713885066.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/line-7054713885066.jpg",
+      "format": "jpeg",
+      "width": 1478,
+      "height": 1108,
+      "bytes": 469007,
+      "alt_texts": [],
+      "usage": [
+        "css-background (nav dropdown panel image)",
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "16-december-2026-route-machame",
+          "url": "https://mauaadventures.com/16-december-2026-Route-machame.php",
+          "sections": [
+            "cid-tSosbqByj2"
+          ]
+        },
+        {
+          "slug": "4-types-of-wildlife-safaris-we-organize",
+          "url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+          "sections": [
+            "cid-tRUuj3vTHm"
+          ]
+        },
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "9-december-2026-route-lemosho",
+          "url": "https://mauaadventures.com/9-december-2026-Route-lemosho.php",
+          "sections": [
+            "cid-tSorv1Go92"
+          ]
+        },
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "cid-tRxITWoOXu"
+          ]
+        },
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "cid-tRTXc1jPn6"
+          ]
+        },
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "cid-tRUwpq26BL"
+          ]
+        },
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "cid-tSjQZl5jZ3"
+          ]
+        },
+        {
+          "slug": "contact-us",
+          "url": "https://mauaadventures.com/contact-us.php",
+          "sections": [
+            "cid-tSmMfwOGXj"
+          ]
+        },
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "cid-tSjKbozou4"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "cid-tRU0DzgAAg"
+          ]
+        },
+        {
+          "slug": "education",
+          "url": "https://mauaadventures.com/education.php",
+          "sections": [
+            "cid-tSkaaEsm29"
+          ]
+        },
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ7utMjMk"
+          ]
+        },
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "cid-tROP9QVeaR",
+            "features3-cc"
+          ]
+        },
+        {
+          "slug": "faqs",
+          "url": "https://mauaadventures.com/faqs.php",
+          "sections": [
+            "cid-tRURIfxm80"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "cid-tROBo439kk",
+            "features3-c9"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "cid-tRIJKATwtZ"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "cid-tRNSR2CzPL",
+            "cid-tRNSR5SsP2"
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "cid-tSi888VTR6"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "cid-tQTMtnjN7G"
+          ]
+        },
+        {
+          "slug": "how-many-days-to-climb-kilimanjaro",
+          "url": "https://mauaadventures.com/how-many-days-to-climb-kilimanjaro.php",
+          "sections": [
+            "cid-tTDKMXtAzs"
+          ]
+        },
+        {
+          "slug": "kilimanjaro-packing-list",
+          "url": "https://mauaadventures.com/kilimanjaro-packing-list.php",
+          "sections": [
+            "cid-tRUoycYHew"
+          ]
+        },
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "cid-tRUEhyVGGE"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "cid-tSjXi46cAL"
+          ]
+        },
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "cid-tRUBdpcsIq"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "cid-tR8PGyIPKS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "cid-tTDAHAiqVS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-gear-list",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-gear-list.php",
+          "sections": [
+            "cid-tTDLuYbYXN"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-join-group",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-join-group.php",
+          "sections": [
+            "cid-tSknGs35Ko"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-physical-training",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-physical-training.php",
+          "sections": [
+            "cid-tTDMIbVFZu"
+          ]
+        },
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "cid-tSi2Pge0is"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "cid-tSoeI3GTQG"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "cid-tSjUhLqSlb"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ2O04P3I"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "cid-tRM8Nzbess",
+            "features3-8u"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai",
+          "url": "https://mauaadventures.com/oldonyo-lengai.php",
+          "sections": [
+            "cid-tTNoWSUUyZ"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "cid-tTN8CB3igL",
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "cid-tTN8CB3igL",
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "cid-tRNA0KrzIO",
+            "features3-c7"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "cid-tRJ07X2lMd"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "cid-tRIQkGYIQO"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "cid-tRIX2agAL0"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "cid-tRKl5pwmC8"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "cid-tRIV1HRfoo"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "cid-tROJ75Gk5n",
+            "features3-cb"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "cid-tRKr7uKFCR"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "cid-tSjW6vXfww"
+          ]
+        },
+        {
+          "slug": "terms-conditions",
+          "url": "https://mauaadventures.com/terms-conditions.php",
+          "sections": [
+            "cid-tTDTAsuEx0"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "cid-tROWHFiof7",
+            "features3-cd"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "cid-tSi53cxsjG"
+          ]
+        },
+        {
+          "slug": "travelling-document",
+          "url": "https://mauaadventures.com/travelling-document.php",
+          "sections": [
+            "cid-tTDNvSgSz7"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "cid-tROHGyBIil",
+            "features3-ca"
+          ]
+        },
+        {
+          "slug": "when-to-go-to-mount-kilimanjaro",
+          "url": "https://mauaadventures.com/when-to-go-to-mount-kilimanjaro.php",
+          "sections": [
+            "cid-tTDJazDaAw"
+          ]
+        },
+        {
+          "slug": "which-mount-kilimanjaro-route",
+          "url": "https://mauaadventures.com/which-mount-kilimanjaro-route.php",
+          "sections": [
+            "cid-tTDK1pOf0t"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b",
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "cid-tRU8ceFw8r"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/luxury1.jpg",
+      "public_path": "/media/original/luxury1.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/luxury1.jpg",
+      "format": "jpeg",
+      "width": 749,
+      "height": 496,
+      "bytes": 84548,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "cid-tRUwpqWdL7"
+          ]
+        },
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "cid-tRUEhzG61m",
+            "gallery1-6j"
+          ]
+        },
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "cid-tRUBdpYqMz"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/luxury2.jpg",
+      "public_path": "/media/original/luxury2.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/luxury2.jpg",
+      "format": "jpeg",
+      "width": 747,
+      "height": 497,
+      "bytes": 90205,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "gallery1-6j"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/luxury3.jpeg",
+      "public_path": "/media/original/luxury3.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/luxury3.jpeg",
+      "format": "jpeg",
+      "width": 736,
+      "height": 365,
+      "bytes": 88413,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "gallery1-6j"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/materuni-waterfalls.jpg",
+      "public_path": "/media/original/materuni-waterfalls.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/materuni-waterfalls.jpg",
+      "format": "jpeg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 117815,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "features3-8l"
+          ]
+        },
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "agallery2-7s"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "cid-tSjXi4PRzr"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "features3-ce"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "features3-cf"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua-bkite-1024x683.jpeg",
+      "public_path": "/media/original/maua-bkite-1024x683.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/maua-bkite-1024x683.jpeg",
+      "format": "jpeg",
+      "width": 1024,
+      "height": 683,
+      "bytes": 87901,
+      "alt_texts": [],
+      "usage": [
+        "css-background (nav dropdown panel image)",
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "16-december-2026-route-machame",
+          "url": "https://mauaadventures.com/16-december-2026-Route-machame.php",
+          "sections": [
+            "cid-tSosbqByj2"
+          ]
+        },
+        {
+          "slug": "4-types-of-wildlife-safaris-we-organize",
+          "url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+          "sections": [
+            "cid-tRUuj3vTHm"
+          ]
+        },
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "9-december-2026-route-lemosho",
+          "url": "https://mauaadventures.com/9-december-2026-Route-lemosho.php",
+          "sections": [
+            "cid-tSorv1Go92"
+          ]
+        },
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "cid-tRxITWoOXu"
+          ]
+        },
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "cid-tRTXc1jPn6",
+            "cid-tRTXc2rxPy",
+            "features3-5t"
+          ]
+        },
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "cid-tRUwpq26BL"
+          ]
+        },
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "cid-tSjQZl5jZ3"
+          ]
+        },
+        {
+          "slug": "contact-us",
+          "url": "https://mauaadventures.com/contact-us.php",
+          "sections": [
+            "cid-tSmMfwOGXj"
+          ]
+        },
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "cid-tSjKbozou4"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "cid-tRU0DzgAAg",
+            "features3-5s"
+          ]
+        },
+        {
+          "slug": "education",
+          "url": "https://mauaadventures.com/education.php",
+          "sections": [
+            "cid-tSkaaEsm29"
+          ]
+        },
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ7utMjMk"
+          ]
+        },
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "cid-tROP9QVeaR"
+          ]
+        },
+        {
+          "slug": "faqs",
+          "url": "https://mauaadventures.com/faqs.php",
+          "sections": [
+            "cid-tRURIfxm80"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "cid-tROBo439kk"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "cid-tRIJKATwtZ"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "cid-tRNSR2CzPL"
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "cid-tSi888VTR6"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "cid-tQTMtnjN7G"
+          ]
+        },
+        {
+          "slug": "how-many-days-to-climb-kilimanjaro",
+          "url": "https://mauaadventures.com/how-many-days-to-climb-kilimanjaro.php",
+          "sections": [
+            "cid-tTDKMXtAzs"
+          ]
+        },
+        {
+          "slug": "kilimanjaro-packing-list",
+          "url": "https://mauaadventures.com/kilimanjaro-packing-list.php",
+          "sections": [
+            "cid-tRUoycYHew"
+          ]
+        },
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "cid-tRUEhyVGGE"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "cid-tSjXi46cAL"
+          ]
+        },
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "cid-tRUBdpcsIq"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "cid-tR8PGyIPKS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "cid-tTDAHAiqVS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-gear-list",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-gear-list.php",
+          "sections": [
+            "cid-tTDLuYbYXN"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-join-group",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-join-group.php",
+          "sections": [
+            "cid-tSknGs35Ko"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-physical-training",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-physical-training.php",
+          "sections": [
+            "cid-tTDMIbVFZu"
+          ]
+        },
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "cid-tSi2Pge0is"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "cid-tSoeI3GTQG"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "cid-tSjUhLqSlb"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ2O04P3I"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "cid-tRM8Nzbess"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai",
+          "url": "https://mauaadventures.com/oldonyo-lengai.php",
+          "sections": [
+            "cid-tTNoWSUUyZ"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "cid-tTN8CB3igL"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "cid-tTN8CB3igL"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "cid-tRNA0KrzIO"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "cid-tRJ07X2lMd"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "cid-tRIQkGYIQO"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "cid-tRIX2agAL0"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "cid-tRKl5pwmC8"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "cid-tRIV1HRfoo"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "cid-tROJ75Gk5n"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "cid-tRKr7uKFCR"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "cid-tSjW6vXfww"
+          ]
+        },
+        {
+          "slug": "terms-conditions",
+          "url": "https://mauaadventures.com/terms-conditions.php",
+          "sections": [
+            "cid-tTDTAsuEx0"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "cid-tROWHFiof7"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "cid-tSi53cxsjG"
+          ]
+        },
+        {
+          "slug": "travelling-document",
+          "url": "https://mauaadventures.com/travelling-document.php",
+          "sections": [
+            "cid-tTDNvSgSz7"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "cid-tROHGyBIil"
+          ]
+        },
+        {
+          "slug": "when-to-go-to-mount-kilimanjaro",
+          "url": "https://mauaadventures.com/when-to-go-to-mount-kilimanjaro.php",
+          "sections": [
+            "cid-tTDJazDaAw"
+          ]
+        },
+        {
+          "slug": "which-mount-kilimanjaro-route",
+          "url": "https://mauaadventures.com/which-mount-kilimanjaro-route.php",
+          "sections": [
+            "cid-tTDK1pOf0t"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "cid-tRU8ceFw8r",
+            "features3-5q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua-chrispin.jpeg",
+      "public_path": "/media/original/maua-chrispin.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/maua-chrispin.jpeg",
+      "format": "jpeg",
+      "width": 395,
+      "height": 308,
+      "bytes": 33205,
+      "alt_texts": [
+        "Chrispin Augustino"
+      ],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "team2-1d"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "people01-1q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua-justine.jpeg",
+      "public_path": "/media/original/maua-justine.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/maua-justine.jpeg",
+      "format": "jpeg",
+      "width": 395,
+      "height": 308,
+      "bytes": 31814,
+      "alt_texts": [
+        "Justine Valentino"
+      ],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "team2-1d"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua10.jpg",
+      "public_path": "/media/original/maua10.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua10.jpg",
+      "format": "jpeg",
+      "width": 4042,
+      "height": 3000,
+      "bytes": 429738,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "agallery1-6v"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua12.jpg",
+      "public_path": "/media/original/maua12.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua12.jpg",
+      "format": "jpeg",
+      "width": 4496,
+      "height": 3000,
+      "bytes": 417949,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "features3-8l"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "features3-cg"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "features3-ce"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "cid-tSjW6wNphs"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua15.jpg",
+      "public_path": "/media/original/maua15.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua15.jpg",
+      "format": "jpeg",
+      "width": 5400,
+      "height": 3439,
+      "bytes": 424729,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua16.jpg",
+      "public_path": "/media/original/maua16.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua16.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 419299,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "people01-1q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua26.jpg",
+      "public_path": "/media/original/maua26.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua26.jpg",
+      "format": "jpeg",
+      "width": 5302,
+      "height": 3959,
+      "bytes": 436055,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "slider2-i"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "cid-tRKl5sejaH"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua27.jpg",
+      "public_path": "/media/original/maua27.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua27.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 489852,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "cid-tSjQZlHDje"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "features3-cg"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "features3-ce"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "features3-cf"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua28.jpg",
+      "public_path": "/media/original/maua28.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua28.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 732701,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "features3-cc"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "features3-c9"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "features3-c8"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "features3-8u"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "features3-c7"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "features3-cb"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "cid-tROWHG4R1A"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "features3-ca"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua2d.jpg",
+      "public_path": "/media/original/maua2d.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua2d.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 439604,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "cid-tRIX2b1XZt"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua30.jpg",
+      "public_path": "/media/original/maua30.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua30.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 429095,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "features3-cc"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "features3-c9"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "features3-c8"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "features3-8u"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "features3-c7"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "features3-cb"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "features3-cd"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua36.jpg",
+      "public_path": "/media/original/maua36.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua36.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 709894,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "cid-tROP9RHux4"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "features3-c9"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "features3-c8"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "features3-8u"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "features3-c7"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "features3-cb"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "features3-cd"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "features3-ca"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua38.jpg",
+      "public_path": "/media/original/maua38.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua38.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 404899,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "features3-8l"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "features3-cg"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "cid-tSjUhMc4O7"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "features3-cf"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua41.jpg",
+      "public_path": "/media/original/maua41.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua41.jpg",
+      "format": "jpeg",
+      "width": 5328,
+      "height": 4000,
+      "bytes": 381448,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "slider2-i"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maua9k.jpg",
+      "public_path": "/media/original/maua9k.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maua9k.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 426212,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauad11.jpg",
+      "public_path": "/media/original/mauad11.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauad11.jpg",
+      "format": "jpeg",
+      "width": 3024,
+      "height": 2443,
+      "bytes": 438884,
+      "alt_texts": [],
+      "usage": [
+        "css-background (nav dropdown panel image)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "16-december-2026-route-machame",
+          "url": "https://mauaadventures.com/16-december-2026-Route-machame.php",
+          "sections": [
+            "cid-tSosbqByj2"
+          ]
+        },
+        {
+          "slug": "4-types-of-wildlife-safaris-we-organize",
+          "url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+          "sections": [
+            "cid-tRUuj3vTHm"
+          ]
+        },
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "9-december-2026-route-lemosho",
+          "url": "https://mauaadventures.com/9-december-2026-Route-lemosho.php",
+          "sections": [
+            "cid-tSorv1Go92"
+          ]
+        },
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "cid-tRxITWoOXu"
+          ]
+        },
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "cid-tRTXc1jPn6"
+          ]
+        },
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "cid-tRUwpq26BL"
+          ]
+        },
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "cid-tSjQZl5jZ3"
+          ]
+        },
+        {
+          "slug": "contact-us",
+          "url": "https://mauaadventures.com/contact-us.php",
+          "sections": [
+            "cid-tSmMfwOGXj"
+          ]
+        },
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "cid-tSjKbozou4"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "cid-tRU0DzgAAg"
+          ]
+        },
+        {
+          "slug": "education",
+          "url": "https://mauaadventures.com/education.php",
+          "sections": [
+            "cid-tSkaaEsm29"
+          ]
+        },
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "cid-tQX5zXzlc4"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ7utMjMk"
+          ]
+        },
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "cid-tROP9QVeaR"
+          ]
+        },
+        {
+          "slug": "faqs",
+          "url": "https://mauaadventures.com/faqs.php",
+          "sections": [
+            "cid-tRURIfxm80"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "cid-tROBo439kk"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "cid-tRIJKATwtZ"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "cid-tRNSR2CzPL"
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "cid-tSi888VTR6"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "cid-tQTMtnjN7G"
+          ]
+        },
+        {
+          "slug": "how-many-days-to-climb-kilimanjaro",
+          "url": "https://mauaadventures.com/how-many-days-to-climb-kilimanjaro.php",
+          "sections": [
+            "cid-tTDKMXtAzs"
+          ]
+        },
+        {
+          "slug": "kilimanjaro-packing-list",
+          "url": "https://mauaadventures.com/kilimanjaro-packing-list.php",
+          "sections": [
+            "cid-tRUoycYHew"
+          ]
+        },
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "cid-tRUEhyVGGE"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "cid-tSjXi46cAL"
+          ]
+        },
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "cid-tRUBdpcsIq"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "cid-tR8PGyIPKS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "cid-tTDAHAiqVS"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-gear-list",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-gear-list.php",
+          "sections": [
+            "cid-tTDLuYbYXN"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-join-group",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-join-group.php",
+          "sections": [
+            "cid-tSknGs35Ko"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-physical-training",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-physical-training.php",
+          "sections": [
+            "cid-tTDMIbVFZu"
+          ]
+        },
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "cid-tSi2Pge0is"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "cid-tSoeI3GTQG",
+            "features3-9l"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "cid-tSjUhLqSlb"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ2O04P3I"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "cid-tRM8Nzbess"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai",
+          "url": "https://mauaadventures.com/oldonyo-lengai.php",
+          "sections": [
+            "cid-tTNoWSUUyZ"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "cid-tTN8CB3igL"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "cid-tTN8CB3igL"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "cid-tRNA0KrzIO"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "cid-tRJ07X2lMd"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "cid-tRIQkGYIQO"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "cid-tRIX2agAL0"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "cid-tRKl5pwmC8"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "cid-tRIV1HRfoo"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "cid-tROJ75Gk5n"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "cid-tRKr7uKFCR"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "cid-tSjW6vXfww"
+          ]
+        },
+        {
+          "slug": "terms-conditions",
+          "url": "https://mauaadventures.com/terms-conditions.php",
+          "sections": [
+            "cid-tTDTAsuEx0"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "cid-tROWHFiof7"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "cid-tSi53cxsjG"
+          ]
+        },
+        {
+          "slug": "travelling-document",
+          "url": "https://mauaadventures.com/travelling-document.php",
+          "sections": [
+            "cid-tTDNvSgSz7"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "cid-tROHGyBIil"
+          ]
+        },
+        {
+          "slug": "when-to-go-to-mount-kilimanjaro",
+          "url": "https://mauaadventures.com/when-to-go-to-mount-kilimanjaro.php",
+          "sections": [
+            "cid-tTDJazDaAw"
+          ]
+        },
+        {
+          "slug": "which-mount-kilimanjaro-route",
+          "url": "https://mauaadventures.com/which-mount-kilimanjaro-route.php",
+          "sections": [
+            "cid-tTDK1pOf0t"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "cid-tRM2A0YQls"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "cid-tRU8ceFw8r"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauad20.jpg",
+      "public_path": "/media/original/mauad20.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauad20.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 441355,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauad3.jpg",
+      "public_path": "/media/original/mauad3.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauad3.jpg",
+      "format": "jpeg",
+      "width": 5298,
+      "height": 3949,
+      "bytes": 433183,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "cid-tRIJKCNFKg"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "slider2-i"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "features3-bz"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauad4.jpg",
+      "public_path": "/media/original/mauad4.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauad4.jpg",
+      "format": "jpeg",
+      "width": 5858,
+      "height": 4000,
+      "bytes": 402593,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauaf3.jpg",
+      "public_path": "/media/original/mauaf3.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauaf3.jpg",
+      "format": "jpeg",
+      "width": 3360,
+      "height": 2240,
+      "bytes": 431478,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "features02-6y"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maual2.jpg",
+      "public_path": "/media/original/maual2.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/maual2.jpg",
+      "format": "jpeg",
+      "width": 5400,
+      "height": 3439,
+      "bytes": 402268,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)"
+      ],
+      "pages": [
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "cid-tRJ07Ylt9t"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/maualogo.png",
+      "public_path": "/media/original/maualogo.png",
+      "original_url": "https://mauaadventures.com/assets/images/maualogo.png",
+      "format": "png",
+      "width": 252,
+      "height": 110,
+      "bytes": 20680,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "menu2-3a"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauar2.jpg",
+      "public_path": "/media/original/mauar2.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauar2.jpg",
+      "format": "jpeg",
+      "width": 4898,
+      "height": 3265,
+      "bytes": 393810,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "features3-70"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "features3-c4"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "features3-bx"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "agallery2-11"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "features3-c2"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "features3-c0"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "features3-by"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "features3-c1"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "features3-c5"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "cid-tRIV1IJnU8"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "features3-c6"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauas7.jpg",
+      "public_path": "/media/original/mauas7.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauas7.jpg",
+      "format": "jpeg",
+      "width": 4032,
+      "height": 2419,
+      "bytes": 443344,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "features3-cc"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "features3-c9"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "features3-c8"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "features3-9l"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "features3-c7"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "features3-cb"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "features3-cd"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "features3-ca"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mauas71.jpg",
+      "public_path": "/media/original/mauas71.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/mauas71.jpg",
+      "format": "jpeg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 406383,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "features02-6y"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-join-group",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-join-group.php",
+          "sections": [
+            "cid-tSknGsxjMF"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "cid-tRJ2O1biBG"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mid12.jpeg",
+      "public_path": "/media/original/mid12.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/mid12.jpeg",
+      "format": "jpeg",
+      "width": 700,
+      "height": 500,
+      "bytes": 81216,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "gallery1-6e"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mid2.jpeg",
+      "public_path": "/media/original/mid2.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/mid2.jpeg",
+      "format": "jpeg",
+      "width": 700,
+      "height": 500,
+      "bytes": 47786,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "gallery1-6e"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/mid5.jpeg",
+      "public_path": "/media/original/mid5.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/mid5.jpeg",
+      "format": "jpeg",
+      "width": 700,
+      "height": 500,
+      "bytes": 131577,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "gallery1-6e"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/new-logo-1.png",
+      "public_path": "/media/original/new-logo-1.png",
+      "original_url": "https://mauaadventures.com/assets/images/new-logo-1.png",
+      "format": "png",
+      "width": 752,
+      "height": 332,
+      "bytes": 179413,
+      "alt_texts": [],
+      "usage": [
+        "favicon",
+        "img",
+        "logo (header + footer)"
+      ],
+      "pages": [
+        {
+          "slug": "16-december-2026-route-machame",
+          "url": "https://mauaadventures.com/16-december-2026-Route-machame.php",
+          "sections": [
+            "afooter1-9x",
+            "menu2-9u"
+          ]
+        },
+        {
+          "slug": "4-types-of-wildlife-safaris-we-organize",
+          "url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+          "sections": [
+            "afooter1-64",
+            "menu2-61"
+          ]
+        },
+        {
+          "slug": "9-december-2026-route-lemosho",
+          "url": "https://mauaadventures.com/9-december-2026-Route-lemosho.php",
+          "sections": [
+            "afooter1-9t",
+            "menu2-9q"
+          ]
+        },
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "afooter1-16",
+            "menu2-13"
+          ]
+        },
+        {
+          "slug": "bkite-zanzibar",
+          "url": "https://mauaadventures.com/bkite-zanzibar.php",
+          "sections": [
+            "afooter1-58",
+            "menu2-52"
+          ]
+        },
+        {
+          "slug": "budget-hotels",
+          "url": "https://mauaadventures.com/budget-hotels.php",
+          "sections": [
+            "afooter1-68",
+            "menu2-65"
+          ]
+        },
+        {
+          "slug": "chemka-hot-springs",
+          "url": "https://mauaadventures.com/chemka-hot-springs.php",
+          "sections": [
+            "afooter1-80",
+            "menu2-7u"
+          ]
+        },
+        {
+          "slug": "contact-us",
+          "url": "https://mauaadventures.com/contact-us.php",
+          "sections": [
+            "afooter1-99",
+            "menu2-96"
+          ]
+        },
+        {
+          "slug": "day-trips",
+          "url": "https://mauaadventures.com/day-trips.php",
+          "sections": [
+            "afooter1-7t",
+            "menu2-7r"
+          ]
+        },
+        {
+          "slug": "deluxe-zanzibar-beach-apartments",
+          "url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+          "sections": [
+            "afooter1-5e",
+            "menu2-59"
+          ]
+        },
+        {
+          "slug": "education",
+          "url": "https://mauaadventures.com/education.php",
+          "sections": [
+            "afooter1-8r",
+            "menu2-8m"
+          ]
+        },
+        {
+          "slug": "eight-days-lemosho-route",
+          "url": "https://mauaadventures.com/eight-days-lemosho-route.php",
+          "sections": [
+            "afooter1-x",
+            "menu2-q"
+          ]
+        },
+        {
+          "slug": "eight-days-northern-circuit",
+          "url": "https://mauaadventures.com/eight-days-northern-circuit.php",
+          "sections": [
+            "afooter1-2x",
+            "menu2-2s"
+          ]
+        },
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "afooter1-4u",
+            "menu2-4o"
+          ]
+        },
+        {
+          "slug": "faqs",
+          "url": "https://mauaadventures.com/faqs.php",
+          "sections": [
+            "afooter1-6r",
+            "menu2-6m"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "afooter1-49",
+            "menu2-43"
+          ]
+        },
+        {
+          "slug": "five-days-marangu-route",
+          "url": "https://mauaadventures.com/five-days-marangu-route.php",
+          "sections": [
+            "afooter1-1x",
+            "menu2-1s"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "afooter1-3u",
+            "menu2-3p"
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "sections": [
+            "afooter1-7p",
+            "menu2-7j"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "afooter1-p",
+            "menu2-9"
+          ]
+        },
+        {
+          "slug": "how-many-days-to-climb-kilimanjaro",
+          "url": "https://mauaadventures.com/how-many-days-to-climb-kilimanjaro.php",
+          "sections": [
+            "afooter1-cx",
+            "menu2-cv"
+          ]
+        },
+        {
+          "slug": "kilimanjaro-packing-list",
+          "url": "https://mauaadventures.com/kilimanjaro-packing-list.php",
+          "sections": [
+            "afooter1-5z",
+            "menu2-5u"
+          ]
+        },
+        {
+          "slug": "luxury-hotels",
+          "url": "https://mauaadventures.com/luxury-hotels.php",
+          "sections": [
+            "afooter1-6k",
+            "menu2-6g"
+          ]
+        },
+        {
+          "slug": "materuni-waterfalls",
+          "url": "https://mauaadventures.com/materuni-waterfalls.php",
+          "sections": [
+            "afooter1-8i",
+            "menu2-8d"
+          ]
+        },
+        {
+          "slug": "mid-range-hotels",
+          "url": "https://mauaadventures.com/mid-range-hotels.php",
+          "sections": [
+            "afooter1-6f",
+            "menu2-6b"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro",
+          "url": "https://mauaadventures.com/mount-kilimanjaro.php",
+          "sections": [
+            "afooter1-12",
+            "menu2-z"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "afooter1-cj",
+            "menu2-ch"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-gear-list",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-gear-list.php",
+          "sections": [
+            "afooter1-d0",
+            "menu2-cy"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-join-group",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-join-group.php",
+          "sections": [
+            "afooter1-94",
+            "menu2-91"
+          ]
+        },
+        {
+          "slug": "mount-kilimanjaro-physical-training",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-physical-training.php",
+          "sections": [
+            "afooter1-d3",
+            "menu2-d1"
+          ]
+        },
+        {
+          "slug": "mount-meru-routes",
+          "url": "https://mauaadventures.com/mount-meru-routes.php",
+          "sections": [
+            "afooter1-7b",
+            "menu2-79"
+          ]
+        },
+        {
+          "slug": "ngorongoro-conservation-area-trekking",
+          "url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+          "sections": [
+            "afooter1-9k",
+            "menu2-9f"
+          ]
+        },
+        {
+          "slug": "ngorongoro-crater-day-trip-itinerary",
+          "url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+          "sections": [
+            "afooter1-86",
+            "menu2-81"
+          ]
+        },
+        {
+          "slug": "nine-days-northern-circuit",
+          "url": "https://mauaadventures.com/nine-days-northern-circuit.php",
+          "sections": [
+            "afooter1-2r",
+            "menu2-2m"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "afooter1-3i",
+            "menu2-3d"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai",
+          "url": "https://mauaadventures.com/oldonyo-lengai.php",
+          "sections": [
+            "afooter1-dj",
+            "menu2-dh"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "afooter1-dg",
+            "menu2-da"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "afooter1-dg",
+            "menu2-da"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "afooter1-3o",
+            "menu2-3j"
+          ]
+        },
+        {
+          "slug": "seven-days-lemosho-route",
+          "url": "https://mauaadventures.com/seven-days-lemosho-route.php",
+          "sections": [
+            "afooter1-2l",
+            "menu2-2g"
+          ]
+        },
+        {
+          "slug": "seven-days-machame-route",
+          "url": "https://mauaadventures.com/seven-days-machame-route.php",
+          "sections": [
+            "afooter1-23",
+            "menu2-1y"
+          ]
+        },
+        {
+          "slug": "seven-days-rongai-route",
+          "url": "https://mauaadventures.com/seven-days-rongai-route.php",
+          "sections": [
+            "afooter1-2f",
+            "menu2-2a"
+          ]
+        },
+        {
+          "slug": "seven-days-shira-route",
+          "url": "https://mauaadventures.com/seven-days-shira-route.php",
+          "sections": [
+            "afooter1-33",
+            "menu2-2y"
+          ]
+        },
+        {
+          "slug": "six-days-machame-route",
+          "url": "https://mauaadventures.com/six-days-machame-route.php",
+          "sections": [
+            "afooter1-29",
+            "menu2-24"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "afooter1-4n",
+            "menu2-4h"
+          ]
+        },
+        {
+          "slug": "six-days-umbwe-route",
+          "url": "https://mauaadventures.com/six-days-umbwe-route.php",
+          "sections": [
+            "afooter1-39",
+            "menu2-34"
+          ]
+        },
+        {
+          "slug": "tarangire-day-trip",
+          "url": "https://mauaadventures.com/tarangire-day-trip.php",
+          "sections": [
+            "afooter1-8c",
+            "menu2-87"
+          ]
+        },
+        {
+          "slug": "terms-conditions",
+          "url": "https://mauaadventures.com/terms-conditions.php",
+          "sections": [
+            "afooter1-d9",
+            "menu2-d7"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "afooter1-51",
+            "menu2-4v"
+          ]
+        },
+        {
+          "slug": "three-days-mount-meru",
+          "url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "sections": [
+            "afooter1-7i",
+            "menu2-7c"
+          ]
+        },
+        {
+          "slug": "travelling-document",
+          "url": "https://mauaadventures.com/travelling-document.php",
+          "sections": [
+            "afooter1-d6",
+            "menu2-d4"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "afooter1-4g",
+            "menu2-4a"
+          ]
+        },
+        {
+          "slug": "when-to-go-to-mount-kilimanjaro",
+          "url": "https://mauaadventures.com/when-to-go-to-mount-kilimanjaro.php",
+          "sections": [
+            "afooter1-cr",
+            "menu2-co"
+          ]
+        },
+        {
+          "slug": "which-mount-kilimanjaro-route",
+          "url": "https://mauaadventures.com/which-mount-kilimanjaro-route.php",
+          "sections": [
+            "afooter1-cu",
+            "menu2-cs"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "afooter1-3c",
+            "menu2-3a"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes--html-variant",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.html",
+          "sections": [
+            "afooter1-3c"
+          ]
+        },
+        {
+          "slug": "zanzibar-beach-holidays",
+          "url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+          "sections": [
+            "afooter1-5r",
+            "menu2-5m"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/new-logo.png",
+      "public_path": "/media/original/new-logo.png",
+      "original_url": "https://mauaadventures.com/assets/images/new-logo.png",
+      "format": "png",
+      "width": 1534,
+      "height": 668,
+      "bytes": 603451,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "8-days-lemosho-route",
+          "url": "https://mauaadventures.com/8-days-lemosho-route.php",
+          "sections": [
+            "menu2-q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/omari.jpg",
+      "public_path": "/media/original/omari.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/omari.jpg",
+      "format": "jpeg",
+      "width": 1024,
+      "height": 768,
+      "bytes": 118517,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "about-us",
+          "url": "https://mauaadventures.com/about-us.php",
+          "sections": [
+            "team2-6x"
+          ]
+        },
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "people01-1q"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/r-4.jpeg",
+      "public_path": "/media/original/r-4.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/r-4.jpeg",
+      "format": "jpeg",
+      "width": 633,
+      "height": 682,
+      "bytes": 86157,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "apeople1-cm"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/r-6.jpeg",
+      "public_path": "/media/original/r-6.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/r-6.jpeg",
+      "format": "jpeg",
+      "width": 613,
+      "height": 667,
+      "bytes": 79544,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "mount-kilimanjaro-climbing-preperations",
+          "url": "https://mauaadventures.com/mount-kilimanjaro-climbing-preperations.php",
+          "sections": [
+            "apeople1-cm"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/wilderbeest.jpeg",
+      "public_path": "/media/original/wilderbeest.jpeg",
+      "original_url": "https://mauaadventures.com/assets/images/wilderbeest.jpeg",
+      "format": "jpeg",
+      "width": 960,
+      "height": 800,
+      "bytes": 227637,
+      "alt_texts": [],
+      "usage": [
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "home",
+          "url": "https://mauaadventures.com/",
+          "sections": [
+            "agallery1-6v"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "public/media/original/wilderbeest.jpg",
+      "public_path": "/media/original/wilderbeest.jpg",
+      "original_url": "https://mauaadventures.com/assets/images/wilderbeest.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 232128,
+      "alt_texts": [],
+      "usage": [
+        "css-background (section background)",
+        "img"
+      ],
+      "pages": [
+        {
+          "slug": "eight-days-wildebeest-migration",
+          "url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+          "sections": [
+            "features3-cc"
+          ]
+        },
+        {
+          "slug": "five-days-itinerary",
+          "url": "https://mauaadventures.com/five-days-itinerary.php",
+          "sections": [
+            "features3-c9"
+          ]
+        },
+        {
+          "slug": "four-days-itinerary",
+          "url": "https://mauaadventures.com/four-days-itinerary.php",
+          "sections": [
+            "features3-c8"
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "sections": [
+            "features3-8u"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "oldonyo-lengai-three-days-trek--html-variant",
+          "url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html",
+          "sections": [
+            "features3-df"
+          ]
+        },
+        {
+          "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+          "url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+          "sections": [
+            "features3-c7"
+          ]
+        },
+        {
+          "slug": "six-days-serengeti-migration",
+          "url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+          "sections": [
+            "cid-tROJ791Ywz"
+          ]
+        },
+        {
+          "slug": "three-days-itinerary",
+          "url": "https://mauaadventures.com/three-days-itinerary.php",
+          "sections": [
+            "features3-cd"
+          ]
+        },
+        {
+          "slug": "two-days-itinerary",
+          "url": "https://mauaadventures.com/two-days-itinerary.php",
+          "sections": [
+            "features3-ca"
+          ]
+        },
+        {
+          "slug": "wildlife-safari-routes",
+          "url": "https://mauaadventures.com/wildlife-safari-routes.php",
+          "sections": [
+            "agallery2-3b"
+          ]
+        }
+      ]
+    }
+  ],
+  "not_downloaded_unused_files_in_directory_listing": {
+    "_note": "https://mauaadventures.com/assets/images/ has public directory listing enabled. These files are on the server but are not referenced by any live page (some are older versions, team/office photos or images from the Mobirise project only). Not downloaded; fetch them if needed.",
+    "count": 89,
+    "files": [
+      {
+        "file": "002.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/002.jpg"
+      },
+      {
+        "file": "04.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/04.jpg"
+      },
+      {
+        "file": "05.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/05.jpg"
+      },
+      {
+        "file": "06.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/06.jpg"
+      },
+      {
+        "file": "07.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/07.jpg"
+      },
+      {
+        "file": "1577503401158.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/1577503401158.jpeg"
+      },
+      {
+        "file": "1577503410727-1.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/1577503410727-1.jpeg"
+      },
+      {
+        "file": "20210826094336-img-7898.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/20210826094336-img-7898.jpg"
+      },
+      {
+        "file": "20210826094336-img-7899.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/20210826094336-img-7899.jpg"
+      },
+      {
+        "file": "4e0a6292.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/4e0a6292.jpg"
+      },
+      {
+        "file": "4e0a6637.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/4e0a6637.jpg"
+      },
+      {
+        "file": "4e0a6662.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/4e0a6662.jpg"
+      },
+      {
+        "file": "4e0a6888.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/4e0a6888.jpg"
+      },
+      {
+        "file": "4e0a7226.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/4e0a7226.jpg"
+      },
+      {
+        "file": "5-teachers.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/5-teachers.jpg"
+      },
+      {
+        "file": "6-teachers.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/6-teachers.jpg"
+      },
+      {
+        "file": "DSC_0326.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/DSC_0326.jpg"
+      },
+      {
+        "file": "background1.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/background1.jpg"
+      },
+      {
+        "file": "background4.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/background4.jpg"
+      },
+      {
+        "file": "bailey-torres-JBoY-wEkpOs-unsplash - Copy.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/bailey-torres-JBoY-wEkpOs-unsplash%20-%20Copy.jpg"
+      },
+      {
+        "file": "compass.svg",
+        "original_url": "https://mauaadventures.com/assets/images/compass.svg"
+      },
+      {
+        "file": "design2.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/design2.jpg"
+      },
+      {
+        "file": "design20.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/design20.jpg"
+      },
+      {
+        "file": "design7.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/design7.jpg"
+      },
+      {
+        "file": "dsc-0221-copy-1.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-0221-copy-1.jpg"
+      },
+      {
+        "file": "dsc-0221-copy.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-0221-copy.jpg"
+      },
+      {
+        "file": "dsc-137.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-137.jpeg"
+      },
+      {
+        "file": "dsc-137.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-137.jpg"
+      },
+      {
+        "file": "dsc-138.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-138.jpg"
+      },
+      {
+        "file": "dsc-161.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-161.jpg"
+      },
+      {
+        "file": "dsc-162.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-162.jpg"
+      },
+      {
+        "file": "dsc-167.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-167.jpg"
+      },
+      {
+        "file": "dsc-18.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-18.jpeg"
+      },
+      {
+        "file": "dsc-18.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-18.jpg"
+      },
+      {
+        "file": "dsc-19.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-19.jpg"
+      },
+      {
+        "file": "dsc-285.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-285.jpg"
+      },
+      {
+        "file": "dsc-288.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-288.jpeg"
+      },
+      {
+        "file": "dsc-288.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-288.jpg"
+      },
+      {
+        "file": "dsc-302.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-302.jpeg"
+      },
+      {
+        "file": "dsc-302.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-302.jpg"
+      },
+      {
+        "file": "dsc-306.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-306.jpeg"
+      },
+      {
+        "file": "dsc-306.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-306.jpg"
+      },
+      {
+        "file": "dsc-42.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-42.jpg"
+      },
+      {
+        "file": "dsc-509.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-509.jpg"
+      },
+      {
+        "file": "dsc-56.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-56.jpg"
+      },
+      {
+        "file": "dsc-598.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-598.jpg"
+      },
+      {
+        "file": "dsc-6.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-6.jpg"
+      },
+      {
+        "file": "dsc-603.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-603.jpg"
+      },
+      {
+        "file": "dsc-672.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-672.jpg"
+      },
+      {
+        "file": "dsc-710.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-710.jpg"
+      },
+      {
+        "file": "dsc-723.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-723.jpg"
+      },
+      {
+        "file": "dsc-8.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/dsc-8.jpg"
+      },
+      {
+        "file": "elliott-engelmann-25lvzpy4rts-un.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/elliott-engelmann-25lvzpy4rts-un.jpg"
+      },
+      {
+        "file": "elliott-engelmann-25lvzpy4rts-unsplash.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/elliott-engelmann-25lvzpy4rts-unsplash.jpg"
+      },
+      {
+        "file": "features1.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/features1.jpg"
+      },
+      {
+        "file": "features2.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/features2.jpg"
+      },
+      {
+        "file": "features3.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/features3.jpg"
+      },
+      {
+        "file": "gallery1.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery1.jpg"
+      },
+      {
+        "file": "gallery10.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery10.jpg"
+      },
+      {
+        "file": "gallery11.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery11.jpg"
+      },
+      {
+        "file": "gallery12.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery12.jpg"
+      },
+      {
+        "file": "gallery2.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery2.jpg"
+      },
+      {
+        "file": "gallery3.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery3.jpg"
+      },
+      {
+        "file": "gallery7.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery7.jpg"
+      },
+      {
+        "file": "gallery8.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery8.jpg"
+      },
+      {
+        "file": "gallery9.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/gallery9.jpg"
+      },
+      {
+        "file": "img-7524.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/img-7524.jpeg"
+      },
+      {
+        "file": "img-7524.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/img-7524.jpg"
+      },
+      {
+        "file": "img-7559.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/img-7559.jpeg"
+      },
+      {
+        "file": "img-7559.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/img-7559.jpg"
+      },
+      {
+        "file": "img-7929.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/img-7929.jpeg"
+      },
+      {
+        "file": "img-818.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/img-818.jpg"
+      },
+      {
+        "file": "img-819.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/img-819.jpg"
+      },
+      {
+        "file": "img-820.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/img-820.jpg"
+      },
+      {
+        "file": "lilian-2.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/lilian-2.jpeg"
+      },
+      {
+        "file": "line-4430613166693.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/line-4430613166693.jpg"
+      },
+      {
+        "file": "logo1.png",
+        "original_url": "https://mauaadventures.com/assets/images/logo1.png"
+      },
+      {
+        "file": "maua-logo.png",
+        "original_url": "https://mauaadventures.com/assets/images/maua-logo.png"
+      },
+      {
+        "file": "maua-lucy-2.jpeg",
+        "original_url": "https://mauaadventures.com/assets/images/maua-lucy-2.jpeg"
+      },
+      {
+        "file": "office-2.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/office-2.jpg"
+      },
+      {
+        "file": "office-3.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/office-3.jpg"
+      },
+      {
+        "file": "the-great-materuni-waterfalls.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/the-great-materuni-waterfalls.jpg"
+      },
+      {
+        "file": "trend12.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/trend12.jpg"
+      },
+      {
+        "file": "trend13.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/trend13.jpg"
+      },
+      {
+        "file": "trend8.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/trend8.jpg"
+      },
+      {
+        "file": "voyage10.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/voyage10.jpg"
+      },
+      {
+        "file": "voyage11.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/voyage11.jpg"
+      },
+      {
+        "file": "voyage8.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/voyage8.jpg"
+      },
+      {
+        "file": "voyage9.jpg",
+        "original_url": "https://mauaadventures.com/assets/images/voyage9.jpg"
+      }
+    ]
+  },
+  "css_backgrounds_for_sections_not_on_any_live_page": [
+    "1577503410727.jpeg",
+    "4e0a6284.jpg",
+    "img-7564.jpg",
+    "line-7054713885066.jpg",
+    "maua-bkite-1024x683.jpeg",
+    "mauad11.jpg"
+  ]
+}
