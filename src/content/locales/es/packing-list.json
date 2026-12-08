@@ -1,0 +1,320 @@
+{
+  "intro": "El Kilimanjaro está a solo 3 grados al sur del ecuador, pero el tiempo cambia mucho con la altitud. De día puede hacer sol y humedad, mientras que más arriba la temperatura puede bajar muy por debajo de cero incluso antes de que se ponga el sol. El primer día solo necesita ropa ligera, pero el día de cumbre muchos montañeros llevan todas las capas que tienen y aun así pasan frío.\n\nEsta lista sirve tanto para el Kilimanjaro como para el Mount Meru. Puede alquilar la mayor parte del equipo en tiendas de montaña de Tanzania, pero para mayor comodidad le recomendamos traer su propio equipo. La lista es orientativa: cuando su subida esté confirmada, le enviamos una lista de control completa.\n\nLos porteadores llevan su bolsa de viaje. Por favor, que no pese más de 15 kg (32 lb) con su contenido. El equipaje extra, como ropa limpia para después de la subida, puede dejarlo en su hotel de Moshi.",
+  "categories": [
+    {
+      "title": "Ropa técnica",
+      "items": [
+        {
+          "name": "Chaqueta impermeable, transpirable, con capucha",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Chaqueta aislante, sintética o de plumas",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Chaqueta ligera, forro polar o softshell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Camiseta de manga larga, ligera, de tejido que evacúa la humedad",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Camiseta de manga corta, ligera, de tejido que evacúa la humedad",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pantalón impermeable, transpirable (se recomiendan cremalleras laterales)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pantalón de senderismo (se recomienda desmontable)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Pantalón de forro polar",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pantalón corto",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Ropa interior térmica larga (se recomienda tejido que evacúe la humedad)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Ropa interior (se recomienda tejido que evacúe la humedad)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Sujetador deportivo (para mujeres)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Accesorios",
+      "items": [
+        {
+          "name": "Gafas de sol o de ventisca",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Funda impermeable para la mochila",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Poncho, para la estación de lluvias",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Botella de agua (Nalgene, se recomienda de 32 oz)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bolsa de hidratación, tipo CamelBak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Toalla ligera de secado rápido",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Botella para orinar, para no tener que salir de la tienda por la noche (muy recomendable)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bolsas de compresión o bolsas estancas de varios tamaños, para mantener el equipo seco y ordenado",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Otros",
+      "items": [
+        {
+          "name": "Artículos de aseo",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Medicamentos con receta",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Protector solar",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Protector labial",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Repelente de insectos con DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Botiquín de primeros auxilios",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Gel desinfectante de manos",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Papel higiénico",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Toallitas húmedas (recomendable)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Snacks ligeros, calóricos y energéticos",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Libreta pequeña y lápiz, para un diario de viaje",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Cámara, con baterías de repuesto",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Calzado",
+      "items": [
+        {
+          "name": "Botas de montaña abrigadas, impermeables y ya usadas, con cordones de repuesto",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Zapatillas deportivas, para el campamento",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Calcetines gruesos, de lana o sintéticos",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Calcetines interiores finos, ajustados y sintéticos, que se llevan debajo de los calcetines para evitar ampollas",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Polainas impermeables",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Equipo",
+      "items": [
+        {
+          "name": "Saco de dormir abrigado, de cuatro estaciones",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Funda interior para el saco de dormir, para más calor",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Esterilla autohinchable o de espuma de celda cerrada (no hace falta en la ruta Marangu)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bastones de trekking (muy recomendables)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Linterna frontal, con pilas de repuesto",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bolsa de viaje, en la que los porteadores llevan su equipo",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Mochila de día, para llevar sus cosas personales",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Documentación",
+      "items": [
+        {
+          "name": "Recibo del viaje",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pasaporte",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Visado",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Certificados de vacunación",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Documentos del seguro",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Para la cabeza",
+      "items": [
+        {
+          "name": "Sombrero de ala, para protegerse del sol",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Gorro de punto, para el frío",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pasamontañas, para cubrir la cara",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Para las manos",
+      "items": [
+        {
+          "name": "Guantes abrigados (se recomiendan impermeables)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Guantes interiores finos y sintéticos, que se llevan debajo de los guantes para más calor",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

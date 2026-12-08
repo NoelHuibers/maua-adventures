@@ -1,0 +1,45 @@
+{
+  "title": "Safari migration des gnous, 8 jours",
+  "summary": "Un safari de huit jours de Tarangire jusqu’à la Mara River, au nord, par le centre du Serengeti : les troupeaux y traversent la rivière de mi-juin à septembre. Fin du voyage dans le cratère du Ngorongoro.",
+  "overview": "Ce safari suit la grande migration jusque dans le nord du Serengeti. Après le Tarangire National Park et la zone de Seronera, au centre du Serengeti, vous remontez vers le nord, dans la région de Kogatende, et passez deux journées entières autour de la Mara River, que les troupeaux traversent de mi-juin à septembre.\n\nAu retour, vous passez par la zone de Lobo jusqu’au centre du Serengeti, puis rejoignez la Ngorongoro Conservation Area pour un dernier safari dans le cratère du Ngorongoro avant de rentrer à Moshi ou à Arusha.",
+  "days": {
+    "1": {
+      "title": "Arrivée et accueil à l’aéroport",
+      "text": "Notre chauffeur vous accueille à l’aéroport et vous conduit à votre lodge. Vous y recevez toutes les informations utiles sur votre voyage, vous dînez et passez la nuit.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Nous venons vous chercher à votre hôtel à Moshi ou à Arusha à 7 h et vous conduisons au Tarangire National Park pour votre premier safari. Le parc est célèbre pour ses baobabs, ses grands mammifères et ses nombreuses espèces d’oiseaux, et il abrite l’une des plus fortes concentrations d’éléphants du pays. Après le safari, vous rejoignez votre camping ou votre lodge pour la nuit."
+    },
+    "3": {
+      "title": "Tarangire – centre du Serengeti",
+      "text": "Après le petit-déjeuner, vous prenez la route du Serengeti National Park, à travers les fermes verdoyantes des hauts plateaux de Karatu et la Ngorongoro Conservation Area. Laissant les hauts plateaux derrière vous, vous descendez dans le Serengeti, dont les plaines infinies s’étendent jusqu’à l’horizon.\n\nVous vous dirigez vers la zone de Seronera, au centre du parc, l’un de ses habitats les plus riches en faune. La Seronera River est une source d’eau précieuse : la zone attire donc la plupart des espèces du Serengeti. Vous arrivez à temps pour le déjeuner, faites un safari l’après-midi, puis rejoignez votre camping ou votre lodge pour la nuit.",
+      "stay": "Centre du Serengeti"
+    },
+    "4": {
+      "title": "Du centre au nord du Serengeti",
+      "text": "Vous partez à 8 h après un bon petit-déjeuner, explorez le centre du Serengeti puis remontez vers le nord. En route vers la région de Kogatende, vous voyez une partie de la faune sédentaire. À l’approche du nord, la prairie ouverte cède la place à un relief plus vallonné et accidenté. Le nord du Serengeti compte beaucoup d’animaux sédentaires, comme les zèbres, les topis, les gazelles, les buffles, les léopards et les lions. Vous pique-niquez en route et, selon votre heure d’arrivée, passez quelques heures au bord de la Mara River. La journée se termine par un dîner copieux et une bonne nuit de repos.",
+      "stay": "Nord du Serengeti"
+    },
+    "5": {
+      "title": "Nord du Serengeti et Mara River",
+      "text": "Vous passez deux journées entières dans le nord du Serengeti, avec chaque jour un départ à 8 h après le petit-déjeuner. De mi-juin à septembre, la migration se trouve dans cette région, et la Mara River voit les traversées les plus spectaculaires de l’année. La rivière est profonde, rapide et gonflée par les pluies, et elle fait de nombreuses victimes parmi les gnous : certains se noient, d’autres deviennent la proie des crocodiles qui les attendent. Avec de la chance, vous assisterez à une traversée.\n\nEn suivant les troupeaux, vous irez peut-être aussi dans la vallée de Lobo, avec ses bois, ses plaines, ses collines et ses kopjes de granite. Elle est connue pour ses grands félins, avec de nombreux lions, léopards et guépards. En saison sèche, son eau permanente attire beaucoup d’animaux sédentaires et migrateurs, ce qui en fait un excellent lieu d’observation.\n\nVous faites une pause pique-nique pendant ces journées entières de safari, et chaque journée se termine par le dîner et une bonne nuit de repos.",
+      "stay": "Nord du Serengeti"
+    },
+    "7": {
+      "title": "Du nord au centre du Serengeti",
+      "text": "Vous partez à 8 h après le petit-déjeuner, en direction du sud et du centre du Serengeti. Le trajet d’environ quatre heures vous mène de la vallée de la Mara River à travers les collines, la zone de Lobo et les bois jusqu’à la zone de Seronera, en observant les animaux en chemin. À mesure que vous approchez, le relief vallonné et accidenté laisse de nouveau place à la prairie ouverte.\n\nLa zone de Seronera est l’un des habitats les plus riches en faune du parc. La Seronera River est une source d’eau précieuse : la zone attire donc la plupart des espèces du Serengeti. Guettez les nombreuses troupes de lions qui vivent ici ; les observer vaut la peine toute l’année. Vous pique-niquez en route, et la journée se termine par le dîner et une bonne nuit de repos.",
+      "stay": "Centre du Serengeti"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "L’aube est un bon moment pour observer les animaux : vous vous levez donc tôt pour un safari matinal. Vous rentrez au camp pour le petit-déjeuner, puis repartez pour un autre safari. Dans la zone de Seronera, on voit souvent des gnous et des zèbres non loin de lions et d’autres prédateurs comme les léopards et les guépards. Après un pique-nique, vous continuez jusqu’à la Ngorongoro Conservation Area pour la nuit.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Cratère du Ngorongoro et retour à Moshi",
+      "text": "Après un petit-déjeuner matinal, vous descendez dans le cratère par une route raide et étroite. Les pentes sont boisées, mais le paysage s’ouvre bientôt sur la savane. Avec un peu de chance, vous pouvez voir les Big Five (lion, éléphant, buffle, rhinocéros et léopard) en quelques heures seulement. Vous devriez aussi voir des phacochères, des gnous, des zèbres, des hippopotames et quelques-unes des plus de 500 espèces d’oiseaux de la région. Après une matinée d’observation et un pique-nique, vous quittez le cratère en début d’après-midi et rentrez à Moshi ou à Arusha, où vous arrivez en début de soirée."
+    }
+  }
+}

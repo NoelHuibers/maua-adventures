@@ -1,0 +1,45 @@
+{
+  "title": "Safari Lake Natron und Lake Manyara, 7 Tage",
+  "summary": "Eine siebentägige Safari durch Tarangire, das abgelegene Rift Valley am Lake Natron, die Serengeti, den Ngorongoro-Krater und den Lake Manyara National Park.",
+  "overview": "Diese Safari verbindet die klassischen Parks mit dem abgelegenen Rift Valley rund um den Lake Natron. Nach dem Tarangire National Park fahren Sie an der Bruchstufe des Rift Valley entlang zum Massai-Dorf Ngare Sero am Lake Natron, wo Sie mit einem Massai-Guide zu einem Wasserfall wandern.\n\nVom Lake Natron steigen Sie aus dem Rift Valley hinauf in die Serengeti und verbringen einen ganzen Tag auf der Suche nach den wandernden Herden. Zum Abschluss gibt es eine Pirschfahrt im Ngorongoro-Krater und eine letzte im Lake Manyara National Park auf dem Rückweg nach Moshi oder Arusha.",
+  "days": {
+    "1": {
+      "title": "Ankunft und Abholung am Flughafen",
+      "text": "Unser Fahrer holt Sie am Flughafen ab und bringt Sie zu Ihrer Lodge. Dort bekommen Sie alle Informationen zu Ihrer Reise, essen zu Abend und übernachten.",
+      "stay": "Moshi oder Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Wir holen Sie um 7:00 Uhr in Ihrem Hotel in Moshi oder Arusha ab und fahren in den Tarangire National Park zu Ihrer ersten Pirschfahrt. Der Park ist berühmt für seine Baobabs, seine großen Säugetiere und seine vielen Vogelarten, und er hat eine der größten Elefantenkonzentrationen des Landes. Nach der Pirschfahrt fahren Sie zu Ihrem Campingplatz oder Ihrer Lodge, wo Sie übernachten."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Nach dem Frühstück verlassen Sie das Gebiet von Tarangire und fahren in das Dorf Mto wa Mbu, in dem viele Volksgruppen zusammenleben. Von hier führt eine sehr holprige Schotterstraße mit weiter Sicht an der Bruchstufe des Rift Valley entlang, in der Ferne der Ol Doinyo Lengai, der heilige Berg der Massai. Ziel des Tages ist das Massai-Dorf Ngare Sero im heißen, staubigen Rift Valley. Schon von Weitem sehen Sie vielleicht den rosa Schimmer der Flamingos, die auf dem See fressen und brüten. Am späten Nachmittag wandern Sie mit einem Massai-Guide zu einem nahen Wasserfall und kehren dann zum Abendessen auf Ihren Campingplatz oder in Ihre Lodge zurück.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Nach einem frühen Aufbruch folgen Sie holprigen Pisten mit weiter Sicht, während Ihr Fahrzeug aus dem Rift Valley hinaufklettert, und erreichen bis Mittag die Grasebenen der Serengeti. In der Sprache der Massai bedeutet Serengeti „endlose Ebenen“, und das Grasland reicht tatsächlich bis zum Horizont, übersät mit grasenden Tieren.\n\nIn der Serengeti findet die große jährliche Gnu-Migration statt, wenn riesige Herden auf der Suche nach frischem Gras und Wasser weiterziehen. Nach Ihrer Pirschfahrt übernachten Sie im Norden des Parks.",
+      "stay": "Nördliche Serengeti"
+    },
+    "5": {
+      "title": "Ein ganzer Tag in der Serengeti",
+      "text": "Der ganze Tag gehört der Tierbeobachtung im Serengeti National Park. Wohin Sie fahren, hängt davon ab, wo die wandernden Herden gerade sind, und die Raubtiere folgen ihnen meist dicht. Während der kleinen Regenzeit im November und Dezember ziehen die Herden von den Hügeln im Norden in die Ebenen im Süden. Während der großen Regenzeit von April bis Juni kehren sie nach Norden zurück.\n\nDa die Migration vom Regen abhängt, ändert sich der Aufenthaltsort der Herden von Jahr zu Jahr, doch Ihr Guide weiß, wo man sie am besten sieht. Nach der Pirschfahrt kehren Sie zu Ihrer Lodge oder Ihrem Campingplatz zurück.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "In der Morgendämmerung lassen sich Tiere gut beobachten, deshalb stehen Sie früh für eine Pirschfahrt auf. Zum Frühstück kehren Sie ins Camp zurück und brechen dann zu einer weiteren Pirschfahrt auf. In der Serengeti sehen Sie oft Gnus und Zebras in der Nähe von Löwen und anderen Raubtieren wie Leoparden und Geparden. Nach einem Picknick fahren Sie weiter in die Ngorongoro Conservation Area, wo Sie übernachten.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Ngorongoro-Krater – Karatu",
+      "text": "Nach dem Frühstück bei Tagesanbruch fahren Sie hinunter in den Krater. In der Caldera können Sie Spitzmaulnashörner, Grant- und Thomson-Gazellen, Löwen und Leoparden sehen, in den Wäldern an den Hängen Elefanten und Bergriedböcke. Vielleicht sehen Sie auch Büffel, Tüpfelhyänen und einige der über 500 Vogelarten des Gebiets. Nach einer langen Pirschfahrt und einem Picknick verlassen Sie den Krater am Nachmittag und fahren zu Ihrem Campingplatz oder Ihrer Lodge in Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park und zurück nach Moshi",
+      "text": "Der Lake Manyara National Park ist klein, beherbergt aber mehr als 400 Vogelarten, Wälder voller Affen und Grasebenen. Einen großen Teil des Parks bedeckt der alkalische Lake Manyara, Heimat von Flamingokolonien und anderen Wasservögeln. Neben Giraffen, Flusspferden, Gnus und Impalas in den Ebenen sehen Sie vielleicht Löwen, die in den Bäumen ruhen, und Elefanten, die im Wald an Akazien fressen. Lärmende Trupps von Diademmeerkatzen bevölkern den Wald am See, und Pavianfamilien halten sich an den Straßen auf. Nach der Pirschfahrt kehren Sie am späten Nachmittag nach Arusha oder Moshi zurück."
+    }
+  }
+}

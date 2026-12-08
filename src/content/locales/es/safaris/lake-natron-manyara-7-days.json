@@ -1,0 +1,45 @@
+{
+  "title": "Safari por Lake Natron y Lake Manyara, 7 días",
+  "summary": "Un safari de siete días por Tarangire, el remoto valle del Rift en el Lake Natron, el Serengeti, el cráter del Ngorongoro y el Lake Manyara National Park.",
+  "overview": "Este safari combina los parques clásicos con el remoto valle del Rift alrededor del Lake Natron. Después del Tarangire National Park, recorre el escarpe del Rift hasta la aldea masái de Ngare Sero, en el Lake Natron, donde camina hasta una cascada con un guía masái.\n\nDesde el Lake Natron sube fuera del valle del Rift hasta el Serengeti y pasa un día entero buscando las manadas en migración. Termina con un safari en el cráter del Ngorongoro y un último safari en el Lake Manyara National Park de vuelta a Moshi o Arusha.",
+  "days": {
+    "1": {
+      "title": "Llegada y recogida en el aeropuerto",
+      "text": "Nuestro conductor lo recoge en el aeropuerto y lo lleva a su lodge. Allí recibe toda la información sobre el viaje, cena y pasa la noche.",
+      "stay": "Moshi o Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Lo recogemos en su hotel de Moshi o Arusha a las 7:00 y lo llevamos al Tarangire National Park para su primer safari. El parque es famoso por sus baobabs, sus grandes mamíferos y sus muchas especies de aves, y tiene una de las mayores concentraciones de elefantes del país. Después del safari va a su camping o lodge para pasar la noche."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Después del desayuno deja la zona de Tarangire y se dirige a Mto wa Mbu, un pueblo donde conviven muchos pueblos y culturas. Desde aquí, una pista de grava con muchos baches y amplias vistas recorre el escarpe del Rift, con el Ol Doinyo Lengai, la montaña sagrada de los masáis, a lo lejos. El destino de hoy es la aldea masái de Ngare Sero, en el caluroso y polvoriento valle del Rift. Desde lejos quizá vea el resplandor rosado de los flamencos que se alimentan y crían en el lago. A última hora de la tarde camina con un guía masái hasta una cascada cercana y luego vuelve a su camping o lodge para cenar.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Tras salir temprano, recorre pistas de tierra accidentadas con amplias vistas mientras su vehículo sube fuera del valle del Rift, y llega a las llanuras de hierba del Serengeti hacia el mediodía. En la lengua masái, Serengeti significa «llanuras sin fin», y la pradera realmente se extiende hasta el horizonte, salpicada de animales que pastan.\n\nEn el Serengeti tiene lugar la gran migración anual de los ñus, cuando enormes manadas se desplazan en busca de pastos frescos y agua. Después del safari pasa la noche en el norte del parque.",
+      "stay": "Norte del Serengeti"
+    },
+    "5": {
+      "title": "Día completo en el Serengeti",
+      "text": "Todo el día es para observar la fauna en el Serengeti National Park. Adónde vaya depende de dónde estén las manadas en migración, y los depredadores suelen seguirlas de cerca. Durante las lluvias cortas de noviembre y diciembre, las manadas van de las colinas del norte a las llanuras del sur. Durante las lluvias largas, de abril a junio, vuelven al norte.\n\nComo la migración depende de las lluvias, la ubicación de las manadas cambia de un año a otro, pero su guía sabrá dónde verlas mejor. Después del safari vuelve a su lodge o camping.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "El amanecer es un buen momento para observar la fauna, así que se levanta temprano para un safari matinal. Vuelve al campamento para desayunar y sale de nuevo para otro safari. En el Serengeti se ven a menudo ñus y cebras cerca de leones y otros depredadores, como leopardos y guepardos. Tras un almuerzo de pícnic sigue hasta la Ngorongoro Conservation Area para pasar la noche.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Cráter del Ngorongoro – Karatu",
+      "text": "Después de desayunar al amanecer, baja al cráter. Dentro de la caldera puede ver rinocerontes negros, gacelas de Grant y de Thomson, leones y leopardos, y en el bosque de las laderas, elefantes y reduncas de montaña. Quizá vea también búfalos, hienas manchadas y algunas de las más de 500 especies de aves de la zona. Tras un largo safari y un almuerzo de pícnic, sale del cráter por la tarde y va a su camping o lodge en Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park y regreso a Moshi",
+      "text": "El Lake Manyara National Park es pequeño, pero alberga más de 400 especies de aves, bosques llenos de primates y llanuras de hierba. Gran parte del parque está cubierta por el Lake Manyara, un lago alcalino donde viven colonias de flamencos y otras aves acuáticas. Además de jirafas, hipopótamos, ñus e impalas en las llanuras, quizá vea leones descansando en los árboles y elefantes comiendo acacias en el bosque. Ruidosas tropas de monos azules llenan el bosque cerca del lago, y familias de babuinos rondan las carreteras. Después del safari vuelve a Arusha o Moshi a última hora de la tarde."
+    }
+  }
+}

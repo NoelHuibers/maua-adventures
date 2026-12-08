@@ -1,0 +1,25 @@
+{
+  "title": "Safari Lake Manyara, Ngorongoro et Tarangire, 3 jours",
+  "summary": "Un safari de trois jours avec une journée entière au Lake Manyara National Park, un safari au fond du cratère du Ngorongoro et une demi-journée au Tarangire National Park.",
+  "overview": "Lors de ce safari, vous visitez trois parcs en trois jours. Vous passez une journée entière au Lake Manyara National Park, connu pour ses forêts, ses lions qui grimpent aux arbres et ses flamants. Le lendemain, vous explorez le fond du cratère du Ngorongoro et passez la nuit à Karatu.\n\nLe dernier jour, vous partez pour le Tarangire National Park, célèbre pour ses baobabs et ses grands troupeaux d’éléphants, pour une demi-journée de safari avant de rentrer à Arusha.",
+  "days": {
+    "1": {
+      "title": "Arrivée et accueil à l’aéroport",
+      "text": "Notre chauffeur vous accueille à l’aéroport et vous conduit à votre lodge. Vous y recevez toutes les informations utiles sur votre voyage, vous dînez et passez la nuit.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Nous venons vous chercher à votre hôtel à Moshi ou à Arusha à 8 h et vous conduisons au Lake Manyara National Park pour une journée entière de safari, avec un pique-nique en route. Dès l’entrée du parc, une forêt luxuriante d’acacias et d’acajous donne le ton. Guettez les buffles, les girafes, les impalas, les babouins et les singes bleus.\n\nLe parc est aussi connu pour ses lions qui grimpent aux arbres, mais il faut de la chance pour les voir. À la bonne saison, les flamants teintent la rive de rose. Après le safari, vous rejoignez votre camp ou votre lodge, où le dîner vous attend."
+    },
+    "3": {
+      "title": "Cratère du Ngorongoro",
+      "text": "Après un petit-déjeuner matinal, vous descendez au fond du cratère pour un safari de 3 à 5 heures. Vous pouvez vous attendre à voir des lions, des éléphants, des zèbres, des hippopotames, des flamants, des chacals, des rhinocéros, des antilopes et de nombreux oiseaux : aigles, vautours, cigognes, ibis sacrés, outardes kori, vanneaux armés et hérons.\n\nAprès un pique-nique au Hippo Pool, vous remontez la route raide qui sort du cratère. De là, il faut environ deux heures pour rejoindre votre hébergement à Karatu, où un dîner tout juste préparé vous attend. Reposez-vous bien : demain est le dernier jour de votre safari.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "Le dernier jour commence à 8 h, après le petit-déjeuner. Vous partez pour le Tarangire National Park pour une demi-journée de safari. Le parc est connu pour les baobabs qui ponctuent le paysage et font paraître minuscules les animaux qui se nourrissent à leurs pieds.\n\nLa Tarangire River traverse le cœur du parc, célèbre pour certains des plus grands troupeaux d’éléphants d’Afrique. Vous pourrez aussi voir des lions, des léopards, des guépards, des petits koudous, des buffles, des oryx, des élands, des girafes et des zèbres. En milieu d’après-midi, vous prenez la route d’Arusha, où nous vous déposons à l’endroit de votre choix vers 18 h avant de vous dire au revoir."
+    }
+  }
+}

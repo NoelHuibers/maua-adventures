@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 jours",
+  "summary": "Un court trek de refuge en refuge sur le Mount Meru depuis Momella Gate, avec une montée de nuit vers le sommet et l’observation des animaux aux lacs Momella sur le chemin du retour vers Moshi.",
+  "overview": "Ce court trek vous mène au sommet du Mount Meru depuis Momella Gate, avec des nuits à Miriakamba Hut et à Saddle Hut. Le deuxième après-midi, vous pouvez monter au Little Meru si vous en avez envie.\n\nVous partez vers le sommet vers minuit, revenez à Saddle Hut pour le petit-déjeuner et redescendez jusqu’à Momella Gate le jour même. Sur la route du retour vers Moshi, vous passez par les lacs Momella pour observer les animaux.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Après le petit-déjeuner, vous quittez Moshi vers 8 h 30 et partez pour Momella Gate. Une fois l’enregistrement terminé, vous marchez jusqu’au premier refuge, Miriakamba Hut, avec un pique-nique en chemin.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Après le petit-déjeuner, vous montez jusqu’au deuxième refuge, Saddle Hut. Ce tronçon est beaucoup plus raide que celui du premier jour. L’après-midi, vous pouvez faire l’aller-retour au Little Meru.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Sommet et descente à Momella Gate",
+      "text": "Vous vous levez vers minuit, buvez une tasse de thé et partez vers le sommet du Mount Meru, en franchissant des terrains rocailleux à la montée. Vous revenez ensuite à Saddle Hut pour un petit-déjeuner complet et une courte pause.\n\nVous descendez ensuite par Miriakamba Hut jusqu’à Momella Gate. Sur la route du retour vers Moshi, vous passez par les lacs Momella pour observer les animaux."
+    }
+  },
+  "inclusions": [
+    "Guide professionnel anglophone et ranger du parc",
+    "Équipe de montagne (cuisinier et porteurs)",
+    "Repas indiqués dans le programme",
+    "Eau potable",
+    "Nuits en refuge de montagne",
+    "Tous les droits d’entrée des parcs nationaux",
+    "Tous les transferts mentionnés dans le programme"
+  ],
+  "exclusions": [
+    "Sac de couchage",
+    "Vols",
+    "Activités en option",
+    "Boissons alcoolisées et sodas",
+    "Frais de visa",
+    "Pourboires",
+    "Argent de poche, par exemple pour les souvenirs",
+    "Assurance voyage"
+  ]
+}

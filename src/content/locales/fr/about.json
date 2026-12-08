@@ -1,0 +1,43 @@
+{
+  "title": "À propos",
+  "summary": "Maua Adventures est un voyagiste local basé à Moshi, au pied du Kilimanjaro, qui organise des ascensions, des treks, des safaris et des séjours balnéaires.",
+  "text": "Maua Adventures Limited a été enregistrée le 23 novembre 2016 en vertu du CAP 212 de la République-Unie de Tanzanie, sous le numéro d’enregistrement 131414. Nous sommes un voyagiste responsable basé à Moshi, une petite ville sur les pentes du Kilimanjaro. En tant que guides locaux, nous organisons des ascensions du Kilimanjaro, des treks sur le Mount Meru et l’Ol Doinyo Lengai, des safaris animaliers, des séjours balnéaires et des programmes de tourisme culturel tanzanien. Maua signifie « fleur » en swahili.\n\nSi vous souhaitez soutenir la communauté locale, nous pouvons vous mettre en relation avec les bonnes personnes. Dites-nous ce qui vous intéresse.\n\nLa Tanzanie offre de la faune, des oiseaux et des plages de sable, ainsi que des hébergements de tous types et de tous styles. Certains camps et lodges valent le voyage à eux seuls, presque aussi intéressants que la faune qui les entoure.\n\nNous construisons votre itinéraire autour de vos idées et de vos envies, alors parlez-nous-en.\n\nNous ne fermons pas les yeux sur les problèmes de la Tanzanie. Nous essayons de faire partie de la solution et cherchons de nouvelles façons d’y répondre dans tous les aspects de notre travail quotidien.\n\nNous sommes assez petits pour nous occuper de vous personnellement et assez grands pour garder des prix compétitifs.\n\nNos véhicules de safari peuvent accueillir jusqu’à 7 voyageurs, mais il n’y a en moyenne que 5 personnes par véhicule, vous avez donc de la place. Le toit relevable vous permet de vous lever pour une vue à 360°, et il n’y a pas de limite de kilométrage : nous allons là où se trouve la faune.\n\nDes camps de plage aux lodges de safari, nous avons sélectionné des hébergements de luxe, des hôtels-boutiques cinq étoiles et d’autres adresses en Tanzanie. Pour en savoir plus sur l’un d’eux, appelez-nous. Vous nous trouvez aussi sur [SafariBookings](https://www.safaribookings.com/).\n\nNos chauffeurs-guides ont en moyenne 7 ans d’expérience. Tous sont des Tanzaniens de la région qui parlent couramment anglais, français et espagnol, et la plupart ont des certificats avancés sur la faune obtenus dans des écoles reconnues. Nous choisissons avec soin qui nous embauchons et gardons, et nos guides connaissent leur sujet et travaillent dur.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Directeur général",
+      "bio": "Jackson est le propriétaire de Maua Adventures et a plus de sept ans d’expérience sur le Mount Kilimanjaro, le Mount Meru et l’Ol Doinyo Lengai, ainsi que dans l’organisation de safaris animaliers et de séjours balnéaires. Il a commencé comme porteur sur les montagnes, est devenu responsable de camp puis guide professionnel, et a depuis conduit de nombreux grimpeurs au sommet."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Secrétariat et réservations",
+      "bio": "Lilian est vive et apprend vite. Elle s’occupe de toutes les réservations de vols, d’hôtels et de lodges, et fait toujours les choses à temps."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Guide de safari",
+      "bio": "Les voyageurs se souviennent de Chrispin pour son humour, sa vivacité d’esprit et ses histoires. Il aime la brousse et prend grand soin de ses hôtes."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Guide de montagne",
+      "bio": "Justine est un guide confirmé avec 8 ans d’expérience et a suivi plusieurs formations sur le mal de l’altitude. Il a mené de nombreuses ascensions difficiles, toutes réussies."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Guide de montagne",
+      "bio": "Fadhir est un guide confirmé avec 12 ans d’expérience et a suivi plusieurs formations sur le mal de l’altitude. Il a mené des ascensions par une météo très difficile et des descentes dans le cratère, toutes réussies."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Guide de safari",
+      "bio": ""
+    }
+  ]
+}

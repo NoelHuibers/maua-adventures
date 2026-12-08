@@ -68,12 +68,13 @@ it("a route page shows the facts, the altitude profile, every day and the prices
   await expect(page.getByRole("heading", { name: "Included", exact: true })).toBeVisible();
 });
 
-it("the German route page reads in German with English as fallback for the long text", async ({
-  page,
-}) => {
+it("the German route page reads in German, long text included", async ({ page }) => {
   await page.goto("/de/kilimanjaro/lemosho-8-days");
   await expect(page.locator("html")).toHaveAttribute("lang", "de");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("8 Tage");
+  await expect(
+    page.getByText(/Die Lemosho-Route gehört zu unseren Lieblingsrouten/u),
+  ).toBeVisible();
 });
 
 it("the main navigation reaches every section on a wide screen", async ({ page }) => {

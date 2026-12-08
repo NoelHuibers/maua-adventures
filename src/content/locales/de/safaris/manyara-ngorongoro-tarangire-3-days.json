@@ -1,0 +1,25 @@
+{
+  "title": "Safari Lake Manyara, Ngorongoro und Tarangire, 3 Tage",
+  "summary": "Eine dreitägige Safari mit einem ganzen Tag im Lake Manyara National Park, einer Pirschfahrt auf dem Boden des Ngorongoro-Kraters und einem halben Tag im Tarangire National Park.",
+  "overview": "Auf dieser Safari besuchen Sie drei Parks in drei Tagen. Einen ganzen Tag verbringen Sie im Lake Manyara National Park, bekannt für seine Wälder, die auf Bäume kletternden Löwen und Flamingos. Am nächsten Tag erkunden Sie den Boden des Ngorongoro-Kraters und übernachten in Karatu.\n\nAm letzten Tag fahren Sie in den Tarangire National Park, berühmt für seine Baobabs und großen Elefantenherden, zu einer halbtägigen Pirschfahrt, bevor es zurück nach Arusha geht.",
+  "days": {
+    "1": {
+      "title": "Ankunft und Abholung am Flughafen",
+      "text": "Unser Fahrer holt Sie am Flughafen ab und bringt Sie zu Ihrer Lodge. Dort bekommen Sie alle Informationen zu Ihrer Reise, essen zu Abend und übernachten.",
+      "stay": "Moshi oder Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Wir holen Sie um 8:00 Uhr in Ihrem Hotel in Moshi oder Arusha ab und fahren in den Lake Manyara National Park zu einer ganztägigen Pirschfahrt, mit Picknick unterwegs. Gleich am Parkeingang empfängt Sie üppiger Wald aus Akazien und Mahagonibäumen. Halten Sie Ausschau nach Büffeln, Giraffen, Impalas, Pavianen und Diademmeerkatzen.\n\nDer Park ist auch für seine Löwen bekannt, die auf Bäume klettern, doch um sie zu sehen, braucht es Glück. In der richtigen Jahreszeit färben Flamingos das Ufer rosa. Nach der Pirschfahrt fahren Sie zu Ihrem Camp oder Ihrer Lodge, wo das Abendessen wartet."
+    },
+    "3": {
+      "title": "Ngorongoro-Krater",
+      "text": "Nach einem frühen Frühstück fahren Sie hinunter auf den Kraterboden zu einer Pirschfahrt von 3–5 Stunden. Sie können Löwen, Elefanten, Zebras, Flusspferde, Flamingos, Schakale, Nashörner, Antilopen und viele Vögel erwarten, etwa Adler, Geier, Störche, Heilige Ibisse, Riesentrappen, Waffenkiebitze und Reiher.\n\nNach einem Picknick am Hippo Pool fahren Sie die steile Straße aus dem Krater hinauf. Von dort sind es etwa zwei Stunden bis zu Ihrer Unterkunft in Karatu, wo ein frisch gekochtes Abendessen wartet. Ruhen Sie sich gut aus: Morgen ist der letzte Tag Ihrer Safari.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "Der letzte Tag beginnt um 8:00 Uhr nach dem Frühstück. Sie fahren in den Tarangire National Park zu einer halbtägigen Pirschfahrt. Der Park ist bekannt für die Baobabs, die überall in der Landschaft stehen und die darunter äsenden Tiere klein wirken lassen.\n\nDer Tarangire River fließt mitten durch den Park, der für einige der größten Elefantenherden Afrikas berühmt ist. Sie sehen vielleicht auch Löwen, Leoparden, Geparde, Kleine Kudus, Büffel, Oryxantilopen, Elenantilopen, Giraffen und Zebras. Am Nachmittag geht es Richtung Arusha, wo wir Sie gegen 18:00 Uhr an einem Ort Ihrer Wahl absetzen und uns verabschieden."
+    }
+  }
+}

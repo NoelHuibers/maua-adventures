@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 Tage",
+  "summary": "Eine kurze Hüttentour auf den Mount Meru ab dem Momella Gate, mit einem nächtlichen Gipfelaufstieg und Tierbeobachtung an den Momella-Seen auf dem Rückweg nach Moshi.",
+  "overview": "Diese kurze Tour führt Sie vom Momella Gate auf den Mount Meru, mit Übernachtungen in der Miriakamba Hut und der Saddle Hut. Am zweiten Nachmittag können Sie, wenn Sie Lust haben, auf den Little Meru steigen.\n\nGegen Mitternacht brechen Sie zum Gipfel auf, kehren zum Frühstück zur Saddle Hut zurück und steigen am selben Tag bis zum Momella Gate ab. Auf der Rückfahrt nach Moshi kommen Sie an den Momella-Seen vorbei und können Tiere beobachten.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Nach dem Frühstück verlassen Sie Moshi gegen 8:30 Uhr und fahren zum Momella Gate. Nach der Registrierung wandern Sie zur ersten Hütte, der Miriakamba Hut, mit einem Picknick unterwegs.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Nach dem Frühstück steigen Sie weiter zur zweiten Hütte, der Saddle Hut, auf. Dieser Abschnitt ist deutlich steiler als am ersten Tag. Am Nachmittag können Sie auf den Little Meru steigen und zurückkehren.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Gipfel und Abstieg zum Momella Gate",
+      "text": "Sie stehen gegen Mitternacht auf, trinken einen Tee und brechen zum Gipfel des Mount Meru auf; der Aufstieg führt über felsiges Gelände. Danach kehren Sie zu einem ausgiebigen Frühstück und einer kurzen Pause zur Saddle Hut zurück.\n\nDann steigen Sie über die Miriakamba Hut zum Momella Gate ab. Auf der Rückfahrt nach Moshi kommen Sie an den Momella-Seen vorbei und können Tiere beobachten."
+    }
+  },
+  "inclusions": [
+    "Professioneller, Englisch sprechender Guide und Parkranger",
+    "Team am Berg (Koch und Träger)",
+    "Mahlzeiten laut Reiseverlauf",
+    "Trinkwasser",
+    "Übernachtungen in Berghütten",
+    "Alle Nationalparkgebühren",
+    "Alle im Reiseverlauf genannten Transfers"
+  ],
+  "exclusions": [
+    "Schlafsack",
+    "Flüge",
+    "Optionale Aktivitäten",
+    "Alkoholische Getränke und Softdrinks",
+    "Visagebühren",
+    "Trinkgeld",
+    "Persönliches Taschengeld, etwa für Souvenirs",
+    "Reiseversicherung"
+  ]
+}

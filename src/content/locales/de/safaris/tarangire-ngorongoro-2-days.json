@@ -1,0 +1,21 @@
+{
+  "title": "Safari Tarangire und Ngorongoro, 2 Tage",
+  "summary": "Eine kurze Safari ab Moshi oder Arusha mit einer halbtägigen Pirschfahrt im Tarangire National Park und einem halben Tag auf dem Boden des Ngorongoro-Kraters.",
+  "overview": "Diese kurze Safari bringt zwei Parks in zwei Tagen unter. Nach der Ankunftsnacht fahren Sie in den Tarangire National Park zu einer halbtägigen Pirschfahrt und übernachten in Mto wa Mbu oder Karatu.\n\nAm nächsten Morgen halten Sie am Rand des Ngorongoro-Kraters und fahren dann hinunter auf den Kraterboden zu einer halbtägigen Pirschfahrt, mit guten Chancen auf Nashörner und Löwen, bevor es zurück nach Moshi geht.",
+  "days": {
+    "1": {
+      "title": "Ankunft und Abholung am Flughafen",
+      "text": "Unser Fahrer holt Sie am Flughafen ab und bringt Sie zu Ihrer Lodge. Dort bekommen Sie alle Informationen zu Ihrer Reise, essen zu Abend und übernachten.",
+      "stay": "Moshi oder Arusha"
+    },
+    "2": {
+      "title": "Moshi oder Arusha – Tarangire National Park",
+      "text": "Nach einem frühen Frühstück fahren Sie von Moshi oder Arusha in den Tarangire National Park. Viele Tiere sammeln sich am ganzjährig wasserführenden Tarangire River. Sie machen eine halbtägige Pirschfahrt mit Picknick im Park und fahren am späten Nachmittag weiter zu einem Camp in Mto wa Mbu oder Karatu, wo Sie zu Abend essen und übernachten.",
+      "stay": "Mto wa Mbu oder Karatu"
+    },
+    "3": {
+      "title": "Ngorongoro-Krater und zurück nach Moshi",
+      "text": "Nach einem frühen Frühstück fahren Sie von Mto wa Mbu oder Karatu durch die Ngorongoro Conservation Area. Am Kraterrand halten Sie für die Aussicht und fahren dann hinunter auf den Kraterboden zu einer halbtägigen Pirschfahrt.\n\nNgorongoro ist einer der wenigen Orte der Welt, an denen Sie seltene Nashörner sehen können, dazu Löwenrudel, auch Löwen mit schwarzer Mähne. Wahrscheinlich sehen Sie auch viele andere Tiere und Vögel, etwa Leoparden, Flusspferde, Flamingos, Antilopen und kleine Säugetiere. Nach dem Mittagessen fahren Sie zurück nach Moshi."
+    }
+  }
+}

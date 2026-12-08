@@ -1,0 +1,50 @@
+{
+  "title": "Trekking al Ol Doinyo Lengai y safari, 5 días",
+  "summary": "Un viaje privado de cinco días que combina una subida nocturna al Ol Doinyo Lengai, en el Lake Natron, con safaris en el Lake Manyara National Park y el cráter del Ngorongoro.",
+  "overview": "Este trekking privado empieza y termina en Moshi o Arusha y puede salir cualquier día. Si lo prefiere, también puede empezar y terminar en Dar es Salaam, y podemos reservarle alojamiento adicional y vuelos nacionales. Adaptamos el viaje a lo que usted necesite.\n\nEmpieza con dos noches en un campamento con servicio completo en el Lake Natron, así que el equipo lo monta todo por usted: tiendas para todas las estaciones, para dos personas, con colchón y almohada. Tras la subida nocturna y el amanecer en la cumbre del Ol Doinyo Lengai, viaja a Mto wa Mbu, pasa un día entero de safari en el Lake Manyara National Park y visita el cráter del Ngorongoro de regreso. Puede pasar, con suplemento, al Moivaro Tented Camp en el Lake Natron y al Fanaka Hotel en Mto wa Mbu.",
+  "days": {
+    "1": {
+      "title": "Moshi o Arusha – Lake Natron",
+      "text": "Sale de Moshi o Arusha por la mañana y viaja hasta el Lake Natron. Salvaje y remoto, el lago se extiende al pie del Ol Doinyo Lengai, la «montaña de Dios» de los masáis de la zona. El entorno del Lake Natron es uno de los más duros e impresionantes de África.\n\nCon su guía y un guía masái local camina hasta las cascadas de Engero Sero. El sendero sube serpenteando por un desfiladero sombreado hasta una poza natural entre altas paredes de roca, alimentada por agua de manantial que cae por la roca. Aquí puede darse un baño.\n\nSi lo desea, puede pasar, con suplemento, al Moivaro Tented Camp en el Lake Natron.",
+      "stay": "Campamento con servicio completo, Lake Natron"
+    },
+    "2": {
+      "title": "El Lake Natron y la subida nocturna",
+      "text": "El Lake Natron es uno de los lagos más alcalinos del mundo. Alberga millones de diminutos crustáceos que atraen a miles de flamencos, y es una de las zonas de cría de flamencos más importantes del planeta. Aquí el atractivo es más el paisaje que los animales: la tierra que rodea el lago es seca, vacía y de una belleza extraña.\n\nDespués del desayuno camina sobre el barro reseco hasta la orilla del lago de sosa. Desde allí ve el Ol Doinyo Lengai alzarse sobre colinas y llanuras. Su color gris ceniza recuerda que sigue siendo un volcán activo. Vuelve al campamento para almorzar y pasar una tarde tranquila; luego cena temprano y se retira a descansar en la tienda.\n\nHacia las 23:00 lo despiertan con té o café y un tentempié ligero. Se reúne con su guía de montaña y empieza la subida en la oscuridad.\n\nSi lo desea, puede pasar, con suplemento, al Moivaro Tented Camp en el Lake Natron.",
+      "stay": "Campamento con servicio completo, Lake Natron"
+    },
+    "3": {
+      "title": "Cumbre del Ol Doinyo Lengai y luego Mto wa Mbu",
+      "text": "Sube durante la madrugada y llega a la cumbre a tiempo de ver salir el sol sobre el Gran Valle del Rift. Al norte ve las salinas del Lake Natron y, a lo lejos, la frontera con Kenia. Al este quedan el Kilimanjaro y el valle del Rift, y al sur las tierras altas del Ngorongoro y el cráter del Ngorongoro.\n\nCon su guía explora la cumbre y desayuna de pícnic antes de bajar. Abajo lo espera el almuerzo, y después viaja a Mto wa Mbu.\n\nSi lo desea, puede pasar, con suplemento, al Fanaka Hotel.",
+      "stay": "Fanaka Campsite, Mto wa Mbu"
+    },
+    "4": {
+      "title": "Lake Manyara National Park",
+      "text": "A las 8:00, después del desayuno, sale de Fanaka para pasar un día entero de safari en el Lake Manyara National Park, con almuerzo de pícnic por el camino. Nada más entrar en el parque lo recibe un frondoso bosque de acacias y caobas. Busque búfalos, jirafas, impalas, babuinos y monos azules.\n\nEl parque también es conocido por sus leones que trepan a los árboles, aunque verlos es cuestión de suerte. En la temporada adecuada, los flamencos tiñen de rosa la orilla. Después del safari vuelve al campamento, donde lo espera la cena.",
+      "stay": "Fanaka Campsite, Mto wa Mbu"
+    },
+    "5": {
+      "title": "Cráter del Ngorongoro y regreso a Moshi",
+      "text": "Después de un desayuno temprano viaja a la Ngorongoro Conservation Area. El Ngorongoro es un área de conservación, no un parque nacional: la tierra se gestiona tanto para la fauna como para los masáis, que pastorean su ganado junto a los animales salvajes, así que por el camino podrá ver algo de la vida masái. Tras una parada en la entrada, donde puede aprender más sobre este paisaje volcánico, recorre el borde del cráter y contempla abajo las manadas de ñus y búfalos.\n\nDespués baja al fondo del cráter para un safari de 3–5 horas. Puede esperar leones, elefantes, cebras, hipopótamos, chacales, rinocerontes, antílopes y muchas aves, como águilas, buitres, cigüeñas, ibis sagrados, avutardas kori, avefrías armadas, garzas y flamencos en el lago del cráter.\n\nTras un almuerzo de pícnic en el Hippo Pool, sube por la empinada carretera que sale del cráter y sigue hasta Moshi o Arusha. Hacia las 18:00 lo dejamos en el lugar que elija y nos despedimos."
+    }
+  },
+  "inclusions": [
+    "Traslados de ida y vuelta entre el aeropuerto internacional y Moshi",
+    "Una noche de hotel en Moshi o Arusha",
+    "Vehículo de safari 4x4 alargado con techo elevable para observar la fauna",
+    "Guía de safari profesional",
+    "Tasas de entrada a todos los parques nacionales",
+    "Visita cultural a los masáis, si le interesa",
+    "Tasas del cráter del Ngorongoro",
+    "IVA del 18 % sobre las tasas de entrada",
+    "Todas las comidas y agua potable fría durante el safari",
+    "Impuestos gubernamentales, IVA y cargos por servicio del alojamiento y las comidas incluidas",
+    "Todo el equipo básico de acampada, como tiendas, sillas, mesas y esterillas"
+  ],
+  "exclusions": [
+    "Visado para Tanzania: 50 USD por persona a la llegada, 100 USD para titulares de pasaporte de Estados Unidos o Canadá",
+    "Gastos personales (por ejemplo lavandería, teléfono y bebidas)",
+    "Excursiones opcionales (por ejemplo un vuelo en globo, 570 USD por persona)",
+    "Propinas para su guía de safari y el cocinero"
+  ]
+}

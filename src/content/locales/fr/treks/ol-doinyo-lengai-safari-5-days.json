@@ -1,0 +1,50 @@
+{
+  "title": "Trek de l’Ol Doinyo Lengai et safari, 5 jours",
+  "summary": "Un voyage privé de cinq jours qui associe une montée de nuit sur l’Ol Doinyo Lengai, au Lake Natron, à des safaris au Lake Manyara National Park et dans le cratère du Ngorongoro.",
+  "overview": "Ce trek privé commence et se termine à Moshi ou à Arusha, et peut partir n’importe quel jour. Si vous préférez, il peut aussi commencer et se terminer à Dar es Salaam, et nous pouvons réserver pour vous des nuits supplémentaires et des vols intérieurs. Nous adaptons volontiers le voyage à vos souhaits.\n\nVous commencez par deux nuits dans un camp avec service complet au Lake Natron : l’équipe installe tout pour vous, avec des tentes toutes saisons pour deux personnes, équipées d’un matelas et d’un oreiller. Après la montée de nuit et le lever du soleil au sommet de l’Ol Doinyo Lengai, vous partez pour Mto wa Mbu, passez une journée entière en safari au Lake Manyara National Park et visitez le cratère du Ngorongoro sur le chemin du retour. Vous pouvez opter, avec supplément, pour le Moivaro Tented Camp au Lake Natron et le Fanaka Hotel à Mto wa Mbu.",
+  "days": {
+    "1": {
+      "title": "Moshi ou Arusha – Lake Natron",
+      "text": "Vous quittez Moshi ou Arusha le matin et partez pour le Lake Natron. Sauvage et isolé, le lac s’étend au pied de l’Ol Doinyo Lengai, la « montagne de Dieu » des Massaï de la région. Les terres autour du Lake Natron comptent parmi les plus rudes et les plus saisissantes d’Afrique.\n\nAvec votre guide et un guide massaï local, vous montez jusqu’aux cascades d’Engero Sero. Le sentier serpente dans une gorge ombragée jusqu’à un bassin naturel entre de hautes parois rocheuses, alimenté par une eau de source qui ruisselle sur la roche. Vous pouvez vous y baigner.\n\nSi vous le souhaitez, vous pouvez opter pour le Moivaro Tented Camp au Lake Natron, avec supplément.",
+      "stay": "Camp avec service complet, Lake Natron"
+    },
+    "2": {
+      "title": "Le Lake Natron et la montée de nuit",
+      "text": "Le Lake Natron est l’un des lacs les plus alcalins au monde. Il abrite des millions de minuscules crustacés qui attirent des milliers de flamants, et c’est l’un des sites de reproduction des flamants les plus importants de la planète. Ici, c’est le paysage plus que les animaux qui attire : les terres autour du lac sont sèches, vides et d’une étrange beauté.\n\nAprès le petit-déjeuner, vous marchez sur la boue craquelée jusqu’au bord du lac de soude. De là, vous voyez l’Ol Doinyo Lengai s’élever au-dessus des collines et des plaines. Sa couleur gris cendre rappelle qu’il s’agit toujours d’un volcan actif. Vous rentrez au camp pour le déjeuner et un après-midi tranquille, puis vous dînez tôt et allez vous reposer sous la tente.\n\nVers 23 h, on vous réveille avec du thé ou du café et un en-cas léger. Vous retrouvez votre guide de montagne et commencez l’ascension dans l’obscurité.\n\nSi vous le souhaitez, vous pouvez opter pour le Moivaro Tented Camp au Lake Natron, avec supplément.",
+      "stay": "Camp avec service complet, Lake Natron"
+    },
+    "3": {
+      "title": "Sommet de l’Ol Doinyo Lengai, puis Mto wa Mbu",
+      "text": "Vous montez au petit matin et atteignez le sommet à temps pour voir le soleil se lever sur la vallée du Grand Rift. Au nord, vous voyez les étendues de sel du Lake Natron et, au loin, la frontière kényane. À l’est s’étendent le Kilimanjaro et la vallée du Rift, et au sud les hauts plateaux du Ngorongoro et le cratère du Ngorongoro.\n\nAvec votre guide, vous explorez le sommet et prenez un petit-déjeuner pique-nique avant de redescendre. Le déjeuner vous attend en bas, puis vous partez pour Mto wa Mbu.\n\nSi vous le souhaitez, vous pouvez opter pour le Fanaka Hotel, avec supplément.",
+      "stay": "Fanaka Campsite, Mto wa Mbu"
+    },
+    "4": {
+      "title": "Lake Manyara National Park",
+      "text": "À 8 h, après le petit-déjeuner, vous quittez Fanaka pour une journée entière de safari au Lake Manyara National Park, avec un pique-nique en route. Dès l’entrée du parc, une forêt luxuriante d’acacias et d’acajous donne le ton. Guettez les buffles, les girafes, les impalas, les babouins et les singes bleus.\n\nLe parc est aussi connu pour ses lions qui grimpent aux arbres, mais il faut de la chance pour les voir. À la bonne saison, les flamants teintent la rive de rose. Après le safari, vous rentrez au camp, où le dîner vous attend.",
+      "stay": "Fanaka Campsite, Mto wa Mbu"
+    },
+    "5": {
+      "title": "Cratère du Ngorongoro et retour à Moshi",
+      "text": "Après un petit-déjeuner matinal, vous partez pour la Ngorongoro Conservation Area. Le Ngorongoro est une aire de conservation, pas un parc national : les terres y sont gérées à la fois pour la faune et pour les Massaï, qui font paître leur bétail aux côtés des animaux sauvages. En chemin, vous avez ainsi un aperçu de la vie des Massaï. Après un arrêt à l’entrée, où vous pouvez en apprendre davantage sur ce paysage volcanique, vous longez le bord du cratère et voyez en contrebas les troupeaux de gnous et de buffles.\n\nVous descendez ensuite au fond du cratère pour un safari de 3 à 5 heures. Vous pouvez vous attendre à voir des lions, des éléphants, des zèbres, des hippopotames, des chacals, des rhinocéros, des antilopes et de nombreux oiseaux : aigles, vautours, cigognes, ibis sacrés, outardes kori, vanneaux armés, hérons et flamants sur le lac du cratère.\n\nAprès un pique-nique au Hippo Pool, vous remontez la route raide qui sort du cratère et poursuivez jusqu’à Moshi ou Arusha. Nous vous déposons à l’endroit de votre choix vers 18 h et vous disons au revoir."
+    }
+  },
+  "inclusions": [
+    "Transferts aller et retour entre l’aéroport international et Moshi",
+    "Une nuit d’hôtel à Moshi ou à Arusha",
+    "Véhicule de safari 4x4 rallongé, avec toit relevable pour observer les animaux",
+    "Guide de safari professionnel",
+    "Droits d’entrée de tous les parcs nationaux",
+    "Visite culturelle chez les Massaï, si vous le souhaitez",
+    "Droits d’accès au cratère du Ngorongoro",
+    "TVA de 18 % sur les droits d’entrée",
+    "Tous les repas et de l’eau potable fraîche pendant le safari",
+    "Taxes gouvernementales, TVA et frais de service pour l’hébergement et les repas compris",
+    "Tout l’équipement de camping de base : tentes, chaises, tables et matelas de sol"
+  ],
+  "exclusions": [
+    "Visa pour la Tanzanie : 50 USD par personne à l’arrivée, 100 USD pour les détenteurs d’un passeport américain ou canadien",
+    "Dépenses personnelles (par exemple blanchisserie, téléphone et boissons)",
+    "Excursions en option (par exemple un vol en montgolfière, 570 USD par personne)",
+    "Pourboires pour votre guide de safari et le cuisinier"
+  ]
+}

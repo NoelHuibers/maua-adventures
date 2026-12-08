@@ -1,0 +1,21 @@
+{
+  "title": "Safari Tarangire et Ngorongoro, 2 jours",
+  "summary": "Un safari court depuis Moshi ou Arusha, avec une demi-journée de safari au Tarangire National Park et une demi-journée au fond du cratère du Ngorongoro.",
+  "overview": "Ce safari court réunit deux parcs en deux jours. Après la nuit d’arrivée, vous partez pour le Tarangire National Park pour une demi-journée de safari et passez la nuit à Mto wa Mbu ou à Karatu.\n\nLe lendemain matin, vous vous arrêtez au bord du cratère du Ngorongoro, puis descendez au fond du cratère pour une demi-journée de safari, avec de bonnes chances de voir des rhinocéros et des lions, avant de rentrer à Moshi.",
+  "days": {
+    "1": {
+      "title": "Arrivée et accueil à l’aéroport",
+      "text": "Notre chauffeur vous accueille à l’aéroport et vous conduit à votre lodge. Vous y recevez toutes les informations utiles sur votre voyage, vous dînez et passez la nuit.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Moshi ou Arusha – Tarangire National Park",
+      "text": "Après un petit-déjeuner matinal, vous partez de Moshi ou d’Arusha pour le Tarangire National Park. De nombreux animaux se rassemblent autour des eaux permanentes de la Tarangire River. Vous faites une demi-journée de safari avec pique-nique dans le parc, puis, en fin d’après-midi, vous continuez jusqu’à un camp à Mto wa Mbu ou à Karatu pour le dîner et la nuit.",
+      "stay": "Mto wa Mbu ou Karatu"
+    },
+    "3": {
+      "title": "Cratère du Ngorongoro et retour à Moshi",
+      "text": "Après un petit-déjeuner matinal, vous partez de Mto wa Mbu ou de Karatu et traversez la Ngorongoro Conservation Area. Vous vous arrêtez au bord du cratère pour profiter de la vue, puis descendez au fond du cratère pour une demi-journée de safari.\n\nLe Ngorongoro est l’un des rares endroits au monde où l’on peut voir des rhinocéros, qui sont rares, ainsi que des troupes de lions, dont des lions à crinière noire. Vous verrez sans doute aussi bien d’autres animaux et oiseaux : léopards, hippopotames, flamants, antilopes et petits mammifères. Après le déjeuner, vous rentrez à Moshi."
+    }
+  }
+}

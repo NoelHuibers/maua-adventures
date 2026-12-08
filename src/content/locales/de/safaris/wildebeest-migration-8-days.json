@@ -1,0 +1,45 @@
+{
+  "title": "Gnu-Migration, Safari in 8 Tagen",
+  "summary": "Eine achttägige Safari von Tarangire durch die zentrale Serengeti zum Mara River im Norden, wo die Herden von Mitte Juni bis September den Fluss queren, mit Abschluss im Ngorongoro-Krater.",
+  "overview": "Diese Safari folgt der großen Migration in die nördliche Serengeti. Nach dem Tarangire National Park und dem Seronera-Gebiet in der zentralen Serengeti fahren Sie nach Norden in die Region Kogatende und verbringen zwei ganze Tage am Mara River, den die Herden von Mitte Juni bis September durchqueren.\n\nAuf dem Rückweg fahren Sie durch das Lobo-Gebiet in die zentrale Serengeti und dann weiter in die Ngorongoro Conservation Area zu einer letzten Pirschfahrt im Ngorongoro-Krater, bevor es zurück nach Moshi oder Arusha geht.",
+  "days": {
+    "1": {
+      "title": "Ankunft und Abholung am Flughafen",
+      "text": "Unser Fahrer holt Sie am Flughafen ab und bringt Sie zu Ihrer Lodge. Dort bekommen Sie alle Informationen zu Ihrer Reise, essen zu Abend und übernachten.",
+      "stay": "Moshi oder Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Wir holen Sie um 7:00 Uhr in Ihrem Hotel in Moshi oder Arusha ab und fahren in den Tarangire National Park zu Ihrer ersten Pirschfahrt. Der Park ist berühmt für seine Baobabs, seine großen Säugetiere und seine vielen Vogelarten, und er hat eine der größten Elefantenkonzentrationen des Landes. Nach der Pirschfahrt fahren Sie zu Ihrem Campingplatz oder Ihrer Lodge, wo Sie übernachten."
+    },
+    "3": {
+      "title": "Tarangire – zentrale Serengeti",
+      "text": "Nach dem Frühstück fahren Sie Richtung Serengeti National Park, vorbei an den grünen Hochlandfarmen von Karatu und durch die Ngorongoro Conservation Area. Sie lassen das Hochland hinter sich und fahren hinunter in die Serengeti, deren endlose Ebenen bis zum Horizont reichen.\n\nIhr Ziel ist das Seronera-Gebiet in der Mitte des Parks, einer seiner tierreichsten Lebensräume. Der Seronera River ist eine wichtige Wasserquelle und zieht deshalb die meisten Tierarten der Serengeti an. Sie kommen rechtzeitig zum Mittagessen an, machen am Nachmittag eine Pirschfahrt und fahren dann zu Ihrem Campingplatz oder Ihrer Lodge, wo Sie übernachten.",
+      "stay": "Zentrale Serengeti"
+    },
+    "4": {
+      "title": "Zentrale – nördliche Serengeti",
+      "text": "Nach einem guten Frühstück brechen Sie um 8:00 Uhr auf, erkunden die zentrale Serengeti und fahren dann nach Norden. Auf dem Weg in die Region Kogatende sehen Sie einige der standorttreuen Tiere. Je weiter Sie nach Norden kommen, desto mehr weicht das offene Grasland hügeligem, zerklüftetem Gelände. Die nördliche Serengeti hat viele standorttreue Tiere wie Zebras, Topis, Gazellen, Büffel, Leoparden und Löwen. Unterwegs gibt es ein Picknick und, je nach Ankunftszeit, ein paar Stunden am Mara River. Der Tag endet mit einem herzhaften Abendessen und einer erholsamen Nacht.",
+      "stay": "Nördliche Serengeti"
+    },
+    "5": {
+      "title": "Nördliche Serengeti und Mara River",
+      "text": "Sie verbringen zwei ganze Tage in der nördlichen Serengeti und starten jeden Tag um 8:00 Uhr nach dem Frühstück. Von Mitte Juni bis September ist die Migration in dieser Region, und am Mara River finden die spektakulärsten Flussüberquerungen des Jahres statt. Der Fluss ist tief, reißend und vom Regen gespeist und fordert viele Opfer unter den Gnus: Einige ertrinken, andere werden von lauernden Krokodilen erbeutet. Mit Glück erleben Sie eine Überquerung.\n\nAuf den Spuren der Herden fahren Sie vielleicht auch ins Lobo-Tal mit seinen Wäldern, Ebenen, Hügeln und Granitkuppen (Kopjes). Es ist bekannt für Großkatzen, mit vielen Löwen, Leoparden und Geparden. In der Trockenzeit zieht das ganzjährig vorhandene Wasser viele standorttreue und wandernde Tiere an, was für hervorragende Tierbeobachtungen sorgt.\n\nWährend der ganztägigen Pirschfahrten halten Sie für ein Picknick, und jeder Tag endet mit Abendessen und erholsamer Nachtruhe.",
+      "stay": "Nördliche Serengeti"
+    },
+    "7": {
+      "title": "Nördliche – zentrale Serengeti",
+      "text": "Sie brechen um 8:00 Uhr nach dem Frühstück auf und fahren nach Süden in die zentrale Serengeti. Die etwa vierstündige Fahrt führt Sie vom Tal des Mara River durch Hügelland, das Lobo-Gebiet und Wald zurück ins Seronera-Gebiet, mit Tierbeobachtungen unterwegs. Je näher Sie kommen, desto mehr weicht das hügelige, zerklüftete Gelände wieder offenem Grasland.\n\nDas Seronera-Gebiet ist einer der tierreichsten Lebensräume des Parks. Der Seronera River ist eine wichtige Wasserquelle und zieht deshalb die meisten Tierarten der Serengeti an. Halten Sie Ausschau nach den vielen Löwenrudeln, die hier leben; sie zu beobachten lohnt sich das ganze Jahr. Unterwegs gibt es ein Picknick, und der Tag endet mit Abendessen und erholsamer Nachtruhe.",
+      "stay": "Zentrale Serengeti"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "In der Morgendämmerung lassen sich Tiere gut beobachten, deshalb stehen Sie früh für eine Pirschfahrt auf. Zum Frühstück kehren Sie ins Camp zurück und brechen dann zu einer weiteren Pirschfahrt auf. Im Seronera-Gebiet sehen Sie oft Gnus und Zebras in der Nähe von Löwen und anderen Raubtieren wie Leoparden und Geparden. Nach einem Picknick fahren Sie weiter in die Ngorongoro Conservation Area, wo Sie übernachten.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Ngorongoro-Krater und zurück nach Moshi",
+      "text": "Nach einem frühen Frühstück fahren Sie die steile, schmale Straße hinunter in den Krater. Die Hänge sind bewaldet, doch bald öffnet sich die Landschaft zur Savanne. Mit etwas Glück sehen Sie in nur wenigen Stunden die Big Five (Löwe, Elefant, Büffel, Nashorn und Leopard). Sie sollten auch Warzenschweine, Gnus, Zebras, Flusspferde und einige der über 500 Vogelarten des Gebiets sehen. Nach einem Vormittag der Tierbeobachtung und einem Picknick verlassen Sie den Krater am frühen Nachmittag und fahren zurück nach Moshi oder Arusha, wo Sie am frühen Abend ankommen."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "intro": "Con 5895 m, el Kilimanjaro es la montaña más alta de África. Varias rutas llevan a la cumbre, cada una con su propio punto de partida, su paisaje y su número de días. Todos los ascensos empiezan y terminan en Moshi, con una noche de hotel antes y otra después de la montaña. Compare las rutas a continuación y abra una para ver el programa día a día.",
+  "arrival": "Una persona de Maua Adventures lo recoge en el Kilimanjaro International Airport (JRO) y lo lleva a su hotel en Moshi. Su guía le explica el ascenso y revisa su equipo para asegurarse de que tenga todo lo necesario para la montaña. Lo que le falte puede alquilarlo ese mismo día.",
+  "departure": "Este día queda libre para descansar después del ascenso antes del vuelo de regreso. Según la hora de su vuelo, puede recorrer Moshi y comprar recuerdos antes de ir al aeropuerto.\n\nSi quiere conocer más de Tanzania, puede añadir un safari o una estancia en Zanzibar.",
+  "inclusions": [
+    "Traslados privados entre el Kilimanjaro International Airport y su alojamiento en Moshi",
+    "2 noches de alojamiento en Moshi",
+    "Transporte de ida y vuelta hasta la entrada del parque",
+    "Tasas de entrada al parque",
+    "Tasas de acampada",
+    "Tasas de rescate de Team Kilimanjaro",
+    "IVA del 18 % sobre el precio del circuito y los servicios",
+    "Tiendas de montaña para 4 estaciones",
+    "Esterillas de doble capa",
+    "3 comidas calientes al día en la montaña",
+    "Suficiente agua potable tratada y filtrada durante todo el ascenso",
+    "Agua caliente para lavarse",
+    "Salarios justos para el equipo de montaña, según lo aprobado por la Kilimanjaro National Park Authority (KINAPA) y la Kilimanjaro Association of Tour Operators (KIATO)",
+    "Impuestos gubernamentales",
+    "Botellas de oxígeno portátiles y pulsioxímetro",
+    "Botiquín de primeros auxilios para emergencias"
+  ],
+  "exclusions": [
+    "Almuerzos, cenas y bebidas en el hotel antes y después del ascenso",
+    "Seguro de viaje",
+    "Inodoro portátil con cisterna y tienda aseo (disponible por 70 USD adicionales para todo el ascenso)",
+    "Vuelos",
+    "Lavandería (disponible en el hotel)",
+    "Artículos personales y de aseo",
+    "Propinas para guías, porteadores y cocinero"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Desde el oeste, por Londorossi Gate",
+      "difficulty": "Tranquila y bonita, con una aclimatación gradual",
+      "success": "Alta tasa de éxito en la cumbre; 8 días son mejores para la aclimatación"
+    },
+    "machame": {
+      "approach": "Desde el suroeste, por Machame Gate",
+      "difficulty": "Más dura que Marangu: senderos más empinados y jornadas más largas",
+      "success": "Una de las tasas de éxito más altas, gracias a un perfil que permite subir alto y dormir más bajo"
+    },
+    "marangu": {
+      "approach": "Desde el sureste, por Marangu Gate",
+      "difficulty": "No tan fácil como dice su fama; la única ruta con refugios",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Desde el oeste, con salida en lo alto de la meseta de Shira, a unos 3600 m",
+      "difficulty": "Poco recomendable sin experiencia en altitud, porque empieza muy alto",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Desde el noreste, cerca de la frontera con Kenia",
+      "difficulty": "La ruta con tiendas más fácil hasta Uhuru Peak",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Desde el sur, por Umbwe Gate",
+      "difficulty": "La ruta más empinada y exigente; solo para senderistas fuertes",
+      "success": "Tasa de éxito más baja, porque el ascenso rápido deja poco tiempo para aclimatarse"
+    },
+    "northern-circuit": {
+      "approach": "Desde el oeste, por Londorossi Gate, y luego rodeando las laderas norte",
+      "difficulty": "Media; larga, pero con el mayor tiempo para aclimatarse",
+      "success": "La mejor aclimatación y la tasa de éxito en la cumbre más alta"
+    }
+  },
+  "hotelNote": "¿Tiene un presupuesto ajustado? Puede pedir un alojamiento más económico o un paquete sin alojamiento.",
+  "tipping": "El Kilimanjaro Porters Assistance Project publica recomendaciones de propinas para guías, porteadores y cocineros.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

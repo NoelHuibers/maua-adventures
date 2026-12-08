@@ -1,74 +1,74 @@
 {
   "/": {
     "title": "Kilimanjaro et safaris depuis Moshi | Maua Adventures",
-    "description": "Agence locale à Moshi, Tanzanie : le Kilimanjaro par sept voies, treks au Mount Meru et à l’Ol Doinyo Lengai, safaris et Zanzibar."
+    "description": "Agence locale à Moshi, Tanzanie : le Kilimanjaro par sept voies, treks au Mount Meru et à l’Ol Doinyo Lengai, safaris et Zanzibar."
   },
   "/kilimanjaro": {
-    "title": "Gravir le Kilimanjaro : les sept voies comparées",
-    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe et Northern Circuit côte à côte : jours, distance, difficulté et prix. Départ de Moshi."
+    "title": "Gravir le Kilimanjaro : les sept voies comparées",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe et Northern Circuit côte à côte : jours, distance, difficulté et prix. Départ de Moshi."
   },
   "/kilimanjaro/lemosho-8-days": {
-    "title": "Voie Lemosho en 8 jours : ascension du Kilimanjaro",
-    "description": "Le Kilimanjaro par la voie Lemosho en 8 jours : forêt tropicale, plateau de Shira, Barranco Wall et sommet depuis Barafu. Notre choix sur cette voie."
+    "title": "Voie Lemosho en 8 jours : ascension du Kilimanjaro",
+    "description": "Le Kilimanjaro par la voie Lemosho en 8 jours : forêt tropicale, plateau de Shira, Barranco Wall et sommet depuis Barafu. Notre choix sur cette voie."
   },
   "/kilimanjaro/lemosho-7-days": {
-    "title": "Voie Lemosho en 7 jours : ascension du Kilimanjaro",
-    "description": "La voie Lemosho en 7 jours : départ par l’ouest, plus calme, puis le plateau de Shira et le Southern Circuit jusqu’à Uhuru Peak. Programme et prix."
+    "title": "Voie Lemosho en 7 jours : ascension du Kilimanjaro",
+    "description": "La voie Lemosho en 7 jours : départ par l’ouest, plus calme, puis le plateau de Shira et le Southern Circuit jusqu’à Uhuru Peak. Programme et prix."
   },
   "/kilimanjaro/machame-7-days": {
-    "title": "Voie Machame en 7 jours : ascension du Kilimanjaro",
-    "description": "La voie Machame en 7 jours : forêt, Lava Tower, Barranco Wall et une nuit à Karanga pour s’acclimater avant le sommet. Programme et prix."
+    "title": "Voie Machame en 7 jours : ascension du Kilimanjaro",
+    "description": "La voie Machame en 7 jours : forêt, Lava Tower, Barranco Wall et une nuit à Karanga pour s’acclimater avant le sommet. Programme et prix."
   },
   "/kilimanjaro/machame-6-days": {
-    "title": "Voie Machame en 6 jours : ascension du Kilimanjaro",
-    "description": "La voie Machame en 6 jours, de Barranco directement à Barafu : la version courte de la voie la plus fréquentée du Kilimanjaro. Programme et prix."
+    "title": "Voie Machame en 6 jours : ascension du Kilimanjaro",
+    "description": "La voie Machame en 6 jours, de Barranco directement à Barafu : la version courte de la voie la plus fréquentée du Kilimanjaro. Programme et prix."
   },
   "/kilimanjaro/shira-7-days": {
-    "title": "Voie Shira en 7 jours : ascension du Kilimanjaro",
-    "description": "La voie Shira en 7 jours : départ en haut du plateau de Shira, vers 3 600 m, puis Lava Tower et Barranco Wall jusqu’à Uhuru Peak. Programme et prix."
+    "title": "Voie Shira en 7 jours : ascension du Kilimanjaro",
+    "description": "La voie Shira en 7 jours : départ en haut du plateau de Shira, vers 3 600 m, puis Lava Tower et Barranco Wall jusqu’à Uhuru Peak. Programme et prix."
   },
   "/kilimanjaro/umbwe-6-days": {
-    "title": "Voie Umbwe en 6 jours : ascension du Kilimanjaro",
+    "title": "Voie Umbwe en 6 jours : ascension du Kilimanjaro",
     "description": "La voie Umbwe en 6 jours, la plus raide du Kilimanjaro, par le Western Breach avec une nuit dans le cratère sommital. Pour marcheurs en forme."
   },
   "/kilimanjaro/marangu-5-days": {
-    "title": "Voie Marangu en 5 jours : le Kilimanjaro en refuges",
-    "description": "La voie Marangu en 5 jours, la seule du Kilimanjaro avec des refuges au lieu de tentes, aller et retour par la porte de Marangu. Programme et prix."
+    "title": "Voie Marangu en 5 jours : le Kilimanjaro en refuges",
+    "description": "La voie Marangu en 5 jours, la seule du Kilimanjaro avec des refuges au lieu de tentes, aller et retour par le Marangu Gate. Programme et prix."
   },
   "/kilimanjaro/rongai-7-days": {
-    "title": "Voie Rongai en 7 jours : ascension du Kilimanjaro",
+    "title": "Voie Rongai en 7 jours : ascension du Kilimanjaro",
     "description": "La voie Rongai en 7 jours depuis le nord-est, près de la frontière kényane, avec une nuit au Mawenzi Tarn et la descente par Marangu."
   },
   "/kilimanjaro/northern-circuit-9-days": {
-    "title": "Northern Circuit en 9 jours : ascension du Kilimanjaro",
-    "description": "La plus longue voie du Kilimanjaro : neuf jours depuis le départ Lemosho à l’ouest, par les pentes nord, avec une nuit de plus à Moir Camp."
+    "title": "Northern Circuit en 9 jours : ascension du Kilimanjaro",
+    "description": "La plus longue voie du Kilimanjaro : neuf jours depuis le départ Lemosho à l’ouest, par les pentes nord, avec une nuit de plus à Moir Camp."
   },
   "/kilimanjaro/northern-circuit-8-days": {
-    "title": "Northern Circuit en 8 jours : ascension du Kilimanjaro",
-    "description": "Huit jours sur les pentes nord, plus calmes, depuis la porte de Londorossi, avec l’assaut final depuis School Hut. Programme et prix."
+    "title": "Northern Circuit en 8 jours : ascension du Kilimanjaro",
+    "description": "Huit jours sur les pentes nord, plus calmes, depuis le Londorossi Gate, avec l’assaut final depuis School Hut. Programme et prix."
   },
   "/kilimanjaro/faq": {
-    "title": "Kilimanjaro : questions fréquentes",
-    "description": "Nos réponses aux questions les plus courantes : mal des montagnes, meilleure saison et meilleure voie, équipement, pourboires, guides et safaris."
+    "title": "Kilimanjaro : questions fréquentes",
+    "description": "Nos réponses aux questions les plus courantes : mal des montagnes, meilleure saison et meilleure voie, équipement, pourboires, guides et safaris."
   },
   "/kilimanjaro/packing-list": {
     "title": "Liste de bagages pour le Kilimanjaro",
-    "description": "Le sac pour le Kilimanjaro : vêtements en couches, chaussures, sac de couchage et petit matériel : l’indispensable et ce qui se loue à Moshi."
+    "description": "Le sac pour le Kilimanjaro : vêtements en couches, chaussures, sac de couchage et petit matériel : l’indispensable et ce qui se loue à Moshi."
   },
   "/kilimanjaro/preparation": {
     "title": "Préparer l’ascension du Kilimanjaro",
-    "description": "Préparez votre ascension : les meilleurs mois, le choix de la voie, le nombre de jours nécessaires et l’entraînement dans les mois qui précèdent."
+    "description": "Préparez votre ascension : les meilleurs mois, le choix de la voie, le nombre de jours nécessaires et l’entraînement dans les mois qui précèdent."
   },
   "/kilimanjaro/preparation/when-to-climb": {
-    "title": "Quand gravir le Kilimanjaro ?",
+    "title": "Quand gravir le Kilimanjaro ?",
     "description": "Le Kilimanjaro se gravit toute l’année, idéalement de janvier à mars et de juin à octobre. Ce qui vous attend en saison sèche et en saison des pluies."
   },
   "/kilimanjaro/preparation/which-route": {
-    "title": "Quelle voie choisir sur le Kilimanjaro ?",
+    "title": "Quelle voie choisir sur le Kilimanjaro ?",
     "description": "Comment les voies du Kilimanjaro diffèrent par les paysages, la fréquentation, la difficulté et l’acclimatation, et laquelle convient à votre temps."
   },
   "/kilimanjaro/preparation/how-many-days": {
-    "title": "Combien de jours pour le Kilimanjaro ?",
+    "title": "Combien de jours pour le Kilimanjaro ?",
     "description": "La plupart des grimpeurs ont besoin de sept à neuf jours pour bien s’acclimater. Pourquoi des jours en plus augmentent vos chances au sommet."
   },
   "/kilimanjaro/preparation/physical-training": {
@@ -77,31 +77,31 @@
   },
   "/kilimanjaro/join-a-group": {
     "title": "Gravir le Kilimanjaro en groupe",
-    "description": "Des départs fixes depuis Moshi pour partager l’ascension du Kilimanjaro avec d’autres voyageurs : dates, voies et réservation d’une place."
+    "description": "Des départs fixes depuis Moshi pour partager l’ascension du Kilimanjaro avec d’autres voyageurs : dates, voies et réservation d’une place."
   },
   "/treks": {
     "title": "Treks au Mount Meru et à l’Ol Doinyo Lengai",
-    "description": "D’autres treks avec nos guides de Moshi : Mount Meru en 3 ou 4 jours, le volcan Ol Doinyo Lengai au Lake Natron et les hauts plateaux du Ngorongoro."
+    "description": "D’autres treks avec nos guides de Moshi : Mount Meru en 3 ou 4 jours, le volcan Ol Doinyo Lengai au Lake Natron et les hauts plateaux du Ngorongoro."
   },
   "/treks/mount-meru-3-days": {
     "title": "Trek du Mount Meru en 3 jours",
-    "description": "Une courte ascension en refuges du Mount Meru depuis la porte de Momella, avec montée de nuit vers le sommet et faune aux lacs Momella. Programme et prix."
+    "description": "Une courte ascension en refuges du Mount Meru depuis le Momella Gate, avec montée de nuit vers le sommet et faune aux lacs Momella. Programme et prix."
   },
   "/treks/mount-meru-4-days": {
     "title": "Trek du Mount Meru en 4 jours",
-    "description": "Quatre jours sur le Mount Meru depuis la porte de Momella : lever du soleil sur Socialist Peak, Little Meru en option et de la faune à pied."
+    "description": "Quatre jours sur le Mount Meru depuis le Momella Gate : lever du soleil sur Socialist Peak, Little Meru en option et de la faune à pied."
   },
   "/treks/ol-doinyo-lengai-3-days": {
     "title": "Trek de l’Ol Doinyo Lengai au Lake Natron, 3 jours",
-    "description": "Un trek privé de trois jours depuis Moshi ou Arusha au Lake Natron : marche à la cascade, montée de nuit sur le volcan actif et lever du soleil au sommet."
+    "description": "Un trek privé de trois jours depuis Moshi ou Arusha au Lake Natron : marche à la cascade, montée de nuit sur le volcan actif et lever du soleil au sommet."
   },
   "/treks/ol-doinyo-lengai-safari-5-days": {
     "title": "Trek de l’Ol Doinyo Lengai et safari, 5 jours",
-    "description": "Cinq jours : la montée nocturne de l’Ol Doinyo Lengai au Lake Natron, puis des safaris au Lake Manyara National Park et dans le cratère du Ngorongoro."
+    "description": "Cinq jours : la montée nocturne de l’Ol Doinyo Lengai au Lake Natron, puis des safaris au Lake Manyara National Park et dans le cratère du Ngorongoro."
   },
   "/treks/ngorongoro-conservation-area": {
     "title": "Trek dans la Ngorongoro Conservation Area",
-    "description": "Marche et safari sur les hauts plateaux du Ngorongoro : une journée dans le cratère, l’Olmoti, la descente à Empakaai et un village massaï."
+    "description": "Marche et safari sur les hauts plateaux du Ngorongoro : une journée dans le cratère, l’Olmoti, la descente à Empakaai et un village massaï."
   },
   "/safaris": {
     "title": "Safaris en Tanzanie depuis Moshi et Arusha",
@@ -109,42 +109,42 @@
   },
   "/safaris/tarangire-ngorongoro-2-days": {
     "title": "Safari Tarangire et Ngorongoro en 2 jours",
-    "description": "Un safari court depuis Moshi ou Arusha : une demi-journée au Tarangire National Park et une demi-journée au fond du cratère du Ngorongoro."
+    "description": "Un safari court depuis Moshi ou Arusha : une demi-journée au Tarangire National Park et une demi-journée au fond du cratère du Ngorongoro."
   },
   "/safaris/manyara-ngorongoro-tarangire-3-days": {
-    "title": "Safari Lake Manyara, Ngorongoro, Tarangire : 3 jours",
-    "description": "Trois jours de safari : une journée entière au Lake Manyara National Park, le fond du cratère du Ngorongoro et une demi-journée à Tarangire."
+    "title": "Safari Lake Manyara, Ngorongoro, Tarangire : 3 jours",
+    "description": "Trois jours de safari : une journée entière au Lake Manyara National Park, le fond du cratère du Ngorongoro et une demi-journée à Tarangire."
   },
   "/safaris/tarangire-serengeti-ngorongoro-4-days": {
-    "title": "Safari Tarangire, Serengeti, Ngorongoro : 4 jours",
+    "title": "Safari Tarangire, Serengeti, Ngorongoro : 4 jours",
     "description": "Quatre jours au Tarangire National Park, dans la zone de Seronera au centre du Serengeti et dans le cratère du Ngorongoro. Programme et prix."
   },
   "/safaris/tarangire-serengeti-ngorongoro-5-days": {
-    "title": "Safari Tarangire, Serengeti, Ngorongoro : 5 jours",
+    "title": "Safari Tarangire, Serengeti, Ngorongoro : 5 jours",
     "description": "Cinq jours avec deux journées complètes dans le Serengeti et une chance de voir la grande migration, plus Tarangire et le Ngorongoro."
   },
   "/safaris/serengeti-migration-6-days": {
-    "title": "Migration du Serengeti : safari camping en 6 jours",
-    "description": "Un safari camping de six jours depuis Arusha : Tarangire, Lake Manyara, le Serengeti et le cratère du Ngorongoro, fin au Kilimanjaro Airport."
+    "title": "Migration du Serengeti : safari camping en 6 jours",
+    "description": "Un safari camping de six jours depuis Arusha : Tarangire, Lake Manyara, le Serengeti et le cratère du Ngorongoro, fin au Kilimanjaro Airport."
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "Safari Lake Natron et Lake Manyara en 7 jours",
     "description": "Sept jours entre Tarangire, la vallée du Rift isolée au Lake Natron, le Serengeti, le cratère du Ngorongoro et le Lake Manyara National Park."
   },
   "/safaris/wildebeest-migration-8-days": {
-    "title": "Migration des gnous : safari en 8 jours",
+    "title": "Migration des gnous : safari en 8 jours",
     "description": "Huit jours de Tarangire au Serengeti central jusqu’à la Mara River, que les troupeaux traversent de mi-juin à septembre, puis le Ngorongoro."
   },
   "/day-trips": {
     "title": "Excursions d’une journée depuis Moshi",
-    "description": "Excursions à la journée depuis Moshi : les cascades de Materuni et les caféières, les sources de Chemka et des safaris à Tarangire et au Ngorongoro."
+    "description": "Excursions à la journée depuis Moshi : les cascades de Materuni et les caféières, les sources de Chemka et des safaris à Tarangire et au Ngorongoro."
   },
   "/day-trips/materuni-waterfalls": {
-    "title": "Cascades de Materuni : randonnée depuis Moshi",
+    "title": "Cascades de Materuni : randonnée depuis Moshi",
     "description": "Une randonnée guidée entre villages chagga, bananiers, caféiers et forêt, sur les pentes basses du Kilimanjaro, jusqu’aux cascades de Materuni."
   },
   "/day-trips/chemka-hot-springs": {
-    "title": "Chemka Hot Springs : excursion depuis Moshi",
+    "title": "Chemka Hot Springs : excursion depuis Moshi",
     "description": "Une journée aux Chemka Hot Springs, un bassin chaud et limpide sous les palmiers et les figuiers, dans la plaine sèche au pied du Kilimanjaro."
   },
   "/day-trips/tarangire": {
@@ -157,7 +157,7 @@
   },
   "/zanzibar": {
     "title": "Séjour plage à Zanzibar",
-    "description": "Zanzibar après l’ascension ou le safari : plages de sable corallien, récifs pour la plongée et le snorkeling, et la vieille ville de Stone Town."
+    "description": "Zanzibar après l’ascension ou le safari : plages de sable corallien, récifs pour la plongée et le snorkeling, et la vieille ville de Stone Town."
   },
   "/about": {
     "title": "À propos de Maua Adventures, agence à Moshi",
@@ -169,7 +169,7 @@
   },
   "/travel-documents": {
     "title": "Documents de voyage pour la Tanzanie",
-    "description": "Passeport, visa, fièvre jaune, assurance et argent : les documents et l’essentiel à prévoir pour une ascension du Kilimanjaro ou un safari en Tanzanie."
+    "description": "Passeport, visa, fièvre jaune, assurance et argent : les documents et l’essentiel à prévoir pour une ascension du Kilimanjaro ou un safari en Tanzanie."
   },
   "/terms": {
     "title": "Conditions générales",

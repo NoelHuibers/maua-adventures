@@ -1,0 +1,39 @@
+{
+  "title": "Trekking am Ol Doinyo Lengai, 3 Tage",
+  "summary": "Eine private Dreitagestour ab Moshi oder Arusha zum Lake Natron, mit einer Wanderung zum Wasserfall, einem nächtlichen Aufstieg auf den Ol Doinyo Lengai und Sonnenaufgang auf dem Gipfel.",
+  "overview": "Diese private Tour beginnt und endet in Moshi oder Arusha und ist an jedem Tag möglich. Auf Wunsch kann sie auch in Dar es Salaam beginnen und enden; zusätzliche Unterkünfte und Inlandsflüge buchen wir gern für Sie. Wir passen die Reise gern an Ihre Wünsche an.\n\nSie übernachten in einem voll betreuten Zeltcamp am Lake Natron, das Team baut also alles für Sie auf: Ganzjahreszelte für zwei Personen mit Matratze und Kissen. Gegen Aufpreis können Sie ins Moivaro Tented Camp am Lake Natron wechseln. Die Höhepunkte sind die wilde, abgelegene Landschaft rund um den Lake Natron und der Sonnenaufgang auf dem Gipfel des Ol Doinyo Lengai.",
+  "days": {
+    "1": {
+      "title": "Moshi oder Arusha – Lake Natron",
+      "text": "Am Morgen verlassen Sie Moshi oder Arusha und fahren zum Lake Natron. Wild und abgelegen liegt der See am Fuß des Ol Doinyo Lengai, des „Bergs Gottes“ der örtlichen Massai. Die Landschaft rund um den Lake Natron gehört zu den rauesten und eindrucksvollsten Afrikas.\n\nMit Ihrem Guide und einem einheimischen Massai-Guide wandern Sie zu den Engero-Sero-Wasserfällen. Der Weg windet sich durch eine schattige Schlucht hinauf zu einem natürlichen Becken zwischen steilen Felswänden, gespeist von Quellwasser, das über den Fels herabstürzt. Hier können Sie baden.\n\nWenn Sie möchten, können Sie gegen Aufpreis ins Moivaro Tented Camp am Lake Natron wechseln.",
+      "stay": "Betreutes Zeltcamp, Lake Natron"
+    },
+    "2": {
+      "title": "Lake Natron und der Nachtaufstieg",
+      "text": "Der Lake Natron ist einer der alkalischsten Seen der Welt. In ihm leben Millionen winziger Krebstiere, die Tausende Flamingos anlocken, und er ist einer der wichtigsten Brutplätze für Flamingos weltweit. Was hier beeindruckt, ist eher die Landschaft als die Tierwelt: Das Land rund um den See ist trocken, leer und von eigenartiger Schönheit.\n\nNach dem Frühstück gehen Sie über den getrockneten Schlamm zum Ufer des Natronsees. Von dort blicken Sie zurück auf den Ol Doinyo Lengai, der sich über Hügel und Ebenen erhebt. Seine aschgraue Farbe erinnert daran, dass er noch immer ein aktiver Vulkan ist. Zum Mittagessen und für einen ruhigen Nachmittag sind Sie zurück im Camp, essen früh zu Abend und legen sich dann im Zelt hin.\n\nGegen 23 Uhr werden Sie mit Tee oder Kaffee und einem kleinen Snack geweckt. Sie treffen Ihren Bergführer und beginnen den Aufstieg im Dunkeln.\n\nWenn Sie möchten, können Sie gegen Aufpreis ins Moivaro Tented Camp am Lake Natron wechseln.",
+      "stay": "Betreutes Zeltcamp, Lake Natron"
+    },
+    "3": {
+      "title": "Gipfel des Ol Doinyo Lengai und zurück nach Moshi",
+      "text": "Sie steigen in den frühen Morgenstunden auf und erreichen den Gipfel rechtzeitig, um die Sonne über dem Großen Afrikanischen Grabenbruch aufgehen zu sehen. Im Norden sehen Sie die Salzflächen des Lake Natron und in der Ferne die Grenze zu Kenia. Im Osten liegen der Kilimanjaro und das Rift Valley, im Süden das Ngorongoro-Hochland und der Ngorongoro-Krater.\n\nMit Ihrem Guide erkunden Sie den Gipfel und frühstücken dort aus dem Picknickkorb, bevor Sie absteigen. Unten wartet das Mittagessen, danach fahren Sie zurück nach Moshi oder Arusha, wo die Reise endet."
+    }
+  },
+  "inclusions": [
+    "Transfers in beide Richtungen zwischen dem internationalen Flughafen und Moshi",
+    "Eine Hotelübernachtung in Moshi oder Arusha",
+    "Verlängerter Safari-Geländewagen (4x4) mit Hubdach zur Tierbeobachtung",
+    "Professioneller Safari-Guide",
+    "Eintrittsgebühren für alle Nationalparks",
+    "Kulturbesuch bei den Massai, wenn Sie möchten",
+    "18 % MwSt. auf die Eintrittsgebühren",
+    "Alle Mahlzeiten und kaltes Trinkwasser während der Safari",
+    "Staatliche Steuern, MwSt. und Servicegebühren für Unterkünfte und enthaltene Mahlzeiten",
+    "Die gesamte Grundausrüstung zum Campen, etwa Zelte, Stühle, Tische und Isomatten"
+  ],
+  "exclusions": [
+    "Visum für Tansania: 50 USD pro Person bei Einreise, 100 USD für Inhaber eines US-amerikanischen oder kanadischen Passes",
+    "Persönliche Ausgaben (etwa Wäsche, Telefon und Getränke)",
+    "Optionale Ausflüge (etwa eine Ballonfahrt, 570 USD pro Person)",
+    "Trinkgeld für Ihren Safari-Guide und den Koch"
+  ]
+}

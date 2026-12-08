@@ -1,0 +1,45 @@
+{
+  "title": "Safari de la migración de los ñus, 8 días",
+  "summary": "Un safari de ocho días desde Tarangire por el Serengeti central hasta el Mara River, en el norte, donde las manadas cruzan de mediados de junio a septiembre, con final en el cráter del Ngorongoro.",
+  "overview": "Este safari sigue la gran migración hasta el norte del Serengeti. Después del Tarangire National Park y la zona de Seronera, en el Serengeti central, viaja al norte hacia la región de Kogatende y pasa dos días enteros alrededor del Mara River, que las manadas cruzan de mediados de junio a septiembre.\n\nA la vuelta pasa por la zona de Lobo hasta el Serengeti central y luego cruza a la Ngorongoro Conservation Area para un último safari en el cráter del Ngorongoro antes de volver a Moshi o Arusha.",
+  "days": {
+    "1": {
+      "title": "Llegada y recogida en el aeropuerto",
+      "text": "Nuestro conductor lo recoge en el aeropuerto y lo lleva a su lodge. Allí recibe toda la información sobre el viaje, cena y pasa la noche.",
+      "stay": "Moshi o Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Lo recogemos en su hotel de Moshi o Arusha a las 7:00 y lo llevamos al Tarangire National Park para su primer safari. El parque es famoso por sus baobabs, sus grandes mamíferos y sus muchas especies de aves, y tiene una de las mayores concentraciones de elefantes del país. Después del safari va a su camping o lodge para pasar la noche."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti central",
+      "text": "Después del desayuno viaja hacia el Serengeti National Park, entre las verdes granjas de las tierras altas de Karatu y a través de la Ngorongoro Conservation Area. Dejando atrás las tierras altas, baja al Serengeti, con sus llanuras infinitas que se extienden hasta el horizonte.\n\nSe dirige a la zona de Seronera, en el centro del parque, uno de sus hábitats con más fauna. El Seronera River es una fuente de agua importante, por lo que la zona atrae a la mayoría de las especies del Serengeti. Llega a tiempo para almorzar, hace un safari por la tarde y luego va a su camping o lodge para pasar la noche.",
+      "stay": "Serengeti central"
+    },
+    "4": {
+      "title": "Del Serengeti central al norte",
+      "text": "Sale a las 8:00 tras un buen desayuno, explora el Serengeti central y luego avanza hacia el norte. De camino a la región de Kogatende ve parte de la fauna residente. Al acercarse al norte, la pradera abierta da paso a un terreno más ondulado y quebrado. El norte del Serengeti tiene mucha fauna residente, como cebras, topis, gacelas, búfalos, leopardos y leones. Almuerza de pícnic por el camino y, según la hora de llegada, pasa unas horas junto al Mara River. El día termina con una cena abundante y una buena noche de descanso.",
+      "stay": "Norte del Serengeti"
+    },
+    "5": {
+      "title": "Norte del Serengeti y el Mara River",
+      "text": "Pasa dos días enteros en el norte del Serengeti y sale cada día a las 8:00, después del desayuno. De mediados de junio a septiembre la migración está en esta región, y en el Mara River se producen los cruces de río más espectaculares del año. El río es profundo, rápido y crecido por las lluvias, y se cobra muchas vidas entre los ñus: algunos se ahogan y otros caen presa de los cocodrilos que los esperan. Con suerte verá un cruce.\n\nSiguiendo a las manadas, quizá vaya también al valle de Lobo, con sus bosques, llanuras, colinas y kopjes de granito. Es conocido por los grandes felinos, con muchos leones, leopardos y guepardos. En la estación seca, su agua permanente atrae a muchos animales residentes y migratorios, lo que lo convierte en un lugar excelente para observar fauna.\n\nDurante los safaris de día completo se detiene para almorzar de pícnic, y cada día termina con la cena y un buen descanso.",
+      "stay": "Norte del Serengeti"
+    },
+    "7": {
+      "title": "Del norte al Serengeti central",
+      "text": "Sale a las 8:00 después del desayuno y se dirige al sur, al Serengeti central. El trayecto de unas cuatro horas lo lleva desde el valle del Mara River por zonas de colinas, la zona de Lobo y el bosque de vuelta a la zona de Seronera, con algo de observación de fauna por el camino. Al acercarse, el terreno ondulado y quebrado vuelve a dar paso a la pradera abierta.\n\nLa zona de Seronera es uno de los hábitats con más fauna del parque. El Seronera River es una fuente de agua importante, por lo que la zona atrae a la mayoría de las especies del Serengeti. Busque las muchas manadas de leones que viven aquí; observarlas merece la pena todo el año. Almuerza de pícnic por el camino, y el día termina con la cena y un buen descanso.",
+      "stay": "Serengeti central"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "El amanecer es un buen momento para observar la fauna, así que se levanta temprano para un safari matinal. Vuelve al campamento para desayunar y sale de nuevo para otro safari. En la zona de Seronera se ven a menudo ñus y cebras cerca de leones y otros depredadores, como leopardos y guepardos. Tras un almuerzo de pícnic sigue hasta la Ngorongoro Conservation Area para pasar la noche.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Cráter del Ngorongoro y regreso a Moshi",
+      "text": "Después de un desayuno temprano baja al cráter por una carretera empinada y estrecha. Las laderas están cubiertas de bosque, pero pronto el paisaje se abre a la sabana. Con un poco de suerte puede ver los Big Five (león, elefante, búfalo, rinoceronte y leopardo) en solo unas horas. También debería ver facóqueros, ñus, cebras, hipopótamos y algunas de las más de 500 especies de aves de la zona. Tras una mañana de observación y un almuerzo de pícnic, sale del cráter a primera hora de la tarde y vuelve a Moshi o Arusha, adonde llega al anochecer."
+    }
+  }
+}

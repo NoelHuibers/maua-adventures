@@ -1,0 +1,72 @@
+{
+  "intro": "Der Kilimanjaro ist mit 5.895 m der höchste Berg Afrikas. Mehrere Routen führen auf den Gipfel, jede mit eigenem Ausgangspunkt, eigener Landschaft und eigener Dauer. Jede Besteigung beginnt und endet in Moshi, mit einer Hotelnacht vor und nach dem Berg. Vergleichen Sie unten die Routen und öffnen Sie dann eine davon für den genauen Ablauf Tag für Tag.",
+  "arrival": "Jemand von Maua Adventures holt Sie am Kilimanjaro International Airport (JRO) ab und bringt Sie in Ihr Hotel in Moshi. Ihr Guide bespricht mit Ihnen die Besteigung und prüft Ihre Ausrüstung, damit Sie am Berg alles dabeihaben. Was fehlt, können Sie an diesem Tag leihen.",
+  "departure": "Dieser Tag ist frei, damit Sie sich nach der Besteigung vor dem Heimflug erholen können. Je nach Abflugzeit bleibt Zeit, Moshi zu erkunden und Souvenirs zu kaufen, bevor es zum Flughafen geht.\n\nWenn Sie mehr von Tansania sehen möchten, können Sie eine Safari oder einen Aufenthalt auf Zanzibar anschließen.",
+  "inclusions": [
+    "Private Transfers zwischen dem Kilimanjaro International Airport und Ihrer Unterkunft in Moshi",
+    "2 Übernachtungen in Moshi",
+    "Fahrt zum Parkeingang und zurück",
+    "Parkeintrittsgebühren",
+    "Campinggebühren",
+    "Rettungsgebühren für Team Kilimanjaro",
+    "18 % MwSt. auf Tourgebühren und Leistungen",
+    "4-Jahreszeiten-Bergzelte",
+    "Doppellagige Isomatten",
+    "3 warme Mahlzeiten täglich am Berg",
+    "Genug aufbereitetes und gefiltertes Trinkwasser für die ganze Besteigung",
+    "Warmes Wasser zum Waschen",
+    "Faire Löhne für das Team am Berg, wie von der Kilimanjaro National Park Authority (KINAPA) und der Kilimanjaro Association of Tour Operators (KIATO) festgelegt",
+    "Staatliche Steuern",
+    "Tragbare Sauerstoffflaschen und Pulsoximeter",
+    "Erste-Hilfe-Notfallset"
+  ],
+  "exclusions": [
+    "Mittagessen, Abendessen und Getränke im Hotel vor und nach der Besteigung",
+    "Reiseversicherung",
+    "Mobile Spültoilette mit Toilettenzelt (gegen Aufpreis von 70 USD für die ganze Tour)",
+    "Flüge",
+    "Wäscheservice (im Hotel erhältlich)",
+    "Persönliche Dinge und Hygieneartikel",
+    "Trinkgeld für Guides, Träger und Koch"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Von Westen, über das Londorossi Gate",
+      "difficulty": "Ruhig und landschaftlich reizvoll, mit allmählicher Akklimatisierung",
+      "success": "Hohe Gipfelerfolgsquote; 8 Tage sind besser für die Akklimatisierung"
+    },
+    "machame": {
+      "approach": "Von Südwesten, über das Machame Gate",
+      "difficulty": "Anstrengender als Marangu: steilere Wege und längere Tage",
+      "success": "Eine der höchsten Erfolgsquoten, weil man hoch steigt und tiefer schläft"
+    },
+    "marangu": {
+      "approach": "Von Südosten, über das Marangu Gate",
+      "difficulty": "Nicht so leicht wie ihr Ruf; die einzige Route mit Hütten",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Von Westen, mit Start hoch oben auf dem Shira-Plateau auf etwa 3.600 m",
+      "difficulty": "Ohne Höhenerfahrung nicht ideal, weil sie hoch beginnt",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Von Nordosten, nahe der Grenze zu Kenia",
+      "difficulty": "Der leichteste Zeltweg zum Uhuru Peak",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Von Süden, über das Umbwe Gate",
+      "difficulty": "Die steilste und schwierigste Route; nur für starke Wanderer",
+      "success": "Geringere Erfolgsquote, weil der schnelle Aufstieg wenig Zeit zur Akklimatisierung lässt"
+    },
+    "northern-circuit": {
+      "approach": "Von Westen, über das Londorossi Gate, dann um die Nordhänge herum",
+      "difficulty": "Mittel; lang, aber mit der meisten Zeit zur Akklimatisierung",
+      "success": "Die beste Akklimatisierung und die höchste Gipfelerfolgsquote"
+    }
+  },
+  "hotelNote": "Kleineres Budget? Sie können eine günstigere Unterkunft wählen oder das Paket ganz ohne Unterkunft buchen.",
+  "tipping": "Das Kilimanjaro Porters Assistance Project veröffentlicht Empfehlungen zum Trinkgeld für Guides, Träger und Köche.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

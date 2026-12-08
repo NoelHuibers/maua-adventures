@@ -1,0 +1,15 @@
+{
+  "intro": "El Kilimanjaro no es la única montaña que puede subir con nosotros. Puede hacer trekking al Mount Meru, la segunda montaña más alta de Tanzania, subir al volcán activo Ol Doinyo Lengai, sobre el Lake Natron, o hacer senderismo en la Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "El Mount Meru mide 4566 m: es la segunda montaña más alta de Tanzania y la quinta de África. Hace unos 250.000 años, una enorme erupción volcánica se llevó su flanco oriental y dejó el cráter en forma de herradura que se ve hoy. Además de las vistas y de la vegetación cambiante, el trekking es también un safari a pie.\n\nPor el camino puede ver jirafas, búfalos, babuinos, elefantes, antílopes y colobos. A medida que el denso bosque lluvioso da paso al brezo, al páramo y, por último, al desierto alpino, ve menos animales y el paisaje se convierte en el protagonista. Un guardaparques armado lo acompaña durante todo el trekking."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai significa «montaña de Dios» en la lengua de los masáis. La cumbre de este estratovolcán está a 2962 m sobre el nivel del mar y se asoma directamente al cráter del único volcán activo oficialmente reconocido de Tanzania, el único volcán de carbonatita del mundo. Hay erupciones registradas desde 1883. La mayor dejó ceniza a 100 km de distancia, en Loliondo, cerca de la frontera con Kenia, al noroeste.\n\nLa montaña está en el norte de Tanzania, justo al sur del Lake Natron, en el valle del Rift. Es el corazón del territorio masái, y los masáis consideran sagrada la montaña. Desde la cumbre se ven al norte las salinas, calientes y desnudas, del Lake Natron. Al sur quedan las tierras altas de los cráteres y la Ngorongoro Conservation Area; al este, el Kilimanjaro, y al oeste, el escarpe boscoso del valle del Rift."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "La Ngorongoro Conservation Area, en el norte de Tanzania, es Patrimonio de la Humanidad de la UNESCO y forma parte del ecosistema del Serengeti, con llanuras de hierba, lagos de cráter y picos volcánicos. Además de un día de safari en el cráter del Ngorongoro, puede subir al volcán Olmoti, bajar a pie hasta el lago del cráter Empakaai, donde se reúnen los flamencos, o visitar una aldea para conocer la cultura masái."
+  }
+}
