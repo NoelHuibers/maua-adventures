@@ -1,3 +1,4 @@
+import { joinDatePage, legacyPages } from "#/lib/legacy-redirects.ts";
 import { localeCookie, otherLanguageHeader, unprefixedPagePath } from "#/lib/locale-routing.ts";
 
 /** A route of Vercel's Build Output API (config.json), the parts this site uses. */
@@ -51,5 +52,30 @@ export function localeRoutes(): readonly VercelRoute[] {
       dest: serverFunction,
       check: true,
     },
+  ];
+}
+
+function escapeRegex(text: string): string {
+  return text.replaceAll(/[.*+?^${}()|[\]\\]/gu, "\\$&").replaceAll(" ", "(?:%20| )");
+}
+
+/**
+ * Permanent redirects from the old site's URLs, checked before the static files: each old page
+ * with `.php`, `.html` or no extension (unless that path is a page of the new site, like
+ * `/day-trips`), and the old join-a-group date pages. `src/server.ts` answers the same paths
+ * through `legacyTarget`.
+ */
+export function legacyRoutes(newPages: readonly string[]): readonly VercelRoute[] {
+  const pages = [...legacyPages].map(([name, target]): VercelRoute => {
+    const extension = newPages.includes(`/${name}`) ? "(?:\\.php|\\.html)" : "(?:\\.php|\\.html)?";
+    return {
+      src: `^/${escapeRegex(name)}${extension}$`,
+      status: 301,
+      headers: { Location: target },
+    };
+  });
+  return [
+    ...pages,
+    { src: joinDatePage, status: 301, headers: { Location: "/kilimanjaro/join-a-group" } },
   ];
 }

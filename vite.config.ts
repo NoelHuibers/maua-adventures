@@ -7,8 +7,8 @@ import viteReact, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 import { vercelOverrides } from "./src/build/static-pages.ts";
-import { localeRoutes } from "./src/build/vercel-routes.ts";
-import { localizedSitePaths } from "./src/lib/site-pages.ts";
+import { legacyRoutes, localeRoutes } from "./src/build/vercel-routes.ts";
+import { localizedSitePaths, sitePages } from "./src/lib/site-pages.ts";
 
 /** Libraries ship "use client" directives for RSC; they are meaningless in these bundles. */
 function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => void): void {
@@ -21,6 +21,9 @@ function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => v
 const prerenderedPaths = localizedSitePaths();
 
 export default defineConfig({
+  define: {
+    "import.meta.env.VITE_BUILD_DATE": JSON.stringify(new Date().toISOString().slice(0, 10)),
+  },
   build: {
     rolldownOptions: { onwarn },
   },
@@ -35,7 +38,7 @@ export default defineConfig({
         config: {
           version: 3,
           overrides: vercelOverrides(prerenderedPaths),
-          routes: [...localeRoutes()],
+          routes: [...legacyRoutes(sitePages), ...localeRoutes()],
         },
       },
     }),
