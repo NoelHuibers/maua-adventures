@@ -266,5 +266,7 @@
   "footer_registration": "Компанія зареєстрована в Танзанії, № {number}",
   "footer_phone": "Телефон",
   "footer_links": "Розділи",
-  "footer_follow": "Ми в соцмережах"
+  "footer_follow": "Ми в соцмережах",
+  "climb_route_name": "Маршрут {name}",
+  "climb_label": "{route}, {days}"
 }

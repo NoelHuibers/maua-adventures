@@ -266,5 +266,7 @@
   "footer_registration": "Geregistreerd in Tanzania, nr. {number}",
   "footer_phone": "Telefoon",
   "footer_links": "Ontdek",
-  "footer_follow": "Volg ons"
+  "footer_follow": "Volg ons",
+  "climb_route_name": "{name}-route",
+  "climb_label": "{route}, {days}"
 }

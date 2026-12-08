@@ -121,7 +121,7 @@ export function SiteFooter() {
             >
               <span className="flex flex-wrap gap-x-1.5">
                 <span>{m.contact_whatsapp()}</span>
-                <span>{company.whatsappDisplay}</span>
+                <span dir="ltr">{company.whatsappDisplay}</span>
               </span>
             </Contact>
             <Contact
@@ -130,7 +130,7 @@ export function SiteFooter() {
             >
               <span className="flex flex-wrap gap-x-1.5">
                 <span>{m.footer_phone()}</span>
-                <span>{company.whatsappDisplay}</span>
+                <span dir="ltr">{company.whatsappDisplay}</span>
               </span>
             </Contact>
             <Contact

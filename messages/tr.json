@@ -266,5 +266,7 @@
   "footer_registration": "Tanzanya’da tescilli, No. {number}",
   "footer_phone": "Telefon",
   "footer_links": "Keşfedin",
-  "footer_follow": "Bizi takip edin"
+  "footer_follow": "Bizi takip edin",
+  "climb_route_name": "{name} Rotası",
+  "climb_label": "{route}, {days}"
 }

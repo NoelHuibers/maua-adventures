@@ -3,18 +3,14 @@ import { useRef } from "react";
 import { Button } from "#/components/ui/button.tsx";
 import { climbOf, priceFrom } from "#/content/kilimanjaro/climbs.ts";
 import type { Departure } from "#/content/kilimanjaro/departures.ts";
-import { climbRoutes } from "#/content/kilimanjaro/variants.ts";
-import { formatDate, formatDays, formatUsd } from "#/lib/format.ts";
+import { formatDate, formatUsd } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import { BookingSheet } from "../booking/booking-sheet.tsx";
 import type { BookingHandle, BookingOption } from "../booking/booking-types.ts";
+import { climbLabel } from "./labels.ts";
 
 const idOf = (d: Departure) => `${d.route}-${d.days}-days`;
-
-function label(locale: string, d: Departure): string {
-  return `${climbRoutes[d.route].name}, ${formatDays(locale, d.days)}`;
-}
 
 /**
  * The scheduled group climbs as a list: date, climb, price from, and a button that opens the
@@ -26,7 +22,7 @@ export function DepartureList({ departures }: { readonly departures: readonly De
   const options: BookingOption[] = [...new Map(departures.map((d) => [idOf(d), d])).values()].map(
     (d) => ({
       id: idOf(d),
-      label: label(locale, d),
+      label: climbLabel(locale, d),
       tiers: climbOf(d.route, d.days)?.prices ?? null,
     }),
   );
@@ -44,14 +40,14 @@ export function DepartureList({ departures }: { readonly departures: readonly De
               <p className="font-semibold tabular-nums sm:w-48">{formatDate(locale, d.date)}</p>
               <p className="flex-1">
                 {climb === undefined ? (
-                  label(locale, d)
+                  climbLabel(locale, d)
                 ) : (
                   <Link
                     className="text-primary inline-flex min-h-11 items-center font-medium underline-offset-4 hover:underline"
                     params={{ slug: climb.slug }}
                     to="/kilimanjaro/$slug"
                   >
-                    {label(locale, d)}
+                    {climbLabel(locale, d)}
                   </Link>
                 )}
               </p>
