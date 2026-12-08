@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaro位于赤道以南仅3度，但天气随海拔变化很大。白天可能阳光充足、潮湿闷热，而在更高处，甚至太阳还没下山，气温就会降到远低于冰点。第一天只需要穿轻便的衣服，但到了冲顶日，许多登山者把所有衣服都穿上了，仍然觉得冷。\n\n这份清单同时适用于Kilimanjaro和Mount Meru。大部分装备都可以在坦桑尼亚的登山用品店租到，但为了最舒适，我们建议自带装备。这份清单仅供参考：您的登山行程确认后，我们会给您发送一份完整的清单。\n\n背夫会帮您背行李袋。请把行李袋连同里面的物品控制在15公斤（32磅）以内。多余的行李，比如登山后要换的干净衣服，可以寄存在Moshi的酒店。",
+  "categories": [
+    {
+      "title": "技术服装",
+      "items": [
+        {
+          "name": "防水夹克，透气，带帽",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "保暖夹克，化纤或羽绒",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "软壳夹克，抓绒或软壳",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "长袖上衣，轻便，排汗面料",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "短袖上衣，轻便，排汗面料",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "防水裤，透气（建议选侧边拉链款）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "徒步裤（建议选可拆成短裤的款式）",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "抓绒裤",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "短裤",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "保暖内衣裤（建议选排汗面料）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "内裤（建议选排汗面料）",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "运动内衣（女性）",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "配件",
+      "items": [
+        {
+          "name": "太阳镜或护目镜",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "防水背包罩",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "雨披，雨季使用",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "水瓶（建议选32盎司的Nalgene）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "水袋，CamelBak类",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "毛巾，轻便速干",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "尿壶，夜里不用出帐篷（强烈推荐）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "各种尺寸的收纳袋或防水袋，让装备保持干燥、分类存放",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "其他",
+      "items": [
+        {
+          "name": "洗漱用品",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "处方药",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "防晒霜",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "润唇膏",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "含DEET的驱虫剂",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "急救包",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "免洗洗手液",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "卫生纸",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "湿巾（推荐）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "零食，轻便、高热量、高能量",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "小笔记本和铅笔，记录旅程",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "相机，带备用电池",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "鞋袜",
+      "items": [
+        {
+          "name": "登山鞋，保暖、防水、已穿合脚，带备用鞋带",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "运动鞋，在营地穿",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "袜子，厚款，羊毛或化纤",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "袜子内衬，薄款、贴身、化纤，穿在袜子里面防止起水泡",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "防水绑腿",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "装备",
+      "items": [
+        {
+          "name": "睡袋，保暖，四季款",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "睡袋内胆，增加保暖",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "睡垫，自充气或闭孔泡沫（Marangu路线不需要）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "登山杖（强烈推荐）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "头灯，带备用电池",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "行李袋，由背夫背运您的装备",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "随身背包，自己背个人物品",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "证件",
+      "items": [
+        {
+          "name": "行程收据",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "护照",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "签证",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "疫苗接种证书",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "保险文件",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "头部",
+      "items": [
+        {
+          "name": "宽檐帽，防晒",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "针织帽，保暖",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "巴拉克拉法帽，遮住脸部",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "头巾",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "手部",
+      "items": [
+        {
+          "name": "手套，保暖（建议选防水款）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "手套内衬，薄款化纤，戴在手套里面增加保暖",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

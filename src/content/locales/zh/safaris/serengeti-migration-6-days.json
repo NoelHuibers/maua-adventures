@@ -1,0 +1,36 @@
+{
+  "title": "Serengeti大迁徙游猎，6天",
+  "summary": "从Arusha出发的六天露营游猎，途经Tarangire、Lake Manyara、Serengeti和Ngorongoro火山口，在Kilimanjaro Airport结束。",
+  "overview": "这次游猎从Arusha出发，六天游览四座公园，沿途住在露营地。您先游览Tarangire National Park和Lake Manyara National Park，两处都从Twiga Campsite出发。\n\n然后翻过Ngorongoro火山口边缘进入Serengeti，乘车游猎两天，回程途中可选择在Olduvai Gorge停留。最后一天在Ngorongoro火山口底部度过，之后驱车前往Arusha和Kilimanjaro Airport。",
+  "days": {
+    "1": {
+      "title": "Arusha → Tarangire National Park",
+      "text": "我们在约定时间到您在Arusha的酒店接您，驱车前往Tarangire National Park（2,850平方公里），乘车游猎一整天。旱季时，多达300头的象群在干涸的河床上挖掘地下水，迁徙的角马、斑马、非洲水牛、黑斑羚、瞪羚、狷羚和大羚羊则挤在日渐缩小的水塘周围。这是Serengeti生态系统以外野生动物最集中的地方，也是坦桑尼亚唯一能经常看到缨耳剑羚和长颈的长颈羚等旱地羚羊的地方。\n\n热衷观鸟的人可以留意成群结队、叫声喧闹、色彩鲜艳的黄领牡丹鹦鹉，以及外表朴素一些的棕尾织雀和灰丽椋鸟，它们都是坦桑尼亚中北部干旱稀树草原的特有种。",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "早餐后，您驱车前往位于东非大裂谷脚下的Lake Manyara National Park（330平方公里），乘车游猎一整天。公园沿着高600米、铁锈色的大裂谷断崖脚下延伸50公里。Ernest Hemingway称它为“我在非洲见过的最美的地方”。\n\n从入口大门开始，道路蜿蜒穿过茂密的地下水森林：成群的狒狒懒洋洋地待在路边，青猴在古老的桃花心木之间跳跃，薮羚在树荫中小心翼翼地走动，大犀鸟在树冠上鸣叫。Manyara是认识坦桑尼亚鸟类的好起点。",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite → Serengeti",
+      "text": "早餐后，您经Ngorongoro火山口边缘驱车前往Serengeti National Park（14,763平方公里）乘车游猎。这是坦桑尼亚历史最悠久、最受欢迎的国家公园，也是世界遗产，以一年一度的大迁徙闻名：届时超过20万只斑马和30万只汤氏瞪羚会与角马一起寻找新鲜的草场。\n\n即使不在迁徙期，Serengeti也是非洲观赏野生动物的最佳地点之一。狮群以众多食草动物为食，豹在Seronera河沿岸的金合欢树上休息，许多猎豹在东南部的平原上捕猎。",
+      "stay": "Seronera或Lobo Campsite"
+    },
+    "4": {
+      "title": "在Serengeti游猎一整天",
+      "text": "您一大早就出发乘车游猎，9:00左右回露营地吃早餐。然后继续在Serengeti进行上午和下午的游猎。与野生动物同样令人难忘的是这里的辽阔：平原越过晒得焦黄的稀树草原，一直延伸到金色的地平线。\n\n雨季过后，草地变成一片点缀着野花的绿毯。这里还有林木覆盖的山丘、高大的白蚁丘、两岸长满无花果树的河流和金合欢林地。Serengeti如此之大，当一群狮子在谋划下一次捕猎时，也许只有您在一旁观看。",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti → Ngorongoro火山口边缘",
+      "text": "您早起参加早间游猎，回露营地吃早午餐，然后一边观赏野生动物，一边前往Ngorongoro火山口边缘，在那里过夜。\n\n途中可以在Olduvai Gorge停留（自选），Louis和Mary Leakey曾在这里主持开创性的考古发掘。20世纪60年代，人类演化最早的一些考古证据就在这里出土，一座小型博物馆记录了这些发现。如果时间允许，您还可以去看看Shifting Sands。",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Ngorongoro火山口 → Arusha",
+      "text": "早餐后，您驱车前往Ngorongoro火山口（直径19.2公里，深610米，面积304平方公里），下到火山口底部乘车游猎。这个火山口常被称为“非洲的伊甸园”。这里的草地、淡水泉和大片碱湖养活了猛兽，也养活了它们的猎物。\n\n非洲五霸（犀牛、狮子、豹、非洲水牛和大象）都生活在火山口里，此外还有许多其他哺乳动物。鸟类有碱湖上的火烈鸟、雁、鹳和秃鹫。游猎结束后，您沿柏油路驱车返回Arusha，我们在17:00之前把您送到Kilimanjaro Airport，搭乘回家或前往Zanzibar的航班。"
+    }
+  }
+}

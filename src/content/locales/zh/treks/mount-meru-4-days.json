@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru，4天",
+  "summary": "从Momella Gate出发、为期四天的Mount Meru徒步，在Socialist Peak看日出，可选登Little Meru，步行途中很有机会看到野生动物。",
+  "overview": "这次徒步，您在一名持枪公园巡护员的陪同下从Momella Gate出发攀登Mount Meru。您夜宿Miriakamba Hut和Saddle Hut，第二天下午可以登上Little Meru（3,820米），俯瞰Arusha National Park和Kilimanjaro。\n\n冲顶在午夜刚过时开始，这样您能及时到达Socialist Peak，看太阳从Kilimanjaro上方升起。当天下山到Miriakamba Hut，最后一天上午步行出山到Momella Gate，途中还有机会看到长颈鹿、非洲水牛、大象和疣猴。",
+  "days": {
+    "1": {
+      "title": "Moshi → Miriakamba Hut",
+      "text": "早上我们到酒店与您会合。简要介绍徒步行程后，驱车前往Arusha National Park。在大门处，向导办完登记、召集团队，您在持枪公园巡护员的陪同下开始攀登Mount Meru。走南线时，您穿过草地前往金合欢林，在那里可能看到长颈鹿和非洲水牛在吃草。\n\n大约走到一半，您会到达Maio Falls，这里很适合舒展一下腿脚、享用野餐午餐。之后小路穿过“无花果树拱门”，这是野生无花果树Ficus thonningii形成的奇特景观。Miriakamba Hut已备好下午茶和点心等着您，您在这里过夜。",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut → Saddle Hut",
+      "text": "早餐后，您沿着一条陡峭的小路登上木台阶。随着海拔升高，气温下降，走起来反而可能更轻松。低垂的云层常常让雨林笼罩在雾气中。大约2小时后，您到达海拔3,200米的Mgongo wa Tembo（“象背”），这里是休息和欣赏风景的好地方，然后继续前往Saddle Hut（3,550米）。\n\n途中雨林逐渐变成石楠灌丛和高沼地。从Saddle Hut出发，步行1–1.5小时可以登上Little Meru（3,820米），俯瞰Arusha National Park和约80公里外的Kilimanjaro。回到Saddle Hut后，一顿热饭在等着您，然后早早睡觉，因为午夜刚过就会叫醒您。",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak，下山到Miriakamba Hut",
+      "text": "起床后吃点小点心、喝杯热茶，然后戴着头灯开始最后的攀登。步道穿过灌木丛到达Rhino Point（3,821米）。之后路变得更难走，有些地方需要攀爬。您沿着火山口边缘，踩着冻结的火山灰和岩石前进，约4–5小时后到达山顶Socialist Peak。\n\n在山顶，您看着太阳从Kilimanjaro上方升起，还可以望进Mount Meru的火山口，看看它陡峭的岩壁和中间的火山灰锥。然后原路下到Saddle Hut（3,550米），喝热汤和热茶。休息后继续下山到Miriakamba Hut（2,500米），晚餐和一夜好眠在那里等着您，这是您应得的。",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut → Momella Gate",
+      "text": "早餐后，您沿北线走完最后一段路，回到Momella Gate。途中还有机会看到长颈鹿、非洲水牛、大象和东非黑白疣猴。在大门处与团队道别，驱车返回Moshi。"
+    }
+  },
+  "inclusions": [
+    "专业英语向导和公园巡护员",
+    "高山团队（厨师和背夫）",
+    "行程中注明的餐食",
+    "饮用水",
+    "山间小屋住宿",
+    "所有国家公园费用",
+    "行程中注明的所有接送"
+  ],
+  "exclusions": [
+    "睡袋",
+    "机票",
+    "自选活动",
+    "酒精饮料和软饮料",
+    "签证费",
+    "小费",
+    "个人零用钱，例如购买纪念品",
+    "旅行保险"
+  ]
+}

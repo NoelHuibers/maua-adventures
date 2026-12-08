@@ -1,0 +1,25 @@
+{
+  "title": "Lake Manyara、Ngorongoro和Tarangire游猎，3天",
+  "summary": "三天游猎：在Lake Manyara National Park待一整天，在Ngorongoro火山口底部乘车游猎，再到Tarangire National Park游猎半天。",
+  "overview": "这次游猎三天游览三座公园。第一天整天在Lake Manyara National Park，这里以森林、会爬树的狮子和火烈鸟闻名。第二天游览Ngorongoro火山口底部，晚上住在Karatu。\n\n最后一天驱车前往以猴面包树和庞大象群闻名的Tarangire National Park，乘车游猎半天，然后返回Arusha。",
+  "days": {
+    "1": {
+      "title": "抵达，机场接机",
+      "text": "我们的司机到机场接您，送您到旅馆。您在那里了解这次行程所需的全部信息，吃晚餐并过夜。",
+      "stay": "Moshi或Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "我们8:00到您在Moshi或Arusha的酒店接您，驱车前往Lake Manyara National Park乘车游猎一整天，途中享用野餐午餐。一进公园，便是由金合欢树和桃花心木组成的茂密森林。留意寻找非洲水牛、长颈鹿、黑斑羚、狒狒和青猴。\n\n这座公园还以会爬树的狮子闻名，不过能否看到要靠运气。在合适的季节，湖岸会被火烈鸟染成一片粉红。游猎结束后前往营地或旅馆，晚餐已经在等着您。"
+    },
+    "3": {
+      "title": "Ngorongoro火山口",
+      "text": "早早吃过早餐后，您下到火山口底部，乘车游猎3–5小时。您有望看到狮子、大象、斑马、河马、火烈鸟、胡狼、犀牛、羚羊和许多鸟类，比如鹰、秃鹫、鹳、埃及圣鹮、灰颈鹭鸨、铁匠麦鸡和鹭。\n\n在Hippo Pool享用野餐午餐后，您沿着陡峭的道路开出火山口。从那里到Karatu的住处大约两小时，现做的晚餐正等着您。好好休息：明天是游猎的最后一天。",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park → Arusha",
+      "text": "最后一天早餐后8:00出发。您驱车前往Tarangire National Park，乘车游猎半天。这座公园以遍布各处的猴面包树闻名，树下觅食的动物在它们面前都显得矮小。\n\nTarangire河从公园中心流过，这里以非洲规模最大的几个象群著称。您还可能看到狮子、豹、猎豹、小捻角羚、非洲水牛、剑羚、大羚羊、长颈鹿和斑马。下午过半时，您启程前往Arusha，大约18:00我们把您送到您选定的地点，与您道别。"
+    }
+  }
+}
