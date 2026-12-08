@@ -1,0 +1,45 @@
+{
+  "title": "Lake Natron和Lake Manyara野生動物之旅，7天",
+  "summary": "七天行程，走訪Tarangire、Lake Natron一帶偏遠的大裂谷、Serengeti、Ngorongoro火山口和Lake Manyara National Park。",
+  "overview": "這趟行程把經典的公園和Lake Natron周圍偏遠的大裂谷結合在一起。走訪Tarangire National Park之後，沿著大裂谷斷崖開車前往Lake Natron旁的馬賽族村落Ngare Sero，跟著馬賽族嚮導走到瀑布。\n\n從Lake Natron出發，爬出大裂谷前往Serengeti，用一整天尋找遷徙的獸群。最後在Ngorongoro火山口乘車觀賞野生動物，回Moshi或Arusha的路上，再到Lake Manyara National Park看最後一次。",
+  "days": {
+    "1": {
+      "title": "抵達與機場接機",
+      "text": "我們的司機會到機場接您，送您到住宿的旅館。您會在那裡拿到這趟旅程需要的所有資訊，吃晚餐並過夜。",
+      "stay": "Moshi或Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "我們7:00到您在Moshi或Arusha的飯店接您，開車前往Tarangire National Park，展開第一次乘車觀賞野生動物。這座公園以猴麵包樹、大型哺乳動物和眾多鳥類聞名，也是全國大象最密集的地方之一。結束後前往露營區或旅館過夜。"
+    },
+    "3": {
+      "title": "Tarangire → Lake Natron",
+      "text": "早餐後離開Tarangire地區，前往多元文化的村落Mto wa Mbu。從這裡開始，一條非常顛簸、視野開闊的碎石路沿著大裂谷斷崖延伸，遠處是馬賽族的聖山Ol Doinyo Lengai。今天的目的地是炎熱、塵土飛揚的大裂谷中的馬賽族村落Ngare Sero。遠遠地，也許能看到湖面上一片粉紅，那是正在覓食和繁殖的紅鶴。傍晚跟著一位馬賽族嚮導走到附近的瀑布，再回到露營區或旅館吃晚餐。",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron → Serengeti",
+      "text": "一早出發，車子沿著崎嶇、視野開闊的泥土路爬出大裂谷，中午抵達Serengeti的草原。在馬賽語中，Serengeti是「無邊的平原」的意思，這裡的草原也確實一路延伸到天邊，點綴著吃草的動物。\n\nSerengeti是一年一度牛羚大遷徙的舞台，屆時龐大的獸群會四處移動，尋找新鮮的草場和水源。乘車觀賞野生動物後，在公園北部過夜。",
+      "stay": "Serengeti北部"
+    },
+    "5": {
+      "title": "在Serengeti待一整天",
+      "text": "這一整天都在Serengeti National Park觀賞野生動物。要去哪裡，取決於遷徙獸群的位置，掠食動物通常緊跟在後。11月和12月的短雨季期間，獸群從北部的丘陵移往南部的平原；4月到6月的長雨季期間，再回到北部。\n\n遷徙取決於降雨，所以獸群的位置每年都不一樣，但嚮導會知道哪裡看得最清楚。結束後回到旅館或露營區。",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti → Ngorongoro",
+      "text": "清晨是觀賞野生動物的好時段，所以要早起，趁早出發看動物。回營地吃完早餐，再出發看一次。在Serengeti，常能看到牛羚和斑馬就在獅子，以及花豹、獵豹等其他掠食動物附近。吃完野餐午餐後，繼續開車到Ngorongoro Conservation Area過夜。",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Ngorongoro火山口 → Karatu",
+      "text": "天一亮吃完早餐，開車下到火山口。在火山口內可以看到黑犀牛、葛氏瞪羚和湯氏瞪羚、獅子和花豹，山坡的森林裡還有大象和山蘆葦羚。也可能看到非洲水牛、斑點鬣狗，以及這一帶500多種鳥類中的一些。長時間觀賞野生動物、吃完野餐午餐後，下午離開火山口，開車前往Karatu的露營區或旅館。",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park，返回Moshi",
+      "text": "Lake Manyara National Park面積不大，卻有400多種鳥類、滿是靈長類動物的森林和草原。公園大部分被鹼性的Lake Manyara覆蓋，湖上有成群的紅鶴和其他水鳥。除了平原上的長頸鹿、河馬、牛羚和黑斑羚，也可能看到在樹上休息的獅子，以及在林地裡吃金合歡的大象。湖邊的森林裡到處是吵鬧的青猴群，狒狒一家常在路邊閒晃。結束後，傍晚回到Arusha或Moshi。"
+    }
+  }
+}

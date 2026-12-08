@@ -1,0 +1,39 @@
+{
+  "title": "Ol Doinyo Lengai健行，3天",
+  "summary": "從Moshi或Arusha前往Lake Natron的三天私人健行：走到瀑布、夜攀Ol Doinyo Lengai，並在山頂看日出。",
+  "overview": "這趟私人健行從Moshi或Arusha出發、也在那裡結束，任何一天都可以出發。如果您希望，也可以改在Dar es Salaam出發和結束，我們可以幫您預訂額外的住宿和國內航班。我們很樂意依您的需求調整行程。\n\n您會住在Lake Natron一處提供全套服務的營地，團隊會幫您打點好一切：附床墊和枕頭的四季雙人帳篷。也可以升級入住Lake Natron的Moivaro Tented Camp。這趟行程的重點，是Lake Natron周圍荒涼偏遠的景色，以及Ol Doinyo Lengai山頂的日出。",
+  "days": {
+    "1": {
+      "title": "Moshi或Arusha → Lake Natron",
+      "text": "早上離開Moshi或Arusha，開車前往Lake Natron。這座湖荒涼而偏遠，位在當地馬賽族口中的「神之山」Ol Doinyo Lengai山腳下。Lake Natron周圍的土地，是非洲最嚴酷、也最震撼人心的地方之一。\n\n跟著嚮導和一位當地的馬賽族嚮導，步行前往Engero Sero瀑布。小徑沿著一道陰涼的峽谷蜿蜒而上，通往陡峭岩壁之間的天然水池，泉水沿著岩石傾瀉而下注入池中。您可以在這裡游泳。\n\n如果您希望，可以升級入住Lake Natron的Moivaro Tented Camp。",
+      "stay": "Lake Natron的全套服務營地"
+    },
+    "2": {
+      "title": "Lake Natron與夜間登山",
+      "text": "Lake Natron是全世界鹼性最強的湖泊之一。湖裡住著數以百萬計的微小甲殼動物，吸引成千上萬隻紅鶴前來，這裡也是地球上最重要的紅鶴繁殖地之一。這裡吸引人的與其說是動物，不如說是風景：湖周圍的土地乾燥、空曠，有種奇異的美。\n\n早餐後，踩著曬乾的泥地走到這座鹼湖的岸邊。從那裡回頭望，Ol Doinyo Lengai聳立在丘陵和平原之上。它灰白如火山灰的顏色提醒著您，這仍是一座活火山。回營地吃午餐，度過一個安靜的下午，接著提早吃晚餐，回帳篷休息。\n\n23:00左右，工作人員會送上茶或咖啡和一些輕食叫醒您。和高山嚮導會合後，摸黑開始攀登。\n\n如果您希望，可以升級入住Lake Natron的Moivaro Tented Camp。",
+      "stay": "Lake Natron的全套服務營地"
+    },
+    "3": {
+      "title": "Ol Doinyo Lengai山頂，返回Moshi",
+      "text": "凌晨一路攀登，及時抵達山頂，看太陽從東非大裂谷上空升起。往北可以看到Lake Natron的鹽灘，遠處是肯亞邊界。東邊是Kilimanjaro和大裂谷，南邊是Ngorongoro高地和Ngorongoro火山口。\n\n跟著嚮導在山頂四處看看，吃完野餐早餐後下山。山腳下已經準備好午餐，之後開車回Moshi或Arusha，行程到此結束。"
+    }
+  },
+  "inclusions": [
+    "國際機場與Moshi之間的來回接送",
+    "Moshi或Arusha的一晚飯店住宿",
+    "加長型四輪傳動車，有可掀式車頂，方便觀賞野生動物",
+    "專業野生動物嚮導",
+    "所有國家公園的門票",
+    "馬賽文化參訪（如有興趣）",
+    "門票的18%加值稅",
+    "行程期間所有餐食和冰涼的飲用水",
+    "住宿和所含餐食的政府稅費、加值稅和服務費",
+    "所有基本露營裝備，例如帳篷、椅子、桌子和睡墊"
+  ],
+  "exclusions": [
+    "坦尚尼亞簽證：落地簽每人USD 50，美國和加拿大護照持有人USD 100",
+    "個人花費（例如洗衣、電話和飲料）",
+    "自選行程（例如熱氣球，每人USD 570）",
+    "給嚮導和廚師的小費"
+  ]
+}

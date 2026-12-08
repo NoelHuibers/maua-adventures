@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru，4天",
+  "summary": "從Momella Gate出發、為期四天的Mount Meru健行，在Socialist Peak看日出，可加爬Little Meru，步行途中很有機會看到野生動物。",
+  "overview": "這趟健行由一名持槍的公園巡守員陪同，從Momella Gate出發攀登Mount Meru。夜宿Miriakamba Hut和Saddle Hut，第二天下午可以登上Little Meru（3,820公尺），俯瞰Arusha National Park和Kilimanjaro。\n\n攻頂在半夜剛過時出發，讓您及時抵達Socialist Peak，看太陽從Kilimanjaro上方升起。當天下山到Miriakamba Hut，最後一天早上走出山區到Momella Gate，途中還有機會看到長頸鹿、非洲水牛、大象和疣猴。",
+  "days": {
+    "1": {
+      "title": "Moshi → Miriakamba Hut",
+      "text": "早上我們到飯店和您會合。簡單說明健行行程後，開車前往Arusha National Park。在大門，嚮導會辦好登記、集合團隊，接著在持槍公園巡守員的陪同下開始攀登Mount Meru。走南線時，會穿過草原走向金合歡林，在那裡可能看到長頸鹿和非洲水牛在吃草。\n\n大約走到一半會抵達Maio Falls，很適合在這裡伸展雙腿、吃野餐午餐。之後小徑穿過「無花果樹拱門」，這是野生無花果樹Ficus thonningii形成的奇特景觀。Miriakamba Hut已經備好下午茶和點心，今晚就在這裡過夜。",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut → Saddle Hut",
+      "text": "早餐後，沿著一條陡峭的小徑爬上木階梯。隨著海拔升高，氣溫下降，走起來反而可能比較輕鬆。低垂的雲層常讓雨林籠罩在霧裡。大約2小時後，抵達海拔3,200公尺的Mgongo wa Tembo（「象背」），這裡很適合休息、欣賞風景，之後繼續前往Saddle Hut（3,550公尺）。\n\n途中雨林漸漸變成石楠灌叢和高沼地。從Saddle Hut出發，走1–1.5小時可以登上Little Meru（3,820公尺），俯瞰Arusha National Park和約80公里外的Kilimanjaro。回到Saddle Hut有熱騰騰的一餐等著您，接著早點就寢，因為半夜剛過就會叫醒您。",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak，下山到Miriakamba Hut",
+      "text": "起床後吃點小點心、喝杯熱茶，接著戴上頭燈開始最後的攀登。步道穿過灌叢抵達Rhino Point（3,821公尺）。之後路變得比較難走，有些地方需要攀爬。沿著火山口邊緣，踩著結凍的火山灰和岩石前進，約4–5小時後抵達山頂Socialist Peak。\n\n在山頂看著太陽從Kilimanjaro上方升起，也可以望進Mount Meru的火山口，看看陡峭的岩壁和中央的火山灰錐。接著沿原路下到Saddle Hut（3,550公尺），喝碗熱湯和熱茶。休息後繼續下山到Miriakamba Hut（2,500公尺），晚餐和一夜好眠正等著您，這是您應得的。",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut → Momella Gate",
+      "text": "早餐後，沿北線走完最後一段路，回到Momella Gate。途中還有機會看到長頸鹿、非洲水牛、大象和東非黑白疣猴。在大門和團隊道別後，開車回Moshi。"
+    }
+  },
+  "inclusions": [
+    "說英語的專業嚮導和公園巡守員",
+    "高山團隊（廚師和挑夫）",
+    "行程表中列出的餐食",
+    "飲用水",
+    "山屋住宿",
+    "所有國家公園費用",
+    "行程表中提到的所有接送"
+  ],
+  "exclusions": [
+    "睡袋",
+    "機票",
+    "自選活動",
+    "酒精飲料和非酒精飲料",
+    "簽證費",
+    "小費",
+    "個人零用金，例如買紀念品",
+    "旅遊保險"
+  ]
+}
