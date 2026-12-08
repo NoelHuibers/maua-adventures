@@ -82,8 +82,8 @@ export const Route = createRootRoute({
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
       ...fontPreloads(match.context.design),
       ...maskPreloads(match.context.design),
-      // No paint before the main content is parsed. A first frame of the header alone would
-      // leave the page's whole styling and layout to a second frame, a long task after it.
+      // No paint before the main content is parsed: a first frame of the header alone would
+      // put the page's largest text, and its styling and layout, into a later frame.
       { rel: "expect", href: `#${mainId}`, blocking: "render" },
       ...scriptFontLinks(),
     ],
