@@ -54,7 +54,11 @@ it("links stay inside the design and the language", async ({ page }) => {
     "/de/survey/safaris",
   );
   await page.getByRole("button", { name: /Sprache/u }).click();
-  await expect(page.getByRole("link", { name: /English/u })).toHaveAttribute("href", "/survey");
+  // The language panel, and the note that offers an English browser the English page.
+  const english = page.getByRole("link", { name: /English/u });
+  await expect(english).toHaveCount(2);
+  await expect(english.first()).toHaveAttribute("href", "/survey");
+  await expect(english.last()).toHaveAttribute("href", "/survey");
 });
 
 it("the menu's Design section opens the same page in another design", async ({ page }) => {

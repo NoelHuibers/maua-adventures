@@ -178,6 +178,9 @@ importers:
       '@fontsource-variable/geologica':
         specifier: ^5.3.1
         version: 5.3.1
+      '@fontsource-variable/inter':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource-variable/noto-sans-arabic':
         specifier: ^5.3.1
         version: 5.3.1
@@ -712,6 +715,9 @@ packages:
 
   '@fontsource-variable/geologica@5.3.1':
     resolution: {integrity: sha512-16xcSz1tvqaWPJxHO82IIwtkFXUv29MUO9do73GRaTJm6zsPQyLP43usBLgi07BziJYxmRm4i+Fh7PUp52mWMA==}
+
+  '@fontsource-variable/inter@5.3.1':
+    resolution: {integrity: sha512-McJ04rv2/XRd98ijTMKdCTKTDn3DLEiKQ3ZwZ2/DZ+SZPLDVyBkmECYEOV322SwIljiiUzis+IZ6NxZ7+bUPQQ==}
 
   '@fontsource-variable/noto-sans-arabic@5.3.1':
     resolution: {integrity: sha512-fNsU9VEq01HZzVZnRr0KBE2RGEFDgTKorjHloJnssqFPxon1edQ5K0IcRyijbe+eFJ351BnzraW4k/VdQmf8fg==}
@@ -4022,6 +4028,8 @@ snapshots:
   '@fontsource-variable/commissioner@5.3.1': {}
 
   '@fontsource-variable/geologica@5.3.1': {}
+
+  '@fontsource-variable/inter@5.3.1': {}
 
   '@fontsource-variable/noto-sans-arabic@5.3.1': {}
 
