@@ -4,17 +4,19 @@
  *
  *   pnpm lighthouse                                   # http://127.0.0.1:3000 (pnpm start)
  *   pnpm lighthouse https://maua-adventures.vercel.app
- *
- * Lighthouse runs through `pnpm dlx` at a fixed version, so it is not a dependency. It finds
- * Chrome on its own; set CHROME_PATH to use another build.
  */
-import { execFile } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
-import { promisify } from "node:util";
+import {
+  categories,
+  type FormFactor,
+  inSequence,
+  lighthouse,
+  lighthouseVersion,
+  type Report,
+} from "./lighthouse.ts";
 
-const lighthouseVersion = "13.7.0";
 const pages = [
   "/",
   "/de",
@@ -25,35 +27,9 @@ const pages = [
   "/safaris",
   "/impressum",
 ] as const;
-const formFactors = ["mobile", "desktop"] as const;
-const categories = ["performance", "accessibility", "best-practices", "seo"] as const;
+const formFactors = ["mobile", "desktop"] as const satisfies readonly FormFactor[];
 
-type FormFactor = (typeof formFactors)[number];
-type Audit = { title: string; score: number | null; displayValue?: string };
-type Report = {
-  categories: Record<string, { score: number | null; auditRefs: { id: string; weight: number }[] }>;
-  audits: Record<string, Audit>;
-};
 type Result = { page: string; formFactor: FormFactor; scores: number[]; misses: string[] };
-
-const run = promisify(execFile);
-
-async function lighthouse(url: string, formFactor: FormFactor): Promise<Report> {
-  const args = [
-    "dlx",
-    `lighthouse@${lighthouseVersion}`,
-    url,
-    "--quiet",
-    "--output=json",
-    "--output-path=stdout",
-    `--only-categories=${categories.join(",")}`,
-    "--chrome-flags=--headless=new --no-sandbox",
-    ...(formFactor === "desktop" ? ["--preset=desktop"] : []),
-  ];
-  const { stdout } = await run("pnpm", args, { maxBuffer: 64 * 1024 * 1024 });
-  const report: Report = JSON.parse(stdout);
-  return report;
-}
 
 /** The audits that count towards a score and did not pass, with their measured value. */
 function misses(report: Report): string[] {
@@ -76,16 +52,9 @@ async function measureOne(base: string, page: string, formFactor: FormFactor): P
   return { page, formFactor, scores, misses: misses(report) };
 }
 
-/** One run at a time: parallel runs share the CPU and lower the performance scores. */
 function measure(base: string): Promise<Result[]> {
   const jobs = formFactors.flatMap((formFactor) => pages.map((page) => ({ page, formFactor })));
-  return jobs.reduce<Promise<Result[]>>(
-    async (done, { page, formFactor }) => [
-      ...(await done),
-      await measureOne(base, page, formFactor),
-    ],
-    Promise.resolve([]),
-  );
+  return inSequence(jobs, ({ page, formFactor }) => measureOne(base, page, formFactor));
 }
 
 function markdown(base: string, date: string, results: readonly Result[]): string {
