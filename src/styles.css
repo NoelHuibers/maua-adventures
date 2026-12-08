@@ -76,6 +76,13 @@
   overflow-wrap: break-word;
 }
 
+/* Even lines, so no title ends on a single word or a single Chinese character. */
+@supports (text-wrap: balance) {
+  .heading {
+    text-wrap: balance;
+  }
+}
+
 /* A small label over a title or a figure, in the direction's label type. */
 @utility eyebrow {
   font-family: var(--eyebrow-family);
