@@ -36,13 +36,42 @@
   filter: brightness(1.08);
 }
 
-/* The route card's camps and facts show from tablets; phones keep the card short. */
+/*
+ * The route card's camps, facts, altitude line and lengths show from tablets. Phones keep the
+ * card to what fits under the mountain: the name, one line, two sentences and two actions.
+ */
 .ledger-nights,
-.ledger-facts {
+.ledger-facts,
+.ledger-profile,
+.ledger-lengths {
   display: none;
 }
 
+.ledger-line {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
 @media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
+  .ledger-line {
+    display: block;
+    overflow: visible;
+  }
+
+  .ledger-profile {
+    display: block;
+  }
+
+  .ledger-lengths {
+    display: flex;
+  }
+
+  .ledger-details {
+    display: none;
+  }
+
   .ledger-nights {
     display: flex;
     flex-wrap: wrap;

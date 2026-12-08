@@ -4,7 +4,7 @@ import { MountainCanvas } from "./mountain-canvas.tsx";
 import type { MountainPreset } from "./presets.ts";
 import { createProgressStore, type ProgressStore } from "./progress-store.ts";
 import type { RouteFamily } from "./route-index.ts";
-import { RoutePanel } from "./route-panel.tsx";
+import { Attribution, RoutePanel } from "./route-panel.tsx";
 import type { SceneStatus } from "./scene-types.ts";
 
 /** Props of the mountain section. */
@@ -83,47 +83,50 @@ export function MountainSection(props: MountainSectionProps) {
   useChoreography(parts, store, props.choreography, live);
 
   return (
-    <section
-      className="mtn-section text-mtn-fg"
-      data-hero={hero === undefined ? undefined : ""}
-      data-mode={live ? "scroll" : "still"}
-      data-mountain={preset}
-      id={id}
-      ref={setSection}
-    >
-      <div className="mtn-frame bg-mtn-bg" ref={setFrame}>
-        <MountainCanvas
-          allowSoftwareRenderer={allowSoftwareRenderer ?? false}
-          areaClassName="mtn-area"
-          className="mtn-stage"
-          onHover={setHovered}
-          onSelect={setSelected}
-          onStage={(stage) => setLive(stage === "3d")}
-          onStatus={setStatus}
-          preset={preset}
-          progress={store}
-          selected={selected}
-        />
-        {hero === undefined ? null : (
-          <div className="mtn-hero" ref={setHeroLayer}>
-            {hero}
-          </div>
-        )}
-        <div className="mtn-panel" ref={setPanel}>
-          <RoutePanel
-            card={props.card}
-            className="size-full"
-            focus={selected ?? hovered ?? status.active}
-            heading={heading}
-            live={live}
+    <>
+      <section
+        className="mtn-section text-mtn-fg"
+        data-hero={hero === undefined ? undefined : ""}
+        data-mode={live ? "scroll" : "still"}
+        data-mountain={preset}
+        id={id}
+        ref={setSection}
+      >
+        <div className="mtn-frame bg-mtn-bg" ref={setFrame}>
+          <MountainCanvas
+            allowSoftwareRenderer={allowSoftwareRenderer ?? false}
+            areaClassName="mtn-area"
+            className="mtn-stage"
+            onHover={setHovered}
             onSelect={setSelected}
-            overview={props.overview}
+            onStage={(stage) => setLive(stage === "3d")}
+            onStatus={setStatus}
+            preset={preset}
+            progress={store}
             selected={selected}
-            status={status}
           />
+          {hero === undefined ? null : (
+            <div className="mtn-hero" ref={setHeroLayer}>
+              {hero}
+            </div>
+          )}
+          <div className="mtn-panel" ref={setPanel}>
+            <RoutePanel
+              card={props.card}
+              className="size-full"
+              focus={selected ?? hovered ?? status.active}
+              heading={heading}
+              live={live}
+              onSelect={setSelected}
+              overview={props.overview}
+              selected={selected}
+              status={status}
+            />
+          </div>
+          {props.decor?.(status)}
         </div>
-        {props.decor?.(status)}
-      </div>
-    </section>
+      </section>
+      <Attribution className="mtn-credit-out text-muted-foreground" />
+    </>
   );
 }

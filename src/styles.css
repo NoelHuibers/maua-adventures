@@ -71,6 +71,9 @@
   letter-spacing: var(--heading-tracking);
   --tw-leading: var(--heading-leading);
   line-height: var(--heading-leading);
+  /* Long compounds (German, Dutch, Finnish-style) break at a hyphen instead of off the screen. */
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 
 /* A small label over a title or a figure, in the direction's label type. */

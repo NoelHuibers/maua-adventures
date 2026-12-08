@@ -36,8 +36,8 @@ export function RouteLedger({
     [m.fact_price_from(), fromPrice(summary.from)],
   ] as const;
   return (
-    <div className="ledger flex flex-col gap-3">
-      <h3 className="heading text-[clamp(1.6rem,0.9rem+3vw,3.2rem)]">{family.name}</h3>
+    <div className="ledger flex flex-col gap-2 sm:gap-3">
+      <h3 className="heading text-[clamp(1.5rem,0.9rem+3vw,3.2rem)]">{family.name}</h3>
       <p className="text-sm font-semibold opacity-85">
         {summaryDays(summary)}
         <span aria-hidden="true" className="mx-1.5 before:content-['·']" />
@@ -48,7 +48,7 @@ export function RouteLedger({
       {route === undefined ? null : (
         <p className="ledger-line max-w-[44ch] text-pretty">{route.difficulty || route.approach}</p>
       )}
-      {profile ? <MiniProfile className="text-route h-10" climb={climb} /> : null}
+      {profile ? <MiniProfile className="ledger-profile text-route h-10" climb={climb} /> : null}
       <ol className="ledger-nights">
         {summary.nights.map((night) => (
           <li key={night.name}>
@@ -75,12 +75,15 @@ export function RouteLedger({
           {m.home_ask_dates()}
         </Link>
         {summary.climbs.length > 1 ? (
-          <LengthLinks summary={summary} />
-        ) : (
-          <Link className="home-button" params={{ slug: climb.slug }} to="/kilimanjaro/$slug">
-            {m.home_details()}
-          </Link>
-        )}
+          <LengthLinks className="ledger-lengths" summary={summary} />
+        ) : null}
+        <Link
+          className={summary.climbs.length > 1 ? "home-button ledger-details" : "home-button"}
+          params={{ slug: climb.slug }}
+          to="/kilimanjaro/$slug"
+        >
+          {m.home_details()}
+        </Link>
       </div>
     </div>
   );
