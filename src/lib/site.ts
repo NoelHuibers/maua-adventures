@@ -25,10 +25,15 @@ export const company = {
   whatsapp: "+255764572961",
   /** The WhatsApp number as people dial it. */
   whatsappDisplay: "+255 764 572 961",
-  instagram: "https://www.instagram.com/mauaadventurestz/",
-  // biome-ignore lint/security/noSecrets: a public profile URL, not a secret
-  facebook: "https://www.facebook.com/mauaadventures/",
+  /** Profile names; `socialUrl` makes the links. */
+  instagram: "mauaadventurestz",
+  facebook: "mauaadventures",
 } as const;
+
+/** The link to one of Maua's social media profiles. */
+export function socialUrl(network: "instagram" | "facebook"): string {
+  return `https://www.${network}.com/${company[network]}/`;
+}
 
 /** The day the legal texts were last changed, as an ISO date. */
 export const legalUpdated = "2026-12-08";

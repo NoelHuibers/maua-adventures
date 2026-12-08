@@ -1,21 +1,22 @@
-import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { locales } from "#/paraglide/runtime.js";
 
-const dir = new URL("./locales/", import.meta.url);
+/** Every content file, parsed, by its path from here (`./locales/de/faq.json`). */
+const contents = import.meta.glob<unknown>("./locales/*/**/*.json", {
+  eager: true,
+  import: "default",
+});
 
+/** The files of a locale, as paths inside its folder (`kilimanjaro/lemosho-8-days.json`). */
 function files(locale: string): string[] {
-  try {
-    return readdirSync(new URL(`${locale}/`, dir), { recursive: true, encoding: "utf8" })
-      .filter((file) => file.endsWith(".json"))
-      .toSorted();
-  } catch {
-    return [];
-  }
+  const prefix = `./locales/${locale}/`;
+  return Object.keys(contents)
+    .filter((path) => path.startsWith(prefix))
+    .map((path) => path.slice(prefix.length))
+    .toSorted();
 }
 
-const read = (locale: string, file: string): unknown =>
-  JSON.parse(readFileSync(new URL(`${locale}/${file}`, dir), "utf8"));
+const read = (locale: string, file: string): unknown => contents[`./locales/${locale}/${file}`];
 
 function stringProblems(en: string, other: unknown, path: string): string[] {
   if (typeof other !== "string") {
@@ -79,7 +80,7 @@ describe("localised content files", () => {
     expect(problems).toEqual([]);
   });
 
-  it("reports which files each locale still shows in English", () => {
+  it("reports which files each locale still shows in English", async ({ annotate }) => {
     const missing = Object.fromEntries(
       others.map((locale) => [
         locale,
@@ -87,8 +88,9 @@ describe("localised content files", () => {
       ]),
     );
     // Not a failure: a missing file falls back to English. The count shows what is left to translate.
-    // biome-ignore lint/suspicious/noConsole: this report is the point of the test
-    console.info(`Content files still in English (of ${english.length}):`, missing);
+    await annotate(
+      `Content files still in English (of ${english.length}): ${JSON.stringify(missing)}`,
+    );
     expect(Object.keys(missing)).toHaveLength(others.length);
   });
 });

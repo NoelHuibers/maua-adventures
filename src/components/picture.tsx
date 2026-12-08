@@ -20,11 +20,11 @@ function srcSet(name: string, widths: readonly number[], format: "avif" | "webp"
 
 /**
  * A photo from `src/content/media.ts` in AVIF with a WebP fallback, at the widths
- * `pnpm images` made. It keeps its aspect ratio before it loads and shows a blurred
- * placeholder meanwhile. Images load lazily unless they are the page's `priority` image.
+ * `pnpm images` made. It keeps its aspect ratio before it loads and shows a muted surface
+ * meanwhile. Images load lazily unless they are the page's `priority` image.
  */
 export function Picture({ name, sizes, priority = false, className, alt }: Props) {
-  const { width, height, widths, placeholder } = manifest[name];
+  const { width, height, widths } = manifest[name];
   const largest = widths.at(-1) ?? width;
   return (
     <picture>
@@ -32,14 +32,12 @@ export function Picture({ name, sizes, priority = false, className, alt }: Props
       <source sizes={sizes} srcSet={srcSet(name, widths, "webp")} type="image/webp" />
       <img
         alt={alt ?? media[name].alt}
-        className={cn("bg-muted bg-cover bg-center object-cover", className)}
+        className={cn("bg-muted object-cover", className)}
         decoding="async"
         fetchPriority={priority ? "high" : undefined}
         height={height}
         loading={priority ? "eager" : "lazy"}
         src={`/media/${name}-${largest}.webp`}
-        // biome-ignore lint/style/noInlineStyles: the blurred placeholder is per image data
-        style={{ backgroundImage: `url("${placeholder}")` }}
         width={width}
       />
     </picture>

@@ -6,7 +6,7 @@ import { container } from "#/components/layout.ts";
 import { PageHeader } from "#/components/page-header.tsx";
 import { whatsappUrl } from "#/features/booking/message.ts";
 import { pageHead } from "#/lib/page-head.ts";
-import { company } from "#/lib/site.ts";
+import { company, socialUrl } from "#/lib/site.ts";
 import { m } from "#/paraglide/messages.js";
 
 export const Route = createFileRoute("/contact")({
@@ -51,10 +51,10 @@ function ContactPage() {
           <p className="text-muted-foreground text-sm">{company.legalName}</p>
           <p className="font-medium">{company.address}</p>
           <div className="flex flex-wrap gap-x-4">
-            <a className={linkClass} href={company.instagram} rel="noopener">
+            <a className={linkClass} href={socialUrl("instagram")} rel="noopener">
               {m.social_instagram()}
             </a>
-            <a className={linkClass} href={company.facebook} rel="noopener">
+            <a className={linkClass} href={socialUrl("facebook")} rel="noopener">
               {m.social_facebook()}
             </a>
           </div>
