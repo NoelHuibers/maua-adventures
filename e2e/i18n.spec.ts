@@ -126,6 +126,36 @@ it("a Japanese page loads the Japanese font", async ({ page }) => {
   expect(fonts.some((url) => url.includes("noto-sans-jp"))).toBe(true);
 });
 
+it("an Arabic page fetches its script font first and no Latin design font", async ({ page }) => {
+  const fonts: string[] = [];
+  page.on("request", (request) => {
+    if (request.resourceType() === "font") {
+      fonts.push(request.url());
+    }
+  });
+  await page.goto("/ar");
+  await page.evaluate(() => document.fonts.ready);
+  const preloads = page.locator('link[rel="preload"][as="font"]');
+  await expect(preloads).toHaveCount(1);
+  await expect(preloads).toHaveAttribute("href", /noto-sans-arabic-arabic/u);
+  expect(fonts.filter((url) => /unbounded|onest/u.test(url))).toEqual([]);
+});
+
+it("a page's scripts carry the words of its own language only", async ({ page }) => {
+  const scripts: Promise<string>[] = [];
+  page.on("response", (response) => {
+    if (response.request().resourceType() === "script") {
+      scripts.push(response.text());
+    }
+  });
+  await page.goto("/de");
+  await waitForHydration(page);
+  await expect(page.getByRole("link", { name: "Zum Inhalt springen" })).toBeAttached();
+  const code = (await Promise.all(scripts)).join("\n");
+  expect(code).not.toContain("Aller au contenu");
+  expect(code).not.toContain("Zum Inhalt springen");
+});
+
 for (const [path, label] of [
   ["/de", "Sprache"],
   ["/ru", "Язык"],

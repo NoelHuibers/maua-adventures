@@ -20,3 +20,6 @@ export type BookingState = {
   name: string;
   note: string;
 };
+
+/** A request to open the sheet; `count` tells two requests with the same preset apart. */
+export type BookingRequest = { readonly preset: BookingPreset; readonly count: number };

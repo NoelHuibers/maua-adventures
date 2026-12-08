@@ -1,7 +1,8 @@
 import { type ComponentType, useEffect, useState } from "react";
+import { afterLoadWhenIdle } from "#/lib/idle.ts";
 import { loadMessages } from "#/lib/message-catalog.ts";
 import { getLocale, type Locale } from "#/paraglide/runtime.js";
-import { afterLoadWhenIdle, suggestedLocale } from "./suggestion.ts";
+import { suggestedLocale } from "./suggestion.ts";
 
 type Shown = {
   readonly target: Locale;

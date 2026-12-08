@@ -23,29 +23,3 @@ export function suggestedLocale({ current, languages, cookie }: Visit): Locale |
   const preferred = preferredLocale(languages);
   return preferred === current ? undefined : preferred;
 }
-
-/**
- * Runs `task` once the page has loaded and the browser is idle, so nothing it loads competes
- * with the page's largest image or text. Returns a function that cancels it.
- */
-export function afterLoadWhenIdle(task: () => void): () => void {
-  let cancelIdle = (): void => undefined;
-  const whenIdle = () => {
-    if ("requestIdleCallback" in globalThis) {
-      const handle = globalThis.requestIdleCallback(task, { timeout: 5000 });
-      cancelIdle = () => globalThis.cancelIdleCallback(handle);
-    } else {
-      const handle = globalThis.setTimeout(task, 1500);
-      cancelIdle = () => globalThis.clearTimeout(handle);
-    }
-  };
-  if (document.readyState === "complete") {
-    whenIdle();
-  } else {
-    globalThis.addEventListener("load", whenIdle, { once: true });
-  }
-  return () => {
-    globalThis.removeEventListener("load", whenIdle);
-    cancelIdle();
-  };
-}
