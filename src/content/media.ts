@@ -73,8 +73,7 @@ export const media = {
     alt: "Guests standing in a safari vehicle with an open roof",
   },
   "lake-picnic": { file: "dsc-599.jpg", alt: "A picnic by a lake on safari" },
-  // biome-ignore lint/security/noSecrets: a file name, not a secret
-  giraffes: { file: "1578043214924.jpg", alt: "Giraffes in the savannah" },
+  giraffes: { file: "giraffes.jpg", alt: "Giraffes in the savannah" },
   "hot-springs": { file: "dsc-326.jpg", alt: "Clear blue water at the Chemka hot springs" },
   "materuni-waterfall": {
     file: "materuni-waterfalls.jpg",

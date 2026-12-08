@@ -252,6 +252,11 @@ nueslify's file for this repo:
 - Keep the override comments: every rule switched off says why, in one line.
 - Keep the overrides for `src/server/**` (Node built-ins), `*.config.ts` (default export),
   `src/routes/**` (file naming), `src/components/ui/**` (shadcn) and tests.
+- Biome stays this strict (Noel, 2026-12-08): fix the code instead of adding a rule override or
+  a `biome-ignore` comment. The only new overrides allowed follow a precedent in Noel's other
+  repos (e.g. `noConsole` off for `scripts/**`, `noProcessEnv` per file for files that must
+  read the environment). Errors from `noUncheckedIndexedAccess` are fixed in code too (e.g. the
+  checked `item()` helper in `scripts/terrain/indexing.ts`).
 
 **TypeScript** (nueslify `tsconfig.json`, verbatim in `docs/reference/tooling.md`): `strict`
 plus `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`,

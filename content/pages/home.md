@@ -165,7 +165,7 @@ Starting $2,005
 
 #### [Zanzibar safari](https://mauaadventures.com/zanzibar-beach-holidays.php)
 
-[![](/media/original/1578043214924.jpg)](https://mauaadventures.com/day-trips.php)
+[![](/media/original/giraffes.jpg)](https://mauaadventures.com/day-trips.php)
 
 #### [Day trips](https://mauaadventures.com/day-trips.php)
 

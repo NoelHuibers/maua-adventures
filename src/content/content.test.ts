@@ -1,5 +1,6 @@
-import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import doc from "../../docs/content-questions.md?raw";
+import terrainFile from "../../public/terrain/routes.json" with { type: "json" };
 import { camps } from "./kilimanjaro/camps.ts";
 import { climbs } from "./kilimanjaro/climbs.ts";
 import { departures } from "./kilimanjaro/departures.ts";
@@ -8,8 +9,29 @@ import manifest from "./media-manifest.json" with { type: "json" };
 import type { ClimbText, TourText } from "./text.ts";
 import { dayTrips, safaris, treks } from "./tours.ts";
 
-const root = new URL("../../", import.meta.url);
-const read = <T>(path: string): T => JSON.parse(readFileSync(new URL(path, root), "utf8")) as T;
+/** The English content files, parsed, by path from here (`./locales/en/faq.json`). */
+const english = import.meta.glob<unknown>("./locales/en/**/*.json", {
+  eager: true,
+  import: "default",
+});
+const read = <T>(path: string): T => english[`./locales/en/${path}.json`] as T;
+/** Every content file as text, for checks on the raw text. */
+const localeTexts = import.meta.glob<string>("./locales/**/*.json", {
+  eager: true,
+  import: "default",
+  query: "?raw",
+});
+/** The data modules that may refer to a question id. */
+const dataSources = import.meta.glob<string>(
+  ["./kilimanjaro/*.ts", "./tours.ts", "!./**/*.test.ts"],
+  { eager: true, import: "default", query: "?raw" },
+);
+/** The generated images; only the names are used, nothing is loaded. */
+const mediaFiles = new Set(
+  Object.keys(import.meta.glob("../../public/media/*.{avif,webp}")).map((path) =>
+    path.slice(path.lastIndexOf("/") + 1),
+  ),
+);
 
 type TerrainRoute = {
   slug: string;
@@ -17,7 +39,7 @@ type TerrainRoute = {
   daysWithArrivalAndDeparture: number;
   walkedKm: number;
 };
-const terrain = read<{ routes: TerrainRoute[] }>("public/terrain/routes.json").routes;
+const terrain: readonly TerrainRoute[] = terrainFile.routes;
 
 describe("Kilimanjaro climbs", () => {
   it("are the routes of routes.json, in its order, with its numbers", () => {
@@ -54,7 +76,7 @@ describe("Kilimanjaro climbs", () => {
   it.each(climbs.map((c) => [c.slug, c] as const))(
     "%s has a text for every mountain day",
     (_, climb) => {
-      const text = read<ClimbText>(`src/content/locales/en/kilimanjaro/${climb.slug}.json`);
+      const text = read<ClimbText>(`kilimanjaro/${climb.slug}`);
       expect(text.summary).not.toBe("");
       expect(text.overview).not.toBe("");
       const mountainDays = climb.itinerary.filter(
@@ -106,7 +128,7 @@ describe("tours", () => {
   it.each(
     sections.flatMap(([section, list]) => list.map((t) => [`${section}/${t.slug}`, t] as const)),
   )("%s has a title, a summary and a text for each day", (path, tour) => {
-    const text = read<TourText>(`src/content/locales/en/${path}.json`);
+    const text = read<TourText>(path);
     expect(text.title).not.toBe("");
     expect(text.summary).not.toBe("");
     expect(Object.keys(text.days ?? {})).toEqual(tour.itinerary.map((d) => String(d.day)));
@@ -121,14 +143,13 @@ describe("tours", () => {
 
 describe("media", () => {
   it("has a resized image and an alt text for every photo", () => {
-    const files = new Set(readdirSync(new URL("public/media", root)));
     for (const [name, item] of Object.entries(media)) {
       expect(item.alt.length, name).toBeGreaterThan(3);
       const entry = manifest[name as keyof typeof manifest];
       expect(entry, name).toBeDefined();
       for (const width of entry.widths) {
-        expect(files.has(`${name}-${width}.avif`), `${name}-${width}.avif`).toBe(true);
-        expect(files.has(`${name}-${width}.webp`), `${name}-${width}.webp`).toBe(true);
+        expect(mediaFiles.has(`${name}-${width}.avif`), `${name}-${width}.avif`).toBe(true);
+        expect(mediaFiles.has(`${name}-${width}.webp`), `${name}-${width}.webp`).toBe(true);
       }
     }
   });
@@ -136,17 +157,7 @@ describe("media", () => {
 
 describe("content questions", () => {
   it("lists every question id the data refers to", () => {
-    const doc = readFileSync(new URL("docs/content-questions.md", root), "utf8");
-    const sources = [
-      "kilimanjaro/camps.ts",
-      "kilimanjaro/days.ts",
-      "kilimanjaro/variants.ts",
-      "kilimanjaro/variants-north.ts",
-      "kilimanjaro/departures.ts",
-      "tours.ts",
-    ]
-      .map((file) => readFileSync(new URL(`src/content/${file}`, root), "utf8"))
-      .join("\n");
+    const sources = Object.values(dataSources).join("\n");
     const ids = new Set(sources.match(/"Q\d{2}"/gu)?.map((id) => id.slice(1, -1)));
     expect(ids.size).toBeGreaterThan(0);
     for (const id of ids) {
@@ -155,14 +166,9 @@ describe("content questions", () => {
   });
 
   it("never shows the wrong company's e-mail address", () => {
-    const files = readdirSync(new URL("src/content/locales", root), {
-      recursive: true,
-      encoding: "utf8",
-    });
-    for (const file of files.filter((f) => f.endsWith(".json"))) {
-      expect(readFileSync(new URL(`src/content/locales/${file}`, root), "utf8"), file).not.toMatch(
-        /mboni/iu,
-      );
+    expect(Object.keys(localeTexts).length).toBeGreaterThan(30);
+    for (const [file, text] of Object.entries(localeTexts)) {
+      expect(text, file).not.toMatch(/mboni/iu);
     }
   });
 });

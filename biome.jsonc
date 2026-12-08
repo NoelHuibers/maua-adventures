@@ -15,9 +15,7 @@
       // Vendored skills ship their own scripts and formatting.
       "!.claude",
       // Static files and photos.
-      "!public",
-      // One-off generators of the design work (public/terrain/); run by hand, kept as written.
-      "!scripts/terrain"
+      "!public"
     ]
   },
   "formatter": { "enabled": true, "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
@@ -111,8 +109,6 @@
       "includes": [
         "src/server/**",
         "src/styles/**/*.test.ts",
-        "src/content/**/*.test.ts",
-        "src/server/**/*.test.ts",
         "scripts/**",
         "test/**",
         "e2e/**",

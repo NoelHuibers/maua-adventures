@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { climbs } from "#/content/kilimanjaro/climbs.ts";
 import { whatsappUrl } from "#/features/booking/message.ts";
 import { climbLabel } from "#/features/kilimanjaro/labels.ts";
-import { company } from "#/lib/site.ts";
+import { company, socialUrl } from "#/lib/site.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import { companyLinks, type NavLink, planLinks, primaryLinks } from "./nav-links.ts";
@@ -74,10 +74,10 @@ export function SiteFooter() {
           <a className={`${linkClass} break-all`} href={`mailto:${company.email}`}>
             {company.email}
           </a>
-          <a className={linkClass} href={company.instagram} rel="noopener">
+          <a className={linkClass} href={socialUrl("instagram")} rel="noopener">
             {m.social_instagram()}
           </a>
-          <a className={linkClass} href={company.facebook} rel="noopener">
+          <a className={linkClass} href={socialUrl("facebook")} rel="noopener">
             {m.social_facebook()}
           </a>
         </div>

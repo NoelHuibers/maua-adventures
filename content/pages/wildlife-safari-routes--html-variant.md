@@ -57,7 +57,7 @@ Manyara, Ngorongoro Crater and Tarangire
 
 [View more](https://mauaadventures.com/seven-days-rongai-route.php)
 
-[![](/media/original/1578043214924.jpg)](https://mauaadventures.com/eight-days-northern-circuit.php)
+[![](/media/original/giraffes.jpg)](https://mauaadventures.com/eight-days-northern-circuit.php)
 
 ##### 2 Days Itinerary
 
