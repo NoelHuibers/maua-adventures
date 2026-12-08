@@ -1,0 +1,30 @@
+version: 2
+
+# Weekly, grouped per ecosystem so routine updates arrive as one pull request each.
+# Major versions stay separate because they need a closer look. Packages that must move
+# together (Tailwind, TanStack, three.js with its React bindings) have their own groups.
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      tailwind:
+        patterns: ["tailwindcss", "@tailwindcss/*", "tw-animate-css"]
+      tanstack:
+        patterns: ["@tanstack/*"]
+      three:
+        patterns: ["three", "@types/three", "@react-three/*"]
+      npm-minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      actions:
+        patterns: ["*"]
