@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { scriptFontFile, scriptFontStylesheet } from "./script-fonts.ts";
+import { scriptFontFiles, scriptFontStylesheet } from "./script-fonts.ts";
 
 describe("scriptFontStylesheet", () => {
   it("links no extra font on Latin, Cyrillic and Vietnamese pages", () => {
@@ -15,16 +15,25 @@ describe("scriptFontStylesheet", () => {
   });
 });
 
-describe("scriptFontFile", () => {
-  it("names the file with the script's own letters", () => {
-    expect(scriptFontFile("ar")).toMatch(/noto-sans-arabic-arabic-wght-normal/u);
-    expect(scriptFontFile("hi")).toMatch(/noto-sans-devanagari-devanagari-wght-normal/u);
-    expect(scriptFontFile("th")).toMatch(/noto-sans-thai-thai-wght-normal/u);
+describe("scriptFontFiles", () => {
+  it("names the files with the script's own letters and its Latin letters", () => {
+    expect(scriptFontFiles("ar")).toEqual([
+      expect.stringMatching(/noto-sans-arabic-arabic-wght-normal/u),
+      expect.stringMatching(/noto-sans-arabic-latin-wght-normal/u),
+    ]);
+    expect(scriptFontFiles("hi")).toEqual([
+      expect.stringMatching(/noto-sans-devanagari-devanagari-wght-normal/u),
+      expect.stringMatching(/noto-sans-devanagari-latin-wght-normal/u),
+    ]);
+    expect(scriptFontFiles("th")).toEqual([
+      expect.stringMatching(/noto-sans-thai-thai-wght-normal/u),
+      expect.stringMatching(/noto-sans-thai-latin-wght-normal/u),
+    ]);
   });
 
   it("names none for Latin pages and the sliced CJK fonts", () => {
     for (const locale of ["en", "de", "ja", "ko", "zh", "zh-Hant"] as const) {
-      expect(scriptFontFile(locale)).toBeUndefined();
+      expect(scriptFontFiles(locale)).toEqual([]);
     }
   });
 });
