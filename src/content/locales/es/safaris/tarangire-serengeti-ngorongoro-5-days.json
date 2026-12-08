@@ -1,0 +1,35 @@
+{
+  "title": "Safari por Tarangire, Serengeti y Ngorongoro, 5 días",
+  "summary": "Un safari de cinco días: el Tarangire National Park, dos días en el Serengeti con posibilidades de ver la gran migración y el cráter del Ngorongoro.",
+  "overview": "Este safari empieza en el Tarangire National Park, famoso por sus baobabs y sus elefantes. Desde allí cruza las tierras altas del Ngorongoro hasta la zona de Seronera, en el Serengeti central, y pasa un día entero de safari, con posibilidades de ver la gran migración según la temporada.\n\nTras una última mañana en el Serengeti, viaja a la Ngorongoro Conservation Area. El último día baja al cráter del Ngorongoro, donde con suerte puede ver los Big Five en pocas horas.",
+  "days": {
+    "1": {
+      "title": "Llegada y recogida en el aeropuerto",
+      "text": "Nuestro conductor lo recoge en el aeropuerto y lo lleva a su lodge. Allí recibe toda la información sobre el viaje, cena y pasa la noche.",
+      "stay": "Moshi o Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Lo recogemos en su hotel de Moshi o Arusha a las 7:00 y lo llevamos al Tarangire National Park para su primer safari. El parque es famoso por sus baobabs, sus grandes mamíferos y sus muchas especies de aves, y tiene una de las mayores concentraciones de elefantes del país. Después del safari va a su camping o lodge para pasar la noche."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti",
+      "text": "Después del desayuno viaja hacia el Serengeti National Park, entre las verdes granjas de las tierras altas de Karatu y a través de la Ngorongoro Conservation Area. Dejando atrás las tierras altas, baja al Serengeti, con sus llanuras infinitas que se extienden hasta el horizonte.\n\nSe dirige a la zona de Seronera, en el centro del parque, uno de sus hábitats con más fauna. El Seronera River es una fuente de agua importante, por lo que la zona atrae a la mayoría de las especies del Serengeti. Llega a tiempo para almorzar, hace un safari por la tarde y luego va a su camping o lodge para pasar la noche.",
+      "stay": "Serengeti central"
+    },
+    "4": {
+      "title": "Día completo en el Serengeti",
+      "text": "Después del desayuno pasa todo el día de safari en el Serengeti National Park, con almuerzo de pícnic por el camino. Según la época del año, quizá vea la gran migración, con cientos de miles de ñus, cebras y gacelas de Thomson.\n\nDurante las lluvias cortas de octubre y noviembre, las manadas suelen ir desde el Maasai Mara, en Kenia, por el noroeste del Serengeti hasta las llanuras del sur. Tras las lluvias largas de abril, mayo y junio, regresan despacio por el oeste y el noroeste del Serengeti. Las lluvias varían, así que las fechas y el recorrido pueden cambiar de un año a otro.\n\nSu guía hará todo lo posible por encontrar a los animales y el mejor lugar para verlos. La migración también atrae a los depredadores y, con suerte, puede presenciar una caza.",
+      "stay": "Serengeti central"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "El amanecer es un buen momento para observar la fauna, así que se levanta temprano para un safari matinal. Vuelve al campamento para desayunar y sale de nuevo para otro safari. En la zona de Seronera se ven a menudo ñus y cebras cerca de leones y otros depredadores, como leopardos y guepardos. Tras un almuerzo de pícnic sigue hasta la Ngorongoro Conservation Area para pasar la noche.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Cráter del Ngorongoro y regreso a Moshi",
+      "text": "Después de un desayuno temprano baja al cráter por una carretera empinada y estrecha. Las laderas están cubiertas de bosque, pero pronto el paisaje se abre a la sabana. Con un poco de suerte puede ver los Big Five (león, elefante, búfalo, rinoceronte y leopardo) en solo unas horas. También debería ver facóqueros, ñus, cebras, hipopótamos y algunas de las más de 500 especies de aves de la zona. Tras una mañana de observación y un almuerzo de pícnic, sale del cráter a primera hora de la tarde y vuelve a Moshi o Arusha, adonde llega al anochecer."
+    }
+  }
+}

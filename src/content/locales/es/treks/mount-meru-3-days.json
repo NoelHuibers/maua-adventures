@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 días",
+  "summary": "Un trekking corto de refugio en refugio al Mount Meru desde Momella Gate, con una subida nocturna a la cumbre y observación de fauna en los lagos Momella de vuelta a Moshi.",
+  "overview": "Este trekking corto lo lleva a la cima del Mount Meru desde Momella Gate, con noches en Miriakamba Hut y Saddle Hut. La segunda tarde puede subir al Little Meru si le apetece.\n\nSale hacia la cumbre hacia la medianoche, vuelve a Saddle Hut para desayunar y baja hasta Momella Gate ese mismo día. En el trayecto de vuelta a Moshi pasa por los lagos Momella para observar la fauna.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Después del desayuno sale de Moshi hacia las 8:30 y viaja hasta Momella Gate. Una vez hecho el registro, empieza a caminar hacia el primer refugio, Miriakamba Hut, con un almuerzo de pícnic por el camino.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Después del desayuno sigue subiendo hasta el segundo refugio, Saddle Hut. Este tramo es mucho más empinado que el del primer día. Por la tarde puede subir al Little Meru y volver.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Cumbre y bajada a Momella Gate",
+      "text": "Se despierta hacia la medianoche, toma una taza de té y sale hacia la cumbre del Mount Meru, cruzando terreno rocoso en la subida. Después vuelve a Saddle Hut para un desayuno completo y un breve descanso.\n\nLuego baja por Miriakamba Hut hasta Momella Gate. En el trayecto de vuelta a Moshi pasa por los lagos Momella para observar la fauna."
+    }
+  },
+  "inclusions": [
+    "Guía profesional de habla inglesa y guardaparques",
+    "Equipo de montaña (cocinero y porteadores)",
+    "Comidas según el itinerario",
+    "Agua potable",
+    "Noches en refugios de montaña",
+    "Todas las tasas de los parques nacionales",
+    "Todos los traslados indicados en el itinerario"
+  ],
+  "exclusions": [
+    "Saco de dormir",
+    "Vuelos",
+    "Actividades opcionales",
+    "Bebidas alcohólicas y refrescos",
+    "Tasas de visado",
+    "Propinas",
+    "Dinero para gastos personales, por ejemplo para recuerdos",
+    "Seguro de viaje"
+  ]
+}

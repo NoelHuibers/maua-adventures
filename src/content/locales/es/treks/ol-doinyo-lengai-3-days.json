@@ -1,0 +1,39 @@
+{
+  "title": "Trekking al Ol Doinyo Lengai, 3 días",
+  "summary": "Un trekking privado de tres días desde Moshi o Arusha al Lake Natron, con una caminata a una cascada, una subida nocturna al Ol Doinyo Lengai y el amanecer en la cumbre.",
+  "overview": "Este trekking privado empieza y termina en Moshi o Arusha y puede salir cualquier día. Si lo prefiere, también puede empezar y terminar en Dar es Salaam, y podemos reservarle alojamiento adicional y vuelos nacionales. Adaptamos el viaje a lo que usted necesite.\n\nSe aloja en un campamento con servicio completo en el Lake Natron, así que el equipo lo monta todo por usted: tiendas para todas las estaciones, para dos personas, con colchón y almohada. Puede pasar, con suplemento, al Moivaro Tented Camp en el Lake Natron. Lo mejor del viaje es el paisaje salvaje y remoto que rodea el Lake Natron y el amanecer desde la cumbre del Ol Doinyo Lengai.",
+  "days": {
+    "1": {
+      "title": "Moshi o Arusha – Lake Natron",
+      "text": "Sale de Moshi o Arusha por la mañana y viaja hasta el Lake Natron. Salvaje y remoto, el lago se extiende al pie del Ol Doinyo Lengai, la «montaña de Dios» de los masáis de la zona. El entorno del Lake Natron es uno de los más duros e impresionantes de África.\n\nCon su guía y un guía masái local camina hasta las cascadas de Engero Sero. El sendero sube serpenteando por un desfiladero sombreado hasta una poza natural entre altas paredes de roca, alimentada por agua de manantial que cae por la roca. Aquí puede darse un baño.\n\nSi lo desea, puede pasar, con suplemento, al Moivaro Tented Camp en el Lake Natron.",
+      "stay": "Campamento con servicio completo, Lake Natron"
+    },
+    "2": {
+      "title": "El Lake Natron y la subida nocturna",
+      "text": "El Lake Natron es uno de los lagos más alcalinos del mundo. Alberga millones de diminutos crustáceos que atraen a miles de flamencos, y es una de las zonas de cría de flamencos más importantes del planeta. Aquí el atractivo es más el paisaje que los animales: la tierra que rodea el lago es seca, vacía y de una belleza extraña.\n\nDespués del desayuno camina sobre el barro reseco hasta la orilla del lago de sosa. Desde allí ve el Ol Doinyo Lengai alzarse sobre colinas y llanuras. Su color gris ceniza recuerda que sigue siendo un volcán activo. Vuelve al campamento para almorzar y pasar una tarde tranquila; luego cena temprano y se retira a descansar en la tienda.\n\nHacia las 23:00 lo despiertan con té o café y un tentempié ligero. Se reúne con su guía de montaña y empieza la subida en la oscuridad.\n\nSi lo desea, puede pasar, con suplemento, al Moivaro Tented Camp en el Lake Natron.",
+      "stay": "Campamento con servicio completo, Lake Natron"
+    },
+    "3": {
+      "title": "Cumbre del Ol Doinyo Lengai y regreso a Moshi",
+      "text": "Sube durante la madrugada y llega a la cumbre a tiempo de ver salir el sol sobre el Gran Valle del Rift. Al norte ve las salinas del Lake Natron y, a lo lejos, la frontera con Kenia. Al este quedan el Kilimanjaro y el valle del Rift, y al sur las tierras altas del Ngorongoro y el cráter del Ngorongoro.\n\nCon su guía explora la cumbre y desayuna de pícnic antes de bajar. Abajo lo espera el almuerzo, y después vuelve en coche a Moshi o Arusha, donde termina el viaje."
+    }
+  },
+  "inclusions": [
+    "Traslados de ida y vuelta entre el aeropuerto internacional y Moshi",
+    "Una noche de hotel en Moshi o Arusha",
+    "Vehículo de safari 4x4 alargado con techo elevable para observar la fauna",
+    "Guía de safari profesional",
+    "Tasas de entrada a todos los parques nacionales",
+    "Visita cultural a los masáis, si le interesa",
+    "IVA del 18 % sobre las tasas de entrada",
+    "Todas las comidas y agua potable fría durante el safari",
+    "Impuestos gubernamentales, IVA y cargos por servicio del alojamiento y las comidas incluidas",
+    "Todo el equipo básico de acampada, como tiendas, sillas, mesas y esterillas"
+  ],
+  "exclusions": [
+    "Visado para Tanzania: 50 USD por persona a la llegada, 100 USD para titulares de pasaporte de Estados Unidos o Canadá",
+    "Gastos personales (por ejemplo lavandería, teléfono y bebidas)",
+    "Excursiones opcionales (por ejemplo un vuelo en globo, 570 USD por persona)",
+    "Propinas para su guía de safari y el cocinero"
+  ]
+}

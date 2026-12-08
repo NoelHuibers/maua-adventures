@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru, 4 días",
+  "summary": "Un trekking de cuatro días al Mount Meru desde Momella Gate, con el amanecer en Socialist Peak, una caminata opcional al Little Meru y buenas posibilidades de ver fauna a pie.",
+  "overview": "En este trekking sube al Mount Meru desde Momella Gate con un guardaparques armado. Duerme en Miriakamba Hut y Saddle Hut, y la segunda tarde puede subir al Little Meru (3820 m) para ver el Arusha National Park y el Kilimanjaro.\n\nEl intento de cumbre empieza justo después de la medianoche, para llegar a Socialist Peak a tiempo de ver salir el sol sobre el Kilimanjaro. Ese mismo día baja a Miriakamba Hut, y la última mañana camina hasta Momella Gate, con otra oportunidad de ver jirafas, búfalos, elefantes y colobos.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Por la mañana lo recogemos en su hotel. Tras una explicación del trekking, viaja hasta el Arusha National Park. En la entrada, su guía hace el registro y reúne al equipo, y usted empieza a subir el Mount Meru con un guardaparques armado. Por la ruta sur camina entre praderas hacia el bosque de acacias, donde quizá vea jirafas y búfalos pastando.\n\nHacia la mitad del camino llega a las Maio Falls, un buen sitio para estirar las piernas y almorzar de pícnic. Después el sendero pasa bajo el «arco de la higuera», una curiosa formación de la higuera silvestre Ficus thonningii. En Miriakamba Hut, donde pasa la noche, lo esperan té y algo de picar por la tarde.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Después del desayuno sube por escalones de madera a lo largo de un sendero empinado. A medida que gana altura baja la temperatura, lo que puede hacer que caminar resulte más fácil. A menudo, las nubes bajas envuelven el bosque lluvioso en niebla. Al cabo de unas 2 horas llega a Mgongo wa Tembo («lomo de elefante»), a 3200 m, un buen lugar para descansar y disfrutar de la vista, antes de seguir hasta Saddle Hut (3550 m).\n\nPor el camino, el bosque lluvioso da paso al brezo y al páramo. Desde Saddle Hut puede subir al Little Meru (3820 m), a 1–1½ horas, para ver el Arusha National Park y el Kilimanjaro, a unos 80 km. De vuelta en Saddle Hut lo esperan una comida caliente y una noche que empieza temprano, porque lo despiertan poco después de la medianoche.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak y bajada a Miriakamba Hut",
+      "text": "Al despertar toma un pequeño tentempié y té caliente, y empieza la subida final a la luz de la linterna frontal. El sendero atraviesa matorral hasta Rhino Point (3821 m). A partir de ahí el camino se complica y en algunos tramos hay que trepar. Sigue el borde del cráter sobre ceniza volcánica helada y roca y llega a la cumbre, Socialist Peak, al cabo de unas 4–5 horas.\n\nDesde arriba ve salir el sol sobre el Kilimanjaro y se asoma al cráter del Mount Meru, con sus paredes escarpadas y el cono de ceniza en el centro. Después baja por el mismo camino hasta Saddle Hut (3550 m), donde lo esperan sopa caliente y té. Tras un descanso sigue bajando hasta Miriakamba Hut (2500 m), donde lo esperan la cena y una merecida noche de sueño.",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut – Momella Gate",
+      "text": "Después del desayuno recorre el último tramo por la ruta norte de vuelta a Momella Gate. Por el camino tiene otra oportunidad de ver jirafas, búfalos, elefantes y colobos blancos y negros. En la entrada se despide de su equipo y vuelve en coche a Moshi."
+    }
+  },
+  "inclusions": [
+    "Guía profesional de habla inglesa y guardaparques",
+    "Equipo de montaña (cocinero y porteadores)",
+    "Comidas según el itinerario",
+    "Agua potable",
+    "Noches en refugios de montaña",
+    "Todas las tasas de los parques nacionales",
+    "Todos los traslados indicados en el itinerario"
+  ],
+  "exclusions": [
+    "Saco de dormir",
+    "Vuelos",
+    "Actividades opcionales",
+    "Bebidas alcohólicas y refrescos",
+    "Tasas de visado",
+    "Propinas",
+    "Dinero para gastos personales, por ejemplo para recuerdos",
+    "Seguro de viaje"
+  ]
+}

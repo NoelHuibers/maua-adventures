@@ -1,0 +1,43 @@
+{
+  "title": "Quiénes somos",
+  "summary": "Maua Adventures es un operador turístico local de Moshi, al pie del Kilimanjaro, que organiza ascensiones, trekkings, safaris y vacaciones de playa.",
+  "text": "Maua Adventures Limited se registró el 23 de noviembre de 2016 conforme al CAP 212 de la República Unida de Tanzania, con el número de registro 131414. Somos un operador turístico responsable con sede en Moshi, una pequeña ciudad en las laderas del Kilimanjaro. Como guías locales, organizamos ascensiones al Kilimanjaro, trekkings al Mount Meru y al Ol Doinyo Lengai, safaris de fauna, vacaciones de playa y programas de turismo cultural en Tanzania. Maua significa «flor» en suajili.\n\nSi quiere apoyar a la comunidad local, podemos ponerlo en contacto con las personas adecuadas. Cuéntenos qué le interesa.\n\nTanzania tiene fauna, aves y playas de arena, y alojamientos de todo tipo y estilo. Algunos campamentos y lodges merecen el viaje por sí solos, casi tan interesantes como la fauna que los rodea.\n\nPlanificamos su itinerario en torno a sus propias ideas y deseos, así que cuéntenoslos.\n\nNo cerramos los ojos ante los problemas de Tanzania. Intentamos ser parte de la solución y buscamos nuevas formas de abordarlos en todos los aspectos de nuestro trabajo diario.\n\nSomos lo bastante pequeños para atenderle personalmente y lo bastante grandes para mantener precios competitivos.\n\nEn nuestros vehículos de safari caben hasta 7 viajeros, pero de media solo van 5 personas por vehículo, así que tiene espacio de sobra. El techo elevable le permite ponerse de pie para tener vistas de 360°, y no hay límite de kilometraje: vamos donde está la fauna.\n\nDesde campamentos de playa hasta lodges de safari, hemos seleccionado alojamientos de lujo, hoteles boutique de cinco estrellas y otros lugares donde alojarse en Tanzania. Si quiere saber más sobre alguno, llámenos. También nos encontrará en [SafariBookings](https://www.safaribookings.com/).\n\nNuestros conductores-guías tienen de media 7 años de experiencia. Todos son tanzanos de la zona que hablan con fluidez inglés, francés y español, y la mayoría tiene certificados avanzados en fauna de escuelas reconocidas. Elegimos con cuidado a quién contratamos y mantenemos, y nuestros guías conocen su oficio y trabajan duro.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Director general",
+      "bio": "Jackson es el propietario de Maua Adventures y tiene más de siete años de experiencia en el Mount Kilimanjaro, el Mount Meru y el Ol Doinyo Lengai, y en la organización de safaris de fauna y vacaciones de playa. Empezó como porteador en las montañas, pasó a ser jefe de campamento y luego guía profesional, y desde entonces ha llevado a muchos montañeros a la cumbre."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Secretaría y reservas",
+      "bio": "Lilian es lista y aprende rápido. Se encarga de todas las reservas de vuelos, hoteles y lodges, y siempre lo tiene todo a tiempo."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Guía de safari",
+      "bio": "Los viajeros recuerdan a Chrispin por su humor, su ingenio rápido y sus historias. Le encanta la sabana y cuida mucho de sus clientes."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Guía de montaña",
+      "bio": "Justine es un guía sénior con 8 años de experiencia como guía y ha hecho varios cursos sobre el mal de altura. Ha dirigido muchas ascensiones difíciles, todas con éxito."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Guía de montaña",
+      "bio": "Fadhir es un guía sénior con 12 años de experiencia como guía y ha hecho varios cursos sobre el mal de altura. Ha dirigido ascensiones con un tiempo muy difícil y descensos al cráter, todos con éxito."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Guía de safari",
+      "bio": ""
+    }
+  ]
+}
