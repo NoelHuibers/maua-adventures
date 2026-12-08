@@ -30,16 +30,22 @@
   inset-block-end: 50%;
 }
 
+/*
+ * Phones: the jina grows up from the bottom border over the mountain when the saying, the offer
+ * and the actions need more than half the frame, and keeps clear of the name plate.
+ */
 .kanga-jina {
   position: absolute;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding: 1rem 1.25rem 1.5rem;
-  gap: 1.25rem;
+  justify-content: end;
+  padding: 1rem 1.25rem 1.75rem;
+  gap: 1rem;
   background: var(--field);
   color: var(--field-foreground);
-  inset: 50% var(--kanga-pad) var(--kanga-pad);
+  inset: auto var(--kanga-pad) var(--kanga-pad);
+  max-height: calc(100% - var(--kanga-pad));
+  min-height: 50%;
 }
 
 .kanga-saying {
@@ -91,6 +97,11 @@
   color: var(--card-foreground);
 }
 
+/* Phones: the route chips end above the name plate. */
+.kanga .mtn-section[data-mode="scroll"] .mtn-card {
+  padding-block-end: 1.25rem;
+}
+
 @media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
   .kanga .mtn-stage {
     inset: 0 var(--kanga-pad) var(--kanga-pad);
@@ -109,6 +120,10 @@
 
   .kanga .mtn-card {
     margin: 1.25rem;
+  }
+
+  .kanga .mtn-section[data-mode="scroll"] .mtn-card {
+    padding-block-end: 1.5rem;
   }
 
   .kanga-jina {

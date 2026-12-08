@@ -25,8 +25,8 @@
 
 /* Kanga: turmeric cloth printed in indigo; red only for the route being shown. */
 [data-mountain="a"] {
-  --mtn-screens-wide: 7.5;
-  --mtn-screens-narrow: 6;
+  --mtn-screens-wide: 3.5;
+  --mtn-screens-narrow: 3;
   --mtn-bg: oklch(0.83 0.15 85);
   --mtn-fg: oklch(0.24 0.06 268);
   --mtn-muted-fg: oklch(0.36 0.05 268);
@@ -66,8 +66,8 @@
 
 /* Survey sheet: map paper, brown contours, hypsometric tints, red trails. */
 [data-mountain="b"] {
-  --mtn-screens-wide: 7;
-  --mtn-screens-narrow: 5.5;
+  --mtn-screens-wide: 3.5;
+  --mtn-screens-narrow: 3;
   --mtn-bg: oklch(0.985 0.004 100);
   --mtn-fg: oklch(0.2 0.01 250);
   --mtn-muted-fg: oklch(0.42 0.012 250);
@@ -118,8 +118,8 @@
 
 /* Summit night: the ground is the sky; it turns from night to dawn as the routes are walked. */
 [data-mountain="c"] {
-  --mtn-screens-wide: 8.5;
-  --mtn-screens-narrow: 7;
+  --mtn-screens-wide: 4;
+  --mtn-screens-narrow: 3.5;
   --mtn-night: oklch(0.965 0.012 240);
   --mtn-violet: oklch(0.965 0.012 240);
   --mtn-rose: oklch(0.955 0.02 60);
@@ -205,6 +205,25 @@
   inset: 56% 0 0 0;
 }
 
+/*
+ * Phones scrolling the routes: the pinned panel has no room for the data credits, so they sit
+ * under the section. Everywhere else they stay in the panel.
+ */
+.mtn-credit-out {
+  display: none;
+}
+
+.mtn-section[data-mode="scroll"] .mtn-credit-in {
+  display: none;
+}
+
+.mtn-section[data-mode="scroll"] + .mtn-credit-out {
+  display: block;
+  max-width: 76rem;
+  padding: 0.5rem 1rem;
+  margin-inline: auto;
+}
+
 @media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
   .mtn-section[data-mode="scroll"] {
     height: calc(var(--mtn-frame) * var(--mtn-screens-wide));
@@ -224,6 +243,14 @@
     inset-block: 0;
     inset-inline: 0 auto;
     width: min(26rem, 38%);
+  }
+
+  .mtn-section[data-mode="scroll"] .mtn-credit-in {
+    display: block;
+  }
+
+  .mtn-section[data-mode="scroll"] + .mtn-credit-out {
+    display: none;
   }
 }
 
