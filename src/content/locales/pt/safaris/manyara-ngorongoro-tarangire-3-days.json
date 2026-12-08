@@ -1,0 +1,25 @@
+{
+  "title": "Safári no Lake Manyara, em Ngorongoro e no Tarangire, 3 dias",
+  "summary": "Um safári de três dias com um dia inteiro no Lake Manyara National Park, um safári de carro no fundo da cratera de Ngorongoro e meio dia no Tarangire National Park.",
+  "overview": "Neste safári, são três parques em três dias. O primeiro dia inteiro é no Lake Manyara National Park, conhecido pelas florestas, pelos leões que sobem em árvores e pelos flamingos. No dia seguinte, o destino é o fundo da cratera de Ngorongoro, com pernoite em Karatu.\n\nNo último dia, a viagem segue para o Tarangire National Park, famoso pelos baobás e pelas grandes manadas de elefantes, para meio dia de safári de carro antes da volta a Arusha.",
+  "days": {
+    "1": {
+      "title": "Chegada e busca no aeroporto",
+      "text": "O nosso motorista espera no aeroporto e leva o grupo ao lodge. Ali são dadas todas as informações necessárias sobre a viagem, seguidas de jantar e pernoite.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "A saída do seu hotel em Moshi ou Arusha é às 8h, rumo ao Lake Manyara National Park, para um dia inteiro de safári de carro, com almoço de piquenique pelo caminho. Logo na entrada do parque, uma floresta exuberante de acácias e mognos compõe o cenário. Repare nos búfalos, girafas, impalas, babuínos e macacos-azuis.\n\nO parque também é conhecido pelos leões que sobem em árvores, mas vê-los exige sorte. Na época certa, a margem do lago fica cor-de-rosa com os flamingos. Depois do safári de carro, o grupo segue para o acampamento ou o lodge, onde o jantar espera."
+    },
+    "3": {
+      "title": "Cratera de Ngorongoro",
+      "text": "Depois de um café da manhã cedo, a descida leva ao fundo da cratera, para um safári de carro de 3 a 5 horas. É provável ver leões, elefantes, zebras, hipopótamos, flamingos, chacais, rinocerontes, antílopes e muitas aves, como águias, abutres, cegonhas, íbis-sagrados, abetardas-gigantes, abibes-ferreiros e garças.\n\nDepois de um almoço de piquenique no Hippo Pool, o veículo sobe pela estrada íngreme que sai da cratera. Dali são cerca de duas horas até a acomodação em Karatu, onde um jantar preparado na hora espera. Descanse bem: amanhã é o último dia do safári.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "O último dia começa às 8h, depois do café da manhã. A viagem segue para o Tarangire National Park, para meio dia de safári de carro. O parque é conhecido pelos baobás que salpicam a paisagem e fazem os animais que se alimentam debaixo deles parecerem pequenos.\n\nO rio Tarangire atravessa o coração do parque, famoso por algumas das maiores manadas de elefantes do continente africano. Também é possível ver leões, leopardos, guepardos, cudos-menores, búfalos, órix, elandes, girafas e zebras. Por volta do meio da tarde, a viagem segue para Arusha, onde o grupo é deixado no local escolhido por volta das 18h, e é hora da despedida."
+    }
+  }
+}

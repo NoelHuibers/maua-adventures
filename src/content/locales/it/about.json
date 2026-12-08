@@ -1,0 +1,43 @@
+{
+  "title": "Chi siamo",
+  "summary": "Maua Adventures è un tour operator locale con sede a Moshi, ai piedi del Kilimanjaro, che organizza scalate, trekking, safari e vacanze al mare.",
+  "text": "Maua Adventures Limited è stata registrata ai sensi del CAP 212 della Repubblica Unita di Tanzania il 23 novembre 2016, con numero di registrazione 131414. Siamo un tour operator responsabile con sede a Moshi, una piccola città sulle pendici del Kilimanjaro. Come guide locali organizziamo scalate del Kilimanjaro, trekking sul Mount Meru e sull’Ol Doinyo Lengai, safari naturalistici, vacanze al mare e programmi di turismo culturale in Tanzania. In swahili maua significa «fiore».\n\nSe desidera sostenere la comunità locale, possiamo metterla in contatto con le persone giuste. Ci dica che cosa le interessa.\n\nLa Tanzania offre animali selvatici, uccelli e spiagge di sabbia, e strutture ricettive di ogni tipo e stile. Alcuni campi e lodge valgono da soli il viaggio e sono interessanti quasi quanto gli animali che li circondano.\n\nCostruiamo il suo programma intorno alle sue idee e ai suoi desideri: ce li racconti.\n\nNon chiudiamo gli occhi davanti ai problemi della Tanzania. Cerchiamo di essere parte della soluzione e, in ogni aspetto del nostro lavoro quotidiano, di trovare nuovi modi per affrontarli.\n\nSiamo abbastanza piccoli da occuparci di lei personalmente e abbastanza grandi da mantenere prezzi competitivi.\n\nI nostri veicoli da safari hanno fino a 7 posti, ma in media a bordo ci sono solo 5 persone, quindi c’è spazio per muoversi. Grazie al tetto apribile si può stare in piedi e guardare a 360°, e non ci sono limiti di chilometraggio: andiamo dove sono gli animali.\n\nDai campi sulla spiaggia ai lodge da safari, abbiamo selezionato alloggi di lusso, boutique hotel a cinque stelle e altre strutture in Tanzania. Se desidera saperne di più su una di queste, ci telefoni. Ci trova anche su [SafariBookings](https://www.safaribookings.com/).\n\nI nostri autisti-guida hanno in media 7 anni di esperienza. Sono tutti tanzaniani del posto, parlano correntemente inglese, francese e spagnolo, e la maggior parte ha ottenuto certificati avanzati presso istituti riconosciuti di formazione faunistica. Scegliamo con cura chi assumere e chi tenere con noi: le nostre guide conoscono la materia e lavorano sodo.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Amministratore delegato",
+      "bio": "Jackson è il titolare di Maua Adventures e ha più di sette anni di esperienza sul Kilimanjaro, sul Mount Meru e sull’Ol Doinyo Lengai, oltre che nell’organizzazione di safari e vacanze al mare. Ha iniziato come portatore sulle montagne, è diventato responsabile di campo e poi guida professionista, e da allora ha accompagnato molti scalatori in vetta."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Segreteria e prenotazioni",
+      "bio": "Lilian è sveglia e impara in fretta. Si occupa di tutte le prenotazioni di voli, hotel e lodge, e porta sempre a termine ogni cosa nei tempi giusti."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Guida safari",
+      "bio": "Gli ospiti ricordano Chrispin per il suo umorismo, la sua prontezza di spirito e i suoi racconti. Ama la savana e si prende cura dei suoi ospiti con grande attenzione."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Guida di montagna",
+      "bio": "Justine è una guida senior con 8 anni di esperienza e ha frequentato diversi corsi sul mal di montagna. Ha guidato molte scalate impegnative, tutte concluse con successo."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Guida di montagna",
+      "bio": "Fadhir è una guida senior con 12 anni di esperienza e ha frequentato diversi corsi sul mal di montagna. Ha guidato scalate in condizioni meteo molto difficili e discese nel cratere, tutte concluse con successo."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Guida safari",
+      "bio": ""
+    }
+  ]
+}

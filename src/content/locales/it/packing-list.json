@@ -1,0 +1,320 @@
+{
+  "intro": "Il Kilimanjaro si trova solo 3 gradi a sud dell’equatore, ma il clima cambia molto con la quota. Di giorno può esserci sole e umidità, mentre più in alto la temperatura può scendere ben sotto lo zero anche prima del tramonto. Il primo giorno bastano abiti leggeri, ma nel giorno della vetta molti scalatori indossano tutti gli strati che hanno e sentono comunque freddo.\n\nQuesta lista vale sia per il Kilimanjaro sia per il Mount Meru. La maggior parte dell’attrezzatura si può noleggiare nei negozi di montagna in Tanzania, ma per il massimo comfort consigliamo di portare la propria. La lista è indicativa: una volta confermata la scalata, le inviamo una checklist completa.\n\nI portatori portano il suo borsone. Lo tenga, contenuto compreso, entro i 15 kg (32 lb). Il bagaglio in più, come gli abiti puliti per dopo la scalata, può lasciarlo nel suo hotel a Moshi.",
+  "categories": [
+    {
+      "title": "Abbigliamento tecnico",
+      "items": [
+        {
+          "name": "Giacca impermeabile e traspirante, con cappuccio",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Giacca imbottita, sintetica o in piuma",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Giacca leggera, in pile o softshell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Maglia a maniche lunghe, leggera, in tessuto traspirante",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Maglia a maniche corte, leggera, in tessuto traspirante",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pantaloni impermeabili e traspiranti (consigliate le zip laterali)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pantaloni da trekking (consigliati quelli trasformabili in pantaloncini)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Pantaloni in pile",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pantaloncini corti",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Intimo termico lungo (consigliato in tessuto traspirante)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Biancheria intima (consigliata in tessuto traspirante)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Reggiseno sportivo (per le donne)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Accessori",
+      "items": [
+        {
+          "name": "Occhiali da sole o maschera",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Copri-zaino impermeabile",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Poncho, per la stagione delle piogge",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Borraccia (consigliata Nalgene da 32 oz)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sacca idrica tipo CamelBak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Asciugamano leggero, ad asciugatura rapida",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bottiglia per la pipì, per non dover uscire dalla tenda di notte (vivamente consigliata)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Sacche di varie dimensioni, anche impermeabili, per tenere l’attrezzatura asciutta e in ordine",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Altro",
+      "items": [
+        {
+          "name": "Prodotti per l’igiene",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Farmaci su prescrizione",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Crema solare",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Burrocacao",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Repellente per insetti a base di DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kit di pronto soccorso",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Gel disinfettante per le mani",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Carta igienica",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Salviette umidificate (consigliate)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Snack leggeri, ipercalorici ed energetici",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Taccuino e matita, per un diario di viaggio",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Macchina fotografica, con batterie di ricambio",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Calzature",
+      "items": [
+        {
+          "name": "Scarponi da trekking caldi, impermeabili e già rodati, con lacci di ricambio",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Scarpe da ginnastica, da usare al campo",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Calze spesse, in lana o sintetiche",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Sottocalze sottili, aderenti e sintetiche, da indossare sotto le calze per evitare le vesciche",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Ghette impermeabili",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Attrezzatura",
+      "items": [
+        {
+          "name": "Sacco a pelo caldo, quattro stagioni",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sacco lenzuolo, per stare più caldi",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Materassino autogonfiante o in espanso a celle chiuse (non necessario sulla via Marangu)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bastoncini da trekking (vivamente consigliati)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Lampada frontale, con batterie di ricambio",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Borsone, che i portatori trasportano con la sua attrezzatura",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Zaino da giornata, per portare i suoi oggetti personali",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Documenti",
+      "items": [
+        {
+          "name": "Ricevuta del viaggio",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Passaporto",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Visto",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Certificati di vaccinazione",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Documenti dell’assicurazione",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Copricapo",
+      "items": [
+        {
+          "name": "Cappello a tesa larga, per proteggersi dal sole",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Berretto di lana, per proteggersi dal freddo",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Passamontagna, per coprire il viso",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Mani",
+      "items": [
+        {
+          "name": "Guanti caldi (consigliati impermeabili)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sottoguanti sottili e sintetici, da indossare sotto i guanti per stare più caldi",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

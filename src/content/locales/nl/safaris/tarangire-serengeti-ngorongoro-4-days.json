@@ -1,0 +1,31 @@
+{
+  "title": "Safari Tarangire, Serengeti en Ngorongoro, 4 dagen",
+  "summary": "Een safari van vier dagen door Tarangire National Park, het Seronera-gebied in de centrale Serengeti en de Ngorongoro-krater.",
+  "overview": "Deze safari brengt je naar drie van de bekendste parken van Noord-Tanzania. Je begint in Tarangire National Park, beroemd om zijn baobabs en olifanten, en steekt dan de hooglanden van Ngorongoro over naar het Seronera-gebied in de centrale Serengeti, een van de rijkste wildgebieden van het park.\n\nNa een ochtendwildrit in de Serengeti rijd je naar de Ngorongoro Conservation Area. Op de laatste dag daal je af in de Ngorongoro-krater, waar je met geluk in een paar uur de Big Five kunt zien.",
+  "days": {
+    "1": {
+      "title": "Aankomst en ophalen van het vliegveld",
+      "text": "Onze chauffeur haalt je op van het vliegveld en brengt je naar je lodge. Daar krijg je alle informatie die je nodig hebt over je reis, eet je en overnacht je.",
+      "stay": "Moshi of Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We halen je om 7.00 uur op bij je hotel in Moshi of Arusha en rijden naar Tarangire National Park voor je eerste wildrit. Het park is beroemd om zijn baobabs, zijn grote zoogdieren en zijn vele vogelsoorten, en er leven meer olifanten bij elkaar dan bijna nergens anders in het land. Na de wildrit ga je naar je camping of lodge voor de nacht.",
+      "stay": "Mto wa Mbu of Karatu"
+    },
+    "3": {
+      "title": "Mto wa Mbu of Karatu – Serengeti",
+      "text": "Na het ontbijt rijd je richting Serengeti National Park, door de groene boerderijen van de hooglanden rond Karatu en de Ngorongoro Conservation Area. Als je de hooglanden achter je laat, daal je af naar de Serengeti, met zijn eindeloze vlakten tot aan de horizon.\n\nJe gaat naar het Seronera-gebied in het midden van het park, een van de rijkste leefgebieden voor wilde dieren. De Seronera-rivier is een belangrijke waterbron, dus het gebied trekt de meeste diersoorten van de Serengeti aan. Je komt aan op tijd voor de lunch, gaat ’s middags op wildrit en dan naar je camping of lodge voor de nacht.",
+      "stay": "Centrale Serengeti"
+    },
+    "4": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "De dageraad is een goed moment om dieren te zien, dus je staat vroeg op voor een ochtendwildrit. Je keert terug naar het kamp voor het ontbijt en gaat daarna weer op wildrit. In het Seronera-gebied zie je vaak gnoes en zebra’s vlak bij leeuwen en andere roofdieren zoals luipaarden en jachtluipaarden. Na een picknicklunch rijd je verder naar de Ngorongoro Conservation Area voor de nacht.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "Ngorongoro-krater en terug naar Moshi",
+      "text": "Na een vroeg ontbijt rijd je over de steile, smalle weg de krater in. De hellingen zijn bebost, maar het landschap gaat al snel over in savanne. Met een beetje geluk zie je in een paar uur de Big Five (leeuw, olifant, buffel, neushoorn en luipaard). Je ziet waarschijnlijk ook wrattenzwijnen, gnoes, zebra’s, nijlpaarden en een paar van de meer dan 500 vogelsoorten in het gebied. Na een ochtend wild spotten en een picknicklunch verlaat je vroeg in de middag de krater en rijd je terug naar Moshi of Arusha, waar je vroeg in de avond aankomt."
+    }
+  }
+}

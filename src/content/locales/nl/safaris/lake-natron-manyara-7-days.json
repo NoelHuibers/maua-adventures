@@ -1,0 +1,45 @@
+{
+  "title": "Safari Lake Natron en Lake Manyara, 7 dagen",
+  "summary": "Een safari van zeven dagen door Tarangire, de afgelegen Riftvallei bij Lake Natron, de Serengeti, de Ngorongoro-krater en Lake Manyara National Park.",
+  "overview": "Deze safari combineert de klassieke parken met de afgelegen Riftvallei rond Lake Natron. Na Tarangire National Park rijd je langs de breukrand van de Riftvallei naar het Maasai-dorp Ngare Sero bij Lake Natron, waar je met een Maasai-gids naar een waterval wandelt.\n\nVanaf Lake Natron klim je uit de Riftvallei naar de Serengeti en ben je een hele dag op zoek naar de trekkende kuddes. Je sluit af met een wildrit in de Ngorongoro-krater en een laatste wildrit in Lake Manyara National Park op weg terug naar Moshi of Arusha.",
+  "days": {
+    "1": {
+      "title": "Aankomst en ophalen van het vliegveld",
+      "text": "Onze chauffeur haalt je op van het vliegveld en brengt je naar je lodge. Daar krijg je alle informatie die je nodig hebt over je reis, eet je en overnacht je.",
+      "stay": "Moshi of Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We halen je om 7.00 uur op bij je hotel in Moshi of Arusha en rijden naar Tarangire National Park voor je eerste wildrit. Het park is beroemd om zijn baobabs, zijn grote zoogdieren en zijn vele vogelsoorten, en er leven meer olifanten bij elkaar dan bijna nergens anders in het land. Na de wildrit ga je naar je camping of lodge voor de nacht."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Na het ontbijt verlaat je het gebied rond Tarangire en rijd je naar Mto wa Mbu, een dorp waar veel culturen samenleven. Vanaf hier loopt een heel hobbelige grindweg met weids uitzicht langs de breukrand van de Riftvallei, met in de verte Ol Doinyo Lengai, de heilige berg van de Maasai. Het doel van vandaag is het Maasai-dorp Ngare Sero in de hete, stoffige Riftvallei. Van ver zie je misschien de roze gloed van flamingo’s die op het meer eten en broeden. Laat in de middag wandel je met een Maasai-gids naar een waterval in de buurt, en daarna keer je terug naar je camping of lodge voor het diner.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Na een vroege start volg je ruige zandwegen met weids uitzicht terwijl je wagen uit de Riftvallei klimt, en rond het middaguur bereik je de grasvlakten van de Serengeti. In de taal van de Maasai betekent Serengeti “eindeloze vlakten”, en het grasland strekt zich inderdaad uit tot aan de horizon, bezaaid met grazende dieren.\n\nIn de Serengeti vindt de grote jaarlijkse migratie van de gnoes plaats, waarbij enorme kuddes trekken op zoek naar vers gras en water. Na je wildrit overnacht je in het noorden van het park.",
+      "stay": "Noord-Serengeti"
+    },
+    "5": {
+      "title": "Hele dag in de Serengeti",
+      "text": "De hele dag staat in het teken van wild spotten in Serengeti National Park. Waar je naartoe gaat, hangt af van waar de trekkende kuddes zijn, en roofdieren volgen meestal vlak achter hen. Tijdens de korte regentijd in november en december trekken de kuddes van de heuvels in het noorden naar de vlakten in het zuiden. Tijdens de lange regentijd van april tot juni keren ze terug naar het noorden.\n\nOmdat de migratie van de regen afhangt, verschilt de plek van de kuddes van jaar tot jaar, maar je gids weet waar je ze het best kunt zien. Na de wildrit keer je terug naar je lodge of camping.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "De dageraad is een goed moment om dieren te zien, dus je staat vroeg op voor een ochtendwildrit. Je keert terug naar het kamp voor het ontbijt en gaat daarna weer op wildrit. In de Serengeti zie je vaak gnoes en zebra’s vlak bij leeuwen en andere roofdieren zoals luipaarden en jachtluipaarden. Na een picknicklunch rijd je verder naar de Ngorongoro Conservation Area voor de nacht.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Ngorongoro-krater – Karatu",
+      "text": "Na het ontbijt bij het aanbreken van de dag rijd je de krater in. In de caldera kun je zwarte neushoorns, grantgazellen en thomsongazellen, leeuwen en luipaarden zien, en in het bos op de hellingen olifanten en bergrietbokken. Misschien zie je ook buffels, gevlekte hyena’s en een paar van de meer dan 500 vogelsoorten in het gebied. Na een lange wildrit en een picknicklunch verlaat je ’s middags de krater en rijd je naar je camping of lodge in Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park en terug naar Moshi",
+      "text": "Lake Manyara National Park is klein, maar er leven meer dan 400 vogelsoorten, en er zijn bossen vol primaten en grasvlakten. Een groot deel van het park wordt ingenomen door het alkalische Lake Manyara, waar kolonies flamingo’s en andere watervogels leven. Naast giraffen, nijlpaarden, gnoes en impala’s op de vlakten zie je misschien leeuwen die in de bomen rusten en olifanten die in het bos van acacia’s eten. Luidruchtige groepen diadeemmeerkatten vullen het bos bij het meer, en families bavianen hangen rond langs de wegen. Na de wildrit keer je aan het eind van de middag terug naar Arusha of Moshi."
+    }
+  }
+}

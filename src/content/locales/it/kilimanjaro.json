@@ -1,0 +1,72 @@
+{
+  "intro": "Il Kilimanjaro, con i suoi 5895 m, è la montagna più alta dell’Africa. La vetta si può raggiungere per diverse vie, ognuna con il proprio punto di partenza, il proprio paesaggio e il proprio numero di giorni. Ogni scalata inizia e finisce a Moshi, con una notte in hotel prima e dopo la montagna. Confronti le vie qui sotto, poi ne apra una per il programma completo giorno per giorno.",
+  "arrival": "Un incaricato di Maua Adventures la accoglie al Kilimanjaro International Airport (JRO) e la accompagna al suo hotel a Moshi. La sua guida le presenta la scalata e controlla l’attrezzatura per verificare che abbia tutto il necessario per la montagna. Ciò che manca si può noleggiare in questo giorno.",
+  "departure": "Questo giorno è libero, per riposare dopo la scalata prima del volo di ritorno. A seconda dell’orario del volo, può visitare Moshi e comprare qualche souvenir prima di andare in aeroporto.\n\nSe desidera vedere di più della Tanzania, può aggiungere un safari o un soggiorno a Zanzibar.",
+  "inclusions": [
+    "Trasferimenti privati tra il Kilimanjaro International Airport e il suo alloggio a Moshi",
+    "2 notti di alloggio a Moshi",
+    "Trasporto di andata e ritorno all’ingresso del parco",
+    "Tasse d’ingresso al parco",
+    "Tasse di campeggio",
+    "Tasse di soccorso del Team Kilimanjaro",
+    "IVA del 18% su tariffe e servizi del tour",
+    "Tende da montagna 4 stagioni",
+    "Materassini a doppio strato",
+    "3 pasti caldi al giorno sulla montagna",
+    "Acqua potabile trattata e filtrata a sufficienza per tutta la scalata",
+    "Acqua calda per lavarsi",
+    "Compensi equi per la squadra di montagna, approvati dalla Kilimanjaro National Park Authority (KINAPA) e dalla Kilimanjaro Association of Tour Operators (KIATO)",
+    "Tasse governative",
+    "Bombole di ossigeno portatili e pulsossimetro",
+    "Kit di pronto soccorso per le emergenze"
+  ],
+  "exclusions": [
+    "Pranzi, cene e bevande in hotel prima e dopo la scalata",
+    "Assicurazione di viaggio",
+    "WC chimico portatile con tenda toilette (disponibile con un supplemento di 70 USD per l’intero trekking)",
+    "Voli",
+    "Lavanderia (disponibile in hotel)",
+    "Oggetti personali e prodotti per l’igiene",
+    "Mance per guide, portatori e cuoco"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Da ovest, attraverso Londorossi Gate",
+      "difficulty": "Tranquilla e panoramica, con acclimatamento graduale",
+      "success": "Alta percentuale di successo in vetta; con 8 giorni l’acclimatamento è migliore"
+    },
+    "machame": {
+      "approach": "Da sud-ovest, attraverso Machame Gate",
+      "difficulty": "Più dura della Marangu: sentieri più ripidi e tappe più lunghe",
+      "success": "Tra le percentuali di successo più alte, grazie al profilo «salire in alto, dormire in basso»"
+    },
+    "marangu": {
+      "approach": "Da sud-est, attraverso Marangu Gate",
+      "difficulty": "Non così facile come si dice; l’unica via con rifugi",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Da ovest, con partenza già in quota sull’altopiano di Shira, a circa 3600 m",
+      "difficulty": "Poco adatta a chi non ha esperienza di alta quota, perché parte già in alto",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Da nord-est, vicino al confine con il Kenya",
+      "difficulty": "La via più facile con pernottamento in tenda verso l’Uhuru Peak",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Da sud, attraverso Umbwe Gate",
+      "difficulty": "La via più ripida e impegnativa; solo per escursionisti molto allenati",
+      "success": "Percentuale di successo più bassa, perché la salita rapida lascia poco tempo per acclimatarsi"
+    },
+    "northern-circuit": {
+      "approach": "Da ovest, attraverso Londorossi Gate, poi intorno ai versanti settentrionali",
+      "difficulty": "Media; lunga, ma con più tempo di tutte per acclimatarsi",
+      "success": "Il miglior acclimatamento e la più alta percentuale di successo in vetta"
+    }
+  },
+  "hotelNote": "Budget più ridotto? Può chiedere un alloggio più economico, oppure un pacchetto senza alloggio.",
+  "tipping": "Il Kilimanjaro Porters Assistance Project pubblica raccomandazioni sulle mance per guide, portatori e cuochi.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

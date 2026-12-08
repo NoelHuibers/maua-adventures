@@ -1,0 +1,44 @@
+{
+  "intro": "Organizamos safáris de observação de animais no norte da Tanzânia, de uma viagem de dois dias ao Tarangire e à cratera de Ngorongoro até um safári de oito dias que acompanha a migração dos gnus pelo Serengeti. A escolha da acomodação é sua, do camping simples aos lodges de cinco estrelas, e um motorista-guia local e experiente conduz o grupo num Land Cruiser 4x4 com teto elevável.",
+  "categories": [
+    {
+      "name": "Camping econômico",
+      "description": "O camping econômico é para quem não se importa com um pouco de rusticidade. Dorme-se em barracas espaçosas para duas pessoas, com colchões sobre o piso costurado e telas contra insetos nas janelas, e as instalações sanitárias básicas das áreas de camping públicas são compartilhadas. A estrutura é simples, e é o mais perto da natureza que um safári pode chegar."
+    },
+    {
+      "name": "Intermediário",
+      "description": "Num safári intermediário, as noites são passadas em lodges e, às vezes, em acampamentos de tendas, com quartos ou chalés privativos com instalações sanitárias próprias, restaurante e sala de estar; alguns têm piscina. O serviço é de duas a três estrelas: o essencial, com um bom nível de conforto."
+    },
+    {
+      "name": "Luxo",
+      "description": "Num safári de luxo, as noites são passadas em lodges e acampamentos de tendas com serviço completo, instalações sanitárias privativas, restaurantes e salas de estar, alguns com piscina. O serviço é de quatro estrelas, com mais comodidades, design de alta qualidade e uma equipe dedicada ao conforto dos hóspedes."
+    },
+    {
+      "name": "Superluxo",
+      "description": "O superluxo é o nosso nível mais alto, com lodges e acampamentos de cinco estrelas. Inclui atendimento personalizado, uma ampla gama de comodidades e as acomodações mais requintadas."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Os nossos veículos de safári são Toyota Land Cruisers 4x4 com teto elevável, que permite ficar de pé e ter uma vista de 360°. Instalamos bancos de tamanho normal para mais conforto. Há lugar para até 7 viajantes, mas em média há apenas 5 por veículo, por isso sobra espaço. Não há limite de quilometragem: o veículo vai aonde estiverem os animais.",
+    "guides": "Os nossos motoristas-guias têm em média 7 anos de experiência. Todos são tanzanianos da região, falam inglês, francês e espanhol, e a maioria tem certificados avançados em vida selvagem de escolas tanzanianas da área."
+  },
+  "inclusions": [
+    "Transfers nos dois sentidos entre o aeroporto internacional e Moshi",
+    "Uma noite de hotel em Moshi ou Arusha",
+    "Veículo de safári 4x4 estendido, com teto elevável para a observação de animais",
+    "Guia de safári profissional",
+    "Taxas de entrada em todos os parques nacionais",
+    "Visita cultural massai, se houver interesse",
+    "Taxas da cratera de Ngorongoro",
+    "IVA de 18% sobre as taxas de entrada",
+    "Todas as refeições e água potável fresca durante o safári",
+    "Impostos do governo, IVA e taxas de serviço da acomodação e das refeições incluídas",
+    "Todo o equipamento básico de camping, como barracas, cadeiras, mesas e colchonetes"
+  ],
+  "exclusions": [
+    "Visto da Tanzânia: USD 50 por pessoa na chegada, USD 100 para portadores de passaporte dos EUA e do Canadá",
+    "Despesas pessoais (por exemplo, lavagem de roupa, telefone e bebidas)",
+    "Passeios opcionais (por exemplo, um voo de balão, USD 570 por pessoa)",
+    "Gorjetas para o guia de safári e o cozinheiro"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "intro": "Il Kilimanjaro non è l’unica montagna che può scalare con noi. Può fare trekking sul Mount Meru, la seconda montagna più alta della Tanzania, salire sul vulcano attivo Ol Doinyo Lengai sopra il Lake Natron o fare escursioni nella Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Il Mount Meru è alto 4566 m, la seconda montagna della Tanzania e la quinta dell’Africa. Circa 250.000 anni fa un’enorme eruzione vulcanica ne spazzò via il fianco orientale, lasciando il cratere a ferro di cavallo che si vede oggi. Oltre ai panorami e alla vegetazione che cambia, il trekking è anche un safari a piedi.\n\nLungo il cammino si possono vedere giraffe, bufali, babbuini, elefanti, antilopi e colobi. Man mano che la fitta foresta pluviale lascia il posto a erica, landa e infine deserto alpino, gli animali diminuiscono e il paesaggio prende il sopravvento. Un ranger armato del parco cammina con lei per tutto il trekking."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai significa «Montagna di Dio» nella lingua dei masai. La vetta di questo stratovulcano si trova a 2962 m sul livello del mare e si affaccia direttamente sul cratere dell’unico vulcano attivo ufficialmente riconosciuto della Tanzania, l’unico vulcano carbonatitico al mondo. Le eruzioni sono documentate dal 1883. La più grande ha lasciato cenere fino a 100 km di distanza, a Loliondo, vicino al confine con il Kenya a nord-ovest.\n\nLa montagna si trova nel nord della Tanzania, appena a sud del Lake Natron, nella Rift Valley. È il cuore della terra dei masai, che considerano sacra la montagna. Dalla vetta lo sguardo spazia a nord sulle distese saline calde e spoglie del Lake Natron. A sud si trovano gli altipiani dei crateri e la Ngorongoro Conservation Area, a est il Kilimanjaro e a ovest la scarpata boscosa della Rift Valley."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "La Ngorongoro Conservation Area, nel nord della Tanzania, è un sito del Patrimonio mondiale dell’UNESCO e fa parte dell’ecosistema del Serengeti, con pianure erbose, laghi craterici e cime vulcaniche. Oltre a una giornata di safari nel cratere di Ngorongoro, si può salire sul vulcano Olmoti, scendere fino al lago nel cratere Empakaai, dove si radunano i fenicotteri, o visitare un villaggio per conoscere la cultura masai."
+  }
+}

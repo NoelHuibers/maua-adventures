@@ -1,0 +1,45 @@
+{
+  "title": "Safári da migração dos gnus, 8 dias",
+  "summary": "Um safári de oito dias do Tarangire, pelo centro do Serengeti, até o Mara River, no norte, onde as manadas atravessam o rio de meados de junho a setembro, e termina na cratera de Ngorongoro.",
+  "overview": "Este safári acompanha a grande migração até o norte do Serengeti. Depois do Tarangire National Park e da região de Seronera, no centro do Serengeti, a viagem segue para o norte, rumo à região de Kogatende, com dois dias inteiros em torno do Mara River, onde as manadas atravessam o rio de meados de junho a setembro.\n\nNa volta, o percurso passa pela região de Lobo até o centro do Serengeti e depois cruza para a Ngorongoro Conservation Area, para um último safári de carro na cratera de Ngorongoro antes do regresso a Moshi ou Arusha.",
+  "days": {
+    "1": {
+      "title": "Chegada e busca no aeroporto",
+      "text": "O nosso motorista espera no aeroporto e leva o grupo ao lodge. Ali são dadas todas as informações necessárias sobre a viagem, seguidas de jantar e pernoite.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "A saída do seu hotel em Moshi ou Arusha é às 7h, rumo ao Tarangire National Park, para o primeiro safári de carro. O parque é famoso pelos baobás, pelos grandes mamíferos e pelas muitas espécies de aves, e tem uma das maiores concentrações de elefantes do país. Depois do safári de carro, o grupo segue para a área de camping ou o lodge, para a noite."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti central",
+      "text": "Depois do café da manhã, a viagem segue rumo ao Serengeti National Park, pelas verdes propriedades agrícolas das terras altas de Karatu e pela Ngorongoro Conservation Area. Deixadas para trás as terras altas, a estrada desce para o Serengeti, com as suas planícies sem fim que se estendem até o horizonte.\n\nO destino é a região de Seronera, no centro do parque, um dos seus habitats mais ricos em vida selvagem. O rio Seronera é uma fonte de água preciosa, por isso a região atrai a maioria das espécies do Serengeti. A chegada é a tempo do almoço, seguido de um safári de carro à tarde e da ida para a área de camping ou o lodge, para a noite.",
+      "stay": "Serengeti central"
+    },
+    "4": {
+      "title": "Serengeti central – Serengeti norte",
+      "text": "A partida é às 8h, depois de um bom café da manhã, com um passeio pelo centro do Serengeti antes de seguir para o norte. No caminho para a região de Kogatende, é possível ver alguns dos animais residentes. À medida que o norte se aproxima, as pastagens abertas dão lugar a um terreno mais acidentado e recortado. O norte do Serengeti tem muitos animais residentes, como zebras, topis, gazelas, búfalos, leopardos e leões. O almoço de piquenique é pelo caminho e, conforme a hora de chegada, há ainda algumas horas junto ao Mara River. O dia termina com um jantar farto e uma boa noite de descanso.",
+      "stay": "Serengeti norte"
+    },
+    "5": {
+      "title": "Serengeti norte e Mara River",
+      "text": "São dois dias inteiros no norte do Serengeti, com saída às 8h, depois do café da manhã. De meados de junho a setembro, a migração está nesta região, e o Mara River é palco das travessias mais impressionantes do ano. O rio é fundo, rápido e alimentado pelas chuvas, e cobra um preço alto aos gnus: alguns se afogam e outros são presa dos crocodilos que os esperam. Com sorte, é possível ver uma travessia.\n\nSeguindo as manadas, também é possível ir até o vale de Lobo, com bosques, planícies, colinas e kopjes de granito. A região é conhecida pelos grandes felinos, com muitos leões, leopardos e guepardos. Na estação seca, a água permanente atrai muitos animais residentes e migratórios, o que garante uma excelente observação de animais.\n\nNos dias inteiros de safári de carro há uma pausa para o almoço de piquenique, e cada dia termina com jantar e um bom descanso.",
+      "stay": "Serengeti norte"
+    },
+    "7": {
+      "title": "Serengeti norte – Serengeti central",
+      "text": "A partida é às 8h, depois do café da manhã, rumo ao sul, para o centro do Serengeti. A viagem de cerca de quatro horas leva do vale do Mara River, por colinas, pela região de Lobo e por bosques, de volta à região de Seronera, com alguma observação de animais pelo caminho. À medida que o destino se aproxima, o terreno acidentado e recortado volta a dar lugar a pastagens abertas.\n\nA região de Seronera é um dos habitats mais ricos em vida selvagem do parque. O rio Seronera é uma fonte de água preciosa, por isso a região atrai a maioria das espécies do Serengeti. Repare nos muitos grupos de leões que vivem aqui; observá-los vale a pena em qualquer época do ano. O almoço de piquenique é pelo caminho, e o dia termina com jantar e um bom descanso.",
+      "stay": "Serengeti central"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "O amanhecer é um bom momento para observar os animais, por isso o dia começa cedo, com um safári de carro pela manhã. Depois, a volta ao acampamento para o café da manhã e mais um safári de carro. Na região de Seronera, é comum ver gnus e zebras perto de leões e de outros predadores, como leopardos e guepardos. Depois de um almoço de piquenique, a viagem segue para a Ngorongoro Conservation Area, para a noite.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Cratera de Ngorongoro e volta a Moshi",
+      "text": "Depois de um café da manhã cedo, o veículo desce pela estrada íngreme e estreita para dentro da cratera. As encostas são cobertas de floresta, mas a paisagem logo se abre em savana. Com um pouco de sorte, é possível ver os Big Five (leão, elefante, búfalo, rinoceronte e leopardo) em poucas horas. Também deve ser possível ver javalis-africanos, gnus, zebras, hipopótamos e algumas das mais de 500 espécies de aves da região. Depois de uma manhã de observação de animais e de um almoço de piquenique, o grupo sai da cratera no início da tarde e volta para Moshi ou Arusha, com chegada no começo da noite."
+    }
+  }
+}

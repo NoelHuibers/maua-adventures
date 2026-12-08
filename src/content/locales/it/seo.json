@@ -25,7 +25,7 @@
   },
   "/kilimanjaro/shira-7-days": {
     "title": "Via Shira in 7 giorni: salita al Kilimanjaro",
-    "description": "La via Shira in 7 giorni: partenza in alto sull’altopiano di Shira, a circa 3.600 m, poi Lava Tower e Barranco Wall fino a Uhuru Peak. Programma e prezzi."
+    "description": "La via Shira in 7 giorni: partenza in alto sull’altopiano di Shira, a circa 3600 m, poi Lava Tower e Barranco Wall fino a Uhuru Peak. Programma e prezzi."
   },
   "/kilimanjaro/umbwe-6-days": {
     "title": "Via Umbwe in 6 giorni: salita al Kilimanjaro",
@@ -65,7 +65,7 @@
   },
   "/kilimanjaro/preparation/which-route": {
     "title": "Quale via scegliere sul Kilimanjaro",
-    "description": "Come cambiano le vie del Kilimanjaro per paesaggio, affollamento, difficoltà e acclimatamento, e quale si adatta al Suo tempo e alle Sue ambizioni."
+    "description": "Come cambiano le vie del Kilimanjaro per paesaggio, affollamento, difficoltà e acclimatamento, e quale si adatta al suo tempo e alle sue ambizioni."
   },
   "/kilimanjaro/preparation/how-many-days": {
     "title": "Quanti giorni servono per il Kilimanjaro",
@@ -73,7 +73,7 @@
   },
   "/kilimanjaro/preparation/physical-training": {
     "title": "Allenamento per il Kilimanjaro",
-    "description": "Camminare è il miglior allenamento per il Kilimanjaro. Inizi almeno due mesi prima, aumenti gradualmente e faccia lunghe giornate con i Suoi scarponi."
+    "description": "Camminare è il miglior allenamento per il Kilimanjaro. Inizi almeno due mesi prima, aumenti gradualmente e faccia lunghe giornate con i suoi scarponi."
   },
   "/kilimanjaro/join-a-group": {
     "title": "Scalare il Kilimanjaro in gruppo",
@@ -137,7 +137,7 @@
   },
   "/day-trips": {
     "title": "Escursioni giornaliere da Moshi",
-    "description": "Gite di un giorno da Moshi: le cascate di Materuni e le piantagioni di caffè, le sorgenti di Chemka e safari a Tarangire e nel Ngorongoro."
+    "description": "Escursioni giornaliere da Moshi: le cascate di Materuni e le piantagioni di caffè, le sorgenti di Chemka e safari a Tarangire e nel Ngorongoro."
   },
   "/day-trips/materuni-waterfalls": {
     "title": "Cascate di Materuni: escursione da Moshi",
@@ -185,6 +185,6 @@
   },
   "/datenschutz": {
     "title": "Informativa sulla privacy",
-    "description": "Quali dati tratta il sito di Maua Adventures, a quale scopo e per quanto tempo, e i Suoi diritti secondo il GDPR, in tedesco e in inglese."
+    "description": "Quali dati tratta il sito di Maua Adventures, a quale scopo e per quanto tempo, e i suoi diritti secondo il GDPR, in tedesco e in inglese."
   }
 }

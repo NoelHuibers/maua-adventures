@@ -1,0 +1,21 @@
+{
+  "title": "Safari Tarangire en Ngorongoro, 2 dagen",
+  "summary": "Een korte safari vanuit Moshi of Arusha met een wildrit van een halve dag in Tarangire National Park en een halve dag op de bodem van de Ngorongoro-krater.",
+  "overview": "Deze korte safari past twee parken in twee dagen. Na je eerste nacht rijd je naar Tarangire National Park voor een wildrit van een halve dag en overnacht je in Mto wa Mbu of Karatu.\n\nDe volgende ochtend stop je bij de rand van de Ngorongoro-krater en rijd je dan omlaag naar de kraterbodem voor een wildrit van een halve dag, met een goede kans op neushoorns en leeuwen, voordat je terugkeert naar Moshi.",
+  "days": {
+    "1": {
+      "title": "Aankomst en ophalen van het vliegveld",
+      "text": "Onze chauffeur haalt je op van het vliegveld en brengt je naar je lodge. Daar krijg je alle informatie die je nodig hebt over je reis, eet je en overnacht je.",
+      "stay": "Moshi of Arusha"
+    },
+    "2": {
+      "title": "Moshi of Arusha – Tarangire National Park",
+      "text": "Na een vroeg ontbijt rijd je van Moshi of Arusha naar Tarangire National Park. Veel dieren verzamelen zich rond het permanente water van de Tarangire-rivier. Je maakt een wildrit van een halve dag en hebt een picknicklunch in het park, en aan het eind van de middag rijd je verder naar een kamp in Mto wa Mbu of Karatu voor het diner en de nacht.",
+      "stay": "Mto wa Mbu of Karatu"
+    },
+    "3": {
+      "title": "Ngorongoro-krater en terug naar Moshi",
+      "text": "Na een vroeg ontbijt rijd je van Mto wa Mbu of Karatu door de Ngorongoro Conservation Area. Je stopt bij de kraterrand om van het uitzicht te genieten en rijdt dan omlaag naar de kraterbodem voor een wildrit van een halve dag.\n\nNgorongoro is een van de weinige plekken ter wereld waar je zeldzame neushoorns kunt zien, en ook leeuwentroepen, met onder meer leeuwen met zwarte manen. Waarschijnlijk zie je ook veel andere dieren en vogels, zoals luipaarden, nijlpaarden, flamingo’s, antilopen en kleine zoogdieren. Na de lunch rijd je terug naar Moshi."
+    }
+  }
+}

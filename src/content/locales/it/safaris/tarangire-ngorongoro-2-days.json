@@ -1,0 +1,21 @@
+{
+  "title": "Safari al Tarangire e a Ngorongoro, 2 giorni",
+  "summary": "Un breve safari da Moshi o Arusha con un safari in fuoristrada di mezza giornata nel Tarangire National Park e mezza giornata sul fondo del cratere di Ngorongoro.",
+  "overview": "Questo breve safari riunisce due parchi in due giorni. Dopo la notte dell’arrivo si raggiunge il Tarangire National Park per un safari in fuoristrada di mezza giornata e si pernotta a Mto wa Mbu o a Karatu.\n\nLa mattina seguente ci si ferma sul bordo del cratere di Ngorongoro, poi si scende sul fondo per un safari in fuoristrada di mezza giornata, con buone probabilità di vedere rinoceronti e leoni, prima di rientrare a Moshi.",
+  "days": {
+    "1": {
+      "title": "Arrivo e prelievo in aeroporto",
+      "text": "Il nostro autista la accoglie in aeroporto e la accompagna al suo lodge. Lì riceve tutte le informazioni necessarie sul viaggio, cena e trascorre la notte.",
+      "stay": "Moshi o Arusha"
+    },
+    "2": {
+      "title": "Moshi o Arusha – Tarangire National Park",
+      "text": "Dopo una colazione di buon’ora si parte da Moshi o Arusha per il Tarangire National Park. Molti animali si radunano intorno all’acqua perenne del fiume Tarangire. Si fa un safari in fuoristrada di mezza giornata con picnic per pranzo nel parco, e nel tardo pomeriggio si prosegue fino a un campo a Mto wa Mbu o a Karatu per la cena e la notte.",
+      "stay": "Mto wa Mbu o Karatu"
+    },
+    "3": {
+      "title": "Cratere di Ngorongoro e rientro a Moshi",
+      "text": "Dopo una colazione di buon’ora si parte da Mto wa Mbu o Karatu attraverso la Ngorongoro Conservation Area. Ci si ferma sul bordo del cratere per godersi il panorama, poi si scende sul fondo per un safari in fuoristrada di mezza giornata.\n\nNgorongoro è uno dei pochi luoghi al mondo in cui si possono vedere i rari rinoceronti, oltre a branchi di leoni, compresi leoni dalla criniera nera. È probabile vedere anche molti altri animali e uccelli, come leopardi, ippopotami, fenicotteri, antilopi e piccoli mammiferi. Dopo pranzo si rientra a Moshi."
+    }
+  }
+}

@@ -31,10 +31,10 @@ Visitors are customers of a tour company. Polite, warm, never stiff.
 | --- | --- |
 | de | Sie |
 | fr | vous |
-| it | Lei, or impersonal |
+| it | Lei (lower-case pronouns), or impersonal; short buttons may use the plain imperative (*Prenota*, *Chiudi*) |
 | es | usted |
-| pt | você (Brazilian Portuguese, `pt_BR`) |
-| nl | u |
+| pt | você forms, Brazilian spelling (`pt_BR`), wording Portugal also accepts (see `docs/glossary.md`) |
+| nl | je |
 | pl | impersonal or plural forms; avoid "Ty" |
 | tr | siz |
 | ru | вы (lower case) |

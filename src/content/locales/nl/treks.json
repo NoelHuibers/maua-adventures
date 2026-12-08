@@ -1,0 +1,15 @@
+{
+  "intro": "De Kilimanjaro is niet de enige berg die je met ons kunt beklimmen. Je kunt Mount Meru op lopen, de op een na hoogste berg van Tanzania, de actieve vulkaan Ol Doinyo Lengai boven Lake Natron beklimmen of gaan wandelen in de Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru is 4.566 m hoog, de op een na hoogste berg van Tanzania en de op vier na hoogste van Afrika. Ongeveer 250.000 jaar geleden blies een enorme vulkaanuitbarsting de oostflank weg en bleef de hoefijzervormige krater over die je nu ziet. Naast het uitzicht en de wisselende begroeiing is de tocht ook een wandelsafari.\n\nOnderweg zie je misschien giraffen, buffels, bavianen, olifanten, antilopen en franjeapen. Als het dichte regenwoud plaatsmaakt voor heide, hoogveen en ten slotte de alpiene woestijn, zie je minder dieren en neemt het landschap het over. De hele tocht loopt er een gewapende parkranger met je mee."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai betekent “Berg van God” in de taal van de Maasai. De top van deze stratovulkaan ligt 2.962 m boven zeeniveau en kijkt recht in de krater van de enige officieel erkende actieve vulkaan van Tanzania, de enige carbonatietvulkaan ter wereld. Sinds 1883 zijn er uitbarstingen vastgelegd. Bij de grootste viel er as tot 100 km verderop in Loliondo, bij de grens met Kenia in het noordwesten.\n\nDe berg ligt in het noorden van Tanzania, net ten zuiden van Lake Natron in de Riftvallei. Dit is het hart van het land van de Maasai, en de Maasai beschouwen de berg als heilig. Vanaf de top kijk je naar het noorden over de hete, kale zoutvlakten van Lake Natron. In het zuiden liggen de Crater Highlands en de Ngorongoro Conservation Area, in het oosten de Kilimanjaro en in het westen de beboste breukrand van de Riftvallei."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "De Ngorongoro Conservation Area in het noorden van Tanzania staat op de Werelderfgoedlijst van UNESCO en hoort bij het ecosysteem van de Serengeti, met grasvlakten, kratermeren en vulkaantoppen. Naast een safaridag in de Ngorongoro-krater kun je de vulkaan Olmoti op wandelen, afdalen naar het meer in de Empakaai-krater, waar flamingo’s samenkomen, of een dorp bezoeken om meer te leren over de cultuur van de Maasai."
+  }
+}

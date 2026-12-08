@@ -1,0 +1,35 @@
+{
+  "title": "Safári no Tarangire, no Serengeti e em Ngorongoro, 5 dias",
+  "summary": "Um safári de cinco dias pelo Tarangire National Park, com dois dias no Serengeti e a possibilidade de ver a grande migração, e pela cratera de Ngorongoro.",
+  "overview": "Este safári começa no Tarangire National Park, famoso pelos baobás e pelos elefantes. Dali, a viagem cruza as terras altas de Ngorongoro até a região de Seronera, no centro do Serengeti, com um dia inteiro de safáris de carro e a possibilidade de ver a grande migração, conforme a época.\n\nDepois de uma última manhã no Serengeti, a viagem segue para a Ngorongoro Conservation Area. No último dia, a descida leva à cratera de Ngorongoro, onde, com sorte, é possível ver os Big Five em poucas horas.",
+  "days": {
+    "1": {
+      "title": "Chegada e busca no aeroporto",
+      "text": "O nosso motorista espera no aeroporto e leva o grupo ao lodge. Ali são dadas todas as informações necessárias sobre a viagem, seguidas de jantar e pernoite.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "A saída do seu hotel em Moshi ou Arusha é às 7h, rumo ao Tarangire National Park, para o primeiro safári de carro. O parque é famoso pelos baobás, pelos grandes mamíferos e pelas muitas espécies de aves, e tem uma das maiores concentrações de elefantes do país. Depois do safári de carro, o grupo segue para a área de camping ou o lodge, para a noite."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti",
+      "text": "Depois do café da manhã, a viagem segue rumo ao Serengeti National Park, pelas verdes propriedades agrícolas das terras altas de Karatu e pela Ngorongoro Conservation Area. Deixadas para trás as terras altas, a estrada desce para o Serengeti, com as suas planícies sem fim que se estendem até o horizonte.\n\nO destino é a região de Seronera, no centro do parque, um dos seus habitats mais ricos em vida selvagem. O rio Seronera é uma fonte de água preciosa, por isso a região atrai a maioria das espécies do Serengeti. A chegada é a tempo do almoço, seguido de um safári de carro à tarde e da ida para a área de camping ou o lodge, para a noite.",
+      "stay": "Serengeti central"
+    },
+    "4": {
+      "title": "Dia inteiro no Serengeti",
+      "text": "Depois do café da manhã, o dia inteiro é dedicado a um safári de carro no Serengeti National Park, com almoço de piquenique pelo caminho. Conforme a época do ano, é possível ver a grande migração, com centenas de milhares de gnus, zebras e gazelas-de-thomson.\n\nDurante as chuvas curtas, em outubro e novembro, as manadas costumam deslocar-se do Maasai Mara, no Quênia, pelo noroeste do Serengeti, até as planícies do sul. Depois das chuvas longas, em abril, maio e junho, voltam devagar pelo oeste e pelo noroeste do Serengeti. As chuvas variam, por isso o calendário e o trajeto podem mudar de ano para ano.\n\nO guia faz tudo para encontrar os animais e o melhor lugar para observá-los. A migração também atrai predadores e, com sorte, é possível presenciar uma caçada.",
+      "stay": "Serengeti central"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "O amanhecer é um bom momento para observar os animais, por isso o dia começa cedo, com um safári de carro pela manhã. Depois, a volta ao acampamento para o café da manhã e mais um safári de carro. Na região de Seronera, é comum ver gnus e zebras perto de leões e de outros predadores, como leopardos e guepardos. Depois de um almoço de piquenique, a viagem segue para a Ngorongoro Conservation Area, para a noite.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Cratera de Ngorongoro e volta a Moshi",
+      "text": "Depois de um café da manhã cedo, o veículo desce pela estrada íngreme e estreita para dentro da cratera. As encostas são cobertas de floresta, mas a paisagem logo se abre em savana. Com um pouco de sorte, é possível ver os Big Five (leão, elefante, búfalo, rinoceronte e leopardo) em poucas horas. Também deve ser possível ver javalis-africanos, gnus, zebras, hipopótamos e algumas das mais de 500 espécies de aves da região. Depois de uma manhã de observação de animais e de um almoço de piquenique, o grupo sai da cratera no início da tarde e volta para Moshi ou Arusha, com chegada no começo da noite."
+    }
+  }
+}

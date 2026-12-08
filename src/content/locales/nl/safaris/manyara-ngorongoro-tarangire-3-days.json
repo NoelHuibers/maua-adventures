@@ -1,0 +1,25 @@
+{
+  "title": "Safari Lake Manyara, Ngorongoro en Tarangire, 3 dagen",
+  "summary": "Een safari van drie dagen met een hele dag in Lake Manyara National Park, een wildrit op de bodem van de Ngorongoro-krater en een halve dag in Tarangire National Park.",
+  "overview": "Op deze safari bezoek je drie parken in drie dagen. Je brengt een hele dag door in Lake Manyara National Park, bekend om zijn bossen, boomklimmende leeuwen en flamingo’s. De volgende dag verken je de bodem van de Ngorongoro-krater en overnacht je in Karatu.\n\nOp de laatste dag rijd je naar Tarangire National Park, beroemd om zijn baobabs en grote kuddes olifanten, voor een wildrit van een halve dag voordat je terugkeert naar Arusha.",
+  "days": {
+    "1": {
+      "title": "Aankomst en ophalen van het vliegveld",
+      "text": "Onze chauffeur haalt je op van het vliegveld en brengt je naar je lodge. Daar krijg je alle informatie die je nodig hebt over je reis, eet je en overnacht je.",
+      "stay": "Moshi of Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "We halen je om 8.00 uur op bij je hotel in Moshi of Arusha en rijden naar Lake Manyara National Park voor een wildrit van een hele dag, met onderweg een picknicklunch. Bij het binnenrijden van het park zet weelderig bos van acacia’s en mahonie de toon. Let op buffels, giraffen, impala’s, bavianen en diadeemmeerkatten.\n\nHet park is ook bekend om zijn boomklimmende leeuwen, maar om die te zien heb je geluk nodig. In het juiste seizoen kleurt de oever roze van de flamingo’s. Na de wildrit ga je naar je kamp of lodge, waar het diner klaarstaat."
+    },
+    "3": {
+      "title": "Ngorongoro-krater",
+      "text": "Na een vroeg ontbijt daal je af naar de kraterbodem voor een wildrit van 3–5 uur. Je kunt leeuwen, olifanten, zebra’s, nijlpaarden, flamingo’s, jakhalzen, neushoorns, antilopen en veel vogels verwachten, zoals arenden, gieren, ooievaars, heilige ibissen, koritrappen, smidsplevieren en reigers.\n\nNa een picknicklunch bij de Hippo Pool rijd je over de steile weg de krater uit. Vandaar is het ongeveer twee uur naar je accommodatie in Karatu, waar een vers gekookt diner klaarstaat. Rust goed uit: morgen is de laatste dag van je safari.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "De laatste dag begint om 8.00 uur na het ontbijt. Je rijdt naar Tarangire National Park voor een wildrit van een halve dag. Het park is bekend om de baobabs die verspreid in het landschap staan en de dieren die eronder grazen nietig doen lijken.\n\nDe Tarangire-rivier stroomt door het hart van het park, dat beroemd is om een van de grootste kuddes olifanten van Afrika. Je ziet misschien ook leeuwen, luipaarden, jachtluipaarden, kleine koedoes, buffels, oryxen, elandantilopen, giraffen en zebra’s. Halverwege de middag rijd je naar Arusha, waar we je rond 18.00 uur afzetten op de plek die je kiest en afscheid nemen."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Safari al Tarangire, Serengeti e Ngorongoro, 5 giorni",
+  "summary": "Un safari di cinque giorni tra il Tarangire National Park, due giorni nel Serengeti con la possibilità di vedere la grande migrazione, e il cratere di Ngorongoro.",
+  "overview": "Questo safari parte dal Tarangire National Park, famoso per i baobab e gli elefanti. Da lì si attraversano gli altipiani di Ngorongoro fino alla zona di Seronera, nel Serengeti centrale, e si trascorre un’intera giornata in safari, con la possibilità di vedere la grande migrazione, a seconda della stagione.\n\nDopo un’ultima mattinata nel Serengeti si raggiunge la Ngorongoro Conservation Area. L’ultimo giorno si scende nel cratere di Ngorongoro, dove con un po’ di fortuna si possono vedere i Big Five in poche ore.",
+  "days": {
+    "1": {
+      "title": "Arrivo e prelievo in aeroporto",
+      "text": "Il nostro autista la accoglie in aeroporto e la accompagna al suo lodge. Lì riceve tutte le informazioni necessarie sul viaggio, cena e trascorre la notte.",
+      "stay": "Moshi o Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Passiamo a prenderla in hotel a Moshi o ad Arusha alle 7:00 e partiamo per il Tarangire National Park per il primo safari in fuoristrada. Il parco è famoso per i baobab, i grandi mammiferi e le numerose specie di uccelli, e ha una delle più alte concentrazioni di elefanti del paese. Dopo il safari si raggiunge il campeggio o il lodge per la notte."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti",
+      "text": "Dopo colazione si parte verso il Serengeti National Park, attraversando le verdi fattorie degli altipiani di Karatu e la Ngorongoro Conservation Area. Lasciati alle spalle gli altipiani, si scende nel Serengeti, con le sue pianure infinite che si estendono fino all’orizzonte.\n\nCi si dirige verso la zona di Seronera, al centro del parco, uno degli habitat più ricchi di animali. Il fiume Seronera è una preziosa fonte d’acqua, quindi la zona attira la maggior parte delle specie del Serengeti. Si arriva in tempo per il pranzo, si fa un safari in fuoristrada nel pomeriggio e poi si raggiunge il campeggio o il lodge per la notte.",
+      "stay": "Serengeti centrale"
+    },
+    "4": {
+      "title": "Giornata intera nel Serengeti",
+      "text": "Dopo colazione si trascorre l’intera giornata in safari nel Serengeti National Park, con picnic per pranzo lungo il percorso. A seconda del periodo dell’anno si può assistere alla grande migrazione, con centinaia di migliaia di gnu, zebre e gazzelle di Thomson.\n\nDurante le piogge brevi di ottobre e novembre le mandrie di solito si spostano dal Maasai Mara, in Kenya, attraverso il nord-ovest del Serengeti fino alle pianure del sud. Dopo le piogge lunghe di aprile, maggio e giugno tornano lentamente indietro attraverso il Serengeti occidentale e nord-occidentale. Le piogge variano, quindi i tempi e il percorso possono cambiare di anno in anno.\n\nLa sua guida farà di tutto per trovare gli animali e il punto migliore da cui osservarli. La migrazione attira anche i predatori, e con un po’ di fortuna si può assistere a una caccia.",
+      "stay": "Serengeti centrale"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "L’alba è un buon momento per osservare gli animali, quindi ci si alza presto per un safari in fuoristrada al mattino. Si rientra al campo per la colazione e poi si riparte per un altro safari. Nella zona di Seronera si vedono spesso gnu e zebre vicino ai leoni e ad altri predatori come leopardi e ghepardi. Dopo il picnic per pranzo si prosegue fino alla Ngorongoro Conservation Area per la notte.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Cratere di Ngorongoro e rientro a Moshi",
+      "text": "Dopo una colazione di buon’ora si scende nel cratere lungo la strada ripida e stretta. I pendii sono coperti di foresta, ma il paesaggio si apre presto nella savana. Con un po’ di fortuna si possono vedere i Big Five (leone, elefante, bufalo, rinoceronte e leopardo) in poche ore. Si dovrebbero vedere anche facoceri, gnu, zebre, ippopotami e alcune delle oltre 500 specie di uccelli della zona. Dopo una mattinata di avvistamenti e il picnic per pranzo, nel primo pomeriggio si lascia il cratere e si rientra a Moshi o ad Arusha, con arrivo in prima serata."
+    }
+  }
+}

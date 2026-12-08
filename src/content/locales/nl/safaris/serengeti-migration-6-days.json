@@ -1,0 +1,36 @@
+{
+  "title": "Safari Serengeti-migratie, 6 dagen",
+  "summary": "Een kampeersafari van zes dagen vanuit Arusha door Tarangire, Lake Manyara, de Serengeti en de Ngorongoro-krater, met als eindpunt Kilimanjaro Airport.",
+  "overview": "Deze safari begint in Arusha en bezoekt vier parken in zes dagen, met overnachtingen op campings onderweg. Je begint met Tarangire National Park en Lake Manyara National Park, die je allebei vanaf Twiga Campsite bezoekt.\n\nDaarna steek je over de rand van de Ngorongoro-krater naar de Serengeti voor twee dagen wildritten, met op de terugweg een facultatieve stop bij Olduvai Gorge. De laatste dag breng je door op de bodem van de Ngorongoro-krater voordat je naar Arusha en Kilimanjaro Airport rijdt.",
+  "days": {
+    "1": {
+      "title": "Arusha – Tarangire National Park",
+      "text": "We halen je op het afgesproken tijdstip op bij je hotel in Arusha en rijden naar Tarangire National Park (2.850 km²) voor een wildrit van een hele dag. In het droge seizoen graven kuddes van tot 300 olifanten in de droge rivierbedding naar grondwater, terwijl trekkende gnoes, zebra’s, buffels, impala’s, gazellen, hartenbeesten en elandantilopen zich verdringen rond de slinkende poelen. Het is de grootste concentratie wild buiten het ecosysteem van de Serengeti, en de enige plek in Tanzania waar antilopen van droge streken, zoals de Oost-Afrikaanse oryx en de gerenoek met zijn lange nek, regelmatig te zien zijn.\n\nVogelliefhebbers kunnen uitkijken naar luidruchtige zwermen felgekleurde zwartmaskeragapornissen, en naar de minder opvallende roodstaartwever en asspreeuw, die allemaal alleen voorkomen in de droge savanne van noordelijk Midden-Tanzania.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Na het ontbijt rijd je naar Lake Manyara National Park (330 km²) aan de voet van de Grote Riftvallei voor een wildrit van een hele dag. Het park strekt zich 50 km uit langs de voet van de roestkleurige, 600 m hoge breukrand van de Riftvallei. Ernest Hemingway noemde het “het mooiste dat ik in Afrika had gezien”.\n\nVanaf de ingang slingert de weg door weelderig grondwaterbos, waar groepen bavianen langs de weg luieren, diadeemmeerkatten tussen oude mahoniebomen springen, bosbokken voorzichtig door de schaduw bewegen en grote neushoornvogels roepen vanuit het bladerdak. Manyara is een goede kennismaking met de vogels van Tanzania.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite – Serengeti",
+      "text": "Na het ontbijt rijd je via de rand van de Ngorongoro-krater naar Serengeti National Park (14.763 km²) voor een wildrit. Het oudste en populairste nationale park van Tanzania staat op de Werelderfgoedlijst en is beroemd om de jaarlijkse migratie, wanneer meer dan 200.000 zebra’s en 300.000 thomsongazellen zich bij de gnoes voegen op zoek naar vers gras.\n\nOok als de migratie rustig is, biedt de Serengeti een van de beste plekken in Afrika om wild te spotten. Leeuwentroepen jagen op de vele grazers, luipaarden rusten in de acacia’s langs de Seronera-rivier, en veel jachtluipaarden jagen op de vlakten in het zuidoosten.",
+      "stay": "Seronera of Lobo Campsite"
+    },
+    "4": {
+      "title": "Hele dag in de Serengeti",
+      "text": "Je begint met een heel vroege wildrit en ontbijt rond 9.00 uur op de camping. Daarna ga je verder met wildritten in de Serengeti, ’s ochtends en ’s middags. Net zo bijzonder als de dieren is het gevoel van ruimte: de vlakten strekken zich over door de zon verbrande savanne uit tot een gouden horizon.\n\nNa de regen wordt het gras een groen tapijt vol wilde bloemen. Er zijn ook beboste heuvels, hoge termietenheuvels, rivieren met vijgenbomen langs de oevers en acaciabossen. De Serengeti is zo groot dat je misschien als enigen toekijkt wanneer een troep leeuwen zijn volgende jacht voorbereidt.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti – rand van de Ngorongoro-krater",
+      "text": "Je staat vroeg op voor een ochtendwildrit, keert terug naar de camping voor de brunch en spot daarna verder wild op weg naar de rand van de Ngorongoro-krater, waar je overnacht.\n\nOnderweg kun je stoppen bij Olduvai Gorge (facultatief), waar Louis en Mary Leakey baanbrekende opgravingen leidden. Hier werden in de jaren zestig enkele van de vroegste archeologische sporen van de menselijke evolutie gevonden, en een klein museum toont de vondsten. Als er tijd is, kun je ook de Shifting Sands bezoeken.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Ngorongoro-krater – Arusha",
+      "text": "Na het ontbijt rijd je naar de Ngorongoro-krater (19,2 km doorsnee, 610 m diep, 304 km²) en daal je af naar de kraterbodem voor een wildrit. De krater wordt vaak “de Hof van Eden van Afrika” genoemd. Het grasland, de zoetwaterbronnen en het grote sodameer bieden plaats aan zowel roofdieren als prooidieren.\n\nAlle Big Five (neushoorn, leeuw, luipaard, buffel en olifant) leven in de krater, samen met veel andere zoogdieren. Onder de vogels zijn flamingo’s op het sodameer, ganzen, ooievaars en gieren. Na de wildrit rijd je over een asfaltweg terug naar Arusha, en we zetten je voor 17.00 uur af op Kilimanjaro Airport voor je vlucht naar huis of naar Zanzibar."
+    }
+  }
+}

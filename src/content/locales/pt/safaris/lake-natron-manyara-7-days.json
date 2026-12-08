@@ -1,0 +1,45 @@
+{
+  "title": "Safári no Lake Natron e no Lake Manyara, 7 dias",
+  "summary": "Um safári de sete dias pelo Tarangire, pelo remoto vale do Rift junto ao Lake Natron, pelo Serengeti, pela cratera de Ngorongoro e pelo Lake Manyara National Park.",
+  "overview": "Este safári combina os parques clássicos com o remoto vale do Rift em torno do Lake Natron. Depois do Tarangire National Park, a estrada segue pela escarpa do vale do Rift até a aldeia massai de Ngare Sero, junto ao Lake Natron, onde há uma caminhada até uma cascata com um guia massai.\n\nDo Lake Natron, a estrada sobe para fora do vale do Rift até o Serengeti, com um dia inteiro à procura das manadas em migração. A viagem termina com um safári de carro na cratera de Ngorongoro e um último safári de carro no Lake Manyara National Park, no caminho de volta a Moshi ou Arusha.",
+  "days": {
+    "1": {
+      "title": "Chegada e busca no aeroporto",
+      "text": "O nosso motorista espera no aeroporto e leva o grupo ao lodge. Ali são dadas todas as informações necessárias sobre a viagem, seguidas de jantar e pernoite.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "A saída do seu hotel em Moshi ou Arusha é às 7h, rumo ao Tarangire National Park, para o primeiro safári de carro. O parque é famoso pelos baobás, pelos grandes mamíferos e pelas muitas espécies de aves, e tem uma das maiores concentrações de elefantes do país. Depois do safári de carro, o grupo segue para a área de camping ou o lodge, para a noite."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Depois do café da manhã, a viagem deixa a região do Tarangire rumo à aldeia multicultural de Mto wa Mbu. Daqui, uma estrada de cascalho cheia de solavancos e com vistas amplas segue pela escarpa do vale do Rift, com o Ol Doinyo Lengai, a montanha sagrada dos massais, ao longe. O destino de hoje é a aldeia massai de Ngare Sero, no vale do Rift, quente e poeirento. De longe, talvez se veja o brilho cor-de-rosa dos flamingos que se alimentam e se reproduzem no lago. No fim da tarde, há uma caminhada com um guia massai até uma cascata próxima, e depois a volta à área de camping ou ao lodge para o jantar.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Depois de uma partida cedo, o veículo segue por estradas de terra irregulares, com vistas amplas, e sobe para fora do vale do Rift até chegar, por volta do meio-dia, às planícies de gramíneas do Serengeti. Na língua massai, Serengeti significa “planícies sem fim”, e as pastagens realmente se estendem até o horizonte, salpicadas de animais que pastam.\n\nÉ no Serengeti que acontece a grande migração anual dos gnus, quando enormes manadas se deslocam em busca de pasto fresco e água. Depois do safári de carro, a noite é passada no norte do parque.",
+      "stay": "Serengeti norte"
+    },
+    "5": {
+      "title": "Dia inteiro no Serengeti",
+      "text": "O dia inteiro é dedicado à observação de animais no Serengeti National Park. O roteiro depende de onde estão as manadas em migração, e os predadores costumam segui-las de perto. Durante as chuvas curtas, em novembro e dezembro, as manadas deslocam-se das colinas do norte para as planícies do sul. Durante as chuvas longas, de abril a junho, voltam para o norte.\n\nComo a migração depende das chuvas, a localização das manadas varia de ano para ano, mas o guia sabe onde é melhor vê-las. Depois do safári de carro, a volta é para o lodge ou a área de camping.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "O amanhecer é um bom momento para observar os animais, por isso o dia começa cedo, com um safári de carro pela manhã. Depois, a volta ao acampamento para o café da manhã e mais um safári de carro. No Serengeti, é comum ver gnus e zebras perto de leões e de outros predadores, como leopardos e guepardos. Depois de um almoço de piquenique, a viagem segue para a Ngorongoro Conservation Area, para a noite.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Cratera de Ngorongoro – Karatu",
+      "text": "Depois do café da manhã, ao raiar do dia, o veículo desce para a cratera. Dentro da caldeira, é possível ver rinocerontes-negros, gazelas-de-grant e gazelas-de-thomson, leões e leopardos, e ainda elefantes e redunca-das-montanhas na floresta das encostas. Também é possível ver búfalos, hienas-malhadas e algumas das mais de 500 espécies de aves da região. Depois de um longo safári de carro e de um almoço de piquenique, o grupo sai da cratera à tarde e segue para a área de camping ou o lodge em Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park e volta a Moshi",
+      "text": "O Lake Manyara National Park é pequeno, mas abriga mais de 400 espécies de aves, florestas cheias de primatas e planícies de gramíneas. Grande parte do parque é ocupada pelo Lake Manyara, um lago alcalino onde vivem colônias de flamingos e de outras aves aquáticas. Além de girafas, hipopótamos, gnus e impalas nas planícies, é possível ver leões que descansam nas árvores e elefantes que comem acácias no bosque. Bandos barulhentos de macacos-azuis enchem a floresta perto do lago, e famílias de babuínos circulam junto às estradas. Depois do safári de carro, a volta para Arusha ou Moshi é no fim da tarde."
+    }
+  }
+}

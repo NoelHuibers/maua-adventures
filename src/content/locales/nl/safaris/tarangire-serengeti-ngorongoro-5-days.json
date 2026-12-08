@@ -1,0 +1,35 @@
+{
+  "title": "Safari Tarangire, Serengeti en Ngorongoro, 5 dagen",
+  "summary": "Een safari van vijf dagen door Tarangire National Park, twee dagen in de Serengeti met kans op de grote migratie, en de Ngorongoro-krater.",
+  "overview": "Deze safari begint in Tarangire National Park, beroemd om zijn baobabs en olifanten. Vandaar steek je de hooglanden van Ngorongoro over naar het Seronera-gebied in de centrale Serengeti en ben je een hele dag op wildrit, afhankelijk van het seizoen met kans op de grote migratie.\n\nNa een laatste ochtend in de Serengeti rijd je naar de Ngorongoro Conservation Area. Op de laatste dag daal je af in de Ngorongoro-krater, waar je met geluk in een paar uur de Big Five kunt zien.",
+  "days": {
+    "1": {
+      "title": "Aankomst en ophalen van het vliegveld",
+      "text": "Onze chauffeur haalt je op van het vliegveld en brengt je naar je lodge. Daar krijg je alle informatie die je nodig hebt over je reis, eet je en overnacht je.",
+      "stay": "Moshi of Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We halen je om 7.00 uur op bij je hotel in Moshi of Arusha en rijden naar Tarangire National Park voor je eerste wildrit. Het park is beroemd om zijn baobabs, zijn grote zoogdieren en zijn vele vogelsoorten, en er leven meer olifanten bij elkaar dan bijna nergens anders in het land. Na de wildrit ga je naar je camping of lodge voor de nacht."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti",
+      "text": "Na het ontbijt rijd je richting Serengeti National Park, door de groene boerderijen van de hooglanden rond Karatu en de Ngorongoro Conservation Area. Als je de hooglanden achter je laat, daal je af naar de Serengeti, met zijn eindeloze vlakten tot aan de horizon.\n\nJe gaat naar het Seronera-gebied in het midden van het park, een van de rijkste leefgebieden voor wilde dieren. De Seronera-rivier is een belangrijke waterbron, dus het gebied trekt de meeste diersoorten van de Serengeti aan. Je komt aan op tijd voor de lunch, gaat ’s middags op wildrit en dan naar je camping of lodge voor de nacht.",
+      "stay": "Centrale Serengeti"
+    },
+    "4": {
+      "title": "Hele dag in de Serengeti",
+      "text": "Na het ontbijt ben je de hele dag op wildrit in Serengeti National Park, met onderweg een picknicklunch. Afhankelijk van de tijd van het jaar zie je misschien de grote migratie, met honderdduizenden gnoes, zebra’s en thomsongazellen.\n\nTijdens de korte regentijd in oktober en november trekken de kuddes meestal van de Maasai Mara in Kenia door het noordwesten van de Serengeti naar de vlakten in het zuiden. Na de lange regentijd in april, mei en juni trekken ze langzaam terug door de westelijke en noordwestelijke Serengeti. De regenval verschilt, dus het moment en de route kunnen van jaar tot jaar veranderen.\n\nJe gids doet er alles aan om de dieren en de beste plek om ze te bekijken te vinden. De migratie trekt ook roofdieren aan, en met geluk zie je een jacht.",
+      "stay": "Centrale Serengeti"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "De dageraad is een goed moment om dieren te zien, dus je staat vroeg op voor een ochtendwildrit. Je keert terug naar het kamp voor het ontbijt en gaat daarna weer op wildrit. In het Seronera-gebied zie je vaak gnoes en zebra’s vlak bij leeuwen en andere roofdieren zoals luipaarden en jachtluipaarden. Na een picknicklunch rijd je verder naar de Ngorongoro Conservation Area voor de nacht.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Ngorongoro-krater en terug naar Moshi",
+      "text": "Na een vroeg ontbijt rijd je over de steile, smalle weg de krater in. De hellingen zijn bebost, maar het landschap gaat al snel over in savanne. Met een beetje geluk zie je in een paar uur de Big Five (leeuw, olifant, buffel, neushoorn en luipaard). Je ziet waarschijnlijk ook wrattenzwijnen, gnoes, zebra’s, nijlpaarden en een paar van de meer dan 500 vogelsoorten in het gebied. Na een ochtend wild spotten en een picknicklunch verlaat je vroeg in de middag de krater en rijd je terug naar Moshi of Arusha, waar je vroeg in de avond aankomt."
+    }
+  }
+}

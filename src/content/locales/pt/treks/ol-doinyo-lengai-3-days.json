@@ -1,0 +1,39 @@
+{
+  "title": "Trekking ao Ol Doinyo Lengai, 3 dias",
+  "summary": "Um trekking privativo de três dias, de Moshi ou Arusha até o Lake Natron, com uma caminhada até a cascata, uma subida noturna ao Ol Doinyo Lengai e o nascer do sol no cume.",
+  "overview": "Este trekking privativo começa e termina em Moshi ou Arusha e pode partir em qualquer dia. Se preferir, também pode começar e terminar em Dar es Salaam, e podemos reservar acomodação extra e voos domésticos. Adaptamos a viagem com todo o gosto às suas preferências.\n\nA estadia é num acampamento com serviço completo no Lake Natron, onde a equipe prepara tudo: barracas para duas pessoas, para todas as estações, com colchão e travesseiro. É possível fazer um upgrade para o Moivaro Tented Camp, no Lake Natron. Os pontos altos são a paisagem selvagem e remota em torno do Lake Natron e o nascer do sol no cume do Ol Doinyo Lengai.",
+  "days": {
+    "1": {
+      "title": "Moshi ou Arusha – Lake Natron",
+      "text": "A saída de Moshi ou Arusha é de manhã, rumo ao Lake Natron. Selvagem e remoto, o lago fica ao pé do Ol Doinyo Lengai, a “Montanha de Deus” dos massais da região. A paisagem em torno do Lake Natron é das mais áridas e marcantes de toda a África.\n\nCom o seu guia e um guia massai local, a caminhada sobe até as cascatas de Engero Sero. O caminho serpenteia por um desfiladeiro sombreado até uma piscina natural entre paredes de rocha íngremes, alimentada por água de nascente que desce em cascata pela rocha. Aqui é possível dar um mergulho.\n\nSe quiser, é possível fazer um upgrade para o Moivaro Tented Camp, no Lake Natron.",
+      "stay": "Acampamento com serviço completo, Lake Natron"
+    },
+    "2": {
+      "title": "Lake Natron e subida noturna",
+      "text": "O Lake Natron é um dos lagos mais alcalinos do mundo. Abriga milhões de minúsculos crustáceos, que atraem milhares de flamingos, e é um dos locais de reprodução de flamingos mais importantes do planeta. O atrativo aqui é mais a paisagem do que os animais: a terra em volta do lago é seca, vazia e de uma beleza estranha.\n\nDepois do café da manhã, a caminhada atravessa a lama endurecida pelo sol até a margem do lago de soda. Dali, olhando para trás, vê-se o Ol Doinyo Lengai, que se ergue acima das colinas e planícies. A sua cor cinza de cinzas lembra que ainda é um vulcão ativo. A volta ao acampamento é para o almoço e uma tarde tranquila, seguidas de um jantar cedo e de descanso na barraca.\n\nPor volta das 23h, o despertar vem com chá ou café e um lanche leve. Depois do encontro com o guia de montanha, a subida começa no escuro.\n\nSe quiser, é possível fazer um upgrade para o Moivaro Tented Camp, no Lake Natron.",
+      "stay": "Acampamento com serviço completo, Lake Natron"
+    },
+    "3": {
+      "title": "Cume do Ol Doinyo Lengai e volta a Moshi",
+      "text": "A subida continua pela madrugada e chega ao cume a tempo de ver o sol nascer sobre o grande vale do Rift. Ao norte, avistam-se as salinas do Lake Natron e, ao longe, a fronteira com o Quênia. A leste ficam o Kilimanjaro e o vale do Rift, e ao sul as terras altas de Ngorongoro e a cratera de Ngorongoro.\n\nCom o guia, há tempo para explorar o cume e tomar um café da manhã de piquenique antes da descida. Ao pé da montanha, o almoço espera, e depois a viagem segue de volta a Moshi ou Arusha, onde termina."
+    }
+  },
+  "inclusions": [
+    "Transfers nos dois sentidos entre o aeroporto internacional e Moshi",
+    "Uma noite de hotel em Moshi ou Arusha",
+    "Veículo de safári 4x4 estendido, com teto elevável para a observação de animais",
+    "Guia de safári profissional",
+    "Taxas de entrada em todos os parques nacionais",
+    "Visita cultural massai, se houver interesse",
+    "IVA de 18% sobre as taxas de entrada",
+    "Todas as refeições e água potável fresca durante o safári",
+    "Impostos do governo, IVA e taxas de serviço da acomodação e das refeições incluídas",
+    "Todo o equipamento básico de camping, como barracas, cadeiras, mesas e colchonetes"
+  ],
+  "exclusions": [
+    "Visto da Tanzânia: USD 50 por pessoa na chegada, USD 100 para portadores de passaporte dos EUA e do Canadá",
+    "Despesas pessoais (por exemplo, lavagem de roupa, telefone e bebidas)",
+    "Passeios opcionais (por exemplo, um voo de balão, USD 570 por pessoa)",
+    "Gorjetas para o guia de safári e o cozinheiro"
+  ]
+}
