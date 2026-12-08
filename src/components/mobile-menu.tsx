@@ -1,6 +1,6 @@
 import { ListIcon } from "@phosphor-icons/react/dist/ssr/List";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "#/components/ui/sheet.tsx";
 import { cn } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
@@ -36,8 +36,12 @@ function Group({ title, links }: { readonly title: string; readonly links: reado
 export function MobileMenu() {
   const [open, setOpen] = useState(false);
   const path = useRouterState({ select: (state) => state.location.pathname });
-  // biome-ignore lint/correctness/useExhaustiveDependencies: close whenever the page changes
-  useEffect(() => setOpen(false), [path]);
+  // Close whenever the page changes: adjusted while rendering, as React advises over an effect.
+  const [shownPath, setShownPath] = useState(path);
+  if (path !== shownPath) {
+    setShownPath(path);
+    setOpen(false);
+  }
   return (
     <Sheet onOpenChange={setOpen} open={open}>
       <SheetTrigger
