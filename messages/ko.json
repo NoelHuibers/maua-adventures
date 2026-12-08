@@ -15,5 +15,6 @@
   "error_body": "페이지를 표시할 수 없습니다. 다시 시도해 주십시오.",
   "error_retry": "다시 시도",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "언어"
+  "language": "언어",
+  "theme_dark": "다크 모드"
 }

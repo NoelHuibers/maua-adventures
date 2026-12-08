@@ -1,11 +1,16 @@
 /*
- * Design tokens: every colour, radius and font the site uses.
+ * Design tokens: every colour, radius, font and shadow the site uses, for light (:root) and
+ * dark ([data-theme="dark"]).
  *
  * These are neutral placeholders. A design direction (docs/design/) replaces the values in this
  * file and nothing else: components only use the Tailwind colours mapped from these tokens in
- * styles.css (bg-background, text-foreground, border-border, …), never raw colours.
+ * styles.css (bg-background, text-foreground, border-border, …), never raw colours. When
+ * --background changes, update src/styles/theme-colors.ts too (a test compares them), and keep
+ * the pairs in src/styles/contrast.test.ts passing.
  */
 :root {
+  color-scheme: light;
+
   /*
    * --font-script is set by the stylesheet in styles/script-fonts/ that pages in Arabic, Hindi,
    * Thai, Japanese, Korean and Chinese link; it puts that script's font first. Keep it first.
@@ -14,6 +19,9 @@
     var(--font-script, "Inter Variable"), "Inter Variable", ui-sans-serif, system-ui, sans-serif;
 
   --radius: 0.625rem;
+  --control-radius: 0.5rem;
+  --focus-width: 2px;
+  --focus-offset: 3px;
 
   --background: oklch(0.985 0 0);
   --foreground: oklch(0.21 0 0);
@@ -26,8 +34,51 @@
   --muted: oklch(0.955 0 0);
   --muted-foreground: oklch(0.46 0 0);
   --border: oklch(0.88 0 0);
-  --input: oklch(0.8 0 0);
+  --input: oklch(0.62 0 0);
   --ring: oklch(0.4 0.06 160);
   /* The logo has black lettering; it sits on this plate where the background is dark. */
-  --logo-plate: transparent;
+  --logo-plate: oklch(0.985 0 0 / 0);
+
+  /*
+   * The light/dark switch is a physical control and sits a little raised, with an inset track
+   * and a thumb on a tight contact shadow. Its elevation lives only in these tokens. The slide
+   * overshoots slightly, like a detent.
+   */
+  --switch-radius: 9999px;
+  --switch-thumb-radius: 9999px;
+  --switch-duration: 200ms;
+  --switch-ease: cubic-bezier(0.34, 1.45, 0.64, 1);
+  --switch-track: oklch(0.94 0 0);
+  --switch-thumb: oklch(1 0 0);
+  --switch-thumb-edge: oklch(0.86 0 0);
+  --switch-track-shadow: inset 0 1px 2px oklch(0.2 0 0 / 0.16);
+  --switch-thumb-shadow:
+    0 1px 1px oklch(0.2 0 0 / 0.22), 0 2px 4px -1px oklch(0.2 0 0 / 0.2), inset 0 1px 0 oklch(1 0 0);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: oklch(0.17 0 0);
+  --foreground: oklch(0.96 0 0);
+  --card: oklch(0.21 0 0);
+  --card-foreground: oklch(0.96 0 0);
+  --primary: oklch(0.78 0.08 160);
+  --primary-foreground: oklch(0.17 0 0);
+  --secondary: oklch(0.27 0 0);
+  --secondary-foreground: oklch(0.96 0 0);
+  --muted: oklch(0.24 0 0);
+  --muted-foreground: oklch(0.72 0 0);
+  --border: oklch(0.32 0 0);
+  --input: oklch(0.55 0 0);
+  --ring: oklch(0.78 0.08 160);
+  --logo-plate: oklch(0.96 0 0);
+
+  --switch-track: oklch(0.12 0 0);
+  --switch-thumb: oklch(0.4 0 0);
+  --switch-thumb-edge: oklch(0.5 0 0);
+  --switch-track-shadow: inset 0 1px 3px oklch(0 0 0 / 0.5);
+  --switch-thumb-shadow:
+    0 1px 1px oklch(0 0 0 / 0.5), 0 2px 4px -1px oklch(0 0 0 / 0.45),
+    inset 0 1px 0 oklch(1 0 0 / 0.14);
 }

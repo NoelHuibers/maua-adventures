@@ -15,5 +15,6 @@
   "error_body": "Не вдалося показати сторінку. Спробуйте ще раз.",
   "error_retry": "Спробувати ще раз",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "Мова"
+  "language": "Мова",
+  "theme_dark": "Темна тема"
 }

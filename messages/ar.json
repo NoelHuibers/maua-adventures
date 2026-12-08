@@ -15,5 +15,6 @@
   "error_body": "تعذّر عرض الصفحة. يُرجى المحاولة مرة أخرى.",
   "error_retry": "إعادة المحاولة",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "اللغة"
+  "language": "اللغة",
+  "theme_dark": "الوضع الداكن"
 }

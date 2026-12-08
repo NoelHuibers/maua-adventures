@@ -15,5 +15,6 @@
   "error_body": "Sayfa gösterilemedi. Lütfen tekrar deneyin.",
   "error_retry": "Tekrar dene",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "Dil"
+  "language": "Dil",
+  "theme_dark": "Karanlık mod"
 }

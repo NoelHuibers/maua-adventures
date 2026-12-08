@@ -1,8 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { m } from "#/paraglide/messages.js";
 import { LanguageSwitch } from "./language-switch.tsx";
+import { ThemeSwitch } from "./theme-switch.tsx";
 
-/** The sticky header on every page: logo, main navigation and the site controls. */
+/** The sticky header on every page: logo, main navigation, then the language and theme switches. */
 export function SiteHeader() {
   return (
     <header className="bg-background/95 supports-[backdrop-filter]:bg-background/80 sticky top-0 z-40 border-b pt-(--safe-top) backdrop-blur">
@@ -35,6 +36,7 @@ export function SiteHeader() {
           </ul>
         </nav>
         <LanguageSwitch />
+        <ThemeSwitch />
       </div>
     </header>
   );
