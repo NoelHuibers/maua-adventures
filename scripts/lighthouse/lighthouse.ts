@@ -24,8 +24,15 @@ export type Report = {
 
 const run = promisify(execFile);
 
-/** One Lighthouse run of a page, with the full report. */
-export async function lighthouse(url: string, formFactor: FormFactor): Promise<Report> {
+/**
+ * One Lighthouse run of a page, with the full report. `extraChromeFlags` go to Chrome, such as
+ * `--ignore-certificate-errors` for a local server with a self-signed certificate.
+ */
+export async function lighthouse(
+  url: string,
+  formFactor: FormFactor,
+  extraChromeFlags: readonly string[] = [],
+): Promise<Report> {
   const args = [
     "dlx",
     `lighthouse@${lighthouseVersion}`,
@@ -34,7 +41,7 @@ export async function lighthouse(url: string, formFactor: FormFactor): Promise<R
     "--output=json",
     "--output-path=stdout",
     `--only-categories=${categories.join(",")}`,
-    "--chrome-flags=--headless=new --no-sandbox",
+    `--chrome-flags=${["--headless=new", "--no-sandbox", ...extraChromeFlags].join(" ")}`,
     ...(formFactor === "desktop" ? ["--preset=desktop"] : []),
   ];
   const { stdout } = await run("pnpm", args, { maxBuffer: 64 * 1024 * 1024 });

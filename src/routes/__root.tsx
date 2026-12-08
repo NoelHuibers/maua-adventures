@@ -11,7 +11,7 @@ import { intlWarmUpScript } from "#/lib/format.ts";
 import { textDirection } from "#/lib/locales.ts";
 import { catalogScript } from "#/lib/message-catalog.ts";
 import { pindoMasks } from "#/lib/pindo-masks.ts";
-import { scriptFontFile, scriptFontStylesheet } from "#/lib/script-fonts.ts";
+import { scriptFontFiles, scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { themeBootScript } from "#/lib/theme.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
@@ -44,8 +44,7 @@ function fontPreloads(design: Design) {
   if (scriptFontStylesheet(locale) === undefined) {
     return designFonts[design].map(fontPreload);
   }
-  const file = scriptFontFile(locale);
-  return file === undefined ? [] : [fontPreload(file)];
+  return scriptFontFiles(locale).map(fontPreload);
 }
 
 /**

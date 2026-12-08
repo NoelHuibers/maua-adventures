@@ -126,7 +126,9 @@ it("a Japanese page loads the Japanese font", async ({ page }) => {
   expect(fonts.some((url) => url.includes("noto-sans-jp"))).toBe(true);
 });
 
-it("an Arabic page fetches its script font first and no Latin design font", async ({ page }) => {
+it("an Arabic page preloads its font's Arabic and Latin letters, no design font", async ({
+  page,
+}) => {
   const fonts: string[] = [];
   page.on("request", (request) => {
     if (request.resourceType() === "font") {
@@ -136,8 +138,9 @@ it("an Arabic page fetches its script font first and no Latin design font", asyn
   await page.goto("/ar");
   await page.evaluate(() => document.fonts.ready);
   const preloads = page.locator('link[rel="preload"][as="font"]');
-  await expect(preloads).toHaveCount(1);
-  await expect(preloads).toHaveAttribute("href", /noto-sans-arabic-arabic/u);
+  await expect(preloads).toHaveCount(2);
+  await expect(preloads.first()).toHaveAttribute("href", /noto-sans-arabic-arabic/u);
+  await expect(preloads.last()).toHaveAttribute("href", /noto-sans-arabic-latin/u);
   expect(fonts.filter((url) => /unbounded|onest/u.test(url))).toEqual([]);
 });
 

@@ -33,11 +33,15 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
-      # The prerendered pages, served as Vercel serves them (clean URLs, brotli).
-      - run: node scripts/lighthouse/serve.ts .output/public 3000 &
-      - run: curl --silent --fail --retry 10 --retry-connrefused --output /dev/null http://127.0.0.1:3000/
+      # The prerendered pages, served as Vercel serves them (HTTP/2, clean URLs, brotli). HTTP/2
+      # needs TLS, so the server gets a certificate made for this run.
       - run: >-
-          node scripts/lighthouse/ci.ts http://127.0.0.1:3000 "${RUNS}" lighthouse-reports
+          openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=127.0.0.1
+          -addext subjectAltName=IP:127.0.0.1 -keyout "${RUNNER_TEMP}/key.pem" -out "${RUNNER_TEMP}/cert.pem"
+      - run: node scripts/lighthouse/serve.ts .output/public 3000 "${RUNNER_TEMP}/key.pem" "${RUNNER_TEMP}/cert.pem" &
+      - run: curl --insecure --silent --fail --retry 10 --retry-connrefused --output /dev/null https://127.0.0.1:3000/
+      - run: >-
+          node scripts/lighthouse/ci.ts https://127.0.0.1:3000 "${RUNS}" lighthouse-reports
           / /ar /de /kilimanjaro /kilimanjaro/lemosho-8-days /safaris
         env:
           RUNS: ${{ inputs.runs || '5' }}
