@@ -105,8 +105,15 @@
       }
     },
     {
-      // Server code and tooling run on Node: Node built-ins and `process` are expected there.
-      "includes": ["src/server/**", "scripts/**", "test/**", "e2e/**", "*.config.ts"],
+      // Server code, tooling and unit tests run on Node: Node built-ins are expected there.
+      "includes": [
+        "src/server/**",
+        "src/styles/**/*.test.ts",
+        "scripts/**",
+        "test/**",
+        "e2e/**",
+        "*.config.ts"
+      ],
       "linter": { "rules": { "correctness": { "noNodejsModules": "off" } } }
     },
     {

@@ -15,5 +15,6 @@
   "error_body": "無法顯示此網頁。請再試一次。",
   "error_retry": "重試",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "語言"
+  "language": "語言",
+  "theme_dark": "深色模式"
 }

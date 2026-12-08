@@ -3,6 +3,9 @@
 @import "@fontsource-variable/inter/wght.css";
 @import "./styles/tokens.css";
 
+/* Dark mode follows data-theme on <html>, set before the first paint by the head script. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme inline {
   --font-sans: var(--font-body);
 
@@ -25,6 +28,12 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  --radius-control: var(--control-radius);
+}
+
+@utility focus-ring {
+  outline: var(--focus-width) solid var(--ring);
+  outline-offset: var(--focus-offset);
 }
 
 @layer base {

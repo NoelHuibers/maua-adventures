@@ -15,5 +15,6 @@
   "error_body": "Halaman tidak dapat ditampilkan. Silakan coba lagi.",
   "error_retry": "Coba lagi",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "Bahasa"
+  "language": "Bahasa",
+  "theme_dark": "Mode gelap"
 }

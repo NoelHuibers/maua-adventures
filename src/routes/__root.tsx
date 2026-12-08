@@ -4,8 +4,10 @@ import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
 import { textDirection } from "#/lib/locales.ts";
 import { scriptFontStylesheet } from "#/lib/script-fonts.ts";
+import { themeBootScript } from "#/lib/theme.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
+import { themeColors } from "#/styles/theme-colors.ts";
 import "#/styles.css";
 
 /** The script font stylesheet of the page's language, for the scripts Inter lacks. */
@@ -19,12 +21,15 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
+      { name: "color-scheme", content: "light dark" },
     ],
     links: [
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/brand/favicon-32.png" },
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
       ...scriptFontLinks(),
     ],
+    // Sets data-theme before the first paint, so a dark page never flashes light.
+    scripts: [{ children: themeBootScript }],
   }),
   shellComponent: RootDocument,
   component: RootLayout,
@@ -33,9 +38,19 @@ export const Route = createRootRoute({
 function RootDocument({ children }: { readonly children: ReactNode }) {
   const locale = getLocale();
   return (
-    <html dir={textDirection(locale)} lang={locale}>
+    // The head script sets data-theme before React hydrates.
+    <html dir={textDirection(locale)} lang={locale} suppressHydrationWarning={true}>
       <head>
         <HeadContent />
+        {/* Written here because head() keeps only one meta per name. */}
+        {Object.entries(themeColors).map(([scheme, color]) => (
+          <meta
+            content={color}
+            key={scheme}
+            media={`(prefers-color-scheme: ${scheme})`}
+            name="theme-color"
+          />
+        ))}
       </head>
       <body>
         {children}

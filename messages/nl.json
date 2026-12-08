@@ -15,5 +15,6 @@
   "error_body": "De pagina kon niet worden weergegeven. Probeer het opnieuw.",
   "error_retry": "Opnieuw proberen",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "Taal"
+  "language": "Taal",
+  "theme_dark": "Donkere modus"
 }

@@ -15,5 +15,6 @@
   "error_body": "Không thể hiển thị trang. Vui lòng thử lại.",
   "error_retry": "Thử lại",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "Ngôn ngữ"
+  "language": "Ngôn ngữ",
+  "theme_dark": "Chế độ tối"
 }

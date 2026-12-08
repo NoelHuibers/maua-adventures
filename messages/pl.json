@@ -15,5 +15,6 @@
   "error_body": "Nie udało się wyświetlić strony. Prosimy spróbować ponownie.",
   "error_retry": "Ponów próbę",
   "footer_copyright": "© {year} Maua Adventures",
-  "language": "Język"
+  "language": "Język",
+  "theme_dark": "Tryb ciemny"
 }
