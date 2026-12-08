@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 giorni",
+  "summary": "Un breve trekking di rifugio in rifugio sul Mount Meru da Momella Gate, con salita notturna alla vetta e avvistamento degli animali ai laghi Momella sulla via del ritorno a Moshi.",
+  "overview": "Questo breve trekking la porta sul Mount Meru da Momella Gate, con pernottamenti a Miriakamba Hut e Saddle Hut. Il secondo pomeriggio, se se la sente, può salire sul Little Meru.\n\nSi parte per la vetta verso mezzanotte, si torna a Saddle Hut per la colazione e lo stesso giorno si scende fino a Momella Gate. Durante il rientro in auto a Moshi si passa per i laghi Momella per avvistare qualche animale.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Dopo colazione si parte da Moshi verso le 8:30 per raggiungere Momella Gate. Sbrigata la registrazione, si comincia a camminare verso il primo rifugio, Miriakamba Hut, con picnic per pranzo lungo il percorso.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Dopo colazione si sale fino al secondo rifugio, Saddle Hut. Questo tratto è molto più ripido di quello del primo giorno. Nel pomeriggio si può scegliere di salire sul Little Meru e tornare.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Vetta e discesa a Momella Gate",
+      "text": "La sveglia è verso mezzanotte e, dopo una tazza di tè, si parte per la vetta del Mount Meru, salendo su terreno roccioso. Poi si torna a Saddle Hut per una colazione completa e un breve riposo.\n\nSi scende quindi passando per Miriakamba Hut fino a Momella Gate. Durante il rientro in auto a Moshi si passa per i laghi Momella per avvistare qualche animale."
+    }
+  },
+  "inclusions": [
+    "Guida professionista di lingua inglese e ranger del parco",
+    "Squadra di montagna (cuoco e portatori)",
+    "Pasti come indicato nel programma",
+    "Acqua potabile",
+    "Pernottamenti nei rifugi di montagna",
+    "Tutte le tasse del parco nazionale",
+    "Tutti i trasferimenti indicati nel programma"
+  ],
+  "exclusions": [
+    "Sacco a pelo",
+    "Voli",
+    "Attività facoltative",
+    "Bevande alcoliche e analcoliche",
+    "Costi del visto",
+    "Mance",
+    "Spese personali, per esempio per i souvenir",
+    "Assicurazione di viaggio"
+  ]
+}

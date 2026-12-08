@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru, 4 giorni",
+  "summary": "Un trekking di quattro giorni sul Mount Meru da Momella Gate, con l’alba sul Socialist Peak, un’escursione facoltativa al Little Meru e buone probabilità di vedere animali a piedi.",
+  "overview": "Con questo trekking si sale sul Mount Meru da Momella Gate accompagnati da un ranger armato del parco. Si dorme a Miriakamba Hut e a Saddle Hut, e il secondo pomeriggio si può salire sul Little Meru (3820 m) per una vista sull’Arusha National Park e sul Kilimanjaro.\n\nIl tentativo di vetta inizia subito dopo mezzanotte, così da raggiungere il Socialist Peak in tempo per vedere il sole sorgere sopra il Kilimanjaro. Lo stesso giorno si scende a Miriakamba Hut e l’ultima mattina si cammina fino a Momella Gate, con un’altra occasione per vedere giraffe, bufali, elefanti e colobi.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Al mattino passiamo a prenderla in hotel. Dopo un briefing sul trekking si parte per l’Arusha National Park. All’ingresso la guida sbriga la registrazione e riunisce la squadra, e si inizia a salire sul Mount Meru con un ranger armato del parco. Lungo la via meridionale si attraversa la prateria verso la foresta di acacie, dove si possono vedere giraffe e bufali al pascolo.\n\nA metà strada circa si raggiungono le Maio Falls, un buon posto per sgranchirsi le gambe e fare un picnic per pranzo. Il sentiero passa poi sotto l’«arco del fico», una formazione insolita del fico selvatico Ficus thonningii. A Miriakamba Hut, dove si passa la notte, la aspettano il tè del pomeriggio e uno spuntino.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Dopo colazione si salgono gradini di legno lungo una pista ripida. Guadagnando quota la temperatura scende, e camminare può sembrare più facile. Le nuvole basse avvolgono spesso la foresta pluviale nella nebbia. Dopo circa 2 ore si raggiunge Mgongo wa Tembo («schiena dell’elefante»), a 3200 m, un buon posto per riposare e godersi il panorama, prima di proseguire fino a Saddle Hut (3550 m).\n\nLungo il cammino la foresta pluviale lascia il posto a erica e landa. Da Saddle Hut si può salire sul Little Meru (3820 m), a 1–1½ ore di cammino, per una vista sull’Arusha National Park e sul Kilimanjaro, a circa 80 km. Di nuovo a Saddle Hut la aspettano un pasto caldo e una notte breve, perché la sveglia suona subito dopo mezzanotte.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak e discesa a Miriakamba Hut",
+      "text": "Al risveglio la aspettano un piccolo spuntino e del tè caldo, poi si inizia la salita finale alla luce della lampada frontale. Il sentiero attraversa la boscaglia fino a Rhino Point (3821 m). Da lì il percorso si fa più duro, e in alcuni punti bisogna arrampicarsi. Si segue il bordo del cratere su cenere vulcanica ghiacciata e roccia e si raggiunge la vetta, il Socialist Peak, dopo circa 4–5 ore.\n\nDalla cima si guarda il sole sorgere sopra il Kilimanjaro e si osserva il cratere del Mount Meru, con le sue pareti ripide e il cono di cenere al centro. Poi si scende per la stessa strada fino a Saddle Hut (3550 m) per una zuppa calda e un tè. Dopo una pausa si prosegue fino a Miriakamba Hut (2500 m), dove la aspettano la cena e una meritata notte di sonno.",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut – Momella Gate",
+      "text": "Dopo colazione si percorre l’ultimo tratto lungo la via settentrionale fino a Momella Gate. Lungo il cammino c’è un’altra occasione per vedere giraffe, bufali, elefanti e colobi bianchi e neri. All’ingresso si saluta la squadra e si rientra in auto a Moshi."
+    }
+  },
+  "inclusions": [
+    "Guida professionista di lingua inglese e ranger del parco",
+    "Squadra di montagna (cuoco e portatori)",
+    "Pasti come indicato nel programma",
+    "Acqua potabile",
+    "Pernottamenti nei rifugi di montagna",
+    "Tutte le tasse del parco nazionale",
+    "Tutti i trasferimenti indicati nel programma"
+  ],
+  "exclusions": [
+    "Sacco a pelo",
+    "Voli",
+    "Attività facoltative",
+    "Bevande alcoliche e analcoliche",
+    "Costi del visto",
+    "Mance",
+    "Spese personali, per esempio per i souvenir",
+    "Assicurazione di viaggio"
+  ]
+}
