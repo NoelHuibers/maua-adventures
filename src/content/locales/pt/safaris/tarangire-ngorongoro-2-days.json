@@ -1,0 +1,21 @@
+{
+  "title": "Safári no Tarangire e em Ngorongoro, 2 dias",
+  "summary": "Um safári curto a partir de Moshi ou Arusha, com meio dia de safári de carro no Tarangire National Park e meio dia no fundo da cratera de Ngorongoro.",
+  "overview": "Este safári curto reúne dois parques em dois dias. Depois da noite de chegada, a viagem segue para o Tarangire National Park, para meio dia de safári de carro, com pernoite em Mto wa Mbu ou Karatu.\n\nNa manhã seguinte, há uma parada na borda da cratera de Ngorongoro e depois a descida ao fundo da cratera para meio dia de safári de carro, com boa probabilidade de ver rinocerontes e leões, antes da volta a Moshi.",
+  "days": {
+    "1": {
+      "title": "Chegada e busca no aeroporto",
+      "text": "O nosso motorista espera no aeroporto e leva o grupo ao lodge. Ali são dadas todas as informações necessárias sobre a viagem, seguidas de jantar e pernoite.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Moshi ou Arusha – Tarangire National Park",
+      "text": "Depois de um café da manhã cedo, a viagem segue de Moshi ou Arusha para o Tarangire National Park. Muitos animais concentram-se em torno da água permanente do rio Tarangire. O dia inclui meio dia de safári de carro e um almoço de piquenique no parque e, no fim da tarde, a viagem continua até um acampamento em Mto wa Mbu ou Karatu, para o jantar e a noite.",
+      "stay": "Mto wa Mbu ou Karatu"
+    },
+    "3": {
+      "title": "Cratera de Ngorongoro e volta a Moshi",
+      "text": "Depois de um café da manhã cedo, a viagem segue de Mto wa Mbu ou Karatu pela Ngorongoro Conservation Area. Há uma parada na borda da cratera para apreciar a vista e depois a descida ao fundo da cratera, para meio dia de safári de carro.\n\nNgorongoro é um dos poucos lugares do mundo onde é possível ver rinocerontes raros, além de grupos de leões, incluindo leões de juba negra. Também é provável ver muitos outros animais e aves, como leopardos, hipopótamos, flamingos, antílopes e pequenos mamíferos. Depois do almoço, a viagem segue de volta a Moshi."
+    }
+  }
+}

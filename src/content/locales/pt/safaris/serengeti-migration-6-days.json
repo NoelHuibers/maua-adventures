@@ -1,0 +1,36 @@
+{
+  "title": "Safári da migração no Serengeti, 6 dias",
+  "summary": "Um safári de seis dias com camping, a partir de Arusha, pelo Tarangire, pelo Lake Manyara, pelo Serengeti e pela cratera de Ngorongoro, com fim no Kilimanjaro Airport.",
+  "overview": "Este safári começa em Arusha e visita quatro parques em seis dias, com noites em áreas de camping pelo caminho. Começa pelo Tarangire National Park e pelo Lake Manyara National Park, ambos a partir do Twiga Campsite.\n\nDepois, a viagem cruza a borda da cratera de Ngorongoro rumo ao Serengeti, para dois dias de safáris de carro, com uma parada opcional na Olduvai Gorge na volta. O último dia é passado no fundo da cratera de Ngorongoro, antes da viagem para Arusha e para o Kilimanjaro Airport.",
+  "days": {
+    "1": {
+      "title": "Arusha – Tarangire National Park",
+      "text": "A saída do seu hotel em Arusha é no horário combinado, rumo ao Tarangire National Park (2.850 km²), para um dia inteiro de safári de carro. Na estação seca, manadas de até 300 elefantes cavam o leito seco do rio em busca de água subterrânea, enquanto gnus, zebras, búfalos, impalas, gazelas, alcelafos e elandes em migração se aglomeram em torno das lagoas que vão encolhendo. É a maior concentração de animais fora do ecossistema do Serengeti e o único lugar da Tanzânia onde antílopes de regiões secas, como o órix-de-orelhas-franjadas e o gerenuque, de pescoço comprido, são vistos com regularidade.\n\nQuem gosta de observar aves pode procurar os bandos barulhentos e coloridos de inseparáveis-de-colar-amarelo e os mais discretos tecelões-de-cauda-ruiva e estorninhos-cinzentos, todos endêmicos da savana seca do centro-norte da Tanzânia.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Depois do café da manhã, a viagem segue para o Lake Manyara National Park (330 km²), ao pé do grande vale do Rift, para um dia inteiro de safári de carro. O parque estende-se por 50 km ao longo da base da escarpa do vale do Rift, cor de ferrugem e com 600 m de altura. Nas palavras de Ernest Hemingway, é “o mais bonito que eu tinha visto em toda a África”.\n\nA partir do portão de entrada, a estrada serpenteia por uma floresta exuberante alimentada por águas subterrâneas, onde bandos de babuínos descansam à beira da estrada, macacos-azuis saltam entre velhos mognos, imbabalas movem-se com cuidado entre as sombras e grandes calaus chamam do alto das árvores. O Manyara é uma boa introdução às aves da Tanzânia.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite – Serengeti",
+      "text": "Depois do café da manhã, a viagem segue pela borda da cratera de Ngorongoro até o Serengeti National Park (14.763 km²), para um safári de carro. O parque nacional mais antigo e mais procurado da Tanzânia é Patrimônio Mundial e é famoso pela migração anual, quando mais de 200.000 zebras e 300.000 gazelas-de-thomson se juntam aos gnus em busca de pasto fresco.\n\nMesmo quando a migração está tranquila, o Serengeti oferece uma das melhores observações de animais de toda a África. Grupos de leões alimentam-se dos muitos herbívoros, leopardos descansam nas acácias ao longo do rio Seronera, e muitos guepardos caçam nas planícies do sudeste.",
+      "stay": "Seronera Campsite ou Lobo Campsite"
+    },
+    "4": {
+      "title": "Dia inteiro no Serengeti",
+      "text": "O dia começa com um safári de carro muito cedo, e o café da manhã é na área de camping, por volta das 9h. Depois, os safáris de carro continuam pela manhã e à tarde no Serengeti. Tão marcante quanto os animais é a sensação de espaço: as planícies estendem-se pela savana queimada de sol até um horizonte dourado.\n\nDepois das chuvas, a pastagem transforma-se num tapete verde salpicado de flores silvestres. Há também colinas arborizadas, termiteiras altas, rios ladeados de figueiras e bosques de acácias. O Serengeti é tão grande que o seu grupo pode ser o único a assistir quando um grupo de leões prepara a próxima caçada.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti – borda da cratera de Ngorongoro",
+      "text": "O dia começa cedo, com um safári de carro pela manhã, a volta à área de camping para o brunch e mais observação de animais no caminho para a borda da cratera de Ngorongoro, onde se passa a noite.\n\nPelo caminho, é possível parar na Olduvai Gorge (opcional), onde Louis e Mary Leakey dirigiram escavações pioneiras. Algumas das mais antigas provas arqueológicas da evolução humana foram encontradas aqui nos anos 1960, e um pequeno museu documenta as descobertas. Se houver tempo, também é possível visitar as Shifting Sands.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Cratera de Ngorongoro – Arusha",
+      "text": "Depois do café da manhã, a viagem segue para a cratera de Ngorongoro (19,2 km de diâmetro, 610 m de profundidade, 304 km²), com descida ao fundo da cratera para um safári de carro. A cratera é muitas vezes descrita como “o Jardim do Éden africano”. As suas pastagens, nascentes de água doce e o grande lago de soda sustentam tanto predadores como presas.\n\nTodos os Big Five (rinoceronte, leão, leopardo, búfalo e elefante) vivem na cratera, ao lado de muitos outros mamíferos. Entre as aves estão os flamingos do lago de soda, gansos, cegonhas e abutres. Depois do safári de carro, a volta para Arusha é por estrada asfaltada, e o grupo é deixado no Kilimanjaro Airport antes das 17h, para o voo de volta ou para Zanzibar."
+    }
+  }
+}

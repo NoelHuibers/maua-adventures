@@ -1,0 +1,43 @@
+{
+  "title": "Sobre nós",
+  "summary": "A Maua Adventures é uma operadora de turismo local com sede em Moshi, ao pé do Kilimanjaro, que organiza escaladas, trekkings, safáris e férias na praia.",
+  "text": "A Maua Adventures Limited foi registrada sob o CAP 212 da República Unida da Tanzânia em 23 de novembro de 2016, com o número de registro 131414. Somos uma operadora de turismo responsável com sede em Moshi, uma pequena cidade nas encostas do Kilimanjaro. Como guias locais, organizamos escaladas do Kilimanjaro, trekkings no Mount Meru e no Ol Doinyo Lengai, safáris de observação de animais, férias na praia e programas de turismo cultural na Tanzânia. Maua é a palavra suaíli para flor.\n\nPara quem quer apoiar a comunidade local, podemos indicar as pessoas certas. Diga-nos qual é o seu interesse.\n\nA Tanzânia tem vida selvagem, aves e praias de areia, além de lugares para ficar de todos os tipos e estilos. Alguns acampamentos e lodges valem a viagem por si sós e são quase tão interessantes quanto os animais à sua volta.\n\nMontamos o seu roteiro a partir das suas próprias ideias e desejos, por isso conte-nos quais são.\n\nNão fechamos os olhos aos problemas que a Tanzânia enfrenta. Procuramos fazer parte da solução e buscamos novas formas de enfrentá-los em todas as áreas do nosso trabalho diário.\n\nSomos pequenos o bastante para dar atenção pessoal a cada viajante e grandes o bastante para manter preços competitivos.\n\nOs nossos veículos de safári levam até 7 viajantes, mas em média há apenas 5 pessoas por veículo, por isso sobra espaço. Com o teto elevável, é possível ficar de pé e ter uma vista de 360°, e não há limite de quilometragem: vamos aonde estão os animais.\n\nDos acampamentos de praia aos lodges de safári, selecionamos acomodações de luxo, hotéis-boutique de cinco estrelas e outros lugares para ficar na Tanzânia. Para saber mais sobre algum deles, entre em contato por telefone. Também estamos no [SafariBookings](https://www.safaribookings.com/).\n\nOs nossos motoristas-guias têm em média 7 anos de experiência. Todos são tanzanianos da região, falam inglês, francês e espanhol fluentemente, e a maioria tem certificados avançados em vida selvagem de escolas reconhecidas na área. Escolhemos com cuidado quem contratamos e quem fica na equipe, e os nossos guias conhecem o assunto e trabalham com empenho.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Diretor-geral",
+      "bio": "Jackson é o dono da Maua Adventures e tem mais de sete anos de experiência no Kilimanjaro, no Mount Meru e no Ol Doinyo Lengai, bem como na organização de safáris e férias na praia. Começou como carregador nas montanhas, passou a gerente de acampamento e depois a guia profissional, e desde então já levou muitos escaladores ao cume."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Secretária e reservas",
+      "bio": "Lilian é perspicaz e aprende depressa. Cuida de todas as reservas de voos, hotéis e lodges, e sempre entrega tudo dentro do prazo."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Guia de safári",
+      "bio": "Quem viaja com Chrispin não esquece o seu humor, a sua rapidez de raciocínio e as suas histórias. Ele adora a savana e acompanha de perto cada um dos seus clientes."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Guia de montanha",
+      "bio": "Justine é guia sênior, com 8 anos de experiência como guia, e fez vários cursos sobre mal de altitude. Já conduziu muitas escaladas difíceis, todas com sucesso."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Guia de montanha",
+      "bio": "Fadhir é guia sênior, com 12 anos de experiência como guia, e fez vários cursos sobre mal de altitude. Já conduziu escaladas com tempo muito adverso e descidas à cratera, todas com sucesso."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Guia de safári",
+      "bio": ""
+    }
+  ]
+}

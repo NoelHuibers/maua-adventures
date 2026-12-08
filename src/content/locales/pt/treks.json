@@ -1,0 +1,15 @@
+{
+  "intro": "O Kilimanjaro não é a única montanha que é possível escalar com a Maua Adventures. Também há trekkings ao Mount Meru, a segunda montanha mais alta da Tanzânia, a subida ao vulcão ativo Ol Doinyo Lengai, acima do Lake Natron, e caminhadas na Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "O Mount Meru tem 4.566 m de altitude e é a segunda montanha mais alta da Tanzânia e a quinta do continente africano. Há cerca de 250.000 anos, uma enorme erupção vulcânica arrancou o seu flanco leste e deixou a cratera em forma de ferradura que se vê hoje. Além das vistas e da vegetação variada, o trekking é também um safári a pé.\n\nPelo caminho, é possível ver girafas, búfalos, babuínos, elefantes, antílopes e colobos. À medida que a floresta tropical densa dá lugar ao urzal, à charneca e, por fim, ao deserto alpino, os animais rareiam e a paisagem passa a ser a protagonista. Um guarda-parque armado acompanha o grupo durante todo o trekking."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai significa “Montanha de Deus” na língua massai. O cume deste estratovulcão fica a 2.962 m acima do nível do mar e dá vista direta para a cratera do único vulcão ativo oficialmente reconhecido da Tanzânia, o único vulcão de carbonatito do mundo. Há registro de erupções desde 1883. A maior delas espalhou cinzas a 100 km de distância, em Loliondo, perto da fronteira com o Quênia, a noroeste.\n\nA montanha fica no norte da Tanzânia, logo ao sul do Lake Natron, no vale do Rift. Este é o coração da terra massai, e os massais consideram a montanha sagrada. Do cume, a vista para o norte abrange as salinas quentes e nuas do Lake Natron. Ao sul ficam as terras altas das crateras e a Ngorongoro Conservation Area, a leste o Kilimanjaro e a oeste a escarpa arborizada do vale do Rift."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "A Ngorongoro Conservation Area, no norte da Tanzânia, é Patrimônio Mundial da UNESCO e faz parte do ecossistema do Serengeti, com planícies de gramíneas, lagos de cratera e picos vulcânicos. Além de um dia de safári na cratera de Ngorongoro, é possível subir o vulcão Olmoti, descer até o lago da cratera de Empakaai, onde se juntam os flamingos, ou visitar uma aldeia para conhecer a cultura massai."
+  }
+}

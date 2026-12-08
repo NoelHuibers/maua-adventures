@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 dias",
+  "summary": "Um trekking curto de abrigo em abrigo ao Mount Meru a partir do Momella Gate, com subida noturna ao cume e observação de animais nos lagos Momella na volta a Moshi.",
+  "overview": "Este trekking curto sobe o Mount Meru a partir do Momella Gate, com noites no Miriakamba Hut e no Saddle Hut. Na segunda tarde, é possível subir o Little Meru, para quem tiver vontade.\n\nA partida para o cume é por volta da meia-noite, com volta ao Saddle Hut para o café da manhã e descida até o Momella Gate no mesmo dia. Na viagem de volta a Moshi, o percurso passa pelos lagos Momella para alguma observação de animais.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Depois do café da manhã, a saída de Moshi é por volta das 8h30, rumo ao Momella Gate. Concluído o registro, começa a caminhada até o primeiro abrigo, o Miriakamba Hut, com almoço de piquenique pelo caminho.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Depois do café da manhã, a subida continua até o segundo abrigo, o Saddle Hut. Este trecho é bem mais íngreme do que o do primeiro dia. À tarde, é possível subir o Little Meru e voltar.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Cume e descida ao Momella Gate",
+      "text": "O despertar é por volta da meia-noite, com um chá quente antes da partida para o cume do Mount Meru, por terreno pedregoso na subida. Depois, a volta ao Saddle Hut é para um café da manhã completo e um breve descanso.\n\nEm seguida, a descida passa pelo Miriakamba Hut e chega ao Momella Gate. Na viagem de volta a Moshi, o percurso passa pelos lagos Momella para alguma observação de animais."
+    }
+  },
+  "inclusions": [
+    "Guia profissional que fala inglês e guarda-parque",
+    "Equipe de montanha (cozinheiro e carregadores)",
+    "Refeições conforme indicado no roteiro",
+    "Água potável",
+    "Pernoites em abrigos de montanha",
+    "Todas as taxas do parque nacional",
+    "Todos os transfers mencionados no roteiro"
+  ],
+  "exclusions": [
+    "Saco de dormir",
+    "Voos",
+    "Atividades opcionais",
+    "Bebidas alcoólicas e refrigerantes",
+    "Taxas de visto",
+    "Gorjetas",
+    "Dinheiro para gastos pessoais, por exemplo com souvenirs",
+    "Seguro de viagem"
+  ]
+}
