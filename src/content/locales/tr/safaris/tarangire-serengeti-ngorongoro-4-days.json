@@ -1,0 +1,31 @@
+{
+  "title": "Tarangire, Serengeti ve Ngorongoro safarisi, 4 gün",
+  "summary": "Tarangire National Park, orta Serengeti’deki Seronera bölgesi ve Ngorongoro Krateri’nden geçen dört günlük bir safari.",
+  "overview": "Bu safari sizi kuzey Tanzanya’nın en tanınmış parklarından üçüne götürür. Baobab ağaçları ve filleriyle ünlü Tarangire National Park’ta başlar, ardından Ngorongoro yaylalarını aşarak parkın yaban hayatı en zengin bölgelerinden biri olan orta Serengeti’deki Seronera bölgesine geçersiniz.\n\nSerengeti’de bir sabah safari turundan sonra Ngorongoro Conservation Area’ya gidersiniz. Son gün Ngorongoro Krateri’ne inersiniz; şansınız varsa burada birkaç saat içinde Büyük Beşli’yi görebilirsiniz.",
+  "days": {
+    "1": {
+      "title": "Varış ve havalimanında karşılama",
+      "text": "Şoförümüz sizi havalimanından alır ve lodge’unuza götürür. Orada turunuz hakkında ihtiyacınız olan tüm bilgileri alır, akşam yemeğinizi yer ve geceyi geçirirsiniz.",
+      "stay": "Moshi veya Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Sizi saat 07:00’de Moshi’deki ya da Arusha’daki otelinizden alır ve ilk safari turunuz için Tarangire National Park’a gideriz. Park baobab ağaçları, büyük memelileri ve çok sayıdaki kuş türüyle ünlüdür ve ülkedeki en yoğun fil topluluklarından birine ev sahipliği yapar. Safari turundan sonra geceyi geçirmek için kamp alanınıza ya da lodge’unuza gidersiniz.",
+      "stay": "Mto wa Mbu veya Karatu"
+    },
+    "3": {
+      "title": "Mto wa Mbu veya Karatu – Serengeti",
+      "text": "Kahvaltıdan sonra Karatu’nun yeşil yayla çiftlikleri ve Ngorongoro Conservation Area üzerinden Serengeti National Park’a doğru yola çıkarsınız. Yaylaları geride bırakıp ufka uzanan sonsuz ovalarıyla Serengeti’ye inersiniz.\n\nParkın ortasındaki, en zengin yaban hayatı alanlarından biri olan Seronera bölgesine yönelirsiniz. Seronera Nehri değerli bir su kaynağıdır; bu yüzden bölge Serengeti’deki türlerin çoğunu çeker. Öğle yemeğine yetişir, öğleden sonra bir safari turuna çıkar ve ardından geceyi geçirmek üzere kamp alanınıza ya da lodge’unuza gidersiniz.",
+      "stay": "Orta Serengeti"
+    },
+    "4": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Şafak, yaban hayatını izlemek için iyi bir zamandır; bu yüzden sabah safari turu için erken kalkarsınız. Kahvaltı için kampa döner, ardından bir safari turuna daha çıkarsınız. Seronera bölgesinde gnuları ve zebraları çoğu zaman aslanların ve leopar, çita gibi diğer yırtıcıların yakınında görürsünüz. Piknik öğle yemeğinden sonra geceyi geçirmek üzere Ngorongoro Conservation Area’ya devam edersiniz.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "Ngorongoro Krateri ve Moshi’ye dönüş",
+      "text": "Erken bir kahvaltıdan sonra dik ve dar yoldan kratere inersiniz. Yamaçlar ormanlıktır, ama manzara kısa sürede savana açılır. Biraz şansla yalnızca birkaç saat içinde Büyük Beşli’yi (aslan, fil, manda, gergedan ve leopar) görebilirsiniz. Yaban domuzları, gnular, zebralar, su aygırları ve bölgedeki 500’den fazla kuş türünden bazılarını da görmeniz gerekir. Hayvan gözlemiyle geçen bir sabah ve piknik öğle yemeğinden sonra öğleden sonranın erken saatlerinde kraterden çıkar ve Moshi’ye ya da Arusha’ya dönersiniz; akşamüstü varırsınız."
+    }
+  }
+}

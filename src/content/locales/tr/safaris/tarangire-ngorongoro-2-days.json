@@ -1,0 +1,21 @@
+{
+  "title": "Tarangire ve Ngorongoro safarisi, 2 gün",
+  "summary": "Moshi’den ya da Arusha’dan, Tarangire National Park’ta yarım günlük bir safari turu ve Ngorongoro Krateri tabanında yarım gün içeren kısa bir safari.",
+  "overview": "Bu kısa safari iki parkı iki güne sığdırır. Varış gecenizin ardından yarım günlük bir safari turu için Tarangire National Park’a gider ve geceyi Mto wa Mbu’da ya da Karatu’da geçirirsiniz.\n\nErtesi sabah Ngorongoro Krateri’nin kenarında mola verir, ardından Moshi’ye dönmeden önce gergedan ve aslan görme şansının yüksek olduğu yarım günlük bir safari turu için krater tabanına inersiniz.",
+  "days": {
+    "1": {
+      "title": "Varış ve havalimanında karşılama",
+      "text": "Şoförümüz sizi havalimanından alır ve lodge’unuza götürür. Orada turunuz hakkında ihtiyacınız olan tüm bilgileri alır, akşam yemeğinizi yer ve geceyi geçirirsiniz.",
+      "stay": "Moshi veya Arusha"
+    },
+    "2": {
+      "title": "Moshi veya Arusha – Tarangire National Park",
+      "text": "Erken bir kahvaltıdan sonra Moshi’den ya da Arusha’dan Tarangire National Park’a gidersiniz. Pek çok hayvan Tarangire Nehri’nin kalıcı suyu çevresinde toplanır. Parkta yarım günlük bir safari turu yapar ve piknik öğle yemeği yersiniz; öğleden sonranın geç saatlerinde akşam yemeği ve gece için Mto wa Mbu’daki ya da Karatu’daki bir kampa devam edersiniz.",
+      "stay": "Mto wa Mbu veya Karatu"
+    },
+    "3": {
+      "title": "Ngorongoro Krateri ve Moshi’ye dönüş",
+      "text": "Erken bir kahvaltıdan sonra Mto wa Mbu’dan ya da Karatu’dan Ngorongoro Conservation Area’nın içinden geçersiniz. Manzaranın tadını çıkarmak için krater kenarında mola verir, ardından yarım günlük bir safari turu için krater tabanına inersiniz.\n\nNgorongoro, nadir gergedanları ve kara yeleli aslanlar dahil aslan sürülerini görebileceğiniz dünyadaki az sayıdaki yerden biridir. Leoparlar, su aygırları, flamingolar, antiloplar ve küçük memeliler gibi başka birçok hayvan ve kuş görmeniz de olasıdır. Öğle yemeğinden sonra Moshi’ye dönersiniz."
+    }
+  }
+}

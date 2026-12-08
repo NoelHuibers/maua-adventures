@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaro, 5.895 m ile Afrika’nın en yüksek dağıdır. Zirveye her birinin kendi başlangıç noktası, manzarası ve gün sayısı olan birkaç rotadan ulaşabilirsiniz. Her tırmanış, dağdan önce ve sonra bir otel gecesiyle Moshi’de başlar ve biter. Aşağıda rotaları karşılaştırın, ardından gün gün tam programı görmek için birini açın.",
+  "arrival": "Maua Adventures’tan biri sizi Kilimanjaro International Airport’ta (JRO) karşılar ve Moshi’deki otelinize götürür. Rehberiniz size tırmanış hakkında bilgi verir ve dağda ihtiyacınız olan tüm ekipmanın tam olduğundan emin olmak için malzemelerinizi kontrol eder. Eksik olan her şeyi bu gün kiralayabilirsiniz.",
+  "departure": "Bu gün, eve dönüş uçuşunuzdan önce tırmanışın ardından dinlenmeniz için boştur. Uçuş saatinize bağlı olarak havalimanına gitmeden önce Moshi’yi gezebilir ve hediyelik eşya alabilirsiniz.\n\nTanzanya’yı daha fazla görmek isterseniz programınıza bir safari ya da Zanzibar’da konaklama ekleyebilirsiniz.",
+  "inclusions": [
+    "Kilimanjaro International Airport ile Moshi’deki konaklama yeriniz arasında özel transferler",
+    "Moshi’de 2 gece konaklama",
+    "Park girişine gidiş-dönüş ulaşım",
+    "Park giriş ücretleri",
+    "Kamp ücretleri",
+    "Team Kilimanjaro kurtarma ücretleri",
+    "Tur ücretleri ve hizmetler için %18 KDV",
+    "4 mevsim dağ çadırları",
+    "Çift katmanlı uyku matları",
+    "Dağda günde 3 sıcak öğün",
+    "Tüm tırmanış boyunca yetecek kadar arıtılmış ve filtrelenmiş içme suyu",
+    "Yıkanmak için sıcak su",
+    "Kilimanjaro National Park Authority (KINAPA) ve Kilimanjaro Association of Tour Operators (KIATO) tarafından onaylanan, dağ ekibine adil ücretler",
+    "Devlet vergileri",
+    "Taşınabilir oksijen tüpleri ve oksimetre",
+    "Acil durum ilk yardım çantası"
+  ],
+  "exclusions": [
+    "Tırmanıştan önce ve sonra otelinizdeki öğle ve akşam yemekleri ile içecekler",
+    "Seyahat sigortası",
+    "Tuvalet çadırıyla taşınabilir sifonlu tuvalet (tüm yürüyüş için USD 70 ek ücretle)",
+    "Uçuşlar",
+    "Çamaşır yıkama (otelde mevcut)",
+    "Kişisel eşyalar ve banyo malzemeleri",
+    "Rehberler, taşıyıcılar ve aşçı için bahşişler"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Batıdan, Londorossi Gate üzerinden",
+      "difficulty": "Sakin ve manzaralı, kademeli aklimatizasyonla",
+      "success": "Yüksek zirve başarı oranı; aklimatizasyon için 8 gün daha iyidir"
+    },
+    "machame": {
+      "approach": "Güneybatıdan, Machame Gate üzerinden",
+      "difficulty": "Marangu’dan daha zorlu: daha dik patikalar ve daha uzun günler",
+      "success": "“Yüksekte yürü, alçakta uyu” profili sayesinde en yüksek başarı oranlarından biri"
+    },
+    "marangu": {
+      "approach": "Güneydoğudan, Marangu Gate üzerinden",
+      "difficulty": "Ünü kadar kolay değil; kulübeli tek rota",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Batıdan, Shira Platosu’nda yaklaşık 3.600 m’den yüksekte başlayarak",
+      "difficulty": "Yüksek irtifa deneyimi olmadan ideal değil, çünkü yüksekte başlıyor",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Kuzeydoğudan, Kenya sınırına yakın",
+      "difficulty": "Uhuru Peak’e çadırla gidilen en kolay rota",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Güneyden, Umbwe Gate üzerinden",
+      "difficulty": "En dik ve en zorlu rota; yalnızca güçlü yürüyüşçüler için",
+      "success": "Hızlı çıkış aklimatizasyona az zaman bıraktığı için daha düşük başarı oranı"
+    },
+    "northern-circuit": {
+      "approach": "Batıdan, Londorossi Gate üzerinden, ardından kuzey yamaçların çevresinden",
+      "difficulty": "Orta; uzun ama aklimatizasyon için en fazla zamanı tanıyor",
+      "success": "En iyi aklimatizasyon ve en yüksek zirve başarı oranı"
+    }
+  },
+  "hotelNote": "Bütçeniz daha mı kısıtlı? Daha ucuz konaklama isteyebilir ya da pakete konaklama dahil edilmemesini talep edebilirsiniz.",
+  "tipping": "Kilimanjaro Porters Assistance Project, rehberler, taşıyıcılar ve aşçılar için bahşiş önerileri yayımlar.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

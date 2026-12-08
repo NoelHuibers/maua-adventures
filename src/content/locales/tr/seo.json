@@ -8,36 +8,36 @@
     "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe ve Northern Circuit yan yana: gün, mesafe, zorluk ve fiyat. Her tur Moshi’den başlar."
   },
   "/kilimanjaro/lemosho-8-days": {
-    "title": "8 günde Lemosho Route: Kilimanjaro tırmanışı",
-    "description": "8 günde Lemosho Route ile Kilimanjaro: yağmur ormanı, Shira Platosu, Barranco Wall ve Barafu’dan zirve. Bu rotada önerdiğimiz program."
+    "title": "8 günde Lemosho rotası: Kilimanjaro tırmanışı",
+    "description": "8 günde Lemosho rotasıyla Kilimanjaro: yağmur ormanı, Shira Platosu, Barranco Wall ve Barafu’dan zirve. Bu rotada önerdiğimiz program."
   },
   "/kilimanjaro/lemosho-7-days": {
-    "title": "7 günde Lemosho Route: Kilimanjaro tırmanışı",
-    "description": "7 günde Lemosho Route: sakin batı yakasından başlangıç, ardından Shira Platosu ve Southern Circuit üzerinden Uhuru Peak. Program ve fiyatlar."
+    "title": "7 günde Lemosho rotası: Kilimanjaro tırmanışı",
+    "description": "7 günde Lemosho rotası: sakin batı yakasından başlangıç, ardından Shira Platosu ve Southern Circuit üzerinden Uhuru Peak. Program ve fiyatlar."
   },
   "/kilimanjaro/machame-7-days": {
-    "title": "7 günde Machame Route: Kilimanjaro tırmanışı",
-    "description": "7 günde Machame Route: orman, Lava Tower, Barranco Wall ve zirveden önce uyum için Karanga’da bir gece. Program ve fiyatlar."
+    "title": "7 günde Machame rotası: Kilimanjaro tırmanışı",
+    "description": "7 günde Machame rotası: orman, Lava Tower, Barranco Wall ve zirveden önce uyum için Karanga’da bir gece. Program ve fiyatlar."
   },
   "/kilimanjaro/machame-6-days": {
-    "title": "6 günde Machame Route: Kilimanjaro tırmanışı",
-    "description": "6 günde Machame Route, Barranco’dan doğrudan Barafu’ya: Kilimanjaro’nun en kalabalık rotasının kısa hali. Program ve fiyatlar."
+    "title": "6 günde Machame rotası: Kilimanjaro tırmanışı",
+    "description": "6 günde Machame rotası, Barranco’dan doğrudan Barafu’ya: Kilimanjaro’nun en kalabalık rotasının kısa hali. Program ve fiyatlar."
   },
   "/kilimanjaro/shira-7-days": {
-    "title": "7 günde Shira Route: Kilimanjaro tırmanışı",
-    "description": "7 günde Shira Route: Shira Platosu’nda yaklaşık 3.600 m’den başlangıç, ardından Lava Tower ve Barranco Wall üzerinden Uhuru Peak. Program ve fiyatlar."
+    "title": "7 günde Shira rotası: Kilimanjaro tırmanışı",
+    "description": "7 günde Shira rotası: Shira Platosu’nda yaklaşık 3.600 m’den başlangıç, ardından Lava Tower ve Barranco Wall üzerinden Uhuru Peak. Program ve fiyatlar."
   },
   "/kilimanjaro/umbwe-6-days": {
-    "title": "6 günde Umbwe Route: Kilimanjaro tırmanışı",
-    "description": "6 günde Umbwe Route, Kilimanjaro’nun en dik yolu: Western Breach üzerinden zirve kraterinde bir gece. Formda ve deneyimli yürüyüşçüler için."
+    "title": "6 günde Umbwe rotası: Kilimanjaro tırmanışı",
+    "description": "6 günde Umbwe rotası, Kilimanjaro’nun en dik yolu: Western Breach üzerinden zirve kraterinde bir gece. Formda ve deneyimli yürüyüşçüler için."
   },
   "/kilimanjaro/marangu-5-days": {
-    "title": "5 günde Marangu Route: kulübelerle Kilimanjaro",
-    "description": "5 günde Marangu Route, çadır yerine kulübede kalınan tek Kilimanjaro rotası; çıkış ve iniş Marangu Gate’ten. Program ve fiyatlar."
+    "title": "5 günde Marangu rotası: kulübelerle Kilimanjaro",
+    "description": "5 günde Marangu rotası, çadır yerine kulübede kalınan tek Kilimanjaro rotası; çıkış ve iniş Marangu Gate’ten. Program ve fiyatlar."
   },
   "/kilimanjaro/rongai-7-days": {
-    "title": "7 günde Rongai Route: Kilimanjaro tırmanışı",
-    "description": "7 günde Rongai Route: Kenya sınırına yakın sakin kuzeydoğudan çıkış, Mawenzi Tarn’da bir gece ve Marangu Route üzerinden iniş."
+    "title": "7 günde Rongai rotası: Kilimanjaro tırmanışı",
+    "description": "7 günde Rongai rotası: Kenya sınırına yakın sakin kuzeydoğudan çıkış, Mawenzi Tarn’da bir gece ve Marangu rotası üzerinden iniş."
   },
   "/kilimanjaro/northern-circuit-9-days": {
     "title": "9 günde Northern Circuit: Kilimanjaro tırmanışı",
@@ -129,7 +129,7 @@
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "7 günde Lake Natron ve Lake Manyara safarisi",
-    "description": "Tarangire, Lake Natron’daki ıssız Rift Valley, Serengeti, Ngorongoro Krateri ve Lake Manyara National Park’ta yedi gün."
+    "description": "Tarangire, Lake Natron’daki ıssız Rift Vadisi, Serengeti, Ngorongoro Krateri ve Lake Manyara National Park’ta yedi gün."
   },
   "/safaris/wildebeest-migration-8-days": {
     "title": "Gnu göçü: 8 günlük safari",
@@ -141,7 +141,7 @@
   },
   "/day-trips/materuni-waterfalls": {
     "title": "Materuni şelaleleri: Moshi’den yürüyüş",
-    "description": "Kilimanjaro’nun alt yamaçlarında Chagga köyleri, muz ve kahve bahçeleri ve ormandan geçerek Materuni şelalelerine rehberli yürüyüş."
+    "description": "Kilimanjaro’nun alt yamaçlarında Çagga köyleri, muz ve kahve bahçeleri ve ormandan geçerek Materuni şelalelerine rehberli yürüyüş."
   },
   "/day-trips/chemka-hot-springs": {
     "title": "Chemka Hot Springs: Moshi’den günübirlik gezi",
@@ -164,7 +164,7 @@
     "description": "Maua Adventures, Kilimanjaro’nun eteğindeki Moshi’de yerleşik yerel bir tur operatörüdür. Turlarımızın arkasındaki rehberler ve ekiple tanışın."
   },
   "/community": {
-    "title": "Moshi’de toplumsal destek",
+    "title": "Moshi’de topluma destek",
     "description": "Moshi’de korunmaya muhtaç ve yetim çocukları okula gönderen bir merkezi destekliyoruz. Seyahatinizde merkezi ziyaret edebilir ya da yardım edebilirsiniz."
   },
   "/travel-documents": {

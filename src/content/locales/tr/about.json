@@ -1,0 +1,43 @@
+{
+  "title": "Hakkımızda",
+  "summary": "Maua Adventures, Kilimanjaro’nun eteğindeki Moshi’de yerel sahipli bir tur operatörüdür; tırmanışlar, yürüyüşler, safariler ve plaj tatilleri düzenler.",
+  "text": "Maua Adventures Limited, 23 Kasım 2016’da Birleşik Tanzanya Cumhuriyeti’nin CAP 212 sayılı yasası uyarınca 131414 sicil numarasıyla tescil edildi. Kilimanjaro’nun yamaçlarında küçük bir kasaba olan Moshi’de bulunan, sorumlu bir tur operatörüyüz. Yerel rehberler olarak Kilimanjaro tırmanışları, Mount Meru ve Ol Doinyo Lengai yürüyüşleri, yaban hayatı safarileri, plaj tatilleri ve Tanzanya kültür turizmi programları düzenliyoruz. Maua, Svahilicede “çiçek” demektir.\n\nYerel topluma destek olmak isterseniz sizi doğru kişilerle tanıştırabiliriz. Nelerle ilgilendiğinizi bize anlatın.\n\nTanzanya’da yaban hayatı, kuşlar ve kumsallar var; her türden ve her tarzda konaklama yeri de. Bazı kamp ve lodge’lar başlı başına yolculuğa değer, neredeyse çevrelerindeki yaban hayatı kadar ilgi çekicidir.\n\nProgramınızı kendi fikir ve isteklerinize göre planlıyoruz; bunları bize anlatmanız yeterli.\n\nTanzanya’nın karşı karşıya olduğu sorunlardan gözümüzü kaçırmıyoruz. Çözümün bir parçası olmaya çalışıyor, günlük işimizin her alanında bu sorunlarla başa çıkmanın yeni yollarını arıyoruz.\n\nSizinle kişisel olarak ilgilenecek kadar küçük, fiyatlarımızı rekabetçi tutacak kadar büyüğüz.\n\nSafari araçlarımızda en fazla 7 yolcu oturabilir, ama bir araçta ortalama yalnızca 5 kişi bulunur; böylece rahatça yayılabilirsiniz. Açılır tavan sayesinde ayağa kalkıp 360° manzara görebilirsiniz. Kilometre sınırı da yoktur: yaban hayatı neredeyse biz de oraya gideriz.\n\nPlaj kamplarından safari lodge’larına kadar Tanzanya’da lüks konaklama yerleri, beş yıldızlı butik oteller ve başka konaklama seçenekleri belirledik. Herhangi biri hakkında daha fazla bilgi almak isterseniz bizi arayın. Bizi [SafariBookings](https://www.safaribookings.com/) üzerinde de bulabilirsiniz.\n\nŞoför-rehberlerimizin ortalama 7 yıllık deneyimi var. Hepsi İngilizce, Fransızca ve İspanyolcayı akıcı konuşan yerel Tanzanyalılardır ve çoğu, tanınmış yaban hayatı okullarından ileri düzey sertifikalara sahiptir. Kimi işe alıp kiminle çalışmaya devam ettiğimize özen gösteririz; rehberlerimiz işlerini iyi bilir ve çok çalışır.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Genel müdür",
+      "bio": "Maua Adventures’ın sahibi Jackson, Mount Kilimanjaro, Mount Meru ve Ol Doinyo Lengai’de, ayrıca yaban hayatı safarileri ve plaj tatilleri düzenlemekte yedi yılı aşkın deneyime sahiptir. Dağlarda taşıyıcı olarak başladı, sonra kamp yöneticisi ve ardından profesyonel rehber oldu; o günden bu yana pek çok tırmanıcıyı zirveye çıkardı."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Sekreterlik ve rezervasyon",
+      "bio": "Lilian zeki ve çabuk öğrenen biridir. Tüm uçak, otel ve lodge rezervasyonlarıyla ilgilenir ve her işi zamanında bitirir."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Safari rehberi",
+      "bio": "Misafirler Chrispin’i esprileri, hazırcevaplığı ve anlattığı hikâyelerle hatırlar. Doğayı sever ve misafirleriyle yakından ilgilenir."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Dağ rehberi",
+      "bio": "Justine 8 yıllık rehberlik deneyimine sahip kıdemli bir rehberdir ve yükseklik hastalığı üzerine birçok kursa katılmıştır. Pek çok zorlu tırmanışa liderlik etmiş, hepsini başarıyla tamamlamıştır."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Dağ rehberi",
+      "bio": "Fadhir 12 yıllık rehberlik deneyimine sahip kıdemli bir rehberdir ve yükseklik hastalığı üzerine birçok kursa katılmıştır. Çok zorlu hava koşullarında tırmanışlara ve kratere inişlere liderlik etmiş, hepsini başarıyla tamamlamıştır."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Safari rehberi",
+      "bio": ""
+    }
+  ]
+}

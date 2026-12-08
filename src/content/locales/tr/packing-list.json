@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaro ekvatorun yalnızca 3 derece güneyindedir, ama hava yüksekliğe göre çok değişir. Gündüz güneşli ve nemli olabilirken daha yukarıda sıcaklık, güneş batmadan bile sıfırın çok altına düşebilir. İlk gün yalnızca hafif giysiler yeterlidir, ama zirve gününde pek çok tırmanıcı üzerindeki bütün katmanları giyer ve yine de üşür.\n\nBu liste hem Kilimanjaro hem Mount Meru için geçerlidir. Ekipmanın çoğunu Tanzanya’daki dağcılık dükkânlarından kiralayabilirsiniz, ama en rahat deneyim için kendi ekipmanınızı getirmenizi öneririz. Liste bir rehberdir: tırmanışınız kesinleştiğinde size eksiksiz bir kontrol listesi göndeririz.\n\nSeyahat çantanızı taşıyıcılar taşır. Lütfen çantanızı içindekilerle birlikte 15 kg (32 lb) veya altında tutun. Tırmanıştan sonrası için temiz giysiler gibi fazla bagajınızı Moshi’deki otelinizde bırakabilirsiniz.",
+  "categories": [
+    {
+      "title": "Teknik giyim",
+      "items": [
+        {
+          "name": "Su geçirmez, nefes alan, kapüşonlu ceket",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Yalıtımlı ceket, sentetik ya da kaz tüyü",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Yumuşak ceket, polar ya da softshell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Uzun kollu tişört, hafif, nem uzaklaştıran kumaştan",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Kısa kollu tişört, hafif, nem uzaklaştıran kumaştan",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Su geçirmez, nefes alan pantolon (yanları fermuarlı olması önerilir)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Yürüyüş pantolonu (şorta dönüşebilen önerilir)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Polar pantolon",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Şort",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Uzun içlik (nem uzaklaştıran kumaş önerilir)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "İç çamaşırı (nem uzaklaştıran kumaş önerilir)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Spor sütyeni (kadınlar için)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Aksesuarlar",
+      "items": [
+        {
+          "name": "Güneş gözlüğü ya da kar gözlüğü",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Su geçirmez sırt çantası kılıfı",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Panço, yağmur mevsimi için",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Su şişesi (Nalgene, 32 oz önerilir)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "CamelBak tipi su torbası",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Hafif, çabuk kuruyan havlu",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Gece çadırdan çıkmak zorunda kalmamak için çiş şişesi (şiddetle önerilir)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Ekipmanınızı kuru ve ayrı tutmak için çeşitli boylarda eşya torbaları ya da su geçirmez torbalar",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Diğer",
+      "items": [
+        {
+          "name": "Banyo malzemeleri",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Reçeteli ilaçlar",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Güneş kremi",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Dudak kremi",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "DEET içeren böcek kovucu",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "İlk yardım çantası",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "El dezenfektanı",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Tuvalet kâğıdı",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Islak mendil (önerilir)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Hafif, yüksek kalorili ve yüksek enerjili atıştırmalıklar",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Seyahat günlüğü için küçük bir defter ve kurşun kalem",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Yedek pilli fotoğraf makinesi",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Ayakkabı",
+      "items": [
+        {
+          "name": "Sıcak tutan, su geçirmez ve alışılmış yürüyüş botları, yedek bağcıklarla",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kampta giymek için spor ayakkabı",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Kalın yün ya da sentetik çorap",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Su toplamasını önlemek için çorabın altına giyilen ince, dar ve sentetik iç çorap",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Su geçirmez tozluk",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Ekipman",
+      "items": [
+        {
+          "name": "Sıcak tutan, dört mevsimlik uyku tulumu",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Ek sıcaklık için uyku tulumu iç astarı",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Kendiliğinden şişen ya da kapalı hücreli köpük uyku matı (Marangu rotasında gerekmez)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Trekking batonları (şiddetle önerilir)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Yedek pilli kafa lambası",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Taşıyıcıların ekipmanınızı taşıması için seyahat çantası (duffel)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kişisel eşyalarınızı kendiniz taşımanız için günlük sırt çantası",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Belgeler",
+      "items": [
+        {
+          "name": "Tur makbuzu",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pasaport",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Vize",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Aşı sertifikaları",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sigorta belgeleri",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Başlıklar",
+      "items": [
+        {
+          "name": "Güneşten korunmak için siperlikli şapka",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sıcak tutmak için örgü bere",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Yüzünüzü örtmek için kar maskesi (balaklava)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Eldivenler",
+      "items": [
+        {
+          "name": "Sıcak tutan eldiven (su geçirmez önerilir)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Ek sıcaklık için eldivenin altına giyilen ince, sentetik iç eldiven",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

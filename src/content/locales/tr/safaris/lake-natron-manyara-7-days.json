@@ -1,0 +1,45 @@
+{
+  "title": "Lake Natron ve Lake Manyara safarisi, 7 gün",
+  "summary": "Tarangire, Lake Natron’daki ıssız Rift Vadisi, Serengeti, Ngorongoro Krateri ve Lake Manyara National Park’tan geçen yedi günlük bir safari.",
+  "overview": "Bu safari, klasik parkları Lake Natron çevresindeki ıssız Rift Vadisi ile birleştirir. Tarangire National Park’tan sonra Rift Vadisi’nin sarp yamacı boyunca Lake Natron kıyısındaki Masai köyü Ngare Sero’ya gider, orada bir Masai rehberle bir şelaleye yürürsünüz.\n\nLake Natron’dan Rift Vadisi’nden çıkarak Serengeti’ye tırmanır ve göç eden sürüleri aramak için tam bir gün geçirirsiniz. Turu Ngorongoro Krateri’nde bir safari turu ve Moshi’ye ya da Arusha’ya dönüş yolunda Lake Manyara National Park’ta son bir safari turuyla bitirirsiniz.",
+  "days": {
+    "1": {
+      "title": "Varış ve havalimanında karşılama",
+      "text": "Şoförümüz sizi havalimanından alır ve lodge’unuza götürür. Orada turunuz hakkında ihtiyacınız olan tüm bilgileri alır, akşam yemeğinizi yer ve geceyi geçirirsiniz.",
+      "stay": "Moshi veya Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Sizi saat 07:00’de Moshi’deki ya da Arusha’daki otelinizden alır ve ilk safari turunuz için Tarangire National Park’a gideriz. Park baobab ağaçları, büyük memelileri ve çok sayıdaki kuş türüyle ünlüdür ve ülkedeki en yoğun fil topluluklarından birine ev sahipliği yapar. Safari turundan sonra geceyi geçirmek için kamp alanınıza ya da lodge’unuza gidersiniz."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Kahvaltıdan sonra Tarangire bölgesinden ayrılır ve çok kültürlü Mto wa Mbu köyüne yönelirsiniz. Buradan geniş manzaralı, çok sarsıntılı bir çakıl yol, uzakta Masailerin kutsal dağı Ol Doinyo Lengai görünürken Rift Vadisi’nin sarp yamacı boyunca ilerler. Bugünün varış noktası, sıcak ve tozlu Rift Vadisi’ndeki Masai köyü Ngare Sero’dur. Uzaktan gölde beslenen ve üreyen flamingoların pembe parıltısını görebilirsiniz. Öğleden sonranın geç saatlerinde bir Masai rehberle yakındaki bir şelaleye yürür, ardından akşam yemeği için kamp alanınıza ya da lodge’unuza dönersiniz.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Erken bir başlangıçtan sonra, aracınız Rift Vadisi’nden çıkarken geniş manzaralı engebeli toprak yolları izler ve öğlene doğru Serengeti’nin çimenli ovalarına ulaşırsınız. Masai dilinde Serengeti “sonsuz ovalar” demektir ve otlak gerçekten de otlayan hayvanlarla bezenmiş halde ufka kadar uzanır.\n\nSerengeti, büyük sürülerin taze otlak ve su aramak için yer değiştirdiği, gnuların yıllık Büyük Göçü’nün gerçekleştiği yerdir. Safari turunuzdan sonra geceyi parkın kuzeyinde geçirirsiniz.",
+      "stay": "Kuzey Serengeti"
+    },
+    "5": {
+      "title": "Serengeti’de tam gün",
+      "text": "Bütün gün Serengeti National Park’ta hayvan gözlemine ayrılmıştır. Nereye gideceğiniz göç eden sürülerin nerede olduğuna bağlıdır; yırtıcılar genellikle onları yakından izler. Kasım ve aralıktaki kısa yağmurlar sırasında sürüler kuzeydeki tepelerden güneydeki ovalara geçer. Nisandan hazirana kadar süren uzun yağmurlar sırasında kuzeye dönerler.\n\nGöç yağmurlara bağlı olduğu için sürülerin yeri yıldan yıla değişir, ama rehberiniz onları en iyi nerede görebileceğinizi bilir. Safari turundan sonra lodge’unuza ya da kamp alanınıza dönersiniz.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Şafak, yaban hayatını izlemek için iyi bir zamandır; bu yüzden sabah safari turu için erken kalkarsınız. Kahvaltı için kampa döner, ardından bir safari turuna daha çıkarsınız. Serengeti’de gnuları ve zebraları çoğu zaman aslanların ve leopar, çita gibi diğer yırtıcıların yakınında görürsünüz. Piknik öğle yemeğinden sonra geceyi geçirmek üzere Ngorongoro Conservation Area’ya devam edersiniz.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Ngorongoro Krateri – Karatu",
+      "text": "Gün ağarırken yapılan kahvaltıdan sonra krater içine inersiniz. Kalderanın içinde kara gergedanları, Grant ve Thomson ceylanlarını, aslanları ve leoparları, yamaçlardaki ormanda da filleri ve dağ sazlık antiloplarını görebilirsiniz. Mandalar, benekli sırtlanlar ve bölgedeki 500’den fazla kuş türünden bazılarını da görebilirsiniz. Uzun bir safari turu ve piknik öğle yemeğinden sonra öğleden sonra kraterden çıkar ve Karatu’daki kamp alanınıza ya da lodge’unuza gidersiniz.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park ve Moshi’ye dönüş",
+      "text": "Lake Manyara National Park küçüktür ama 400’den fazla kuş türüne, primatlarla dolu ormanlara ve çimenli ovalara ev sahipliği yapar. Parkın büyük bölümünü, flamingo kolonilerine ve diğer su kuşlarına yuva olan alkali Lake Manyara kaplar. Ovalardaki zürafa, su aygırı, gnu ve impalaların yanı sıra ağaçlarda dinlenen aslanlar ve ormanlık alanda akasyalarla beslenen filler görebilirsiniz. Gölün yakınındaki ormanı gürültülü mavi maymun grupları doldurur, babun aileleri de yolların çevresinde dolaşır. Safari turundan sonra öğleden sonranın geç saatlerinde Arusha’ya ya da Moshi’ye dönersiniz."
+    }
+  }
+}
