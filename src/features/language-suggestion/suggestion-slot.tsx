@@ -1,4 +1,5 @@
 import { type ComponentType, useEffect, useState } from "react";
+import { loadMessages } from "#/lib/message-catalog.ts";
 import { getLocale, type Locale } from "#/paraglide/runtime.js";
 import { afterLoadWhenIdle, suggestedLocale } from "./suggestion.ts";
 
@@ -9,8 +10,9 @@ type Shown = {
 
 /**
  * Where the language suggestion appears. It decides only after the page has loaded and the
- * browser is idle, and downloads the suggestion only for visitors who get one, so it never
- * delays the page and never moves its content (the suggestion floats above it).
+ * browser is idle, and downloads the suggestion and its language's words only for visitors who
+ * get one, so it never delays the page and never moves its content (the suggestion floats above
+ * it).
  */
 export function LanguageSuggestionSlot() {
   const [shown, setShown] = useState<Shown>();
@@ -23,8 +25,8 @@ export function LanguageSuggestionSlot() {
           cookie: document.cookie,
         });
         if (target !== undefined) {
-          void import("./language-suggestion.tsx").then(({ LanguageSuggestion }) =>
-            setShown({ target, Suggestion: LanguageSuggestion }),
+          void Promise.all([import("./language-suggestion.tsx"), loadMessages(target)]).then(
+            ([{ LanguageSuggestion }]) => setShown({ target, Suggestion: LanguageSuggestion }),
           );
         }
       }),

@@ -6,7 +6,9 @@ import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import viteReact, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
+import messages from "./messages/en.json" with { type: "json" };
 import { contentDate, crawlerFiles } from "./scripts/seo/vite-plugin.ts";
+import { clientMessages } from "./src/build/client-messages.ts";
 import { vercelOverrides } from "./src/build/static-pages.ts";
 import { headerRoutes, legacyRoutes, localeRoutes } from "./src/build/vercel-routes.ts";
 import { siteOrigin } from "./src/lib/site.ts";
@@ -33,6 +35,10 @@ export default defineConfig({
     rolldownOptions: { onwarn },
   },
   plugins: [
+    clientMessages(
+      Object.keys(messages).filter((key) => !key.startsWith("$")),
+      `${root}/src/lib/message-catalog.ts`,
+    ),
     // Options live in project.inlang/paraglide.config.ts, shared with `pnpm i18n`.
     paraglideVitePlugin({ project: "./project.inlang", outdir: "./src/paraglide" }),
     devtools(),

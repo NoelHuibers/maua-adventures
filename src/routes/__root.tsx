@@ -1,5 +1,5 @@
 import { DirectionProvider } from "@base-ui/react/direction-provider";
-import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Outlet, ScriptOnce, Scripts } from "@tanstack/react-router";
 import { type ReactNode, useId } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
@@ -7,6 +7,7 @@ import { LanguageSuggestionSlot } from "#/features/language-suggestion/suggestio
 import { type Design, designStateOf, useDesign } from "#/lib/design.ts";
 import { designFonts } from "#/lib/design-fonts.ts";
 import { textDirection } from "#/lib/locales.ts";
+import { catalogScript } from "#/lib/message-catalog.ts";
 import { scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { themeBootScript } from "#/lib/theme.ts";
 import { m } from "#/paraglide/messages.js";
@@ -76,6 +77,7 @@ function RootDocument({ children }: { readonly children: ReactNode }) {
             name="theme-color"
           />
         ))}
+        <ScriptOnce>{catalogScript(locale)}</ScriptOnce>
       </head>
       <body>
         {children}
