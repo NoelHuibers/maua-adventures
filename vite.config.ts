@@ -7,7 +7,8 @@ import viteReact, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 import { vercelOverrides } from "./src/build/static-pages.ts";
-import { sitePages } from "./src/lib/site-pages.ts";
+import { localeRoutes } from "./src/build/vercel-routes.ts";
+import { localizedSitePaths } from "./src/lib/site-pages.ts";
 
 /** Libraries ship "use client" directives for RSC; they are meaningless in these bundles. */
 function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => void): void {
@@ -17,23 +18,26 @@ function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => v
 }
 
 /** Every page the build writes as static HTML. The list is the only source; nothing is crawled. */
-const prerenderedPaths: readonly string[] = sitePages;
+const prerenderedPaths = localizedSitePaths();
 
 export default defineConfig({
   build: {
     rolldownOptions: { onwarn },
   },
   plugins: [
-    paraglideVitePlugin({
-      project: "./project.inlang",
-      outdir: "./src/paraglide",
-      strategy: ["url", "baseLocale"],
-    }),
+    // Options live in project.inlang/paraglide.config.ts, shared with `pnpm i18n`.
+    paraglideVitePlugin({ project: "./project.inlang", outdir: "./src/paraglide" }),
     devtools(),
     nitro({
       rolldownConfig: { onwarn },
       // Only used by the Vercel preset, which the build picks on Vercel (VERCEL=1).
-      vercel: { config: { version: 3, overrides: vercelOverrides(prerenderedPaths) } },
+      vercel: {
+        config: {
+          version: 3,
+          overrides: vercelOverrides(prerenderedPaths),
+          routes: [...localeRoutes()],
+        },
+      },
     }),
     tailwindcss(),
     tanstackStart({

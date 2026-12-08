@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Moshi से Kilimanjaro की चढ़ाई और सफ़ारी",
+  "home_intro": "Maua Adventures तंज़ानिया के Moshi शहर का एक स्थानीय टूर ऑपरेटर है। हमारे गाइड आपको Kilimanjaro और Mount Meru की चोटी तक, उत्तर के राष्ट्रीय उद्यानों में सफ़ारी पर और Moshi के आसपास एक दिन की सैर पर ले जाते हैं।",
+  "home_meta_description": "Moshi, तंज़ानिया से स्थानीय गाइडों के साथ Kilimanjaro की चढ़ाई, Mount Meru ट्रेक, सफ़ारी और एक दिन की सैर।",
+  "nav_label": "मुख्य मेनू",
+  "nav_home": "होम",
+  "logo_alt": "Maua Adventures होम पेज",
+  "skip_to_content": "सामग्री पर जाएँ",
+  "not_found_title": "पेज नहीं मिला",
+  "not_found_body": "यह पेज मौजूद नहीं है। हो सकता है कि वेबसाइट को नए सिरे से बनाते समय इसे कहीं और ले जाया गया हो।",
+  "not_found_home": "होम पेज पर जाएँ",
+  "error_title": "कुछ गड़बड़ हो गई",
+  "error_body": "पेज नहीं दिखाया जा सका। कृपया फिर से कोशिश करें।",
+  "error_retry": "फिर से कोशिश करें",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "भाषा"
+}

@@ -1,0 +1,5 @@
+@import "@fontsource-variable/noto-sans-sc/wght.css";
+
+html[lang="zh"] {
+  --font-script: "Noto Sans SC Variable";
+}

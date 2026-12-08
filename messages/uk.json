@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Сходження на Kilimanjaro і сафарі з Moshi",
+  "home_intro": "Maua Adventures — місцевий туроператор із міста Moshi в Танзанії. Наші гіди проведуть вас на вершини Kilimanjaro і Mount Meru, на сафарі національними парками на півночі країни та на одноденні екскурсії околицями Moshi.",
+  "home_meta_description": "Сходження на Kilimanjaro, трекінг на Mount Meru, сафарі та одноденні екскурсії з місцевими гідами з Moshi, Танзанія.",
+  "nav_label": "Головне меню",
+  "nav_home": "Головна",
+  "logo_alt": "Maua Adventures — головна сторінка",
+  "skip_to_content": "Перейти до вмісту",
+  "not_found_title": "Сторінку не знайдено",
+  "not_found_body": "Такої сторінки немає. Можливо, її перенесли під час оновлення сайту.",
+  "not_found_home": "На головну",
+  "error_title": "Щось пішло не так",
+  "error_body": "Не вдалося показати сторінку. Спробуйте ще раз.",
+  "error_retry": "Спробувати ще раз",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Мова"
+}

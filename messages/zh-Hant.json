@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "從Moshi出發的Kilimanjaro登山與野生動物之旅",
+  "home_intro": "Maua Adventures是坦尚尼亞Moshi的在地旅行社。我們的嚮導帶您登上Kilimanjaro與Mount Meru的山頂，前往北部國家公園展開野生動物之旅，並在Moshi周邊進行一日遊。",
+  "home_meta_description": "從坦尚尼亞Moshi出發，由在地嚮導陪同：Kilimanjaro登山、Mount Meru健行、野生動物之旅與一日遊。",
+  "nav_label": "主選單",
+  "nav_home": "首頁",
+  "logo_alt": "Maua Adventures首頁",
+  "skip_to_content": "跳至主要內容",
+  "not_found_title": "找不到網頁",
+  "not_found_body": "此網頁不存在。網站改版時，它可能已移至別處。",
+  "not_found_home": "返回首頁",
+  "error_title": "發生錯誤",
+  "error_body": "無法顯示此網頁。請再試一次。",
+  "error_retry": "重試",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "語言"
+}

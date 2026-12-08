@@ -1,0 +1,5 @@
+@import "@fontsource-variable/noto-sans-kr/wght.css";
+
+html[lang="ko"] {
+  --font-script: "Noto Sans KR Variable";
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Escaladas no Kilimanjaro e safáris a partir de Moshi",
+  "home_intro": "A Maua Adventures é uma operadora de turismo local com sede em Moshi, na Tanzânia. Nossos guias levam você ao topo do Kilimanjaro e do Mount Meru, em safáris pelos parques do norte e em passeios de um dia pelos arredores de Moshi.",
+  "home_meta_description": "Escaladas no Kilimanjaro, trekking no Mount Meru, safáris e passeios de um dia com guias locais a partir de Moshi, na Tanzânia.",
+  "nav_label": "Menu principal",
+  "nav_home": "Início",
+  "logo_alt": "Maua Adventures – início",
+  "skip_to_content": "Pular para o conteúdo",
+  "not_found_title": "Página não encontrada",
+  "not_found_body": "Esta página não existe. Talvez ela tenha sido movida quando o site foi refeito.",
+  "not_found_home": "Ir para a página inicial",
+  "error_title": "Algo deu errado",
+  "error_body": "Não foi possível exibir a página. Tente novamente.",
+  "error_retry": "Tentar novamente",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Idioma"
+}

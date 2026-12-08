@@ -116,7 +116,7 @@
     },
     {
       // Tooling configs and the server entry must default-export.
-      "includes": ["*.config.ts", "src/server.ts"],
+      "includes": ["*.config.ts", "project.inlang/paraglide.config.ts", "src/server.ts"],
       "linter": { "rules": { "style": { "noDefaultExport": "off" } } }
     },
     {

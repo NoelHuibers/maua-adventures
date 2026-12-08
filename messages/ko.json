@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Moshi에서 출발하는 Kilimanjaro 등반과 사파리",
+  "home_intro": "Maua Adventures는 탄자니아 Moshi에 있는 현지 여행사입니다. 저희 가이드가 Kilimanjaro와 Mount Meru 정상으로, 북부 국립공원 사파리로, 그리고 Moshi 주변 당일 여행으로 안내합니다.",
+  "home_meta_description": "탄자니아 Moshi에서 현지 가이드와 함께하는 Kilimanjaro 등반, Mount Meru 트레킹, 사파리와 당일 여행.",
+  "nav_label": "주 메뉴",
+  "nav_home": "홈",
+  "logo_alt": "Maua Adventures 홈",
+  "skip_to_content": "본문으로 건너뛰기",
+  "not_found_title": "페이지를 찾을 수 없습니다",
+  "not_found_body": "이 페이지는 존재하지 않습니다. 사이트를 새로 만들면서 위치가 바뀌었을 수 있습니다.",
+  "not_found_home": "홈으로 가기",
+  "error_title": "문제가 발생했습니다",
+  "error_body": "페이지를 표시할 수 없습니다. 다시 시도해 주십시오.",
+  "error_retry": "다시 시도",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "언어"
+}

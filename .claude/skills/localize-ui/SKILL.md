@@ -14,10 +14,10 @@ does the build.
 Brand, place and route names are proper nouns. Keep them exactly as in English, in Latin
 script, in every locale, including Arabic, Thai, CJK and Hindi:
 
-- Maua Adventures, Moshi, Arusha, Zanzibar, Tanzania only where the language has no common
-  exonym (most do: Tansania, Tanzanie, Танзания, تنزانيا, タンザニア, 坦桑尼亚 …; use those)
-- Kilimanjaro and Mount Meru: use the language's usual name where one exists (Kilimandscharo,
-  Килиманджаро, كليمنجارو, キリマンジャロ, 乞力马扎罗山, 吉力馬札羅山, 킬리만자로); otherwise keep it
+- Maua Adventures, Moshi, Arusha, Zanzibar, Kilimanjaro, Mount Meru. Write them as in English
+  even where the language has its own name for the place (Kilimandscharo, Килиманджаро,
+  キリマンジャロ); phrase the sentence so the name needs no inflection
+- Countries are translated: Tansania, Tanzanie, Танзания, تنزانيا, タンザニア, 坦桑尼亚, 坦尚尼亞
 - Route names: Machame, Marangu, Lemosho, Rongai, Shira, Umbwe, Northern Circuit
 - Camps and summits: Uhuru Peak, Stella Point, Barranco, Karanga, Barafu, Kibo, Mawenzi
 - Parks: Serengeti, Ngorongoro, Tarangire, Lake Manyara, Ol Doinyo Lengai, Materuni, Chemka

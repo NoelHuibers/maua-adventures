@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Leo Kilimanjaro và đi safari từ Moshi",
+  "home_intro": "Maua Adventures là công ty lữ hành địa phương tại Moshi, Tanzania. Hướng dẫn viên của chúng tôi đưa bạn lên đỉnh Kilimanjaro và Mount Meru, đi safari qua các vườn quốc gia phía bắc và tham quan trong ngày quanh Moshi.",
+  "home_meta_description": "Leo Kilimanjaro, trekking Mount Meru, safari và tour trong ngày cùng hướng dẫn viên địa phương từ Moshi, Tanzania.",
+  "nav_label": "Menu chính",
+  "nav_home": "Trang chủ",
+  "logo_alt": "Trang chủ Maua Adventures",
+  "skip_to_content": "Chuyển đến nội dung",
+  "not_found_title": "Không tìm thấy trang",
+  "not_found_body": "Trang này không tồn tại. Có thể trang đã được chuyển đi khi trang web được làm lại.",
+  "not_found_home": "Về trang chủ",
+  "error_title": "Đã xảy ra lỗi",
+  "error_body": "Không thể hiển thị trang. Vui lòng thử lại.",
+  "error_retry": "Thử lại",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Ngôn ngữ"
+}

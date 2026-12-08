@@ -28,6 +28,11 @@
 }
 
 @layer base {
+  :root {
+    /* The notch on phones: the sticky header and the language panel start below it. */
+    --safe-top: env(safe-area-inset-top, 0px);
+  }
+
   * {
     @apply border-border outline-ring;
   }

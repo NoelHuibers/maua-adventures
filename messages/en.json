@@ -14,5 +14,6 @@
   "error_title": "Something went wrong",
   "error_body": "The page could not be shown. Please try again.",
   "error_retry": "Try again",
-  "footer_copyright": "© {year} Maua Adventures"
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Language"
 }

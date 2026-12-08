@@ -1,0 +1,5 @@
+@import "@fontsource-variable/noto-sans-tc/wght.css";
+
+html[lang="zh-Hant"] {
+  --font-script: "Noto Sans TC Variable";
+}
