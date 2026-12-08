@@ -25,6 +25,7 @@ import { Route as KilimanjaroSlugRouteImport } from './routes/kilimanjaro/$slug'
 import { Route as KilimanjaroFaqRouteImport } from './routes/kilimanjaro/faq'
 import { Route as KilimanjaroJoinAGroupRouteImport } from './routes/kilimanjaro/join-a-group'
 import { Route as KilimanjaroPackingListRouteImport } from './routes/kilimanjaro/packing-list'
+import { Route as LabMountainRouteImport } from './routes/lab.mountain'
 import { Route as SafarisIndexRouteImport } from './routes/safaris/index'
 import { Route as SafarisSlugRouteImport } from './routes/safaris/$slug'
 import { Route as TreksIndexRouteImport } from './routes/treks/index'
@@ -112,6 +113,11 @@ const KilimanjaroPackingListRoute = KilimanjaroPackingListRouteImport.update({
   path: '/kilimanjaro/packing-list',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LabMountainRoute = LabMountainRouteImport.update({
+  id: '/lab/mountain',
+  path: '/lab/mountain',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SafarisIndexRoute = SafarisIndexRouteImport.update({
   id: '/safaris/',
   path: '/safaris/',
@@ -160,6 +166,7 @@ export interface FileRoutesByFullPath {
   '/kilimanjaro/faq': typeof KilimanjaroFaqRoute
   '/kilimanjaro/join-a-group': typeof KilimanjaroJoinAGroupRoute
   '/kilimanjaro/packing-list': typeof KilimanjaroPackingListRoute
+  '/lab/mountain': typeof LabMountainRoute
   '/safaris/$slug': typeof SafarisSlugRoute
   '/treks/$slug': typeof TreksSlugRoute
   '/day-trips/': typeof DayTripsIndexRoute
@@ -184,6 +191,7 @@ export interface FileRoutesByTo {
   '/kilimanjaro/faq': typeof KilimanjaroFaqRoute
   '/kilimanjaro/join-a-group': typeof KilimanjaroJoinAGroupRoute
   '/kilimanjaro/packing-list': typeof KilimanjaroPackingListRoute
+  '/lab/mountain': typeof LabMountainRoute
   '/safaris/$slug': typeof SafarisSlugRoute
   '/treks/$slug': typeof TreksSlugRoute
   '/day-trips': typeof DayTripsIndexRoute
@@ -209,6 +217,7 @@ export interface FileRoutesById {
   '/kilimanjaro/faq': typeof KilimanjaroFaqRoute
   '/kilimanjaro/join-a-group': typeof KilimanjaroJoinAGroupRoute
   '/kilimanjaro/packing-list': typeof KilimanjaroPackingListRoute
+  '/lab/mountain': typeof LabMountainRoute
   '/safaris/$slug': typeof SafarisSlugRoute
   '/treks/$slug': typeof TreksSlugRoute
   '/day-trips/': typeof DayTripsIndexRoute
@@ -235,6 +244,7 @@ export interface FileRouteTypes {
     | '/kilimanjaro/faq'
     | '/kilimanjaro/join-a-group'
     | '/kilimanjaro/packing-list'
+    | '/lab/mountain'
     | '/safaris/$slug'
     | '/treks/$slug'
     | '/day-trips/'
@@ -259,6 +269,7 @@ export interface FileRouteTypes {
     | '/kilimanjaro/faq'
     | '/kilimanjaro/join-a-group'
     | '/kilimanjaro/packing-list'
+    | '/lab/mountain'
     | '/safaris/$slug'
     | '/treks/$slug'
     | '/day-trips'
@@ -283,6 +294,7 @@ export interface FileRouteTypes {
     | '/kilimanjaro/faq'
     | '/kilimanjaro/join-a-group'
     | '/kilimanjaro/packing-list'
+    | '/lab/mountain'
     | '/safaris/$slug'
     | '/treks/$slug'
     | '/day-trips/'
@@ -308,6 +320,7 @@ export interface RootRouteChildren {
   KilimanjaroFaqRoute: typeof KilimanjaroFaqRoute
   KilimanjaroJoinAGroupRoute: typeof KilimanjaroJoinAGroupRoute
   KilimanjaroPackingListRoute: typeof KilimanjaroPackingListRoute
+  LabMountainRoute: typeof LabMountainRoute
   SafarisSlugRoute: typeof SafarisSlugRoute
   TreksSlugRoute: typeof TreksSlugRoute
   DayTripsIndexRoute: typeof DayTripsIndexRoute
@@ -432,6 +445,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KilimanjaroPackingListRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/lab/mountain': {
+      id: '/lab/mountain'
+      path: '/lab/mountain'
+      fullPath: '/lab/mountain'
+      preLoaderRoute: typeof LabMountainRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/safaris/': {
       id: '/safaris/'
       path: '/safaris'
@@ -492,6 +512,7 @@ const rootRouteChildren: RootRouteChildren = {
   KilimanjaroFaqRoute: KilimanjaroFaqRoute,
   KilimanjaroJoinAGroupRoute: KilimanjaroJoinAGroupRoute,
   KilimanjaroPackingListRoute: KilimanjaroPackingListRoute,
+  LabMountainRoute: LabMountainRoute,
   SafarisSlugRoute: SafarisSlugRoute,
   TreksSlugRoute: TreksSlugRoute,
   DayTripsIndexRoute: DayTripsIndexRoute,

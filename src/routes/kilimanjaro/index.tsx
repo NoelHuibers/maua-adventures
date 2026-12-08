@@ -21,9 +21,7 @@ function KilimanjaroPage() {
   return (
     <>
       <PageHeader lead={text.intro} title={m.kilimanjaro_title()} />
-      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
-        <MountainSlot />
-      </div>
+      <MountainSlot />
       <PageSection title={m.compare_heading()}>
         <RouteComparison text={text} />
       </PageSection>
