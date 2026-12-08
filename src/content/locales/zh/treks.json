@@ -1,0 +1,15 @@
+{
+  "intro": "跟我们一起，能爬的不只有Kilimanjaro。您还可以徒步登上坦桑尼亚第二高峰Mount Meru，攀登Lake Natron上方的活火山Ol Doinyo Lengai，或者在Ngorongoro Conservation Area徒步。",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru海拔4,566米，是坦桑尼亚第二高峰、非洲第五高峰。大约25万年前，一次猛烈的火山喷发炸开了它的东侧山体，留下了今天看到的马蹄形火山口。除了沿途的风景和不断变化的植被，这段徒步也是一次徒步游猎。\n\n途中您可能会看到长颈鹿、非洲水牛、狒狒、大象、羚羊和疣猴。茂密的雨林逐渐让位于石楠灌丛、高沼地，最后是高山荒漠，动物越来越少，风景成了主角。整段徒步都有一名持枪的公园巡护员与您同行。"
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai在马赛语中意为“神之山”。这座层状火山的山顶海拔2,962米，从山顶可以直接望进火山口。它是坦桑尼亚唯一获官方认定的活火山，也是世界上唯一的碳酸岩火山。自1883年起就有喷发记录，最大的一次喷发把火山灰撒到了100公里外、靠近西北方肯尼亚边境的Loliondo。\n\n这座山位于坦桑尼亚北部，就在东非大裂谷中Lake Natron的南边。这里是马赛人聚居地的中心，马赛人视这座山为圣山。从山顶向北望去，是Lake Natron炎热、光秃的盐滩；南边是火山口高地和Ngorongoro Conservation Area，东边是Kilimanjaro，西边是大裂谷长满森林的断崖。"
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "坦桑尼亚北部的Ngorongoro Conservation Area是联合国教科文组织世界遗产，属于Serengeti生态系统，有草原、火山口湖和火山峰。除了在Ngorongoro火山口游猎一天，您还可以徒步登上Olmoti火山，步行下到Empakaai火山口内火烈鸟聚集的湖边，或者走访一个村庄，了解马赛文化。"
+  }
+}

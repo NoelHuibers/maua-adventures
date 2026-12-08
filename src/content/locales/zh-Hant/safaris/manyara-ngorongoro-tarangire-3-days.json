@@ -1,0 +1,25 @@
+{
+  "title": "Lake Manyara、Ngorongoro和Tarangire野生動物之旅，3天",
+  "summary": "三天行程：在Lake Manyara National Park待一整天、在Ngorongoro火山口底部乘車觀賞野生動物，再到Tarangire National Park待半天。",
+  "overview": "這趟行程三天走訪三座公園。第一天整天待在Lake Manyara National Park，這裡以森林、會爬樹的獅子和紅鶴聞名。隔天探索Ngorongoro火山口底部，晚上住在Karatu。\n\n最後一天開車前往以猴麵包樹和大象群聞名的Tarangire National Park，乘車觀賞野生動物半天，之後返回Arusha。",
+  "days": {
+    "1": {
+      "title": "抵達與機場接機",
+      "text": "我們的司機會到機場接您，送您到住宿的旅館。您會在那裡拿到這趟旅程需要的所有資訊，吃晚餐並過夜。",
+      "stay": "Moshi或Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "我們8:00到您在Moshi或Arusha的飯店接您，開車前往Lake Manyara National Park乘車觀賞野生動物一整天，途中吃野餐午餐。一進公園，迎面就是金合歡和桃花心木構成的茂密森林。留意找找非洲水牛、長頸鹿、黑斑羚、狒狒和青猴。\n\n這座公園也以會爬樹的獅子聞名，不過能不能看到要靠運氣。在對的季節，湖岸會被紅鶴染成一片粉紅。觀賞結束後前往營地或旅館，晚餐已經準備好了。"
+    },
+    "3": {
+      "title": "Ngorongoro火山口",
+      "text": "早早吃完早餐，下到火山口底部，乘車觀賞野生動物3–5小時。有機會看到獅子、大象、斑馬、河馬、紅鶴、胡狼、犀牛、羚羊和許多鳥類，例如鷹、禿鷲、鸛、埃及聖䴉、灰頸鷺鴇、鐵匠麥雞和鷺。\n\n在Hippo Pool吃完野餐午餐後，沿著陡峭的道路開出火山口。從那裡到Karatu的住處大約兩小時，剛煮好的晚餐正等著您。好好休息：明天是這趟旅程的最後一天。",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park → Arusha",
+      "text": "最後一天早餐後8:00出發，開車前往Tarangire National Park乘車觀賞野生動物半天。這座公園以四處可見的猴麵包樹聞名，在樹下覓食的動物和它們相比都顯得渺小。\n\nTarangire河流經公園中心，這裡以非洲數一數二的大象群聞名。您也可能看到獅子、花豹、獵豹、小捻角羚、非洲水牛、劍羚、伊蘭羚羊、長頸鹿和斑馬。下午過半時啟程前往Arusha，大約18:00送您到指定地點，和您道別。"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaro海拔5,895米，是非洲最高的山。登顶有好几条路线，每条路线的起点、风景和天数各不相同。每次登山都从Moshi出发、在Moshi结束，上山前和下山后各在酒店住一晚。先在下面对比各条路线，再打开其中一条查看完整的每日行程。",
+  "arrival": "Maua Adventures的工作人员会到Kilimanjaro International Airport（JRO）接您，送您到Moshi的酒店。向导会向您介绍这次登山，并检查您的装备，确保您备齐了山上需要的所有物品。缺少的东西可以在这一天租到。",
+  "departure": "这一天是自由活动，供您在登山后休息，然后搭乘航班回家。视航班时间而定，您可以在去机场之前逛逛Moshi，买些纪念品。\n\n如果您想多看看坦桑尼亚，可以加上一段游猎，或者去Zanzibar住几天。",
+  "inclusions": [
+    "Kilimanjaro International Airport与Moshi住处之间的专车接送",
+    "Moshi住宿2晚",
+    "往返公园大门的交通",
+    "公园门票",
+    "露营费",
+    "Team Kilimanjaro救援费",
+    "行程费用和服务的18%增值税",
+    "四季高山帐篷",
+    "双层睡垫",
+    "在山上每天3顿热餐",
+    "整个登山期间充足的经过处理和过滤的饮用水",
+    "洗漱用热水",
+    "高山团队的公平工资，标准经Kilimanjaro National Park Authority（KINAPA）和Kilimanjaro Association of Tour Operators（KIATO）认可",
+    "政府税费",
+    "便携式氧气瓶和血氧仪",
+    "急救箱"
+  ],
+  "exclusions": [
+    "登山前后在酒店的午餐、晚餐和饮料",
+    "旅行保险",
+    "便携式冲水马桶和厕所帐篷（整个行程另加USD 70）",
+    "机票",
+    "洗衣（酒店提供）",
+    "个人物品和洗漱用品",
+    "给向导、背夫和厨师的小费"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "从西面经Londorossi Gate上山",
+      "difficulty": "安静、风景优美，逐步适应海拔",
+      "success": "登顶成功率高；8天更有利于适应海拔"
+    },
+    "machame": {
+      "approach": "从西南面经Machame Gate上山",
+      "difficulty": "比Marangu更辛苦：步道更陡，每天走得更久",
+      "success": "成功率名列前茅，得益于高爬低睡的路线走势"
+    },
+    "marangu": {
+      "approach": "从东南面经Marangu Gate上山",
+      "difficulty": "没有名声说的那么容易；唯一住小屋的路线",
+      "success": ""
+    },
+    "shira": {
+      "approach": "从西面上山，起点在海拔约3,600米的Shira高原高处",
+      "difficulty": "起点海拔高，没有高海拔经验者不太适合",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "从东北面上山，靠近肯尼亚边境",
+      "difficulty": "露营路线中通往Uhuru Peak最容易的一条",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "从南面经Umbwe Gate上山",
+      "difficulty": "最陡、最具挑战性的路线；只适合体能好的徒步者",
+      "success": "成功率较低，因为上升太快，留给身体适应的时间很少"
+    },
+    "northern-circuit": {
+      "approach": "从西面经Londorossi Gate上山，然后环绕北坡",
+      "difficulty": "中等；路程长，但适应海拔的时间最充裕",
+      "success": "适应海拔最充分，登顶成功率最高"
+    }
+  },
+  "hotelNote": "预算有限？您可以要求更便宜的住宿，或者选择不含住宿的套餐。",
+  "tipping": "Kilimanjaro Porters Assistance Project发布了给向导、背夫和厨师的小费建议。",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

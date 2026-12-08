@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru，3天",
+  "summary": "從Momella Gate出發、住山屋的Mount Meru短程健行，半夜攻頂，回Moshi的路上還會在Momella湖群觀賞野生動物。",
+  "overview": "這趟短程健行從Momella Gate出發登上Mount Meru，夜宿Miriakamba Hut和Saddle Hut。第二天下午，如果有興致，可以去爬Little Meru。\n\n半夜左右出發攻頂，回到Saddle Hut吃早餐，當天一路走下山到Momella Gate。開車回Moshi的路上會經過Momella湖群，順道觀賞野生動物。",
+  "days": {
+    "1": {
+      "title": "Moshi → Miriakamba Hut",
+      "text": "早餐後，約8:30離開Moshi，開車前往Momella Gate。辦好登記後，開始走向第一座山屋Miriakamba Hut，途中享用野餐午餐。",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut → Saddle Hut",
+      "text": "早餐後，繼續往上爬到第二座山屋Saddle Hut。這一段比第一天陡得多。下午可以選擇去爬Little Meru再回來。",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "攻頂，下山到Momella Gate",
+      "text": "半夜左右起床，喝杯茶後出發攻上Mount Meru山頂，上山途中會經過岩石地形。之後回到Saddle Hut吃一頓豐盛的早餐，稍作休息。\n\n接著經Miriakamba Hut下山到Momella Gate。開車回Moshi的路上會經過Momella湖群，順道觀賞野生動物。"
+    }
+  },
+  "inclusions": [
+    "說英語的專業嚮導和公園巡守員",
+    "高山團隊（廚師和挑夫）",
+    "行程表中列出的餐食",
+    "飲用水",
+    "山屋住宿",
+    "所有國家公園費用",
+    "行程表中提到的所有接送"
+  ],
+  "exclusions": [
+    "睡袋",
+    "機票",
+    "自選活動",
+    "酒精飲料和非酒精飲料",
+    "簽證費",
+    "小費",
+    "個人零用金，例如買紀念品",
+    "旅遊保險"
+  ]
+}

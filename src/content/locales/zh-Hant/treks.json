@@ -1,0 +1,15 @@
+{
+  "intro": "跟我們一起，能爬的不只有Kilimanjaro。您也可以健行登上坦尚尼亞第二高峰Mount Meru、攀登Lake Natron上方的活火山Ol Doinyo Lengai，或是到Ngorongoro Conservation Area健行。",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru海拔4,566公尺，是坦尚尼亞第二高、非洲第五高的山。大約25萬年前，一場猛烈的火山爆發炸掉了它的東側山體，留下今天看到的馬蹄形火山口。除了沿途風景和不斷變化的植被，這段健行同時也是一趟步行觀賞野生動物的旅程。\n\n路上可能會看到長頸鹿、非洲水牛、狒狒、大象、羚羊和疣猴。茂密的雨林漸漸變成石楠灌叢、高沼地，最後是高山荒漠，動物越來越少，風景成了主角。整段健行都有一名持槍的公園巡守員陪同。"
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai在馬賽語中是「神之山」的意思。這座層狀火山的山頂海拔2,962公尺，從山頂可以直接看進火山口。它是坦尚尼亞唯一經官方認定的活火山，也是全世界唯一的碳酸岩火山。自1883年起就有噴發紀錄，最大的一次把火山灰噴到100公里外、靠近西北方肯亞邊界的Loliondo。\n\n這座山位在坦尚尼亞北部，就在東非大裂谷中Lake Natron的南邊。這裡是馬賽族居住地的中心，馬賽族視這座山為聖山。從山頂往北看，是Lake Natron炎熱、光禿的鹽灘；南邊是火山口高地和Ngorongoro Conservation Area，東邊是Kilimanjaro，西邊則是大裂谷林木茂密的斷崖。"
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "坦尚尼亞北部的Ngorongoro Conservation Area是聯合國教科文組織世界遺產，屬於Serengeti生態系，有草原、火山口湖和火山峰。除了在Ngorongoro火山口觀賞野生動物一天，您也可以健行登上Olmoti火山、走到Empakaai火山口底紅鶴聚集的湖邊，或是參訪村落，認識馬賽文化。"
+  }
+}

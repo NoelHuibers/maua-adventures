@@ -1,0 +1,31 @@
+{
+  "title": "Tarangire、Serengeti和Ngorongoro游猎，4天",
+  "summary": "四天游猎，游览Tarangire National Park、Serengeti中部的Seronera地区和Ngorongoro火山口。",
+  "overview": "这次游猎带您前往坦桑尼亚北部最著名的三座公园。您从以猴面包树和大象闻名的Tarangire National Park出发，然后翻越Ngorongoro高地，前往Serengeti中部的Seronera地区，这里是公园中野生动物最丰富的区域之一。\n\n在Serengeti进行早间游猎后，您驱车前往Ngorongoro Conservation Area。最后一天下到Ngorongoro火山口，运气好的话，几个小时内就能看到非洲五霸。",
+  "days": {
+    "1": {
+      "title": "抵达，机场接机",
+      "text": "我们的司机到机场接您，送您到旅馆。您在那里了解这次行程所需的全部信息，吃晚餐并过夜。",
+      "stay": "Moshi或Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "我们7:00到您在Moshi或Arusha的酒店接您，驱车前往Tarangire National Park，开始第一次乘车游猎。这座公园以猴面包树、大型哺乳动物和众多鸟类闻名，也是坦桑尼亚大象最密集的地区之一。游猎结束后，您前往露营地或旅馆过夜。",
+      "stay": "Mto wa Mbu或Karatu"
+    },
+    "3": {
+      "title": "Mto wa Mbu或Karatu → Serengeti",
+      "text": "早餐后，您驱车前往Serengeti National Park，途经Karatu绿意盎然的高地农田和Ngorongoro Conservation Area。离开高地后，您下到Serengeti，眼前是一望无际、延伸到天边的平原。\n\n您前往公园中心的Seronera地区，这里是公园里野生动物最丰富的栖息地之一。Seronera河是宝贵的水源，因此Serengeti的大多数物种都会被吸引到这里。您到达时正好赶上午餐，下午乘车游猎，然后前往露营地或旅馆过夜。",
+      "stay": "Serengeti中部"
+    },
+    "4": {
+      "title": "Serengeti → Ngorongoro",
+      "text": "黎明是观赏野生动物的好时机，所以您要早起参加早间游猎。回营地吃过早餐后，再出发进行一次游猎。在Seronera地区，常常能看到角马和斑马就在狮子以及豹、猎豹等其他猛兽附近。享用野餐午餐后，您继续驱车前往Ngorongoro Conservation Area过夜。",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "Ngorongoro火山口，返回Moshi",
+      "text": "早早吃过早餐后，您沿着陡峭狭窄的道路开进火山口。山坡上覆盖着森林，但很快眼前就豁然开朗，变成稀树草原。运气好的话，几个小时内就能看到非洲五霸（狮子、大象、非洲水牛、犀牛和豹）。您还应该能看到疣猪、角马、斑马、河马，以及这一带500多种鸟类中的一些。上午观赏动物、享用野餐午餐后，您在午后早些时候离开火山口，驱车返回Moshi或Arusha，傍晚时分到达。"
+    }
+  }
+}

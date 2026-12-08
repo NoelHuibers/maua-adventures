@@ -1,0 +1,45 @@
+{
+  "title": "角马大迁徙游猎，8天",
+  "summary": "八天游猎，从Tarangire出发，经Serengeti中部前往北部的Mara River，6月中旬到9月兽群在这里渡河，最后游览Ngorongoro火山口。",
+  "overview": "这次游猎追随动物大迁徙进入Serengeti北部。游览Tarangire National Park和Serengeti中部的Seronera地区后，您向北驱车前往Kogatende地区，在Mara River一带待上整整两天。6月中旬到9月，兽群会在这里渡河。\n\n回程时，您经Lobo地区返回Serengeti中部，然后前往Ngorongoro Conservation Area，在Ngorongoro火山口进行最后一次游猎，再返回Moshi或Arusha。",
+  "days": {
+    "1": {
+      "title": "抵达，机场接机",
+      "text": "我们的司机到机场接您，送您到旅馆。您在那里了解这次行程所需的全部信息，吃晚餐并过夜。",
+      "stay": "Moshi或Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "我们7:00到您在Moshi或Arusha的酒店接您，驱车前往Tarangire National Park，开始第一次乘车游猎。这座公园以猴面包树、大型哺乳动物和众多鸟类闻名，也是坦桑尼亚大象最密集的地区之一。游猎结束后，您前往露营地或旅馆过夜。"
+    },
+    "3": {
+      "title": "Tarangire → Serengeti中部",
+      "text": "早餐后，您驱车前往Serengeti National Park，途经Karatu绿意盎然的高地农田和Ngorongoro Conservation Area。离开高地后，您下到Serengeti，眼前是一望无际、延伸到天边的平原。\n\n您前往公园中心的Seronera地区，这里是公园里野生动物最丰富的栖息地之一。Seronera河是宝贵的水源，因此Serengeti的大多数物种都会被吸引到这里。您到达时正好赶上午餐，下午乘车游猎，然后前往露营地或旅馆过夜。",
+      "stay": "Serengeti中部"
+    },
+    "4": {
+      "title": "Serengeti中部 → 北部",
+      "text": "丰盛的早餐后，您在8:00出发，先游览Serengeti中部，然后向北移动。在前往Kogatende地区的路上，您会看到一些常驻的野生动物。越往北，开阔的草原越是让位于起伏不平、地形破碎的地带。Serengeti北部有大量常驻动物，例如斑马、转角牛羚、瞪羚、非洲水牛、豹和狮子。途中享用野餐午餐，视到达时间而定，还可以在Mara River边待上几个小时。一天以一顿丰盛的晚餐和一夜好眠结束。",
+      "stay": "Serengeti北部"
+    },
+    "5": {
+      "title": "Serengeti北部和Mara River",
+      "text": "您在Serengeti北部待整整两天，每天早餐后8:00出发。6月中旬到9月，迁徙的兽群就在这一地区，Mara River上演着一年中最惊心动魄的渡河。河水深而湍急，雨水让河水上涨，角马为此付出惨重代价：有的被淹死，有的成了守候在河里的鳄鱼的猎物。运气好的话，您能看到一次渡河。\n\n跟随兽群，您也可能前往Lobo山谷，那里有林地、平原、丘陵和花岗岩小丘。这里以大型猫科动物闻名，狮子、豹和猎豹都很多。旱季时，这里的常年水源吸引了许多常驻和迁徙的动物，非常适合观赏野生动物。\n\n全天游猎途中会停下来享用野餐午餐，每天以晚餐和充分的休息结束。",
+      "stay": "Serengeti北部"
+    },
+    "7": {
+      "title": "Serengeti北部 → 中部",
+      "text": "早餐后8:00出发，向南前往Serengeti中部。大约四小时的车程从Mara River河谷出发，穿过丘陵地带、Lobo地区和林地，回到Seronera地区，途中可以观赏一些野生动物。越接近目的地，起伏破碎的地形越是重新变成开阔的草原。\n\nSeronera地区是公园里野生动物最丰富的栖息地之一。Seronera河是宝贵的水源，因此Serengeti的大多数物种都会被吸引到这里。留意寻找生活在这里的众多狮群，一年四季都值得一看。途中享用野餐午餐，一天以晚餐和充分的休息结束。",
+      "stay": "Serengeti中部"
+    },
+    "8": {
+      "title": "Serengeti → Ngorongoro",
+      "text": "黎明是观赏野生动物的好时机，所以您要早起参加早间游猎。回营地吃过早餐后，再出发进行一次游猎。在Seronera地区，常常能看到角马和斑马就在狮子以及豹、猎豹等其他猛兽附近。享用野餐午餐后，您继续驱车前往Ngorongoro Conservation Area过夜。",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Ngorongoro火山口，返回Moshi",
+      "text": "早早吃过早餐后，您沿着陡峭狭窄的道路开进火山口。山坡上覆盖着森林，但很快眼前就豁然开朗，变成稀树草原。运气好的话，几个小时内就能看到非洲五霸（狮子、大象、非洲水牛、犀牛和豹）。您还应该能看到疣猪、角马、斑马、河马，以及这一带500多种鸟类中的一些。上午观赏动物、享用野餐午餐后，您在午后早些时候离开火山口，驱车返回Moshi或Arusha，傍晚时分到达。"
+    }
+  }
+}

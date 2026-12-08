@@ -1,0 +1,21 @@
+{
+  "title": "Tarangire和Ngorongoro野生動物之旅，2天",
+  "summary": "從Moshi或Arusha出發的短程行程：在Tarangire National Park乘車觀賞野生動物半天，再到Ngorongoro火山口底部待半天。",
+  "overview": "這趟短程野生動物之旅，用兩天走訪兩座公園。抵達當晚之後，開車前往Tarangire National Park乘車觀賞野生動物半天，晚上住在Mto wa Mbu或Karatu。\n\n隔天早上先在Ngorongoro火山口邊緣停留，再開車下到火山口底部觀賞野生動物半天，很有機會看到犀牛和獅子，之後返回Moshi。",
+  "days": {
+    "1": {
+      "title": "抵達與機場接機",
+      "text": "我們的司機會到機場接您，送您到住宿的旅館。您會在那裡拿到這趟旅程需要的所有資訊，吃晚餐並過夜。",
+      "stay": "Moshi或Arusha"
+    },
+    "2": {
+      "title": "Moshi或Arusha → Tarangire National Park",
+      "text": "早早吃完早餐，從Moshi或Arusha開車前往Tarangire National Park。許多動物聚集在Tarangire河終年不斷的水源周圍。您會在公園裡乘車觀賞野生動物半天，吃野餐午餐，傍晚再前往Mto wa Mbu或Karatu的營地吃晚餐、過夜。",
+      "stay": "Mto wa Mbu或Karatu"
+    },
+    "3": {
+      "title": "Ngorongoro火山口，返回Moshi",
+      "text": "早早吃完早餐，從Mto wa Mbu或Karatu開車穿過Ngorongoro Conservation Area。先在火山口邊緣停下來欣賞景色，再開車下到火山口底部，乘車觀賞野生動物半天。\n\nNgorongoro是全世界少數看得到稀有犀牛的地方之一，這裡也有獅群，包括黑鬃獅。您也很可能看到許多其他動物和鳥類，例如花豹、河馬、紅鶴、羚羊和小型哺乳動物。午餐後開車回Moshi。"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru，3天",
+  "summary": "从Momella Gate出发、住山间小屋的Mount Meru短途徒步，夜间冲顶，返回Moshi途中还会在Momella湖群观赏野生动物。",
+  "overview": "这条短途徒步路线从Momella Gate出发登上Mount Meru，夜宿Miriakamba Hut和Saddle Hut。第二天下午，如果您有兴致，可以去爬Little Meru。\n\n您在午夜前后出发冲顶，回到Saddle Hut吃早餐，当天一路走回Momella Gate。在返回Moshi的路上，您会经过Momella湖群，观赏野生动物。",
+  "days": {
+    "1": {
+      "title": "Moshi → Miriakamba Hut",
+      "text": "早餐后，您在8:30左右离开Moshi，驱车前往Momella Gate。办完登记手续后，您开始步行前往第一座小屋Miriakamba Hut，途中享用野餐午餐。",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut → Saddle Hut",
+      "text": "早餐后，您继续向上爬到第二座小屋Saddle Hut。这一段比第一天陡得多。下午您可以选择去爬Little Meru，再走回来。",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "冲顶，下山到Momella Gate",
+      "text": "午夜前后起床，喝杯茶后出发攀登Mount Meru山顶，上山途中要穿过多岩石的地段。之后回到Saddle Hut，吃一顿丰盛的早餐，稍作休息。\n\n然后经Miriakamba Hut下山到Momella Gate。在返回Moshi的路上，您会经过Momella湖群，观赏野生动物。"
+    }
+  },
+  "inclusions": [
+    "专业英语向导和公园巡护员",
+    "高山团队（厨师和背夫）",
+    "行程中注明的餐食",
+    "饮用水",
+    "山间小屋住宿",
+    "所有国家公园费用",
+    "行程中注明的所有接送"
+  ],
+  "exclusions": [
+    "睡袋",
+    "机票",
+    "自选活动",
+    "酒精饮料和软饮料",
+    "签证费",
+    "小费",
+    "个人零用钱，例如购买纪念品",
+    "旅行保险"
+  ]
+}

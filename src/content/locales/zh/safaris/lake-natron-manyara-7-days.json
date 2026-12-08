@@ -1,0 +1,45 @@
+{
+  "title": "Lake Natron和Lake Manyara游猎，7天",
+  "summary": "七天游猎，游览Tarangire、Lake Natron一带偏远的大裂谷、Serengeti、Ngorongoro火山口和Lake Manyara National Park。",
+  "overview": "这次游猎把经典公园与Lake Natron周围偏远的大裂谷结合在一起。游览Tarangire National Park之后，您沿着大裂谷断崖驱车前往Lake Natron边的马赛村庄Ngare Sero，跟着马赛向导步行去看瀑布。\n\n从Lake Natron出发，您爬出大裂谷前往Serengeti，用一整天寻找迁徙的兽群。最后在Ngorongoro火山口乘车游猎，返回Moshi或Arusha的路上，再在Lake Manyara National Park进行最后一次游猎。",
+  "days": {
+    "1": {
+      "title": "抵达，机场接机",
+      "text": "我们的司机到机场接您，送您到旅馆。您在那里了解这次行程所需的全部信息，吃晚餐并过夜。",
+      "stay": "Moshi或Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "我们7:00到您在Moshi或Arusha的酒店接您，驱车前往Tarangire National Park，开始第一次乘车游猎。这座公园以猴面包树、大型哺乳动物和众多鸟类闻名，也是坦桑尼亚大象最密集的地区之一。游猎结束后，您前往露营地或旅馆过夜。"
+    },
+    "3": {
+      "title": "Tarangire → Lake Natron",
+      "text": "早餐后，您离开Tarangire地区，前往多元文化的村庄Mto wa Mbu。从这里开始，一条非常颠簸、视野开阔的碎石路沿着大裂谷断崖延伸，远处是马赛人的圣山Ol Doinyo Lengai。今天的目的地是炎热、尘土飞扬的大裂谷中的马赛村庄Ngare Sero。远远地，您也许能看到湖上一片粉红，那是正在觅食和繁殖的火烈鸟。傍晚，您跟着一位马赛向导步行去附近的瀑布，然后回到露营地或旅馆吃晚餐。",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron → Serengeti",
+      "text": "一早出发，车子沿着崎岖、视野开阔的土路爬出大裂谷，中午时分到达Serengeti的草原。在马赛语中，Serengeti的意思是“无边的平原”，这里的草原确实一直延伸到天边，点缀着吃草的动物。\n\nSerengeti是一年一度角马大迁徙的舞台，届时庞大的兽群四处迁移，寻找新鲜的草场和水源。乘车游猎后，您在公园北部过夜。",
+      "stay": "Serengeti北部"
+    },
+    "5": {
+      "title": "在Serengeti游猎一整天",
+      "text": "这一整天都在Serengeti National Park观赏野生动物。去哪里取决于迁徙兽群的位置，猛兽通常紧随其后。在11月和12月的短雨季，兽群从北部的丘陵移向南部的平原。在4月到6月的长雨季，它们再返回北部。\n\n迁徙取决于降雨，所以兽群的位置每年都不一样，但向导会知道在哪里看得最好。游猎结束后，您回到旅馆或露营地。",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti → Ngorongoro",
+      "text": "黎明是观赏野生动物的好时机，所以您要早起参加早间游猎。回营地吃过早餐后，再出发进行一次游猎。在Serengeti，常常能看到角马和斑马就在狮子以及豹、猎豹等其他猛兽附近。享用野餐午餐后，您继续驱车前往Ngorongoro Conservation Area过夜。",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Ngorongoro火山口 → Karatu",
+      "text": "破晓时吃过早餐，您驱车下到火山口。在破火山口内，您可以看到黑犀牛、葛氏瞪羚和汤氏瞪羚、狮子和豹，在山坡的森林里还能看到大象和山苇羚。您还可能看到非洲水牛、斑鬣狗，以及这一带500多种鸟类中的一些。经过长时间的游猎和野餐午餐后，您在下午离开火山口，驱车前往Karatu的露营地或旅馆。",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park，返回Moshi",
+      "text": "Lake Manyara National Park面积不大，却有400多种鸟类、满是灵长类动物的森林和草原。公园大部分被碱性的Lake Manyara覆盖，湖上栖息着成群的火烈鸟和其他水鸟。除了平原上的长颈鹿、河马、角马和黑斑羚，您还可能看到在树上休息的狮子，以及在林地里吃金合欢的大象。湖边的森林里到处是吵闹的青猴群，狒狒一家常在路边转悠。游猎结束后，您在傍晚返回Arusha或Moshi。"
+    }
+  }
+}

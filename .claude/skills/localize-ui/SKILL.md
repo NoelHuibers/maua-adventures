@@ -46,7 +46,8 @@ Visitors are customers of a tour company. Polite, warm, never stiff.
 | th | polite, without gendered particles (ครับ/ค่ะ); *คุณ* only where needed; a space around Latin names (*ปีน Kilimanjaro และซาฟารี*) |
 | ja | です・ます without honorific chains (no *いたします*, *させていただきます*); no *あなた*; full-width 、。「」（）, no space between Japanese and a Latin name (*Moshi発*, *Lemoshoルート*); names in Latin script |
 | ko | 합니다체 for sentences, *-세요* / *-해 주세요* for requests (not *-십시오*), nouns for labels; particles follow the name's pronunciation (*Kilimanjaro를*, *Kibo Hut으로*); names in Latin script |
-| zh, zh-Hant | 您 |
+| zh | 您 throughout, mainland vocabulary; no space next to Latin names or digits (*从Moshi出发*, *{days}天*); route *路线* (*Lemosho路线*), safari *游猎*, porter *背夫*, hut *小屋* |
+| zh-Hant | 您 throughout, Taiwan vocabulary written directly, not converted from zh (*網站*, *健行*, *嚮導*, *挑夫*, *山屋*, *高山症*); route *路線*, safari *野生動物之旅*; no space next to Latin names; unit labels keep `Intl`'s space (*{days} 天*, *{altitude} 公尺*) |
 
 ## Rules
 
