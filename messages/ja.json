@@ -16,5 +16,10 @@
   "error_retry": "再試行",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "言語",
-  "theme_dark": "ダークモード"
+  "theme_dark": "ダークモード",
+  "legal_imprint": "運営者情報",
+  "legal_privacy": "プライバシー",
+  "legal_english_version": "英語版",
+  "legal_updated": "最終更新：{date}",
+  "legal_binding": "法的拘束力を持つのはドイツ語版のみです。"
 }

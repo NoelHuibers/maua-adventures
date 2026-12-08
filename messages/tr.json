@@ -16,5 +16,10 @@
   "error_retry": "Tekrar dene",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "Dil",
-  "theme_dark": "Karanlık mod"
+  "theme_dark": "Karanlık mod",
+  "legal_imprint": "Künye",
+  "legal_privacy": "Gizlilik",
+  "legal_english_version": "İngilizce sürüm",
+  "legal_updated": "Son güncelleme: {date}",
+  "legal_binding": "Yalnızca Almanca metin hukuken bağlayıcıdır."
 }

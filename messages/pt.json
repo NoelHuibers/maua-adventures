@@ -16,5 +16,10 @@
   "error_retry": "Tentar novamente",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "Idioma",
-  "theme_dark": "Modo escuro"
+  "theme_dark": "Modo escuro",
+  "legal_imprint": "Aviso legal",
+  "legal_privacy": "Privacidade",
+  "legal_english_version": "Versão em inglês",
+  "legal_updated": "Última atualização: {date}",
+  "legal_binding": "Apenas a versão em alemão tem valor jurídico."
 }

@@ -16,5 +16,10 @@
   "error_retry": "फिर से कोशिश करें",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "भाषा",
-  "theme_dark": "डार्क मोड"
+  "theme_dark": "डार्क मोड",
+  "legal_imprint": "कानूनी सूचना",
+  "legal_privacy": "गोपनीयता",
+  "legal_english_version": "अंग्रेज़ी संस्करण",
+  "legal_updated": "अंतिम अपडेट: {date}",
+  "legal_binding": "केवल जर्मन संस्करण ही कानूनी रूप से बाध्यकारी है।"
 }

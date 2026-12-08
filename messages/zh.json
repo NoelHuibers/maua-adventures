@@ -16,5 +16,10 @@
   "error_retry": "重试",
   "footer_copyright": "© {year} Maua Adventures",
   "language": "语言",
-  "theme_dark": "深色模式"
+  "theme_dark": "深色模式",
+  "legal_imprint": "法律声明",
+  "legal_privacy": "隐私政策",
+  "legal_english_version": "英文版",
+  "legal_updated": "最后更新：{date}",
+  "legal_binding": "仅德文版本具有法律约束力。"
 }
