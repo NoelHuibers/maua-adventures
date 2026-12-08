@@ -22,7 +22,11 @@ export function PriceTable({ rows }: { readonly rows: readonly PriceRow[] }) {
                 {m.group_size_heading()}
               </th>
               {rows.map((row) => (
-                <th className="px-3 py-2 text-end font-semibold" key={row.comfort} scope="col">
+                <th
+                  className="px-3 py-2 text-end font-semibold whitespace-nowrap"
+                  key={row.comfort}
+                  scope="col"
+                >
                   {comfortLabel(row.comfort)}
                 </th>
               ))}

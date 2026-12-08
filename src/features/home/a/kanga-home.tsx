@@ -69,7 +69,9 @@ function RouteIndex() {
                 <span className="text-sm font-medium opacity-85">
                   {summaryDays(summary)}
                   <span aria-hidden="true" className="mx-1.5 before:content-['·']" />
-                  {summary.sleep === "hut" ? m.home_sleep_hut() : m.home_sleep_tent()}
+                  <span className="whitespace-nowrap">
+                    {summary.sleep === "hut" ? m.home_sleep_hut() : m.home_sleep_tent()}
+                  </span>
                 </span>
               </span>
               <span className="figures ms-auto text-end text-sm font-semibold">

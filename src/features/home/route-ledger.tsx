@@ -41,7 +41,9 @@ export function RouteLedger({
       <p className="text-sm font-semibold opacity-85">
         {summaryDays(summary)}
         <span aria-hidden="true" className="mx-1.5 before:content-['·']" />
-        {summary.sleep === "hut" ? m.home_sleep_hut() : m.home_sleep_tent()}
+        <span className="whitespace-nowrap">
+          {summary.sleep === "hut" ? m.home_sleep_hut() : m.home_sleep_tent()}
+        </span>
         <span aria-hidden="true" className="mx-1.5 before:content-['·']" />
         <span className="figures">{fromPrice(summary.from)}</span>
       </p>

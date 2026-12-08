@@ -164,3 +164,22 @@
   text-align: right;
   unicode-bidi: plaintext;
 }
+
+/*
+ * Line breaks in languages without spaces between words: Korean keeps its words whole, Japanese
+ * and Chinese follow the strict rules (no line starts with ー or a small kana) and Japanese
+ * breaks between phrases where the browser can.
+ */
+:lang(ko) {
+  word-break: keep-all;
+}
+
+:lang(ja, zh) {
+  line-break: strict;
+}
+
+@supports (word-break: auto-phrase) {
+  :lang(ja) {
+    word-break: auto-phrase;
+  }
+}

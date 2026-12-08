@@ -19,7 +19,8 @@ export function formatUsd(locale: string, usd: number): string {
 
 /** "8 days", "8 Tage", "8 дней". */
 export function formatDays(locale: string, days: number): string {
-  return unit(locale, "day", "long").format(days);
+  // A no-break space, so "8" and "days" (or "6" and "日") never end up on two lines.
+  return unit(locale, "day", "long").format(days).replaceAll(" ", "\u00a0");
 }
 
 /** An altitude: "5,895 m". */
