@@ -1,4 +1,3 @@
-import { Canvas } from "@react-three/fiber";
 import { useEffect, useState } from "react";
 import {
   type Heightmap,
@@ -11,6 +10,7 @@ import type { WalkedRoute } from "../route-paths.ts";
 import type { SceneProps } from "../scene-types.ts";
 import { phoneWidth } from "../stage-choice.ts";
 import { loadHeightmap, loadRoutes, yieldToMain } from "./load-data.ts";
+import { SceneCanvas } from "./scene-canvas.tsx";
 import { SceneWorld } from "./scene-world.tsx";
 
 /** The loaded terrain and routes. */
@@ -61,19 +61,18 @@ export function MountainScene(props: SceneProps & { readonly onFail: (error: unk
     return null;
   }
   return (
-    <Canvas
-      camera={{ fov: 26, near: 0.1, far: 200 }}
-      dpr={[1, narrow ? 1.5 : 2]}
-      flat={true}
-      frameloop="demand"
-      gl={{
-        alpha: true,
-        antialias: true,
-        powerPreference: "high-performance",
+    <SceneCanvas
+      config={{
+        camera: { fov: 26, near: 0.1, far: 200 },
+        dpr: [1, narrow ? 1.5 : 2],
+        flat: true,
+        frameloop: "demand",
+        gl: { alpha: true, antialias: true, powerPreference: "high-performance" },
       }}
-      style={{ touchAction: "pan-y" }}
+      onError={onFail}
+      className="touch-pan-y"
     >
       <SceneWorld {...props} data={data} narrow={narrow} />
-    </Canvas>
+    </SceneCanvas>
   );
 }

@@ -8,7 +8,7 @@ import { type Design, designStateOf, useDesign } from "#/lib/design.ts";
 import { designFonts } from "#/lib/design-fonts.ts";
 import { textDirection } from "#/lib/locales.ts";
 import { catalogScript } from "#/lib/message-catalog.ts";
-import { scriptFontStylesheet } from "#/lib/script-fonts.ts";
+import { scriptFontFile, scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { themeBootScript } from "#/lib/theme.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
@@ -21,15 +21,28 @@ function scriptFontLinks() {
   return href === undefined ? [] : [{ rel: "stylesheet", href }];
 }
 
-/** Preloads of the direction's Latin fonts, which every page's first text needs. */
-function designFontLinks(design: Design) {
-  return designFonts[design].map((href) => ({
+function fontPreload(href: string) {
+  return {
     rel: "preload",
     as: "font",
     type: "font/woff2",
     href,
     crossOrigin: "anonymous" as const,
-  }));
+  };
+}
+
+/**
+ * Preloads of the fonts every page's first text needs: the direction's Latin fonts, or on a page
+ * in a script of its own the script font, which then sets all its text (Latin too), so the
+ * Latin fonts are not fetched at all.
+ */
+function fontPreloads(design: Design) {
+  const locale = getLocale();
+  if (scriptFontStylesheet(locale) === undefined) {
+    return designFonts[design].map(fontPreload);
+  }
+  const file = scriptFontFile(locale);
+  return file === undefined ? [] : [fontPreload(file)];
 }
 
 export const Route = createRootRoute({
@@ -45,7 +58,7 @@ export const Route = createRootRoute({
     links: [
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/brand/favicon-32.png" },
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
-      ...designFontLinks(match.context.design),
+      ...fontPreloads(match.context.design),
       ...scriptFontLinks(),
     ],
     // Set data-theme before the first paint, so a dark page never flashes light.

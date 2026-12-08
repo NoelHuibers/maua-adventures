@@ -53,8 +53,11 @@ export function useStage(target: HTMLElement | null, allowSoftware: boolean) {
     }
     let current = true;
     let observer: IntersectionObserver | undefined;
-    const start = () => {
-      const choice = chooseStage(readStageEnvironment(), allowSoftware);
+    const start = async () => {
+      const choice = chooseStage(await readStageEnvironment(), allowSoftware);
+      if (!current) {
+        return;
+      }
       if (choice.stage === "still") {
         setStage({ kind: "still", reason: choice.reason });
         return;
@@ -73,7 +76,7 @@ export function useStage(target: HTMLElement | null, allowSoftware: boolean) {
         (entries) => {
           if (entries.some((entry) => entry.isIntersecting)) {
             observer?.disconnect();
-            start();
+            void start();
           }
         },
         { rootMargin: "50% 0px" },
