@@ -1,6 +1,6 @@
 import { DirectionProvider } from "@base-ui/react/direction-provider";
 import { createRootRoute, HeadContent, Outlet, ScriptOnce, Scripts } from "@tanstack/react-router";
-import { type ReactNode, useId } from "react";
+import type { ReactNode } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
 import { LanguageSuggestionSlot } from "#/features/language-suggestion/suggestion-slot.tsx";
@@ -64,6 +64,9 @@ function maskPreloads(design: Design) {
     : [];
 }
 
+/** The page's main content: the skip link's target, and what the first paint waits for. */
+const mainId = "main";
+
 export const Route = createRootRoute({
   beforeLoad: ({ location }) => designStateOf(location.publicHref),
   head: ({ match }) => ({
@@ -79,6 +82,9 @@ export const Route = createRootRoute({
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
       ...fontPreloads(match.context.design),
       ...maskPreloads(match.context.design),
+      // No paint before the main content is parsed. A first frame of the header alone would
+      // leave the page's whole styling and layout to a second frame, a long task after it.
+      { rel: "expect", href: `#${mainId}`, blocking: "render" },
       ...scriptFontLinks(),
     ],
     // Set data-theme before the first paint, so a dark page never flashes light.
@@ -130,7 +136,6 @@ function ClassMerges() {
 }
 
 function RootLayout() {
-  const mainId = useId();
   return (
     // Base UI places pop-ups by the text direction, e.g. `align="end"` on the left in Arabic.
     <DirectionProvider direction={textDirection(getLocale())}>
