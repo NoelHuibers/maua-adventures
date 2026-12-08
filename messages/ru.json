@@ -267,5 +267,6 @@
   "footer_phone": "Телефон",
   "footer_links": "Разделы",
   "footer_follow": "Мы в соцсетях",
-  "climb_route_name": "Маршрут {name}"
+  "climb_route_name": "Маршрут {name}",
+  "climb_label": "{route}, {days}"
 }

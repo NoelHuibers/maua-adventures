@@ -267,5 +267,6 @@
   "footer_phone": "Teléfono",
   "footer_links": "Explorar",
   "footer_follow": "Síganos",
-  "climb_route_name": "Ruta {name}"
+  "climb_route_name": "Ruta {name}",
+  "climb_label": "{route}, {days}"
 }

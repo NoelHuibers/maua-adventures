@@ -155,3 +155,12 @@
 [data-design="c"] [data-home="c"] {
   display: block;
 }
+
+/*
+ * A Swahili saying or an English title set into a right-to-left page reads left to right, so
+ * its full stop stays at the end; it keeps the page's alignment.
+ */
+[dir="rtl"] :is([lang="sw"], [lang="en"]):not([dir]) {
+  text-align: right;
+  unicode-bidi: plaintext;
+}

@@ -267,5 +267,6 @@
   "footer_phone": "Điện thoại",
   "footer_links": "Khám phá",
   "footer_follow": "Theo dõi chúng tôi",
-  "climb_route_name": "Tuyến {name}"
+  "climb_route_name": "Tuyến {name}",
+  "climb_label": "{route}, {days}"
 }

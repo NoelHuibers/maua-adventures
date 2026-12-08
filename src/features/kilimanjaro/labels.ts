@@ -11,5 +11,5 @@ export function routeName(route: ClimbRouteId): string {
 
 /** "Lemosho Route, 8 days" in the page's language. */
 export function climbLabel(locale: string, climb: Pick<ClimbVariant, "route" | "days">): string {
-  return `${routeName(climb.route)}, ${formatDays(locale, climb.days)}`;
+  return m.climb_label({ route: routeName(climb.route), days: formatDays(locale, climb.days) });
 }

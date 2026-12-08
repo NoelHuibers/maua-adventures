@@ -267,5 +267,6 @@
   "footer_phone": "โทรศัพท์",
   "footer_links": "สำรวจ",
   "footer_follow": "ติดตามเรา",
-  "climb_route_name": "เส้นทาง {name}"
+  "climb_route_name": "เส้นทาง {name}",
+  "climb_label": "{route}, {days}"
 }

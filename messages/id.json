@@ -267,5 +267,6 @@
   "footer_phone": "Telepon",
   "footer_links": "Jelajahi",
   "footer_follow": "Ikuti kami",
-  "climb_route_name": "Rute {name}"
+  "climb_route_name": "Jalur {name}",
+  "climb_label": "{route}, {days}"
 }

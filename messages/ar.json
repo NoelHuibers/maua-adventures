@@ -267,5 +267,6 @@
   "footer_phone": "الهاتف",
   "footer_links": "استكشفوا",
   "footer_follow": "تابعونا",
-  "climb_route_name": "مسار {name}"
+  "climb_route_name": "مسار {name}",
+  "climb_label": "{route}، {days}"
 }

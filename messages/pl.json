@@ -267,5 +267,6 @@
   "footer_phone": "Telefon",
   "footer_links": "Na skróty",
   "footer_follow": "Obserwuj nas",
-  "climb_route_name": "Szlak {name}"
+  "climb_route_name": "Szlak {name}",
+  "climb_label": "{route}, {days}"
 }

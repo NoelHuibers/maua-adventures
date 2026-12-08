@@ -34,7 +34,7 @@ function ContactPage() {
             rel="noopener"
             target="_blank"
           >
-            {company.whatsappDisplay}
+            <span dir="ltr">{company.whatsappDisplay}</span>
           </a>
         </section>
         <section className={cardClass}>

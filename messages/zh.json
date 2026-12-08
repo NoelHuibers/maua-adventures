@@ -267,5 +267,6 @@
   "footer_phone": "电话",
   "footer_links": "探索",
   "footer_follow": "关注我们",
-  "climb_route_name": "{name}路线"
+  "climb_route_name": "{name}路线",
+  "climb_label": "{route}，{days}"
 }

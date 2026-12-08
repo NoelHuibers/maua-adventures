@@ -267,5 +267,6 @@
   "footer_phone": "Telefon",
   "footer_links": "Keşfedin",
   "footer_follow": "Bizi takip edin",
-  "climb_route_name": "{name} Rotası"
+  "climb_route_name": "{name} Rotası",
+  "climb_label": "{route}, {days}"
 }

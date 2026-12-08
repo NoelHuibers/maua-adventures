@@ -267,5 +267,6 @@
   "footer_phone": "Telefon",
   "footer_links": "Entdecken",
   "footer_follow": "Folgen Sie uns",
-  "climb_route_name": "{name}-Route"
+  "climb_route_name": "{name}-Route",
+  "climb_label": "{route}, {days}"
 }
