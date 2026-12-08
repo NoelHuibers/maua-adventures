@@ -3,7 +3,7 @@
 Lighthouse 13.7.0 against https://maua-adventures.vercel.app, one run per page and device.
 
 The machine that ran Lighthouse was building other projects at the same time (load average
-about 12 on 12 cores). Lighthouse measures Total Blocking Time on the local CPU, so blocking time
+12 to 20 on 12 cores). Lighthouse measures Total Blocking Time on the local CPU, so blocking time
 and the mobile Performance scores here are higher and move more between runs than they would on
 an idle machine; `/impressum`, a static text page, shows 2.5 s of blocking time.
 
