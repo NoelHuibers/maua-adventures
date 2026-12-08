@@ -40,7 +40,7 @@ function PackingPage() {
                     {item.name}
                   </th>
                   <td className="py-2.5 pe-3 text-end tabular-nums">{number.format(item.qty)}</td>
-                  <td className="py-2.5 text-end">
+                  <td className="py-2.5 text-end whitespace-nowrap">
                     <span className={item.required ? "font-medium" : "text-muted-foreground"}>
                       {item.required ? m.packing_required() : m.packing_optional()}
                     </span>

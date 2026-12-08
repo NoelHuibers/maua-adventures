@@ -50,13 +50,18 @@ export function bookingMessage(request: BookingRequest, labels: BookingLabels): 
   return lines.filter((line) => line !== undefined).join("\n");
 }
 
+/** No-break spaces ("8 days", "1 905 USD") as plain ones, as typed in a chat or an e-mail. */
+function typed(text: string): string {
+  return encodeURIComponent(text.replaceAll(/[\u00a0\u202f]/gu, " "));
+}
+
 /** A wa.me link that opens WhatsApp with the message typed in, for an international number. */
 export function whatsappUrl(phone: string, text: string): string {
-  return `https://wa.me/${phone.replaceAll(/\D/gu, "")}?text=${encodeURIComponent(text)}`;
+  return `https://wa.me/${phone.replaceAll(/\D/gu, "")}?text=${typed(text)}`;
 }
 
 /** A mailto link with subject and body; line ends become CRLF as RFC 6068 asks. */
 export function mailtoUrl(email: string, subject: string, body: string): string {
   const crlf = body.replaceAll(/\r?\n/gu, "\r\n");
-  return `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(crlf)}`;
+  return `mailto:${email}?subject=${typed(subject)}&body=${typed(crlf)}`;
 }

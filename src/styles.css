@@ -76,6 +76,13 @@
   overflow-wrap: break-word;
 }
 
+/* Even lines, so no title ends on a single word or a single Chinese character. */
+@supports (text-wrap: balance) {
+  .heading {
+    text-wrap: balance;
+  }
+}
+
 /* A small label over a title or a figure, in the direction's label type. */
 @utility eyebrow {
   font-family: var(--eyebrow-family);
@@ -163,4 +170,23 @@
 [dir="rtl"] :is([lang="sw"], [lang="en"]):not([dir]) {
   text-align: right;
   unicode-bidi: plaintext;
+}
+
+/*
+ * Line breaks in languages without spaces between words: Korean keeps its words whole, Japanese
+ * and Chinese follow the strict rules (no line starts with ー or a small kana) and Japanese
+ * breaks between phrases where the browser can.
+ */
+:lang(ko) {
+  word-break: keep-all;
+}
+
+:lang(ja, zh) {
+  line-break: strict;
+}
+
+@supports (word-break: auto-phrase) {
+  :lang(ja) {
+    word-break: auto-phrase;
+  }
 }
