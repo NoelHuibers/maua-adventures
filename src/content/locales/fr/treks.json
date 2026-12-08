@@ -1,0 +1,15 @@
+{
+  "intro": "Le Kilimanjaro n’est pas la seule montagne que vous pouvez gravir avec nous. Vous pouvez faire l’ascension du Mount Meru, deuxième sommet de Tanzanie, gravir l’Ol Doinyo Lengai, un volcan actif qui domine le Lake Natron, ou randonner dans la Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Le Mount Meru culmine à 4 566 m : c’est le deuxième sommet de Tanzanie et le cinquième d’Afrique. Il y a environ 250 000 ans, une énorme éruption a emporté son flanc est et laissé le cratère en fer à cheval que l’on voit aujourd’hui. Outre les panoramas et la végétation changeante, le trek est aussi un safari à pied.\n\nEn chemin, vous pourriez voir des girafes, des buffles, des babouins, des éléphants, des antilopes et des colobes. À mesure que la forêt tropicale dense cède la place à la bruyère, aux landes puis au désert alpin, les animaux se font plus rares et le paysage prend le dessus. Un ranger armé vous accompagne pendant tout le trek."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai signifie « montagne de Dieu » en langue massaï. Le sommet de ce stratovolcan s’élève à 2 962 m d’altitude et plonge directement dans le cratère du seul volcan actif officiellement reconnu de Tanzanie, le seul volcan à carbonatites au monde. Des éruptions sont attestées depuis 1883. La plus importante a déposé des cendres jusqu’à Loliondo, à 100 km, près de la frontière kényane au nord-ouest.\n\nLa montagne se trouve dans le nord de la Tanzanie, juste au sud du Lake Natron, dans la vallée du Rift. C’est le cœur du pays massaï, et les Massaï considèrent la montagne comme sacrée. Du sommet, vous voyez au nord les étendues de sel chaudes et nues du Lake Natron. Au sud s’étendent les hauts plateaux des cratères et la Ngorongoro Conservation Area, à l’est le Kilimanjaro, et à l’ouest l’escarpement boisé de la vallée du Rift."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "La Ngorongoro Conservation Area, dans le nord de la Tanzanie, est inscrite au patrimoine mondial de l’UNESCO et fait partie de l’écosystème du Serengeti, avec ses plaines herbeuses, ses lacs de cratère et ses sommets volcaniques. En plus d’une journée de safari dans le cratère du Ngorongoro, vous pouvez gravir le volcan Olmoti, descendre jusqu’au lac du cratère d’Empakaai, où se rassemblent les flamants, ou visiter un village pour découvrir la culture massaï."
+  }
+}

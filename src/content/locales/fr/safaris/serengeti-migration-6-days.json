@@ -1,0 +1,36 @@
+{
+  "title": "Safari migration du Serengeti, 6 jours",
+  "summary": "Un safari camping de six jours depuis Arusha à travers Tarangire, le Lake Manyara, le Serengeti et le cratère du Ngorongoro, avec arrivée au Kilimanjaro Airport.",
+  "overview": "Ce safari part d’Arusha et visite quatre parcs en six jours, avec des nuits en camping en chemin. Vous commencez par le Tarangire National Park et le Lake Manyara National Park, tous deux accessibles depuis le Twiga Campsite.\n\nVous franchissez ensuite le bord du cratère du Ngorongoro pour rejoindre le Serengeti et y passer deux jours de safari, avec un arrêt facultatif à l’Olduvai Gorge au retour. Le dernier jour se passe au fond du cratère du Ngorongoro avant de rejoindre Arusha et le Kilimanjaro Airport.",
+  "days": {
+    "1": {
+      "title": "Arusha – Tarangire National Park",
+      "text": "Nous venons vous chercher à votre hôtel à Arusha à l’heure convenue et vous conduisons au Tarangire National Park (2 850 km²) pour une journée entière de safari. En saison sèche, des troupeaux allant jusqu’à 300 éléphants creusent le lit asséché de la rivière pour trouver de l’eau, tandis que gnous, zèbres, buffles, impalas, gazelles, bubales et élands en migration se pressent autour des points d’eau qui rétrécissent. C’est la plus forte concentration d’animaux sauvages en dehors de l’écosystème du Serengeti, et le seul endroit de Tanzanie où l’on voit régulièrement des antilopes des régions sèches comme l’oryx à oreilles frangées et le gérénuk au long cou.\n\nLes amateurs d’oiseaux pourront guetter les bandes bruyantes d’inséparables à collier jaune aux couleurs vives, ainsi que le tisserin à queue rousse et l’étourneau cendré, plus discrets, tous endémiques de la savane sèche du centre-nord de la Tanzanie.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Après le petit-déjeuner, vous partez pour le Lake Manyara National Park (330 km²), au pied de la vallée du Grand Rift, pour une journée entière de safari. Le parc s’étire sur 50 km au pied de l’escarpement du Rift, couleur rouille et haut de 600 m. Ernest Hemingway l’a décrit comme « le plus beau que j’aie vu en Afrique ».\n\nDepuis l’entrée, la route serpente dans une forêt luxuriante alimentée par la nappe phréatique, où des troupes de babouins paressent au bord de la route, où des singes bleus sautent entre de vieux acajous, où des guibs harnachés se déplacent prudemment dans l’ombre et où de grands calaos lancent leurs cris depuis la canopée. Le Manyara est une bonne introduction aux oiseaux de Tanzanie.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite – Serengeti",
+      "text": "Après le petit-déjeuner, vous rejoignez le Serengeti National Park (14 763 km²) en passant par le bord du cratère du Ngorongoro, pour un safari. Le plus ancien et le plus populaire des parcs nationaux de Tanzanie est inscrit au patrimoine mondial et célèbre pour sa migration annuelle, lorsque plus de 200 000 zèbres et 300 000 gazelles de Thomson se joignent aux gnous à la recherche de pâturages frais.\n\nMême quand la migration est loin, le Serengeti offre certaines des meilleures observations d’animaux d’Afrique. Les troupes de lions se nourrissent des nombreux herbivores, les léopards se reposent dans les acacias le long de la Seronera River, et de nombreux guépards chassent dans les plaines du sud-est.",
+      "stay": "Seronera ou Lobo Campsite"
+    },
+    "4": {
+      "title": "Journée entière dans le Serengeti",
+      "text": "Vous commencez par un safari très matinal et prenez le petit-déjeuner au camping vers 9 h. Vous poursuivez ensuite avec des safaris le matin et l’après-midi dans le Serengeti. L’impression d’espace marque autant que les animaux : les plaines s’étendent sur une savane brûlée par le soleil jusqu’à un horizon doré.\n\nAprès les pluies, l’herbe devient un tapis vert parsemé de fleurs sauvages. On y trouve aussi des collines boisées, de hautes termitières, des rivières bordées de figuiers et des bois d’acacias. Le Serengeti est si vaste que vous serez peut-être les seuls à regarder une troupe de lions préparer sa prochaine chasse.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti – bord du cratère du Ngorongoro",
+      "text": "Vous vous levez tôt pour un safari matinal, rentrez au camping pour le brunch, puis continuez à observer les animaux en route vers le bord du cratère du Ngorongoro, où vous passez la nuit.\n\nEn chemin, vous pouvez vous arrêter à l’Olduvai Gorge (en option), où Louis et Mary Leakey ont mené des fouilles pionnières. Certains des plus anciens témoignages archéologiques de l’évolution humaine y ont été découverts dans les années 1960, et un petit musée présente les découvertes. S’il reste du temps, vous pouvez aussi voir les Shifting Sands.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Cratère du Ngorongoro – Arusha",
+      "text": "Après le petit-déjeuner, vous partez pour le cratère du Ngorongoro (19,2 km de diamètre, 610 m de profondeur, 304 km²) et descendez au fond du cratère pour un safari. On surnomme souvent le cratère « le jardin d’Éden de l’Afrique ». Ses prairies, ses sources d’eau douce et son grand lac de soude font vivre prédateurs et proies.\n\nLes Big Five (rhinocéros, lion, léopard, buffle et éléphant) vivent tous dans le cratère, avec de nombreux autres mammifères. Parmi les oiseaux, on trouve des flamants sur le lac de soude, des oies, des cigognes et des vautours. Après le safari, vous rentrez à Arusha par une route goudronnée, et nous vous déposons au Kilimanjaro Airport avant 17 h pour votre vol de retour ou vers Zanzibar."
+    }
+  }
+}

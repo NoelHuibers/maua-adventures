@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru, 4 jours",
+  "summary": "Un trek de quatre jours sur le Mount Meru depuis Momella Gate, avec le lever du soleil sur Socialist Peak, une randonnée en option au Little Meru et de bonnes chances de voir des animaux à pied.",
+  "overview": "Lors de ce trek, vous gravissez le Mount Meru depuis Momella Gate, accompagné d’un ranger armé. Vous dormez à Miriakamba Hut et à Saddle Hut, et le deuxième après-midi, vous pouvez monter au Little Meru (3 820 m) pour profiter de la vue sur l’Arusha National Park et le Kilimanjaro.\n\nL’ascension finale commence juste après minuit, pour atteindre Socialist Peak à temps et voir le soleil se lever au-dessus du Kilimanjaro. Vous redescendez à Miriakamba Hut le jour même et rejoignez Momella Gate le dernier matin, avec une nouvelle chance de voir des girafes, des buffles, des éléphants et des colobes.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Le matin, nous vous retrouvons à votre hôtel. Après une présentation du trek, vous partez pour l’Arusha National Park. À l’entrée, votre guide s’occupe de l’enregistrement et réunit l’équipe, puis vous attaquez le Mount Meru avec un ranger armé. Sur l’itinéraire sud, vous traversez des prairies en direction de la forêt d’acacias, où vous verrez peut-être des girafes et des buffles en train de brouter.\n\nÀ mi-chemin environ, vous atteignez les Maio Falls, un bon endroit pour vous dégourdir les jambes et pique-niquer. Le sentier passe ensuite sous « l’arche du figuier », une formation étonnante du figuier sauvage Ficus thonningii. Le thé de l’après-midi et un en-cas vous attendent à Miriakamba Hut, où vous passez la nuit.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Après le petit-déjeuner, vous gravissez des marches en bois le long d’un sentier raide. À mesure que vous montez, la température baisse, ce qui peut rendre la marche plus agréable. Des nuages bas enveloppent souvent la forêt tropicale de brume. Après environ 2 heures, vous atteignez Mgongo wa Tembo (« dos d’éléphant »), à 3 200 m, un bon endroit pour faire une pause et profiter de la vue, avant de continuer jusqu’à Saddle Hut (3 550 m).\n\nEn chemin, la forêt tropicale laisse place à la bruyère et aux landes. Depuis Saddle Hut, vous pouvez monter au Little Meru (3 820 m), à 1 h à 1 h 30 de marche, pour la vue sur l’Arusha National Park et le Kilimanjaro, à environ 80 km. De retour à Saddle Hut, un repas chaud vous attend avant une nuit qui commence tôt, car le réveil sonne juste après minuit.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak et descente à Miriakamba Hut",
+      "text": "Au réveil, un petit en-cas et un thé chaud vous attendent, puis vous entamez l’ascension finale à la lampe frontale. Le sentier traverse la brousse jusqu’à Rhino Point (3 821 m). Ensuite, le chemin devient plus difficile et, par endroits, il faut s’aider des mains. Vous suivez le bord du cratère sur de la cendre volcanique gelée et du rocher, et atteignez le sommet, Socialist Peak, après 4 à 5 heures environ.\n\nDu sommet, vous regardez le soleil se lever au-dessus du Kilimanjaro et plongez le regard dans le cratère du Mount Meru, avec ses parois abruptes et son cône de cendres au centre. Vous redescendez ensuite par le même chemin jusqu’à Saddle Hut (3 550 m), où une soupe chaude et du thé vous attendent. Après une pause, vous continuez jusqu’à Miriakamba Hut (2 500 m), où vous attendent le dîner et une nuit de sommeil bien méritée.",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut – Momella Gate",
+      "text": "Après le petit-déjeuner, vous parcourez le dernier tronçon par l’itinéraire nord jusqu’à Momella Gate. En chemin, vous avez encore une chance de voir des girafes, des buffles, des éléphants et des colobes guérézas. À l’entrée, vous dites au revoir à votre équipe et rentrez à Moshi en voiture."
+    }
+  },
+  "inclusions": [
+    "Guide professionnel anglophone et ranger du parc",
+    "Équipe de montagne (cuisinier et porteurs)",
+    "Repas indiqués dans le programme",
+    "Eau potable",
+    "Nuits en refuge de montagne",
+    "Tous les droits d’entrée des parcs nationaux",
+    "Tous les transferts mentionnés dans le programme"
+  ],
+  "exclusions": [
+    "Sac de couchage",
+    "Vols",
+    "Activités en option",
+    "Boissons alcoolisées et sodas",
+    "Frais de visa",
+    "Pourboires",
+    "Argent de poche, par exemple pour les souvenirs",
+    "Assurance voyage"
+  ]
+}

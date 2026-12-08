@@ -1,0 +1,44 @@
+{
+  "intro": "Nous organisons des safaris dans le nord de la Tanzanie, d’une escapade de deux jours à Tarangire et au cratère du Ngorongoro jusqu’à huit jours sur les traces de la migration des gnous dans le Serengeti. Vous choisissez votre hébergement, du camping simple aux lodges cinq étoiles, et un chauffeur-guide local expérimenté vous emmène en Land Cruiser 4x4 à toit relevable.",
+  "categories": [
+    {
+      "name": "Camping économique",
+      "description": "Le camping économique s’adresse à ceux qui acceptent un confort sommaire. Vous dormez dans des tentes spacieuses pour deux, avec matelas sur un tapis de sol cousu et moustiquaire aux fenêtres, et partagez les sanitaires simples des campings publics. Les installations sont basiques, mais vous êtes aussi près de la nature sauvage qu’un safari le permet."
+    },
+    {
+      "name": "Intermédiaire",
+      "description": "Lors d’un safari intermédiaire, vous logez dans des lodges et parfois des camps de toile, avec chambres ou bungalows privés, salle de bains privative, restaurant et salon ; certains ont une piscine. Le service est de niveau deux à trois étoiles : l’essentiel, avec un bon niveau de confort."
+    },
+    {
+      "name": "Luxe",
+      "description": "Lors d’un safari de luxe, vous logez dans des lodges et des camps de toile avec service complet, salle de bains privative, restaurants et salons, certains avec piscine. Le service est de niveau quatre étoiles, avec davantage d’équipements, une décoration soignée et un personnel attentif à votre confort."
+    },
+    {
+      "name": "Grand luxe",
+      "description": "Le grand luxe est notre niveau le plus élevé, avec des lodges et des camps cinq étoiles. Vous profitez d’un service personnalisé, de nombreux équipements et des hébergements les plus raffinés."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Nos véhicules de safari sont des Toyota Land Cruiser 4x4 à toit relevable : vous pouvez vous lever et profiter d’une vue à 360°. Nous les avons équipés de vrais sièges pour votre confort. Ils peuvent accueillir jusqu’à 7 voyageurs, mais il y a en moyenne 5 personnes par véhicule, ce qui laisse de la place. Il n’y a aucune limite de kilométrage : vous allez là où sont les animaux.",
+    "guides": "Nos chauffeurs-guides ont en moyenne 7 ans d’expérience. Tous sont des Tanzaniens de la région qui parlent anglais, français et espagnol, et la plupart sont titulaires de diplômes avancés d’écoles tanzaniennes spécialisées dans la faune."
+  },
+  "inclusions": [
+    "Transferts aller et retour entre l’aéroport international et Moshi",
+    "Une nuit d’hôtel à Moshi ou à Arusha",
+    "Véhicule de safari 4x4 rallongé, avec toit relevable pour observer les animaux",
+    "Guide de safari professionnel",
+    "Droits d’entrée de tous les parcs nationaux",
+    "Visite culturelle chez les Massaï, si vous le souhaitez",
+    "Droits d’accès au cratère du Ngorongoro",
+    "TVA de 18 % sur les droits d’entrée",
+    "Tous les repas et de l’eau potable fraîche pendant le safari",
+    "Taxes gouvernementales, TVA et frais de service pour l’hébergement et les repas compris",
+    "Tout l’équipement de camping de base : tentes, chaises, tables et matelas de sol"
+  ],
+  "exclusions": [
+    "Visa pour la Tanzanie : 50 USD par personne à l’arrivée, 100 USD pour les détenteurs d’un passeport américain ou canadien",
+    "Dépenses personnelles (par exemple blanchisserie, téléphone et boissons)",
+    "Excursions en option (par exemple un vol en montgolfière, 570 USD par personne)",
+    "Pourboires pour votre guide de safari et le cuisinier"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Safari Tarangire, Serengeti et Ngorongoro, 4 jours",
+  "summary": "Un safari de quatre jours au Tarangire National Park, dans la zone de Seronera au centre du Serengeti et dans le cratère du Ngorongoro.",
+  "overview": "Ce safari vous emmène dans trois des parcs les plus connus du nord de la Tanzanie. Vous commencez par le Tarangire National Park, célèbre pour ses baobabs et ses éléphants, puis traversez les hauts plateaux du Ngorongoro jusqu’à la zone de Seronera, au centre du Serengeti, l’une des plus riches en faune du parc.\n\nAprès un safari matinal dans le Serengeti, vous partez pour la Ngorongoro Conservation Area. Le dernier jour, vous descendez dans le cratère du Ngorongoro, où, avec de la chance, vous pouvez voir les Big Five en quelques heures.",
+  "days": {
+    "1": {
+      "title": "Arrivée et accueil à l’aéroport",
+      "text": "Notre chauffeur vous accueille à l’aéroport et vous conduit à votre lodge. Vous y recevez toutes les informations utiles sur votre voyage, vous dînez et passez la nuit.",
+      "stay": "Moshi ou Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Nous venons vous chercher à votre hôtel à Moshi ou à Arusha à 7 h et vous conduisons au Tarangire National Park pour votre premier safari. Le parc est célèbre pour ses baobabs, ses grands mammifères et ses nombreuses espèces d’oiseaux, et il abrite l’une des plus fortes concentrations d’éléphants du pays. Après le safari, vous rejoignez votre camping ou votre lodge pour la nuit.",
+      "stay": "Mto wa Mbu ou Karatu"
+    },
+    "3": {
+      "title": "Mto wa Mbu ou Karatu – Serengeti",
+      "text": "Après le petit-déjeuner, vous prenez la route du Serengeti National Park, à travers les fermes verdoyantes des hauts plateaux de Karatu et la Ngorongoro Conservation Area. Laissant les hauts plateaux derrière vous, vous descendez dans le Serengeti, dont les plaines infinies s’étendent jusqu’à l’horizon.\n\nVous vous dirigez vers la zone de Seronera, au centre du parc, l’un de ses habitats les plus riches en faune. La Seronera River est une source d’eau précieuse : la zone attire donc la plupart des espèces du Serengeti. Vous arrivez à temps pour le déjeuner, faites un safari l’après-midi, puis rejoignez votre camping ou votre lodge pour la nuit.",
+      "stay": "Centre du Serengeti"
+    },
+    "4": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "L’aube est un bon moment pour observer les animaux : vous vous levez donc tôt pour un safari matinal. Vous rentrez au camp pour le petit-déjeuner, puis repartez pour un autre safari. Dans la zone de Seronera, on voit souvent des gnous et des zèbres non loin de lions et d’autres prédateurs comme les léopards et les guépards. Après un pique-nique, vous continuez jusqu’à la Ngorongoro Conservation Area pour la nuit.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "Cratère du Ngorongoro et retour à Moshi",
+      "text": "Après un petit-déjeuner matinal, vous descendez dans le cratère par une route raide et étroite. Les pentes sont boisées, mais le paysage s’ouvre bientôt sur la savane. Avec un peu de chance, vous pouvez voir les Big Five (lion, éléphant, buffle, rhinocéros et léopard) en quelques heures seulement. Vous devriez aussi voir des phacochères, des gnous, des zèbres, des hippopotames et quelques-unes des plus de 500 espèces d’oiseaux de la région. Après une matinée d’observation et un pique-nique, vous quittez le cratère en début d’après-midi et rentrez à Moshi ou à Arusha, où vous arrivez en début de soirée."
+    }
+  }
+}
