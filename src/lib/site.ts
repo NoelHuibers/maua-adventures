@@ -23,6 +23,11 @@ export const company = {
   email: "info@mauaadventures.com",
   // biome-ignore lint/security/noSecrets: a public phone number, not a secret
   whatsapp: "+255764572961",
+  /** The WhatsApp number as people dial it. */
+  whatsappDisplay: "+255 764 572 961",
+  instagram: "https://www.instagram.com/mauaadventurestz/",
+  // biome-ignore lint/security/noSecrets: a public profile URL, not a secret
+  facebook: "https://www.facebook.com/mauaadventures/",
 } as const;
 
 /** The day the legal texts were last changed, as an ISO date. */

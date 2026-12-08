@@ -24,6 +24,7 @@ export default defineConfig({
             "src/lib/**/*.test.ts",
             "src/build/**/*.test.ts",
             "src/server/**/*.test.ts",
+            "src/content/**/*.test.ts",
             "src/styles/**/*.test.ts",
             "test/**/*.test.ts",
           ],

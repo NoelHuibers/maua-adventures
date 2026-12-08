@@ -1,5 +1,6 @@
 import handler from "@tanstack/react-start/server-entry";
 import { paraglideMiddleware } from "#/paraglide/server.js";
+import { legacyRedirect } from "#/server/legacy-redirect.ts";
 import { canonicalRedirect, languageRedirect, withLanguageVary } from "#/server/locale-redirect.ts";
 
 /**
@@ -8,7 +9,8 @@ import { canonicalRedirect, languageRedirect, withLanguageVary } from "#/server/
  */
 export default {
   async fetch(request: Request): Promise<Response> {
-    const redirect = canonicalRedirect(request) ?? languageRedirect(request);
+    const redirect =
+      legacyRedirect(request) ?? canonicalRedirect(request) ?? languageRedirect(request);
     if (redirect !== undefined) {
       return redirect;
     }

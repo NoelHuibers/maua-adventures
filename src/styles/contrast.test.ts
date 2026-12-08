@@ -47,6 +47,10 @@ const textPairs = [
   ["--muted-foreground", "--background"],
   ["--muted-foreground", "--muted"],
   ["--muted-foreground", "--card"],
+  ["--popover-foreground", "--popover"],
+  ["--accent-foreground", "--accent"],
+  ["--muted-foreground", "--popover"],
+  ["--destructive", "--background"],
 ] as const;
 
 /** Control edges, focus rings and the switch's moving icon: WCAG non-text contrast. */

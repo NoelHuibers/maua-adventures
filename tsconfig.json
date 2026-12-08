@@ -9,7 +9,8 @@
     "dist",
     "coverage",
     ".claude",
-    "src/paraglide"
+    "src/paraglide",
+    "scripts/terrain"
   ],
   "compilerOptions": {
     "target": "ES2023",

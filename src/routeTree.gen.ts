@@ -10,12 +10,46 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as CommunityRouteImport } from './routes/community'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DatenschutzRouteImport } from './routes/datenschutz'
 import { Route as ImpressumRouteImport } from './routes/impressum'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TravelDocumentsRouteImport } from './routes/travel-documents'
+import { Route as ZanzibarRouteImport } from './routes/zanzibar'
+import { Route as DayTripsIndexRouteImport } from './routes/day-trips/index'
+import { Route as DayTripsSlugRouteImport } from './routes/day-trips/$slug'
+import { Route as KilimanjaroIndexRouteImport } from './routes/kilimanjaro/index'
+import { Route as KilimanjaroSlugRouteImport } from './routes/kilimanjaro/$slug'
+import { Route as KilimanjaroFaqRouteImport } from './routes/kilimanjaro/faq'
+import { Route as KilimanjaroJoinAGroupRouteImport } from './routes/kilimanjaro/join-a-group'
+import { Route as KilimanjaroPackingListRouteImport } from './routes/kilimanjaro/packing-list'
+import { Route as SafarisIndexRouteImport } from './routes/safaris/index'
+import { Route as SafarisSlugRouteImport } from './routes/safaris/$slug'
+import { Route as TreksIndexRouteImport } from './routes/treks/index'
+import { Route as TreksSlugRouteImport } from './routes/treks/$slug'
+import { Route as KilimanjaroPreparationIndexRouteImport } from './routes/kilimanjaro/preparation/index'
+import { Route as KilimanjaroPreparationTopicRouteImport } from './routes/kilimanjaro/preparation/$topic'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommunityRoute = CommunityRouteImport.update({
+  id: '/community',
+  path: '/community',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DatenschutzRoute = DatenschutzRouteImport.update({
@@ -28,35 +62,260 @@ const ImpressumRoute = ImpressumRouteImport.update({
   path: '/impressum',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TravelDocumentsRoute = TravelDocumentsRouteImport.update({
+  id: '/travel-documents',
+  path: '/travel-documents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ZanzibarRoute = ZanzibarRouteImport.update({
+  id: '/zanzibar',
+  path: '/zanzibar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DayTripsIndexRoute = DayTripsIndexRouteImport.update({
+  id: '/day-trips/',
+  path: '/day-trips/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DayTripsSlugRoute = DayTripsSlugRouteImport.update({
+  id: '/day-trips/$slug',
+  path: '/day-trips/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KilimanjaroIndexRoute = KilimanjaroIndexRouteImport.update({
+  id: '/kilimanjaro/',
+  path: '/kilimanjaro/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KilimanjaroSlugRoute = KilimanjaroSlugRouteImport.update({
+  id: '/kilimanjaro/$slug',
+  path: '/kilimanjaro/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KilimanjaroFaqRoute = KilimanjaroFaqRouteImport.update({
+  id: '/kilimanjaro/faq',
+  path: '/kilimanjaro/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KilimanjaroJoinAGroupRoute = KilimanjaroJoinAGroupRouteImport.update({
+  id: '/kilimanjaro/join-a-group',
+  path: '/kilimanjaro/join-a-group',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KilimanjaroPackingListRoute = KilimanjaroPackingListRouteImport.update({
+  id: '/kilimanjaro/packing-list',
+  path: '/kilimanjaro/packing-list',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SafarisIndexRoute = SafarisIndexRouteImport.update({
+  id: '/safaris/',
+  path: '/safaris/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SafarisSlugRoute = SafarisSlugRouteImport.update({
+  id: '/safaris/$slug',
+  path: '/safaris/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TreksIndexRoute = TreksIndexRouteImport.update({
+  id: '/treks/',
+  path: '/treks/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TreksSlugRoute = TreksSlugRouteImport.update({
+  id: '/treks/$slug',
+  path: '/treks/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KilimanjaroPreparationIndexRoute =
+  KilimanjaroPreparationIndexRouteImport.update({
+    id: '/kilimanjaro/preparation/',
+    path: '/kilimanjaro/preparation/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KilimanjaroPreparationTopicRoute =
+  KilimanjaroPreparationTopicRouteImport.update({
+    id: '/kilimanjaro/preparation/$topic',
+    path: '/kilimanjaro/preparation/$topic',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/community': typeof CommunityRoute
+  '/contact': typeof ContactRoute
   '/datenschutz': typeof DatenschutzRoute
   '/impressum': typeof ImpressumRoute
+  '/terms': typeof TermsRoute
+  '/travel-documents': typeof TravelDocumentsRoute
+  '/zanzibar': typeof ZanzibarRoute
+  '/day-trips/$slug': typeof DayTripsSlugRoute
+  '/kilimanjaro/$slug': typeof KilimanjaroSlugRoute
+  '/kilimanjaro/faq': typeof KilimanjaroFaqRoute
+  '/kilimanjaro/join-a-group': typeof KilimanjaroJoinAGroupRoute
+  '/kilimanjaro/packing-list': typeof KilimanjaroPackingListRoute
+  '/safaris/$slug': typeof SafarisSlugRoute
+  '/treks/$slug': typeof TreksSlugRoute
+  '/day-trips/': typeof DayTripsIndexRoute
+  '/kilimanjaro/': typeof KilimanjaroIndexRoute
+  '/safaris/': typeof SafarisIndexRoute
+  '/treks/': typeof TreksIndexRoute
+  '/kilimanjaro/preparation/$topic': typeof KilimanjaroPreparationTopicRoute
+  '/kilimanjaro/preparation/': typeof KilimanjaroPreparationIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/community': typeof CommunityRoute
+  '/contact': typeof ContactRoute
   '/datenschutz': typeof DatenschutzRoute
   '/impressum': typeof ImpressumRoute
+  '/terms': typeof TermsRoute
+  '/travel-documents': typeof TravelDocumentsRoute
+  '/zanzibar': typeof ZanzibarRoute
+  '/day-trips/$slug': typeof DayTripsSlugRoute
+  '/kilimanjaro/$slug': typeof KilimanjaroSlugRoute
+  '/kilimanjaro/faq': typeof KilimanjaroFaqRoute
+  '/kilimanjaro/join-a-group': typeof KilimanjaroJoinAGroupRoute
+  '/kilimanjaro/packing-list': typeof KilimanjaroPackingListRoute
+  '/safaris/$slug': typeof SafarisSlugRoute
+  '/treks/$slug': typeof TreksSlugRoute
+  '/day-trips': typeof DayTripsIndexRoute
+  '/kilimanjaro': typeof KilimanjaroIndexRoute
+  '/safaris': typeof SafarisIndexRoute
+  '/treks': typeof TreksIndexRoute
+  '/kilimanjaro/preparation/$topic': typeof KilimanjaroPreparationTopicRoute
+  '/kilimanjaro/preparation': typeof KilimanjaroPreparationIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/community': typeof CommunityRoute
+  '/contact': typeof ContactRoute
   '/datenschutz': typeof DatenschutzRoute
   '/impressum': typeof ImpressumRoute
+  '/terms': typeof TermsRoute
+  '/travel-documents': typeof TravelDocumentsRoute
+  '/zanzibar': typeof ZanzibarRoute
+  '/day-trips/$slug': typeof DayTripsSlugRoute
+  '/kilimanjaro/$slug': typeof KilimanjaroSlugRoute
+  '/kilimanjaro/faq': typeof KilimanjaroFaqRoute
+  '/kilimanjaro/join-a-group': typeof KilimanjaroJoinAGroupRoute
+  '/kilimanjaro/packing-list': typeof KilimanjaroPackingListRoute
+  '/safaris/$slug': typeof SafarisSlugRoute
+  '/treks/$slug': typeof TreksSlugRoute
+  '/day-trips/': typeof DayTripsIndexRoute
+  '/kilimanjaro/': typeof KilimanjaroIndexRoute
+  '/safaris/': typeof SafarisIndexRoute
+  '/treks/': typeof TreksIndexRoute
+  '/kilimanjaro/preparation/$topic': typeof KilimanjaroPreparationTopicRoute
+  '/kilimanjaro/preparation/': typeof KilimanjaroPreparationIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/datenschutz' | '/impressum'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/community'
+    | '/contact'
+    | '/datenschutz'
+    | '/impressum'
+    | '/terms'
+    | '/travel-documents'
+    | '/zanzibar'
+    | '/day-trips/$slug'
+    | '/kilimanjaro/$slug'
+    | '/kilimanjaro/faq'
+    | '/kilimanjaro/join-a-group'
+    | '/kilimanjaro/packing-list'
+    | '/safaris/$slug'
+    | '/treks/$slug'
+    | '/day-trips/'
+    | '/kilimanjaro/'
+    | '/safaris/'
+    | '/treks/'
+    | '/kilimanjaro/preparation/$topic'
+    | '/kilimanjaro/preparation/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/datenschutz' | '/impressum'
-  id: '__root__' | '/' | '/datenschutz' | '/impressum'
+  to:
+    | '/'
+    | '/about'
+    | '/community'
+    | '/contact'
+    | '/datenschutz'
+    | '/impressum'
+    | '/terms'
+    | '/travel-documents'
+    | '/zanzibar'
+    | '/day-trips/$slug'
+    | '/kilimanjaro/$slug'
+    | '/kilimanjaro/faq'
+    | '/kilimanjaro/join-a-group'
+    | '/kilimanjaro/packing-list'
+    | '/safaris/$slug'
+    | '/treks/$slug'
+    | '/day-trips'
+    | '/kilimanjaro'
+    | '/safaris'
+    | '/treks'
+    | '/kilimanjaro/preparation/$topic'
+    | '/kilimanjaro/preparation'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/community'
+    | '/contact'
+    | '/datenschutz'
+    | '/impressum'
+    | '/terms'
+    | '/travel-documents'
+    | '/zanzibar'
+    | '/day-trips/$slug'
+    | '/kilimanjaro/$slug'
+    | '/kilimanjaro/faq'
+    | '/kilimanjaro/join-a-group'
+    | '/kilimanjaro/packing-list'
+    | '/safaris/$slug'
+    | '/treks/$slug'
+    | '/day-trips/'
+    | '/kilimanjaro/'
+    | '/safaris/'
+    | '/treks/'
+    | '/kilimanjaro/preparation/$topic'
+    | '/kilimanjaro/preparation/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  CommunityRoute: typeof CommunityRoute
+  ContactRoute: typeof ContactRoute
   DatenschutzRoute: typeof DatenschutzRoute
   ImpressumRoute: typeof ImpressumRoute
+  TermsRoute: typeof TermsRoute
+  TravelDocumentsRoute: typeof TravelDocumentsRoute
+  ZanzibarRoute: typeof ZanzibarRoute
+  DayTripsSlugRoute: typeof DayTripsSlugRoute
+  KilimanjaroSlugRoute: typeof KilimanjaroSlugRoute
+  KilimanjaroFaqRoute: typeof KilimanjaroFaqRoute
+  KilimanjaroJoinAGroupRoute: typeof KilimanjaroJoinAGroupRoute
+  KilimanjaroPackingListRoute: typeof KilimanjaroPackingListRoute
+  SafarisSlugRoute: typeof SafarisSlugRoute
+  TreksSlugRoute: typeof TreksSlugRoute
+  DayTripsIndexRoute: typeof DayTripsIndexRoute
+  KilimanjaroIndexRoute: typeof KilimanjaroIndexRoute
+  SafarisIndexRoute: typeof SafarisIndexRoute
+  TreksIndexRoute: typeof TreksIndexRoute
+  KilimanjaroPreparationTopicRoute: typeof KilimanjaroPreparationTopicRoute
+  KilimanjaroPreparationIndexRoute: typeof KilimanjaroPreparationIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -66,6 +325,27 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/community': {
+      id: '/community'
+      path: '/community'
+      fullPath: '/community'
+      preLoaderRoute: typeof CommunityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/datenschutz': {
@@ -82,13 +362,144 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ImpressumRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/travel-documents': {
+      id: '/travel-documents'
+      path: '/travel-documents'
+      fullPath: '/travel-documents'
+      preLoaderRoute: typeof TravelDocumentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/zanzibar': {
+      id: '/zanzibar'
+      path: '/zanzibar'
+      fullPath: '/zanzibar'
+      preLoaderRoute: typeof ZanzibarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/day-trips/': {
+      id: '/day-trips/'
+      path: '/day-trips'
+      fullPath: '/day-trips/'
+      preLoaderRoute: typeof DayTripsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/day-trips/$slug': {
+      id: '/day-trips/$slug'
+      path: '/day-trips/$slug'
+      fullPath: '/day-trips/$slug'
+      preLoaderRoute: typeof DayTripsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kilimanjaro/': {
+      id: '/kilimanjaro/'
+      path: '/kilimanjaro'
+      fullPath: '/kilimanjaro/'
+      preLoaderRoute: typeof KilimanjaroIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kilimanjaro/$slug': {
+      id: '/kilimanjaro/$slug'
+      path: '/kilimanjaro/$slug'
+      fullPath: '/kilimanjaro/$slug'
+      preLoaderRoute: typeof KilimanjaroSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kilimanjaro/faq': {
+      id: '/kilimanjaro/faq'
+      path: '/kilimanjaro/faq'
+      fullPath: '/kilimanjaro/faq'
+      preLoaderRoute: typeof KilimanjaroFaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kilimanjaro/join-a-group': {
+      id: '/kilimanjaro/join-a-group'
+      path: '/kilimanjaro/join-a-group'
+      fullPath: '/kilimanjaro/join-a-group'
+      preLoaderRoute: typeof KilimanjaroJoinAGroupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kilimanjaro/packing-list': {
+      id: '/kilimanjaro/packing-list'
+      path: '/kilimanjaro/packing-list'
+      fullPath: '/kilimanjaro/packing-list'
+      preLoaderRoute: typeof KilimanjaroPackingListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/safaris/': {
+      id: '/safaris/'
+      path: '/safaris'
+      fullPath: '/safaris/'
+      preLoaderRoute: typeof SafarisIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/safaris/$slug': {
+      id: '/safaris/$slug'
+      path: '/safaris/$slug'
+      fullPath: '/safaris/$slug'
+      preLoaderRoute: typeof SafarisSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/treks/': {
+      id: '/treks/'
+      path: '/treks'
+      fullPath: '/treks/'
+      preLoaderRoute: typeof TreksIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/treks/$slug': {
+      id: '/treks/$slug'
+      path: '/treks/$slug'
+      fullPath: '/treks/$slug'
+      preLoaderRoute: typeof TreksSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kilimanjaro/preparation/': {
+      id: '/kilimanjaro/preparation/'
+      path: '/kilimanjaro/preparation'
+      fullPath: '/kilimanjaro/preparation/'
+      preLoaderRoute: typeof KilimanjaroPreparationIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kilimanjaro/preparation/$topic': {
+      id: '/kilimanjaro/preparation/$topic'
+      path: '/kilimanjaro/preparation/$topic'
+      fullPath: '/kilimanjaro/preparation/$topic'
+      preLoaderRoute: typeof KilimanjaroPreparationTopicRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  CommunityRoute: CommunityRoute,
+  ContactRoute: ContactRoute,
   DatenschutzRoute: DatenschutzRoute,
   ImpressumRoute: ImpressumRoute,
+  TermsRoute: TermsRoute,
+  TravelDocumentsRoute: TravelDocumentsRoute,
+  ZanzibarRoute: ZanzibarRoute,
+  DayTripsSlugRoute: DayTripsSlugRoute,
+  KilimanjaroSlugRoute: KilimanjaroSlugRoute,
+  KilimanjaroFaqRoute: KilimanjaroFaqRoute,
+  KilimanjaroJoinAGroupRoute: KilimanjaroJoinAGroupRoute,
+  KilimanjaroPackingListRoute: KilimanjaroPackingListRoute,
+  SafarisSlugRoute: SafarisSlugRoute,
+  TreksSlugRoute: TreksSlugRoute,
+  DayTripsIndexRoute: DayTripsIndexRoute,
+  KilimanjaroIndexRoute: KilimanjaroIndexRoute,
+  SafarisIndexRoute: SafarisIndexRoute,
+  TreksIndexRoute: TreksIndexRoute,
+  KilimanjaroPreparationTopicRoute: KilimanjaroPreparationTopicRoute,
+  KilimanjaroPreparationIndexRoute: KilimanjaroPreparationIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

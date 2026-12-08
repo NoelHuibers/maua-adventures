@@ -1,3 +1,4 @@
+import { DirectionProvider } from "@base-ui/react/direction-provider";
 import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
 import { type ReactNode, useId } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
@@ -63,18 +64,21 @@ function RootDocument({ children }: { readonly children: ReactNode }) {
 function RootLayout() {
   const mainId = useId();
   return (
-    <div className="flex min-h-dvh flex-col">
-      <a
-        className="focus:bg-card sr-only focus:not-sr-only focus:fixed focus:start-3 focus:top-3 focus:z-50 focus:rounded-lg focus:px-4 focus:py-2"
-        href={`#${mainId}`}
-      >
-        {m.skip_to_content()}
-      </a>
-      <SiteHeader />
-      <main className="flex-1" id={mainId}>
-        <Outlet />
-      </main>
-      <SiteFooter />
-    </div>
+    // Base UI places pop-ups by the text direction, e.g. `align="end"` on the left in Arabic.
+    <DirectionProvider direction={textDirection(getLocale())}>
+      <div className="flex min-h-dvh flex-col">
+        <a
+          className="focus:bg-card sr-only focus:not-sr-only focus:fixed focus:start-3 focus:top-3 focus:z-50 focus:rounded-lg focus:px-4 focus:py-2"
+          href={`#${mainId}`}
+        >
+          {m.skip_to_content()}
+        </a>
+        <SiteHeader />
+        <main className="flex-1" id={mainId}>
+          <Outlet />
+        </main>
+        <SiteFooter />
+      </div>
+    </DirectionProvider>
   );
 }

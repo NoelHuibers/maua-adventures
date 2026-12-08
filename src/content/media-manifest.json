@@ -1,0 +1,248 @@
+{
+  "trail-rainforest": {
+    "width": 2000,
+    "height": 3000,
+    "widths": [480, 960, 1600, 2000],
+    "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZQDE2CKHUw6txoAsPRFRZqAA/omwM3F7Nqg+QPaum76E1qaw2f5TxP4iYOJtNA9dbdmRG3EGQwIbCBBftCYKb5W9I0UNib3dLDHMVu2tnNOrAokJIJG5a5W93yo/cHGSsFQolJmK9qG8XKMRmAtZmlWav3/KHJAAAA=="
+  },
+  "gate-registration": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoQAAsAA4BaJaACdIExgqh20GArkUAA+52UblORP59acPKzjsm8YAcfKHAwMCH1Gt7+ZTgEVBr5VXYhX0K0LnjSjzdcV0uv5qA8lKOge268WUcEOoa41SWn7LiNqx2OOctLFxjzG4a48Ci1nltrnAAA"
+  },
+  "climber-rock-cloud": {
+    "width": 1188,
+    "height": 1333,
+    "widths": [480, 960, 1188],
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAwCdASoQABIAPu1iqk2ppaQiMAgBMB2JZwAAW+vkWQ0ium9YAP7xxOxqOJkjRqo2ezla4OdlQArkteqiKDVLuYXECfq0zbdslaXT/OwkHTPyHXaEn/xFdY/XF8aJ2zsL2yd4gAA="
+  },
+  "climber-journal-tent": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJQBOgBh7/fqHZVKAAP6Rvgqnc+9mJX/Xn6afujTztkqEPH5sf5xV6XPcIa5TXsmsVjFIYs5bJ52aRGtinY+TjszRUX8IwW7C3ZhCHLSimeu2yfhJRTEftAAAAA=="
+  },
+  "packing-gear": {
+    "width": 1226,
+    "height": 1331,
+    "widths": [480, 960, 1226],
+    "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwAwCdASoQABEAPu1iqU2ppaOiMAgBMB2JQBOgAkVtlMaZKbkBAAD+JYDiHa4BU6pVT3Wyv5QvVVSIrWjm+ZoTL8tFCuR2ru6yU5mbtYJl5NEkA6oEfHk7dLaIqYvWUxdZEyatyB91J9PX7NsPSWQEgupHvL+SSYjRyVDNpb0z350SAAA="
+  },
+  "karanga-camp-sign": {
+    "width": 4898,
+    "height": 3265,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAsAA4BaJYwCdH8AEH3sD/IAAP7yFdyOafdWBHPwXHr6df89Q93kuabw+xCxp/GAdrxcEokJWwdFLjPWad1J2PtHmHNta8h1IcHZGZv9C82TbxaJsUikZTsUIntAAAA="
+  },
+  "guide-omary": {
+    "width": 1024,
+    "height": 768,
+    "widths": [480, 960, 1024],
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAwAA4BaJagCdH8AFligwtER7AAA+FhQA2mkRG+Gpgjv3kT6E5wNraUqEHU/9jKPUcYGUpWKUympfp2OkU8Bk7D1pg02nS9Zksvz6FUNThpZqZ4i7okAAAA="
+  },
+  "shira-cave-camp-group": {
+    "width": 1478,
+    "height": 1108,
+    "widths": [480, 960, 1478],
+    "placeholder": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQAgCdASoQAAwAA4BaJYgCdAYvNWgfZHXgAP7rc+tfgp+9apjU27lg0A3u4LqVm56/hQjX09sOHGyYD5qL8ewM0PBTitNcLFv3iWz8XD/wqBDY+jd0WfSK0m71E1M+AqE9LU7eutu1G/SIAAA="
+  },
+  "barranco-wall-scramble": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJYwAAmqvnfF55wAA/OKKGfO5BUjoSvaqNNowsM8/fFiQSOpygkX1OimcTG6O8WjCaJKYaHDynBcec8T56dAA"
+  },
+  "barranco-camp-group": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwAgCdASoQAAsAA4BaJZgCdGuAD0bnR465AAD+Sd4OXkM5YeYHP5htHRUxRmk6318+yqCEx5mB46UKTHr6bdMvk15V55BT14fW5cvpcEm2YDgqb+e5f/AAgpxRA5YGbyZvYgHvQqoGA1EdcVPuAA=="
+  },
+  "summit-group": {
+    "width": 5400,
+    "height": 3439,
+    "widths": [480, 960, 1600, 2400],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAoAA4BaJbACdAC1zHWhOAAA99yjYva0NlFchHV38fqrioIRAfS7VJv+EsscsvPKeQXd6aVJLVqYAsyElH5IdIypYHqIgJ+TxPvUu1sds/pwKAA="
+  },
+  "shira-camp-sign": {
+    "width": 4898,
+    "height": 3265,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAsAA4BaJZAC7AYvra9++UV5AAD++Lk3rTjnCxsPeTh1tiQoEuledyCBhlKVXRWgGy11OuVbRKktkIfogD0BZCmNYwl/dVVAGzWMvZ+UMxuELCWQAAAA"
+  },
+  "climbers-with-guide": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJYwC7AELANG1+hTAAP7x0NNW7Q/6023PvfOVn+1+NRyqO9SrG7uKrkyxT7z2TTmrg81RAmdKU88x4+iHYvSdOfJiQ0KIJQT4zHkUd+ZXp8NQAAA="
+  },
+  "camp-sign-group": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQAgCdASoQAAsAA4BaJZACdAYsPa8Db7YZ6AAA/sIIR9zqvJxuKpgFHsO4P5+UHYsTNUavHXk3sJirE7uWjIIsRrgnUdsgUB7CUZmMNT4JsM5Z/AQmklEp/ScDl7Z+iF7N/mrCEBm1BymHSk2MAAAA"
+  },
+  "group-at-gate": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAsAA4BaJQBdgMXS31UpvzOsgAD+7ERjAU8mQc/v59ohFgLVcnFCaxQLbDWcqHFSAiSbzW0C29fNyE1tyN8pQZUnNn6HhPs85wXV/gkgAA=="
+  },
+  "meru-summit-group": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAwAA4BaJZgCdADhTtlcrr4wAMsFspFV6x+Stt4l7DjbbjpAVyxQ8n8wsHdWYNUfwq3dYnr/8rPgZou9MnUE/NRE3ocahF84Zb06eoMtpA8YAAA="
+  },
+  "meru-summit-sign": {
+    "width": 3024,
+    "height": 2898,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQAgCdASoQAA8AA4BaJYwC7AYvDq4KngtpbgAA/u4EPMJx1eRHC9Ro20jkiapwHOZFTHHPVghCsNWfDwYC6YZjoh7LY/GkLxKkYgDamkfdw7Sl77ZJUQ+iaNaSP5ZulhWOL+P9f3zCYAAA"
+  },
+  "lengai-volcano": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAwAA4BaJZACdAC8g24xoAD+lIgkeYm+a7nKWTb+E0Q83yBiuAQusNzQicaobggaJX5uovIdwYJ5y2UfWRPYcBV0vawRYWUOTwAA"
+  },
+  "lengai-trek-rocks": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAwAA4BaJZwAD4zPNjRf8392oAD+aJeWyWJ5CoAZwoW4kNl4Zy0wCEIV5h78prHAVPaWlEXLdRwHG6uGeE4kqkjJl1vQqiBrlGP1UHliUQiVXxgj7PfAAAA="
+  },
+  "crater-rim-group": {
+    "width": 1478,
+    "height": 1108,
+    "widths": [480, 960, 1478],
+    "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJYgCdAD6FenzD4QA/uABNMiASGqFuf/VLW2csM69//LBEj57MeaGwUQUmUwXpVZsCDrIPgyEstB9jPGdogGdod1AAA=="
+  },
+  "elephants-acacia": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAwAA4BaJbACdH8AGOLyQsgAAP7JdqK8eyz8HwZV7RjT0fnHAOanQ7BgQ1kGfN9QeyOup+1MnAldom4+pofBxQA0GHOTnYqMZLPIofcNwI7ztoAAAA=="
+  },
+  "cheetah-vehicle": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJQBOgCPtwSTrEPgA/urQofl7/D9tBpXDdm5ZLwgDtFOMTyCK5bdz5pHdZ/zK9yWF75sNrZFRgZTNVtMSxjwHi9gAAA=="
+  },
+  "elephants-grass": {
+    "width": 4496,
+    "height": 3000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJagCdAD1hFX6HAAA/uJX0Ndd956x0K0ianDwxdSjKs/a4hZ2BYoPadtRMJ7+VzN847dcDMupYuPsNLdEQzSkNOYLmTO17ZuRiAAA"
+  },
+  "wildebeest": {
+    "width": 1200,
+    "height": 800,
+    "widths": [480, 960, 1200],
+    "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoQAAsAA4BaJaACdAYtLyp6BRivHgAA/t6fgmzyfNotMkZv5m7xOv2bmUmasfecv1JFy8bbLDVh5x6/s1tBDqvqDGIxBiJZDipBG589VuN408AA"
+  },
+  "elephant-waterhole": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABwAQCdASoQAAsAA4BaJQAAS5oW4AD+9/FvGiabsexfKGFbLEJl70nZtWrGvMuwu+Jcn4j08q+UwAAA"
+  },
+  "tarangire-river": {
+    "width": 4496,
+    "height": 3000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAsAA4BaJaACdAEO43aJTWAA/vNwNInlPrx4iuNz1K1AnSZcVFJnL2szSwnB3j36kOFxnj7qizxwufaMbAAA"
+  },
+  "safari-vehicle-guests": {
+    "width": 4042,
+    "height": 3000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACwAgCdASoQAAwAA4BaJQBOj+AQUpliBJwywGN5YaAA/u1yyQGwlc7lrA7P4KmIZNA7k8bxupvwdgklW0eAaAQZWppv3ghTv2Y6+bAp32lXKU5nSUU3Kr9QWA9ce8w28gflLfEnNbJv41v5oKw7PhA4AAA="
+  },
+  "lake-picnic": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJZwAAn+2wBFBATSAAP7trVsEMa3pf4KqayCu/vCzsWC38Bfd/BcdTbaXvX7U8rQYBik32bYlSlVfTi2MnVDce4ELB9apI1VXVTlroKwAAA=="
+  },
+  "giraffes": {
+    "width": 1080,
+    "height": 810,
+    "widths": [480, 960, 1080],
+    "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAA4BaJbAAAu0un3n4AAD+1z9o9vVG7gSkTblW7uLLticqGj8Sg5NduisyUbr8WMt7/nfn7uXW0p1hyu0CigVCfs/7z1fsmQ8gAAA="
+  },
+  "hot-springs": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJZwC7AEQaDzOA/HAAP7vigmPxjZS8v8xZ7RikmoLUiOKpj0jWS7GP6gLk7oBj3eFCvuqsfhzGjvnb3BRAAAA"
+  },
+  "materuni-waterfall": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoQAAsAA4BaJbAAAh9sGQAA/rpvd/T2TGVUeIxn8Nb8aQHWioBwQ9Iq2FWt02kWNK8+96VNOj/PzOev0RRAAA=="
+  },
+  "safari-picnic-vehicle": {
+    "width": 6000,
+    "height": 4000,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJZQAArMXYlIg8AD+ypOSgUeXX2nzh64M/tfY47ON5bO6rH2t5p8N/lt8qvU9J1S5PIJfsEPFt8Nmr+ZMxzNgxbFdHypHaAhJ9TAG9AA="
+  },
+  "zanzibar-beach": {
+    "width": 1024,
+    "height": 767,
+    "widths": [480, 960, 1024],
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAwAA4BaJbACdEf/gSMvr8esYAD+dyF3PFRpUFLoFyJ1Btytd34cUlcILtXnyy4wCBdOSN555U8+o7PVfjwv5tXGTJZn5pd//jCPJyhOOr3Tpjb/7N5T8AA="
+  },
+  "kitesurfer": {
+    "width": 1024,
+    "height": 683,
+    "widths": [480, 960, 1024],
+    "placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJYwCdADOlXkai6AAzTZxPUyBTxvF0zTVf8YSZBoFgdl8TgkbYxOSbi3dQ1bMJbFtxvsNnpOYyVN66PAAAA=="
+  },
+  "deluxe-apartment": {
+    "width": 1024,
+    "height": 595,
+    "widths": [480, 960, 1024],
+    "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAkAA4BaJYwCdH8EwAAeILvlIAD+T8QIFq9JPMNkVZ3WigGejcKDfwp72kP5TFKJEE1HN2ik1u3txYRCa4ZmRlMDC669oKEAAA=="
+  },
+  "team-jackson": {
+    "width": 287,
+    "height": 372,
+    "widths": [287],
+    "placeholder": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoACENweNmkKTNOSt0AA/nL89ob4uNb3b93HgCnSBdVEk/KdyGd/l85JVo1Ij52PW8xciEE7VjZijfYN+TJVsZg2mx0Q1VnU7/8UnV4MxM2v5zu2vZeWH42DnuMAXbL58OvY7xbZreR3QmdkhoscPFwGuu956i5pn2iUMRLkgYnb0le35sxCwmBqq5aGCAAA"
+  },
+  "team-lilian": {
+    "width": 614,
+    "height": 552,
+    "widths": [480, 614],
+    "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAQCdASoQAA8AA4BaJbACdAYu5sZyIcAA/utD87lwgeWr7Zqis2kTLrmzEsedt5J4bJN87fZdGkU6B+t7R/ox56nXE3kTTLK6RF2E8ERsTS9uKGbeHd+DYByeFZ3LMNYJgAAA"
+  },
+  "team-chrispin": {
+    "width": 395,
+    "height": 308,
+    "widths": [395],
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAwAA4BaJQBOgMXcu6RKCzhQAP4HOABPVsXdMRvJ2uHTXJWWFxVcBbO3UuHdgzMGIckuU2fVCafpg9Jj7iVT7JBqhtaP/iM84OAisDoHZyVsgJAYMaHQ43X6SagAAAA="
+  },
+  "team-justine": {
+    "width": 395,
+    "height": 308,
+    "widths": [395],
+    "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJaACdAEClxPEtoAA/sPjLnjmalZs8wdq8eV34ngvLi61VPk6KAzvUI5W+yeYVI9JmfumZjq5kMu/6YWO9p64AAA="
+  },
+  "team-fadhir": {
+    "width": 768,
+    "height": 719,
+    "widths": [480, 768],
+    "placeholder": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQAgCdASoQAA8AA4BaJbACdAYvXEDbvGtgAMqj9oeKMLW3FFukfeV/dGdKisq4ku21uES3qK8UasJwd0W9QvsE57b51X6Pkt7EB7C+EV7D2jzTR6YcHfap6EPXrZDx3BWW9zpd3iIg+OTt8TicAA=="
+  },
+  "team-emmanuel": {
+    "width": 3024,
+    "height": 3225,
+    "widths": [480, 960, 1600],
+    "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoQABEAPu1iqU2ppaOiMAgBMB2JQBdgA6fnG/ZSZo25Cn1AAP7YQKsf3pumr6Nm8w3N6acWlsoGU7i2glH/eNUw2+IrQOk6pa/r+3AOwcVNIPlK4Kn7bzQHgsr4ZWWRTWGE3jdV6VIJna8LK3+WwdbgAAA="
+  }
+}

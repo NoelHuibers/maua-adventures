@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaro lies only 3 degrees south of the equator, but the weather changes a lot with altitude. During the day it can be sunny and humid, while higher up the temperature can drop well below freezing even before the sun has set. On the first day you only need light clothes, but on summit day many climbers wear every layer they have and still feel the cold.\n\nThis list works for both Kilimanjaro and Mount Meru. You can hire most equipment from climbing shops in Tanzania, but we recommend bringing your own gear for the most comfort. The list is a guideline: once your climb is confirmed, we send you a full checklist.\n\nThe porters carry your duffel bag. Please keep it, with its contents, to 15 kg (32 lb) or less. You can leave extra luggage, such as clean clothes for after the climb, at your hotel in Moshi.",
+  "categories": [
+    {
+      "title": "Technical clothing",
+      "items": [
+        {
+          "name": "Waterproof jacket, breathable, with hood",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Insulated jacket, synthetic or down",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Soft jacket, fleece or soft-shell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Long-sleeved shirt, lightweight, moisture-wicking fabric",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Short-sleeved shirt, lightweight, moisture-wicking fabric",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Waterproof trousers, breathable (side zips recommended)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Hiking trousers (convertible to shorts recommended)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Fleece trousers",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Shorts",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Long underwear (moisture-wicking fabric recommended)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Underwear (moisture-wicking fabric recommended)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Sports bra (for women)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Accessories",
+      "items": [
+        {
+          "name": "Sunglasses or goggles",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Backpack cover, waterproof",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Poncho, for the rainy season",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Water bottle (Nalgene, 32 oz recommended)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Water bladder, CamelBak type",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Towel, lightweight, quick-drying",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Pee bottle, so you don’t have to leave the tent at night (highly recommended)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Stuff sacks or dry bags in various sizes, to keep your gear dry and separate",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "items": [
+        {
+          "name": "Toiletries",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Prescription medicines",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sunscreen",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Lip balm",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Insect repellent containing DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "First-aid kit",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Hand sanitiser",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Toilet paper",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Wet wipes (recommended)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Snacks, lightweight, high-calorie and high-energy",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Small notebook and pencil, for a trip log",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Camera, with spare batteries",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Footwear",
+      "items": [
+        {
+          "name": "Hiking boots, warm, waterproof and broken in, with spare laces",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Trainers, to wear in camp",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Socks, thick, wool or synthetic",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Sock liners, thin, tight-fitting and synthetic, worn under your socks to prevent blisters",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Gaiters, waterproof",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Equipment",
+      "items": [
+        {
+          "name": "Sleeping bag, warm, four-season",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sleeping bag liner, for extra warmth",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Sleeping mat, self-inflating or closed-cell foam (not needed on the Marangu route)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Trekking poles (highly recommended)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Head torch, with spare batteries",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Duffel bag, for the porters to carry your gear",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Daypack, for you to carry your personal items",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Paperwork",
+      "items": [
+        {
+          "name": "Trip receipt",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Passport",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Visa",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Vaccination certificates",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Insurance documents",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Headwear",
+      "items": [
+        {
+          "name": "Brimmed hat, for sun protection",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Knitted hat, for warmth",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Balaclava, to cover your face",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Handwear",
+      "items": [
+        {
+          "name": "Gloves, warm (waterproof recommended)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Glove liners, thin and synthetic, worn under your gloves for extra warmth",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

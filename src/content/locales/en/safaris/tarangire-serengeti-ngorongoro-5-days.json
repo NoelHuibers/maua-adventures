@@ -1,0 +1,35 @@
+{
+  "title": "Tarangire, Serengeti and Ngorongoro safari, 5 days",
+  "summary": "A five-day safari through Tarangire National Park, two days in the Serengeti with a chance of seeing the great migration, and the Ngorongoro Crater.",
+  "overview": "This safari starts in Tarangire National Park, famous for its baobab trees and elephants. From there you cross the Ngorongoro highlands to the Seronera area in the central Serengeti and spend a full day on game drives, with a chance of seeing the great migration, depending on the season.\n\nAfter a last morning in the Serengeti you drive to the Ngorongoro Conservation Area. On the final day you descend into the Ngorongoro Crater, where with luck you can see the Big Five in a few hours.",
+  "days": {
+    "1": {
+      "title": "Arrival and airport pick-up",
+      "text": "Our driver picks you up at the airport and takes you to your lodge. There you get all the information you need about your trip, have dinner and spend the night.",
+      "stay": "Moshi or Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We pick you up at your hotel in Moshi or Arusha at 7:00 and drive to Tarangire National Park for your first game drive. The park is famous for its baobab trees, its large mammals and its many bird species, and it has one of the largest concentrations of elephants in the country. After the game drive you go to your campsite or lodge for the night."
+    },
+    "3": {
+      "title": "Tarangire to the Serengeti",
+      "text": "After breakfast you drive towards Serengeti National Park, through the green highland farms of Karatu and the Ngorongoro Conservation Area. Leaving the highlands behind, you descend into the Serengeti, with its endless plains stretching to the horizon.\n\nYou head for the Seronera area in the centre of the park, one of its richest wildlife habitats. The Seronera River is a valuable source of water, so the area attracts most of the Serengeti’s species. You arrive in time for lunch, go on an afternoon game drive and then go to your campsite or lodge for the night.",
+      "stay": "Central Serengeti"
+    },
+    "4": {
+      "title": "Full day in the Serengeti",
+      "text": "After breakfast you spend the whole day on a game drive in Serengeti National Park, with a picnic lunch on the way. Depending on the time of year, you might see the great migration, with hundreds of thousands of wildebeest, zebras and Thomson’s gazelles.\n\nDuring the short rains in October and November the herds usually move from Kenya’s Maasai Mara through the north-west of the Serengeti to the plains in the south. After the long rains in April, May and June they slowly travel back through the western and north-western Serengeti. Rainfall varies, so the timing and the route can change from year to year.\n\nYour guide will do their utmost to find the animals and the best spot to watch them. The migration also attracts predators, and with luck you might see a kill.",
+      "stay": "Central Serengeti"
+    },
+    "5": {
+      "title": "Serengeti to Ngorongoro",
+      "text": "Dawn is a good time to watch wildlife, so you get up early for a morning game drive. You return to camp for breakfast and then head out for another game drive. In the Seronera area you often see wildebeest and zebras close to lions and other predators such as leopards and cheetahs. After a picnic lunch you drive on to the Ngorongoro Conservation Area for the night.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Ngorongoro Crater and back to Moshi",
+      "text": "After an early breakfast you drive down the steep, narrow road into the crater. The slopes are forested, but the landscape soon opens up into savannah. With a little luck you can see the Big Five (lion, elephant, buffalo, rhino and leopard) in just a few hours. You should also see warthogs, wildebeest, zebras, hippos and some of the more than 500 bird species in the area. After a morning of game viewing and a picnic lunch, you leave the crater in the early afternoon and drive back to Moshi or Arusha, arriving in the early evening."
+    }
+  }
+}

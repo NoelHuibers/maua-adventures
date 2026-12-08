@@ -1,0 +1,44 @@
+{
+  "intro": "We organise wildlife safaris in northern Tanzania, from a two-day trip to Tarangire and the Ngorongoro Crater to eight days following the wildebeest migration through the Serengeti. You choose how you want to stay, from simple camping to five-star lodges, and an experienced local driver-guide takes you around in a 4x4 Land Cruiser with a pop-up roof.",
+  "categories": [
+    {
+      "name": "Budget camping",
+      "description": "Budget camping is for those who like to rough it a little. You sleep in spacious pop-up tents for two, with mattresses on a sewn-in groundsheet and insect mesh on the windows, and share the basic washrooms at public campsites. Facilities are simple, but this is the most authentic way to experience the wild and get close to nature."
+    },
+    {
+      "name": "Mid-range",
+      "description": "On a mid-range safari you stay in lodges and sometimes tented camps, with private rooms or cottages, private bathrooms, a restaurant and a lounge; some have a swimming pool. The service is two- to three-star: the essentials with a good level of comfort."
+    },
+    {
+      "name": "Luxury",
+      "description": "On a luxury safari you stay in full-service lodges and tented camps with private bathrooms, restaurants and lounges, some with a swimming pool. The service is four-star, with a wider range of facilities, high-quality design and staff focused on making your stay comfortable."
+    },
+    {
+      "name": "Super luxury",
+      "description": "Super luxury is our top level, with five-star lodges and camps. You get personal service, a wide range of amenities and the most refined accommodation."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Our safari vehicles are 4x4 Toyota Land Cruisers with a pop-up roof, so you can stand up and get a 360° view. We have fitted them with full-size seats for comfort. There is room for up to 7 travellers, but on average there are only 5 in a vehicle, so you have space to spread out. There are no mileage limits: you go wherever the wildlife is.",
+    "guides": "Our driver-guides have an average of 7 years’ experience. All of them are local Tanzanians who speak English, French and Spanish, and most hold advanced wildlife certificates from Tanzanian wildlife colleges."
+  },
+  "inclusions": [
+    "Transfers in both directions between the international airport and Moshi",
+    "One night’s hotel accommodation in Moshi or Arusha",
+    "Extended 4x4 safari vehicle with a pop-up roof for game viewing",
+    "Professional safari guide",
+    "Entrance fees to all national parks",
+    "Maasai cultural tour, if you are interested",
+    "Ngorongoro Crater fees",
+    "18% VAT on entrance fees",
+    "All meals and cold drinking water during the safari",
+    "Government taxes, VAT and service charges for accommodation and included meals",
+    "All basic camping equipment, such as tents, chairs, tables and sleeping mats"
+  ],
+  "exclusions": [
+    "Tanzania visa: USD 50 per person on arrival, USD 100 for US and Canadian passport holders",
+    "Personal expenses (for example laundry, telephone and drinks)",
+    "Optional tours (for example a balloon ride, USD 570 per person)",
+    "Tips for your safari guide and cook"
+  ]
+}
