@@ -1,9 +1,10 @@
 /**
  * Runs Lighthouse on mobile several times per page and writes a table of the medians to
  * <out>/summary.md, next to every run's full report. The Lighthouse workflow runs it against
- * the built site (see serve.ts); a median of several runs keeps one slow run from deciding.
+ * the built site (see serve.ts, whose certificate is self-signed); a median of several runs
+ * keeps one slow run from deciding.
  *
- *   node scripts/lighthouse/ci.ts http://127.0.0.1:3000 5 lighthouse-reports / /ar /de
+ *   node scripts/lighthouse/ci.ts https://127.0.0.1:3000 5 lighthouse-reports / /ar /de
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -65,7 +66,7 @@ const fileName = (page: string, index: number) =>
   `${page === "/" ? "home" : page.slice(1).replaceAll("/", "_")}-${index}.json`;
 
 async function main(): Promise<void> {
-  const [base = "http://127.0.0.1:3000", runCount = "5", out = "lighthouse-reports", ...rest] =
+  const [base = "https://127.0.0.1:3000", runCount = "5", out = "lighthouse-reports", ...rest] =
     process.argv.slice(2);
   const pages = rest.length > 0 ? rest : ["/"];
   mkdirSync(out, { recursive: true });
@@ -73,7 +74,9 @@ async function main(): Promise<void> {
     pages.map((page) => ({ page, index })),
   ).flat();
   const runs = await inSequence(jobs, async ({ page, index }): Promise<Run> => {
-    const report = await lighthouse(new URL(page, base).href, "mobile");
+    const report = await lighthouse(new URL(page, base).href, "mobile", [
+      "--ignore-certificate-errors",
+    ]);
     writeFileSync(join(out, fileName(page, index)), JSON.stringify(report));
     console.log(`${page} run ${index + 1}: ${performance(report)}`);
     return { page, index, report };
