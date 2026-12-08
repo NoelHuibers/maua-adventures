@@ -142,16 +142,20 @@ it("an Arabic page fetches its script font first and no Latin design font", asyn
 });
 
 it("a page's scripts carry the words of its own language only", async ({ page }) => {
-  const scripts: Promise<string>[] = [];
-  page.on("response", (response) => {
-    if (response.request().resourceType() === "script") {
-      scripts.push(response.text());
+  const scripts: string[] = [];
+  page.on("request", (request) => {
+    if (request.resourceType() === "script" && request.url().startsWith("http")) {
+      scripts.push(request.url());
     }
   });
   await page.goto("/de");
   await waitForHydration(page);
   await expect(page.getByRole("link", { name: "Zum Inhalt springen" })).toBeAttached();
-  const code = (await Promise.all(scripts)).join("\n");
+  // The language panel's own script loads late; open it so that script counts too.
+  await openLanguagePanel(page, "Sprache");
+  await expect(page.getByRole("link", { name: "Français" })).toBeVisible();
+  const bodies = scripts.map(async (url) => await (await page.request.get(url)).text());
+  const code = (await Promise.all(bodies)).join("\n");
   expect(code).not.toContain("Aller au contenu");
   expect(code).not.toContain("Zum Inhalt springen");
 });
