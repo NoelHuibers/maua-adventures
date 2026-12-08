@@ -1,0 +1,35 @@
+{
+  "title": "Safari Tarangire, Serengeti und Ngorongoro, 5 Tage",
+  "summary": "Eine fünftägige Safari durch den Tarangire National Park, zwei Tage in der Serengeti mit der Chance auf die große Migration und den Ngorongoro-Krater.",
+  "overview": "Diese Safari beginnt im Tarangire National Park, berühmt für seine Baobabs und Elefanten. Von dort fahren Sie über das Ngorongoro-Hochland ins Seronera-Gebiet der zentralen Serengeti und verbringen einen ganzen Tag auf Pirschfahrt, je nach Jahreszeit mit der Chance auf die große Migration.\n\nNach einem letzten Vormittag in der Serengeti fahren Sie in die Ngorongoro Conservation Area. Am letzten Tag geht es hinunter in den Ngorongoro-Krater, wo Sie mit Glück in wenigen Stunden die Big Five sehen.",
+  "days": {
+    "1": {
+      "title": "Ankunft und Abholung am Flughafen",
+      "text": "Unser Fahrer holt Sie am Flughafen ab und bringt Sie zu Ihrer Lodge. Dort bekommen Sie alle Informationen zu Ihrer Reise, essen zu Abend und übernachten.",
+      "stay": "Moshi oder Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Wir holen Sie um 7:00 Uhr in Ihrem Hotel in Moshi oder Arusha ab und fahren in den Tarangire National Park zu Ihrer ersten Pirschfahrt. Der Park ist berühmt für seine Baobabs, seine großen Säugetiere und seine vielen Vogelarten, und er hat eine der größten Elefantenkonzentrationen des Landes. Nach der Pirschfahrt fahren Sie zu Ihrem Campingplatz oder Ihrer Lodge, wo Sie übernachten."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti",
+      "text": "Nach dem Frühstück fahren Sie Richtung Serengeti National Park, vorbei an den grünen Hochlandfarmen von Karatu und durch die Ngorongoro Conservation Area. Sie lassen das Hochland hinter sich und fahren hinunter in die Serengeti, deren endlose Ebenen bis zum Horizont reichen.\n\nIhr Ziel ist das Seronera-Gebiet in der Mitte des Parks, einer seiner tierreichsten Lebensräume. Der Seronera River ist eine wichtige Wasserquelle und zieht deshalb die meisten Tierarten der Serengeti an. Sie kommen rechtzeitig zum Mittagessen an, machen am Nachmittag eine Pirschfahrt und fahren dann zu Ihrem Campingplatz oder Ihrer Lodge, wo Sie übernachten.",
+      "stay": "Zentrale Serengeti"
+    },
+    "4": {
+      "title": "Ein ganzer Tag in der Serengeti",
+      "text": "Nach dem Frühstück verbringen Sie den ganzen Tag auf Pirschfahrt im Serengeti National Park, mit einem Picknick unterwegs. Je nach Jahreszeit sehen Sie vielleicht die große Migration mit Hunderttausenden Gnus, Zebras und Thomson-Gazellen.\n\nWährend der kleinen Regenzeit im Oktober und November ziehen die Herden meist aus der Maasai Mara in Kenia durch den Nordwesten der Serengeti in die Ebenen im Süden. Nach der großen Regenzeit im April, Mai und Juni wandern sie langsam durch die westliche und nordwestliche Serengeti zurück. Die Regenfälle schwanken, deshalb können sich Zeitpunkt und Route von Jahr zu Jahr ändern.\n\nIhr Guide tut alles, um die Tiere und den besten Beobachtungsplatz zu finden. Die Migration lockt auch Raubtiere an, und mit Glück erleben Sie eine Jagd.",
+      "stay": "Zentrale Serengeti"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "In der Morgendämmerung lassen sich Tiere gut beobachten, deshalb stehen Sie früh für eine Pirschfahrt auf. Zum Frühstück kehren Sie ins Camp zurück und brechen dann zu einer weiteren Pirschfahrt auf. Im Seronera-Gebiet sehen Sie oft Gnus und Zebras in der Nähe von Löwen und anderen Raubtieren wie Leoparden und Geparden. Nach einem Picknick fahren Sie weiter in die Ngorongoro Conservation Area, wo Sie übernachten.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Ngorongoro-Krater und zurück nach Moshi",
+      "text": "Nach einem frühen Frühstück fahren Sie die steile, schmale Straße hinunter in den Krater. Die Hänge sind bewaldet, doch bald öffnet sich die Landschaft zur Savanne. Mit etwas Glück sehen Sie in nur wenigen Stunden die Big Five (Löwe, Elefant, Büffel, Nashorn und Leopard). Sie sollten auch Warzenschweine, Gnus, Zebras, Flusspferde und einige der über 500 Vogelarten des Gebiets sehen. Nach einem Vormittag der Tierbeobachtung und einem Picknick verlassen Sie den Krater am frühen Nachmittag und fahren zurück nach Moshi oder Arusha, wo Sie am frühen Abend ankommen."
+    }
+  }
+}

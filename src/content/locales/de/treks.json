@@ -1,0 +1,15 @@
+{
+  "intro": "Der Kilimanjaro ist nicht der einzige Berg, den Sie mit uns besteigen können. Sie können auf den Mount Meru wandern, den zweithöchsten Berg Tansanias, den aktiven Vulkan Ol Doinyo Lengai über dem Lake Natron besteigen oder in der Ngorongoro Conservation Area wandern.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Der Mount Meru ist 4.566 m hoch, der zweithöchste Berg Tansanias und der fünfthöchste Afrikas. Vor etwa 250.000 Jahren sprengte ein gewaltiger Vulkanausbruch seine Ostflanke weg und hinterließ den hufeisenförmigen Krater, den Sie heute sehen. Neben der Aussicht und der wechselnden Vegetation ist die Tour auch eine Fußsafari.\n\nUnterwegs sehen Sie vielleicht Giraffen, Büffel, Paviane, Elefanten, Antilopen und Stummelaffen. Wenn der dichte Regenwald in Heide, Moorland und schließlich alpine Wüste übergeht, werden die Tiere seltener und die Landschaft steht im Vordergrund. Ein bewaffneter Parkranger begleitet Sie während der ganzen Tour."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai heißt in der Sprache der Massai „Berg Gottes“. Der Gipfel dieses Schichtvulkans liegt 2.962 m über dem Meer und blickt direkt in den Krater des einzigen offiziell anerkannten aktiven Vulkans Tansanias, des einzigen Karbonatit-Vulkans der Welt. Ausbrüche sind seit 1883 belegt. Beim größten fiel Asche noch 100 km entfernt in Loliondo, nahe der Grenze zu Kenia im Nordwesten.\n\nDer Berg liegt im Norden Tansanias, gleich südlich des Lake Natron im Rift Valley. Hier ist das Kernland der Massai, und sie betrachten den Berg als heilig. Vom Gipfel blicken Sie nach Norden über die heißen, kahlen Salzflächen des Lake Natron. Im Süden liegen das Kraterhochland und die Ngorongoro Conservation Area, im Osten der Kilimanjaro und im Westen die bewaldete Bruchstufe des Rift Valley."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "Die Ngorongoro Conservation Area im Norden Tansanias ist UNESCO-Welterbe und Teil des Serengeti-Ökosystems, mit Grasebenen, Kraterseen und Vulkangipfeln. Neben einem Safaritag im Ngorongoro-Krater können Sie auf den Vulkan Olmoti steigen, zum See im Empakaai-Krater hinabwandern, wo sich Flamingos sammeln, oder ein Dorf besuchen und die Kultur der Massai kennenlernen."
+  }
+}

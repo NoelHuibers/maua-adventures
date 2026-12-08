@@ -1,0 +1,320 @@
+{
+  "intro": "Der Kilimanjaro liegt nur 3 Grad südlich des Äquators, doch das Wetter ändert sich stark mit der Höhe. Tagsüber kann es sonnig und feucht sein, während die Temperatur weiter oben schon vor Sonnenuntergang weit unter den Gefrierpunkt fallen kann. Am ersten Tag brauchen Sie nur leichte Kleidung, doch am Gipfeltag tragen viele Bergsteiger jede Schicht, die sie haben, und frieren trotzdem.\n\nDiese Liste gilt für den Kilimanjaro und den Mount Meru. Die meiste Ausrüstung können Sie in Bergsportgeschäften in Tansania leihen, für den größten Komfort empfehlen wir aber eigene Ausrüstung. Die Liste ist eine Orientierung: Sobald Ihre Besteigung bestätigt ist, schicken wir Ihnen eine vollständige Checkliste.\n\nDie Träger tragen Ihre Reisetasche. Bitte halten Sie sie samt Inhalt bei höchstens 15 kg (32 lb). Zusätzliches Gepäck, etwa saubere Kleidung für nach der Besteigung, können Sie in Ihrem Hotel in Moshi lassen.",
+  "categories": [
+    {
+      "title": "Funktionskleidung",
+      "items": [
+        {
+          "name": "Regenjacke, atmungsaktiv, mit Kapuze",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Isolationsjacke, Kunstfaser oder Daune",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Leichte Jacke, Fleece oder Softshell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Langarmshirt, leicht, feuchtigkeitsableitend",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Kurzarmshirt, leicht, feuchtigkeitsableitend",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Regenhose, atmungsaktiv (seitliche Reißverschlüsse empfohlen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Wanderhose (Zip-off-Hose empfohlen)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Fleecehose",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Shorts",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Lange Unterwäsche (feuchtigkeitsableitend empfohlen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Unterwäsche (feuchtigkeitsableitend empfohlen)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Sport-BH (für Frauen)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Zubehör",
+      "items": [
+        {
+          "name": "Sonnenbrille oder Gletscherbrille",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Regenhülle für den Rucksack",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Poncho, für die Regenzeit",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Trinkflasche (Nalgene, 32 oz empfohlen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Trinkblase, Typ CamelBak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Handtuch, leicht, schnell trocknend",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Pinkelflasche, damit Sie nachts nicht aus dem Zelt müssen (sehr empfohlen)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Packsäcke oder wasserdichte Beutel in verschiedenen Größen, damit Ihre Ausrüstung trocken und geordnet bleibt",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Sonstiges",
+      "items": [
+        {
+          "name": "Toilettenartikel",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Verschreibungspflichtige Medikamente",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sonnencreme",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Lippenpflege",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Insektenschutz mit DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Erste-Hilfe-Set",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Handdesinfektionsmittel",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Toilettenpapier",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Feuchttücher (empfohlen)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Snacks, leicht, kalorien- und energiereich",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Kleines Notizbuch und Bleistift, für ein Reisetagebuch",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Kamera, mit Ersatzakkus",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Schuhe",
+      "items": [
+        {
+          "name": "Wanderstiefel, warm, wasserdicht und eingelaufen, mit Ersatzschnürsenkeln",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Turnschuhe, für das Camp",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Socken, dick, Wolle oder Kunstfaser",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Sockenliner, dünn, eng anliegend und aus Kunstfaser, unter den Socken getragen gegen Blasen",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Gamaschen, wasserdicht",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Ausrüstung",
+      "items": [
+        {
+          "name": "Schlafsack, warm, Vier-Jahreszeiten",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Schlafsack-Inlett, für zusätzliche Wärme",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Isomatte, selbstaufblasend oder geschlossenzelliger Schaum (auf der Marangu-Route nicht nötig)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Trekkingstöcke (sehr empfohlen)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Stirnlampe, mit Ersatzbatterien",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Reisetasche, in der die Träger Ihre Ausrüstung tragen",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Tagesrucksack, in dem Sie Ihre persönlichen Sachen tragen",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Dokumente",
+      "items": [
+        {
+          "name": "Reisebestätigung",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Reisepass",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Visum",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Impfnachweise",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Versicherungsunterlagen",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Kopfbedeckung",
+      "items": [
+        {
+          "name": "Hut mit Krempe, als Sonnenschutz",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Strickmütze, gegen Kälte",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sturmhaube, zum Schutz des Gesichts",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Handschuhe",
+      "items": [
+        {
+          "name": "Handschuhe, warm (wasserdicht empfohlen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Handschuh-Liner, dünn und aus Kunstfaser, unter den Handschuhen getragen für zusätzliche Wärme",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

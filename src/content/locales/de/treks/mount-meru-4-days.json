@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru, 4 Tage",
+  "summary": "Eine viertägige Tour auf den Mount Meru ab dem Momella Gate, mit Sonnenaufgang auf dem Socialist Peak, einem optionalen Abstecher auf den Little Meru und guten Chancen, Wildtiere zu Fuß zu sehen.",
+  "overview": "Auf dieser Tour besteigen Sie den Mount Meru vom Momella Gate aus, begleitet von einem bewaffneten Parkranger. Sie übernachten in der Miriakamba Hut und der Saddle Hut, und am zweiten Nachmittag können Sie auf den Little Meru (3.820 m) steigen, mit Blick über den Arusha National Park und den Kilimanjaro.\n\nDer Gipfelaufstieg beginnt kurz nach Mitternacht, sodass Sie den Socialist Peak rechtzeitig erreichen, um die Sonne über dem Kilimanjaro aufgehen zu sehen. Noch am selben Tag steigen Sie zur Miriakamba Hut ab und wandern am letzten Morgen hinaus zum Momella Gate, mit einer weiteren Chance auf Giraffen, Büffel, Elefanten und Stummelaffen.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Am Morgen treffen wir Sie in Ihrem Hotel. Nach einer Einweisung in die Tour fahren Sie zum Arusha National Park. Am Gate erledigt Ihr Guide die Registrierung und stellt das Team zusammen, und Sie brechen mit einem bewaffneten Parkranger zum Mount Meru auf. Auf der Südroute wandern Sie durch Grasland zum Akazienwald, wo Sie vielleicht Giraffen und Büffel beim Grasen sehen.\n\nEtwa auf halbem Weg erreichen Sie die Maio Falls, ein guter Ort, um die Beine zu strecken und zu picknicken. Danach führt der Weg durch den „Feigenbaumbogen“, eine ungewöhnliche Wuchsform der wilden Feige Ficus thonningii. In der Miriakamba Hut, wo Sie übernachten, warten Nachmittagstee und Snacks auf Sie.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Nach dem Frühstück steigen Sie auf einem steilen Pfad über Holzstufen bergauf. Mit zunehmender Höhe sinkt die Temperatur, was das Gehen leichter machen kann. Oft hüllen tief hängende Wolken den Regenwald in Nebel. Nach etwa 2 Stunden erreichen Sie Mgongo wa Tembo („Elefantenrücken“) auf 3.200 m, ein guter Platz für eine Pause mit Aussicht, bevor es weiter zur Saddle Hut (3.550 m) geht.\n\nUnterwegs geht der Regenwald in Heide und Moorland über. Von der Saddle Hut können Sie in 1–1½ Stunden auf den Little Meru (3.820 m) steigen, mit Blick über den Arusha National Park und den etwa 80 km entfernten Kilimanjaro. Zurück an der Saddle Hut warten eine warme Mahlzeit und eine frühe Nachtruhe, denn Sie werden kurz nach Mitternacht geweckt.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak und Abstieg zur Miriakamba Hut",
+      "text": "Nach dem Wecken gibt es einen kleinen Snack und heißen Tee, dann beginnen Sie im Licht der Stirnlampe den letzten Aufstieg. Der Weg führt durch Buschland zum Rhino Point (3.821 m). Danach wird es schwieriger, und stellenweise müssen Sie klettern. Sie folgen dem Kraterrand über gefrorene Vulkanasche und Fels und erreichen nach etwa 4–5 Stunden den Gipfel, den Socialist Peak.\n\nVon oben sehen Sie die Sonne über dem Kilimanjaro aufgehen und blicken in den Krater des Mount Meru mit seinen steilen Wänden und dem Aschekegel in der Mitte. Dann steigen Sie auf demselben Weg zur Saddle Hut (3.550 m) ab, wo es heiße Suppe und Tee gibt. Nach einer Pause geht es weiter hinunter zur Miriakamba Hut (2.500 m), wo Abendessen und eine verdiente Nachtruhe warten.",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut – Momella Gate",
+      "text": "Nach dem Frühstück gehen Sie das letzte Stück auf der Nordroute zurück zum Momella Gate. Unterwegs haben Sie noch einmal die Chance, Giraffen, Büffel, Elefanten und Guerezas (Schwarzweiße Stummelaffen) zu sehen. Am Gate verabschieden Sie sich von Ihrem Team und fahren zurück nach Moshi."
+    }
+  },
+  "inclusions": [
+    "Professioneller, Englisch sprechender Guide und Parkranger",
+    "Team am Berg (Koch und Träger)",
+    "Mahlzeiten laut Reiseverlauf",
+    "Trinkwasser",
+    "Übernachtungen in Berghütten",
+    "Alle Nationalparkgebühren",
+    "Alle im Reiseverlauf genannten Transfers"
+  ],
+  "exclusions": [
+    "Schlafsack",
+    "Flüge",
+    "Optionale Aktivitäten",
+    "Alkoholische Getränke und Softdrinks",
+    "Visagebühren",
+    "Trinkgeld",
+    "Persönliches Taschengeld, etwa für Souvenirs",
+    "Reiseversicherung"
+  ]
+}

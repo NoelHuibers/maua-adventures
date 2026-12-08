@@ -1,0 +1,44 @@
+{
+  "intro": "Wir organisieren Safaris im Norden Tansanias, von einer Zweitagesreise nach Tarangire und in den Ngorongoro-Krater bis zu acht Tagen auf den Spuren der Gnu-Migration durch die Serengeti. Sie wählen, wie Sie übernachten möchten, vom einfachen Camping bis zur Fünf-Sterne-Lodge, und ein erfahrener einheimischer Fahrer-Guide fährt Sie in einem Land Cruiser mit Allradantrieb und Hubdach.",
+  "categories": [
+    {
+      "name": "Budget-Camping",
+      "description": "Budget-Camping ist für alle, denen es nichts ausmacht, etwas einfacher zu leben. Sie schlafen in geräumigen Zweipersonenzelten mit Matratzen auf eingenähtem Zeltboden und Insektenschutz an den Fenstern und teilen sich die einfachen Waschräume öffentlicher Campingplätze. Die Ausstattung ist schlicht, dafür sind Sie der Wildnis so nah, wie es auf einer Safari nur geht."
+    },
+    {
+      "name": "Mittelklasse",
+      "description": "Auf einer Mittelklasse-Safari übernachten Sie in Lodges und manchmal in Zeltcamps, mit eigenen Zimmern oder Cottages, eigenem Bad, Restaurant und Lounge; einige haben einen Pool. Der Service entspricht zwei bis drei Sternen: das Wesentliche mit gutem Komfort."
+    },
+    {
+      "name": "Luxus",
+      "description": "Auf einer Luxussafari übernachten Sie in Lodges und Zeltcamps mit vollem Service, eigenem Bad, Restaurants und Lounges, manche mit Pool. Der Service entspricht vier Sternen, mit mehr Annehmlichkeiten, hochwertiger Gestaltung und Personal, das sich um Ihr Wohl kümmert."
+    },
+    {
+      "name": "Super-Luxus",
+      "description": "Super-Luxus ist unsere höchste Stufe, mit Fünf-Sterne-Lodges und -Camps. Sie bekommen persönlichen Service, viele Annehmlichkeiten und die gepflegtesten Unterkünfte."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Unsere Safarifahrzeuge sind Toyota Land Cruiser mit Allradantrieb und Hubdach, sodass Sie aufstehen und rundum 360° sehen können. Für mehr Komfort haben wir sie mit vollwertigen Sitzen ausgestattet. Es ist Platz für bis zu 7 Reisende, im Durchschnitt sitzen aber nur 5 in einem Fahrzeug, Sie haben also Platz. Es gibt keine Kilometerbegrenzung: Sie fahren dorthin, wo die Tiere sind.",
+    "guides": "Unsere Fahrer-Guides haben im Durchschnitt 7 Jahre Erfahrung. Alle sind einheimische Tansanier, die Englisch, Französisch und Spanisch sprechen, und die meisten haben fortgeschrittene Abschlüsse tansanischer Wildlife-Colleges."
+  },
+  "inclusions": [
+    "Transfers in beide Richtungen zwischen dem internationalen Flughafen und Moshi",
+    "Eine Hotelübernachtung in Moshi oder Arusha",
+    "Verlängerter Safari-Geländewagen (4x4) mit Hubdach zur Tierbeobachtung",
+    "Professioneller Safari-Guide",
+    "Eintrittsgebühren für alle Nationalparks",
+    "Kulturbesuch bei den Massai, wenn Sie möchten",
+    "Gebühren für den Ngorongoro-Krater",
+    "18 % MwSt. auf die Eintrittsgebühren",
+    "Alle Mahlzeiten und kaltes Trinkwasser während der Safari",
+    "Staatliche Steuern, MwSt. und Servicegebühren für Unterkünfte und enthaltene Mahlzeiten",
+    "Die gesamte Grundausrüstung zum Campen, etwa Zelte, Stühle, Tische und Isomatten"
+  ],
+  "exclusions": [
+    "Visum für Tansania: 50 USD pro Person bei Einreise, 100 USD für Inhaber eines US-amerikanischen oder kanadischen Passes",
+    "Persönliche Ausgaben (etwa Wäsche, Telefon und Getränke)",
+    "Optionale Ausflüge (etwa eine Ballonfahrt, 570 USD pro Person)",
+    "Trinkgeld für Ihren Safari-Guide und den Koch"
+  ]
+}

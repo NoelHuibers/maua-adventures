@@ -1,0 +1,43 @@
+{
+  "title": "Über uns",
+  "summary": "Maua Adventures ist ein einheimischer Reiseveranstalter in Moshi am Fuß des Kilimanjaro und organisiert Besteigungen, Trekkingtouren, Safaris und Badeurlaube.",
+  "text": "Die Maua Adventures Limited wurde am 23. November 2016 nach CAP 212 der Vereinigten Republik Tansania unter der Registrierungsnummer 131414 eingetragen. Wir sind ein verantwortungsvoller Reiseveranstalter mit Sitz in Moshi, einer kleinen Stadt an den Hängen des Kilimanjaro. Als einheimische Guides organisieren wir Besteigungen des Kilimanjaro, Trekkingtouren auf den Mount Meru und den Ol Doinyo Lengai, Tiersafaris, Badeurlaube und kulturtouristische Programme in Tansania. Maua ist das Swahili-Wort für Blume.\n\nWenn Sie die örtliche Gemeinschaft unterstützen möchten, bringen wir Sie mit den richtigen Leuten in Kontakt. Sagen Sie uns, wofür Sie sich interessieren.\n\nTansania bietet Tiere, Vögel und Sandstrände sowie Unterkünfte jeder Art und jedes Stils. Manche Camps und Lodges sind schon für sich eine Reise wert, fast so interessant wie die Tiere ringsum.\n\nWir planen Ihre Reiseroute nach Ihren eigenen Vorstellungen und Wünschen. Erzählen Sie uns davon.\n\nVor den Problemen Tansanias verschließen wir nicht die Augen. Wir versuchen, Teil der Lösung zu sein, und suchen in allen Bereichen unserer täglichen Arbeit nach neuen Wegen, sie anzugehen.\n\nWir sind klein genug, um uns persönlich um Sie zu kümmern, und groß genug, um unsere Preise wettbewerbsfähig zu halten.\n\nIn unseren Safarifahrzeugen haben bis zu 7 Reisende Platz, im Schnitt sitzen aber nur 5 Personen in einem Fahrzeug, Sie haben also genug Platz. Durch das Hubdach können Sie aufstehen und haben 360° Rundumsicht, und es gibt keine Kilometerbegrenzung: Wir fahren dorthin, wo die Tiere sind.\n\nVon Strandcamps bis zu Safarilodges haben wir Luxusunterkünfte, Fünf-Sterne-Boutiquehotels und andere Unterkünfte in Tansania ausgewählt. Wenn Sie mehr über eine davon wissen möchten, rufen Sie uns an. Sie finden uns auch auf [SafariBookings](https://www.safaribookings.com/).\n\nUnsere Fahrer-Guides haben im Schnitt 7 Jahre Erfahrung. Alle sind einheimische Tansanier, die fließend Englisch, Französisch und Spanisch sprechen, und die meisten haben weiterführende Wildtier-Zertifikate anerkannter Wildlife Colleges. Wir wählen sorgfältig aus, wen wir einstellen und halten, und unsere Guides kennen sich aus und arbeiten hart.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Geschäftsführer",
+      "bio": "Jackson ist Inhaber von Maua Adventures und hat über sieben Jahre Erfahrung am Mount Kilimanjaro, am Mount Meru und am Ol Doinyo Lengai sowie in der Organisation von Tiersafaris und Badeurlauben. Er begann als Träger an den Bergen, wurde Camp-Manager und dann professioneller Guide und hat seitdem viele Bergsteiger zum Gipfel geführt."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Sekretariat und Reservierungen",
+      "bio": "Lilian ist klug und lernt schnell. Sie kümmert sich um alle Flug-, Hotel- und Lodgebuchungen und erledigt alles pünktlich."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Safari-Guide",
+      "bio": "Gäste erinnern sich an Chrispin wegen seines Humors, seiner Schlagfertigkeit und seiner Geschichten. Er liebt den Busch und kümmert sich aufmerksam um seine Gäste."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Bergführer",
+      "bio": "Justine ist ein erfahrener Guide mit 8 Jahren Führungserfahrung und hat mehrere Kurse zur Höhenkrankheit besucht. Er hat viele anspruchsvolle Besteigungen geführt, alle erfolgreich."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Bergführer",
+      "bio": "Fadhir ist ein erfahrener Guide mit 12 Jahren Führungserfahrung und hat mehrere Kurse zur Höhenkrankheit besucht. Er hat Besteigungen bei sehr schwierigem Wetter und Abstiege in den Krater geführt, alle erfolgreich."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Safari-Guide",
+      "bio": ""
+    }
+  ]
+}
