@@ -4,6 +4,13 @@
  * and answers for it in the Impressum.
  */
 
+/**
+ * The address every canonical link, hreflang alternate, sitemap entry and social image starts
+ * with. Until the domain moves (issue #14) the site lives on Vercel; at launch this becomes
+ * `https://mauaadventures.com`, the address the old site ranks under.
+ */
+export const siteOrigin = "https://maua-adventures.vercel.app";
+
 /** The person who runs the website, as named in the Impressum and the Datenschutz. */
 export const operator = {
   name: "Noel Huibers",
@@ -19,6 +26,14 @@ export const company = {
   name: "Maua Adventures",
   legalName: "Maua Adventures Limited",
   address: "Shanti Town, Moshi, Tanzania",
+  /** The address in parts, for structured data. */
+  street: "Shanti Town",
+  locality: "Moshi",
+  region: "Kilimanjaro",
+  countryCode: "TZ",
+  geo: { latitude: -3.339_818_7, longitude: 37.330_531_9 },
+  /** The day the company was registered in Tanzania. */
+  founded: "2016-11-23",
   addressDe: "Shanti Town, Moshi, Tansania",
   email: "info@mauaadventures.com",
   // biome-ignore lint/security/noSecrets: a public phone number, not a secret
@@ -28,6 +43,8 @@ export const company = {
   /** Profile names; `socialUrl` makes the links. */
   instagram: "mauaadventurestz",
   facebook: "mauaadventures",
+  tripadvisor:
+    "https://www.tripadvisor.co.uk/Attraction_Review-g317084-d10359586-Reviews-Maua_Adventures-Moshi_Kilimanjaro_Region.html",
 } as const;
 
 /** The link to one of Maua's social media profiles. */

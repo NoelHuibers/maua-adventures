@@ -133,3 +133,9 @@ export type TermsText = {
   readonly summary: string;
   readonly sections: readonly TitledText[];
 };
+
+/** What search results and link previews show for a page: its title and a short description. */
+export type PageMeta = { readonly title: string; readonly description: string };
+
+/** The title and description of every page, by its path in the base locale (`/kilimanjaro`). */
+export type SeoText = Readonly<Record<string, PageMeta>>;

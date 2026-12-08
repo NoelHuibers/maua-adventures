@@ -8,13 +8,17 @@ import {
   AccordionTrigger,
 } from "#/components/ui/accordion.tsx";
 import { loadFaq } from "#/content/load.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { faqPage } from "#/lib/structured-data.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/kilimanjaro/faq")({
   loader: () => loadFaq(getLocale()),
-  head: () => pageHead(m.faq_title(), m.faq_teaser()),
+  head: ({ loaderData }) =>
+    pageSeo("/kilimanjaro/faq", () =>
+      loaderData === undefined ? [] : [faqPage(loaderData.items)],
+    ),
   component: FaqPage,
 });
 

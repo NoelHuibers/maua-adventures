@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader, PageSection } from "#/components/page-header.tsx";
 import { loadPacking } from "#/content/load.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/kilimanjaro/packing-list")({
   loader: () => loadPacking(getLocale()),
-  head: () => pageHead(m.packing_title(), m.packing_teaser()),
+  head: () => pageSeo("/kilimanjaro/packing-list"),
   component: PackingPage,
 });
 

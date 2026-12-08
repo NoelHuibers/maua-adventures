@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Kilimanjaro и сафари из Moshi | Maua Adventures",
+    "description": "Местный туроператор в Moshi, Танзания: Kilimanjaro по семи маршрутам, треккинг на Mount Meru и Ol Doinyo Lengai, сафари и Zanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "Восхождение на Kilimanjaro: сравнение семи маршрутов",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe и Northern Circuit рядом: дни, расстояние, сложность и цена. Каждый тур начинается в Moshi."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Маршрут Lemosho за 8 дней: восхождение на Kilimanjaro",
+    "description": "Kilimanjaro по маршруту Lemosho за 8 дней: тропический лес, плато Shira, Barranco Wall и вершина из Barafu. Наш выбор на этом маршруте."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Маршрут Lemosho за 7 дней: восхождение на Kilimanjaro",
+    "description": "Маршрут Lemosho за 7 дней: старт с тихой западной стороны, затем плато Shira и Southern Circuit до Uhuru Peak. Программа и цены."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Маршрут Machame за 7 дней: восхождение на Kilimanjaro",
+    "description": "Маршрут Machame за 7 дней: лес, Lava Tower, Barranco Wall и ночь в Karanga для акклиматизации перед вершиной. Программа и цены."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Маршрут Machame за 6 дней: восхождение на Kilimanjaro",
+    "description": "Маршрут Machame за 6 дней, из Barranco сразу в Barafu: короткий вариант самого популярного маршрута на Kilimanjaro. Программа и цены."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Маршрут Shira за 7 дней: восхождение на Kilimanjaro",
+    "description": "Маршрут Shira за 7 дней: старт высоко на плато Shira, около 3600 м, затем Lava Tower и Barranco Wall до Uhuru Peak. Программа и цены."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Маршрут Umbwe за 6 дней: восхождение на Kilimanjaro",
+    "description": "Маршрут Umbwe за 6 дней, самый крутой путь на Kilimanjaro, через Western Breach с ночёвкой в кратере вершины. Для опытных и выносливых."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Маршрут Marangu за 5 дней: Kilimanjaro с хижинами",
+    "description": "Маршрут Marangu за 5 дней, единственный на Kilimanjaro с ночёвками в хижинах, а не в палатках, вверх и вниз от Marangu Gate. Программа и цены."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Маршрут Rongai за 7 дней: восхождение на Kilimanjaro",
+    "description": "Маршрут Rongai за 7 дней с тихого северо-востока у границы с Кенией, с ночёвкой у Mawenzi Tarn и спуском по маршруту Marangu."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit за 9 дней: восхождение на Kilimanjaro",
+    "description": "Самый длинный маршрут на Kilimanjaro: девять дней от старта Lemosho на западе по северным склонам, с лишней ночью в Moir Camp."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit за 8 дней: восхождение на Kilimanjaro",
+    "description": "Восемь дней по тихим северным склонам Kilimanjaro от Londorossi Gate, штурм вершины из School Hut. Программа и цены."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: частые вопросы",
+    "description": "Ответы на вопросы, которые нам задают чаще всего: горная болезнь, лучшее время и маршрут, снаряжение, чаевые, гиды и сафари."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Список вещей для Kilimanjaro",
+    "description": "Что взять на Kilimanjaro: одежда слоями, ботинки, спальник и мелочи; что обязательно, а что можно взять напрокат в Moshi."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Подготовка к восхождению на Kilimanjaro",
+    "description": "Спланируйте восхождение: лучшие месяцы, выбор маршрута, сколько дней нужно и как тренироваться в месяцы перед поездкой."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Когда подниматься на Kilimanjaro",
+    "description": "На Kilimanjaro можно подниматься круглый год, лучше всего с января по март и с июня по октябрь. Чего ждать в сухой сезон и в сезон дождей."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Какой маршрут на Kilimanjaro выбрать",
+    "description": "Чем маршруты на Kilimanjaro отличаются по пейзажам, людности, сложности и акклиматизации и какой подойдёт под ваше время и опыт."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Сколько дней нужно на Kilimanjaro",
+    "description": "Большинству нужно от семи до девяти дней на Kilimanjaro, чтобы хорошо акклиматизироваться. Почему лишние дни повышают шансы дойти до вершины."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Тренировки перед Kilimanjaro",
+    "description": "Лучшая тренировка для Kilimanjaro — ходьба. Начните хотя бы за два месяца, наращивайте нагрузку постепенно и ходите длинные дни в своих ботинках."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "Восхождение на Kilimanjaro в группе",
+    "description": "Групповые туры из Moshi с фиксированными датами, чтобы подняться на Kilimanjaro вместе с другими путешественниками: даты, маршруты и бронь места."
+  },
+  "/treks": {
+    "title": "Треккинг на Mount Meru и Ol Doinyo Lengai",
+    "description": "Другие треккинги с гидами из Moshi: Mount Meru за 3 или 4 дня, вулкан Ol Doinyo Lengai у Lake Natron и нагорье Ngorongoro."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Треккинг на Mount Meru за 3 дня",
+    "description": "Короткое восхождение на Mount Meru с ночёвками в хижинах от Momella Gate, ночной подъём на вершину и животные у озёр Momella. Программа и цены."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Треккинг на Mount Meru за 4 дня",
+    "description": "Четыре дня на Mount Meru от Momella Gate: рассвет на Socialist Peak, Little Meru по желанию и хорошие шансы увидеть животных во время ходьбы."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Ol Doinyo Lengai у Lake Natron: треккинг за 3 дня",
+    "description": "Частный трёхдневный тур из Moshi или Arusha к Lake Natron: прогулка к водопаду, ночной подъём на действующий вулкан и рассвет на вершине."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai и сафари: 5 дней",
+    "description": "Пять дней: ночное восхождение на Ol Doinyo Lengai у Lake Natron, затем сафари в Lake Manyara National Park и в кратере Ngorongoro."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Треккинг в Ngorongoro Conservation Area",
+    "description": "Пешие походы и сафари на нагорье Ngorongoro: день в кратере, подъём на Olmoti, спуск в кратер Empakaai и деревня масаев."
+  },
+  "/safaris": {
+    "title": "Сафари в Танзании из Moshi и Arusha",
+    "description": "Сафари от двух до восьми дней по Tarangire, Lake Manyara, Serengeti и кратеру Ngorongoro, в бюджетном, среднем или люксовом варианте."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Сафари Tarangire и Ngorongoro за 2 дня",
+    "description": "Короткое сафари из Moshi или Arusha: полдня в Tarangire National Park и полдня на дне кратера Ngorongoro."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Сафари Lake Manyara, Ngorongoro, Tarangire: 3 дня",
+    "description": "Три дня сафари: целый день в Lake Manyara National Park, дно кратера Ngorongoro и полдня в Tarangire. Программа и цены."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Сафари Tarangire, Serengeti, Ngorongoro: 4 дня",
+    "description": "Четыре дня по Tarangire National Park, району Seronera в центральном Serengeti и кратеру Ngorongoro. Программа и цены."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Сафари Tarangire, Serengeti, Ngorongoro: 5 дней",
+    "description": "Пять дней, из них два полных дня в Serengeti с шансом увидеть Великую миграцию, а также Tarangire и кратер Ngorongoro."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Миграция в Serengeti: кемпинг-сафари на 6 дней",
+    "description": "Шестидневное кемпинг-сафари из Arusha по Tarangire, Lake Manyara, Serengeti и кратеру Ngorongoro с окончанием в Kilimanjaro Airport."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Сафари Lake Natron и Lake Manyara за 7 дней",
+    "description": "Семь дней по Tarangire, глухой Rift Valley у Lake Natron, Serengeti, кратеру Ngorongoro и Lake Manyara National Park."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "Миграция антилоп гну: сафари на 8 дней",
+    "description": "Восемь дней от Tarangire через центральный Serengeti к Mara River, которую стада переходят с середины июня по сентябрь, затем Ngorongoro."
+  },
+  "/day-trips": {
+    "title": "Однодневные экскурсии из Moshi",
+    "description": "Однодневные поездки из Moshi: водопады Materuni и кофейные плантации, источники Chemka и сафари на целый день в Tarangire и кратере Ngorongoro."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Водопады Materuni: поход из Moshi",
+    "description": "Пеший поход с гидом через деревни чагга, банановые и кофейные сады и лес на нижних склонах Kilimanjaro к водопадам Materuni."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: поездка из Moshi",
+    "description": "День у Chemka Hot Springs, тёплого прозрачного водоёма под пальмами и фикусами на сухой равнине у подножия Kilimanjaro, с пикником."
+  },
+  "/day-trips/tarangire": {
+    "title": "Сафари на один день в Tarangire National Park",
+    "description": "Целый день сафари в Tarangire National Park, известном баобабами и большими стадами слонов, с трансфером из Moshi или Arusha и обратно."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Однодневная поездка в кратер Ngorongoro",
+    "description": "Целый день из Moshi или Arusha в кратере Ngorongoro: сафари по дну кратера и ланч-бокс на площадке для пикника."
+  },
+  "/zanzibar": {
+    "title": "Пляжный отдых на Zanzibar",
+    "description": "Отдых на Zanzibar после восхождения или сафари: пляжи из кораллового песка, рифы для дайвинга и снорклинга и старый торговый город Stone Town."
+  },
+  "/about": {
+    "title": "О нас: Maua Adventures, туроператор в Moshi",
+    "description": "Maua Adventures — местный туроператор из Moshi у подножия Kilimanjaro. Познакомьтесь с гидами и командой, которые стоят за нашими турами."
+  },
+  "/community": {
+    "title": "Социальная помощь в Moshi",
+    "description": "Мы поддерживаем центр в Moshi, который помогает уязвимым детям и сиротам ходить в школу. Как посетить его или помочь во время поездки."
+  },
+  "/travel-documents": {
+    "title": "Документы для поездки в Танзанию",
+    "description": "Паспорт, виза, жёлтая лихорадка, страховка и деньги: документы и главное, что нужно знать для восхождения на Kilimanjaro или сафари в Танзании."
+  },
+  "/terms": {
+    "title": "Условия бронирования",
+    "description": "Как в Maua Adventures устроены бронирование, предоплата, оплата и отмена и что происходит, если меняются сборы нацпарков."
+  },
+  "/contact": {
+    "title": "Связаться с Maua Adventures в Moshi",
+    "description": "Напишите Maua Adventures в WhatsApp или по e-mail, чтобы спланировать восхождение, треккинг или сафари. Наш офис находится в Shanti Town, Moshi."
+  },
+  "/impressum": {
+    "title": "Выходные данные",
+    "description": "Кто ведёт сайт Maua Adventures и как с ним связаться: сведения, обязательные по закону, на немецком и английском."
+  },
+  "/datenschutz": {
+    "title": "Конфиденциальность",
+    "description": "Какие данные обрабатывает сайт Maua Adventures, зачем и как долго, и ваши права по GDPR, на немецком и английском."
+  }
+}

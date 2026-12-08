@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Mendaki Kilimanjaro dan safari dari Moshi | Maua Adventures",
+    "description": "Operator tur lokal di Moshi, Tanzania: Kilimanjaro lewat tujuh jalur, trekking Mount Meru dan Ol Doinyo Lengai, safari, dan Zanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "Mendaki Kilimanjaro: perbandingan tujuh jalur",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe, dan Northern Circuit berdampingan: hari, jarak, tingkat kesulitan, dan harga. Semua mulai dari Moshi."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Jalur Lemosho 8 hari: pendakian Kilimanjaro",
+    "description": "Kilimanjaro lewat jalur Lemosho dalam 8 hari: hutan hujan, Dataran Tinggi Shira, Barranco Wall, dan puncak dari Barafu. Pilihan utama kami di jalur ini."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Jalur Lemosho 7 hari: pendakian Kilimanjaro",
+    "description": "Jalur Lemosho dalam 7 hari: mulai dari sisi barat yang sepi, lalu Dataran Tinggi Shira dan Southern Circuit sampai Uhuru Peak. Jadwal dan harga."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Jalur Machame 7 hari: pendakian Kilimanjaro",
+    "description": "Jalur Machame dalam 7 hari: hutan, Lava Tower, Barranco Wall, dan satu malam di Karanga untuk aklimatisasi sebelum puncak. Jadwal dan harga."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Jalur Machame 6 hari: pendakian Kilimanjaro",
+    "description": "Jalur Machame dalam 6 hari, dari Barranco langsung ke Barafu: versi singkat jalur paling ramai di Kilimanjaro. Jadwal dan harga."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Jalur Shira 7 hari: pendakian Kilimanjaro",
+    "description": "Jalur Shira dalam 7 hari: mulai tinggi di Dataran Tinggi Shira, sekitar 3.600 m, lalu Lava Tower dan Barranco Wall sampai Uhuru Peak. Jadwal dan harga."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Jalur Umbwe 6 hari: pendakian Kilimanjaro",
+    "description": "Jalur Umbwe dalam 6 hari, jalur paling curam di Kilimanjaro, lewat Western Breach dengan satu malam di kawah puncak. Untuk pendaki bugar dan berpengalaman."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Jalur Marangu 5 hari: Kilimanjaro dengan pondok",
+    "description": "Jalur Marangu dalam 5 hari, satu-satunya jalur Kilimanjaro dengan pondok, bukan tenda, naik dan turun lewat Marangu Gate. Jadwal dan harga."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Jalur Rongai 7 hari: pendakian Kilimanjaro",
+    "description": "Jalur Rongai dalam 7 hari dari sisi timur laut yang sepi dekat perbatasan Kenya, dengan satu malam di Mawenzi Tarn dan turun lewat jalur Marangu."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit 9 hari: pendakian Kilimanjaro",
+    "description": "Jalur terpanjang di Kilimanjaro: sembilan hari dari titik awal Lemosho di barat mengitari lereng utara, dengan satu malam tambahan di Moir Camp."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit 8 hari: pendakian Kilimanjaro",
+    "description": "Delapan hari di lereng utara Kilimanjaro yang sepi dari Londorossi Gate, dengan pendakian puncak dari School Hut. Jadwal dan harga."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: pertanyaan umum",
+    "description": "Jawaban atas pertanyaan yang paling sering kami terima: penyakit ketinggian, waktu dan jalur terbaik, perlengkapan, tip, pemandu, dan safari."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Daftar perlengkapan Kilimanjaro",
+    "description": "Apa yang dibawa ke Kilimanjaro: pakaian berlapis, sepatu, kantong tidur, dan barang kecil; mana yang wajib dan mana yang bisa disewa di Moshi."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Persiapan mendaki Kilimanjaro",
+    "description": "Rencanakan pendakian Anda: bulan terbaik, pilihan jalur, berapa hari yang dibutuhkan, dan cara berlatih pada bulan-bulan sebelumnya."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Waktu terbaik mendaki Kilimanjaro",
+    "description": "Kilimanjaro bisa didaki sepanjang tahun, paling baik Januari–Maret dan Juni–Oktober. Apa yang menanti Anda di musim kemarau dan musim hujan."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Jalur Kilimanjaro mana yang cocok untuk Anda",
+    "description": "Beda jalur-jalur Kilimanjaro dalam pemandangan, keramaian, tingkat kesulitan, dan aklimatisasi, serta mana yang cocok dengan waktu dan pengalaman Anda."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Berapa hari untuk mendaki Kilimanjaro",
+    "description": "Kebanyakan pendaki butuh tujuh sampai sembilan hari di Kilimanjaro agar aklimatisasi berjalan baik. Mengapa hari tambahan menaikkan peluang Anda ke puncak."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Latihan fisik untuk Kilimanjaro",
+    "description": "Berjalan kaki adalah latihan terbaik untuk Kilimanjaro. Mulai dua bulan sebelumnya, tingkatkan perlahan, dan berjalanlah seharian dengan sepatu Anda."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "Mendaki Kilimanjaro bersama grup",
+    "description": "Keberangkatan terjadwal dari Moshi yang bisa Anda ikuti untuk mendaki Kilimanjaro bersama pelancong lain: tanggal, jalur, dan pemesanan tempat."
+  },
+  "/treks": {
+    "title": "Trekking Mount Meru dan Ol Doinyo Lengai",
+    "description": "Trekking lain bersama pemandu dari Moshi: Mount Meru dalam 3 atau 4 hari, gunung api Ol Doinyo Lengai di Lake Natron, dan dataran tinggi Ngorongoro."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Trekking Mount Meru 3 hari",
+    "description": "Pendakian singkat Mount Meru dengan menginap di pondok, dari Momella Gate, naik ke puncak di malam hari, dan satwa liar di danau Momella. Jadwal dan harga."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Trekking Mount Meru 4 hari",
+    "description": "Empat hari di Mount Meru dari Momella Gate: matahari terbit di Socialist Peak, Little Meru sebagai pilihan, dan peluang melihat satwa sambil berjalan."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Trekking Ol Doinyo Lengai di Lake Natron, 3 hari",
+    "description": "Tur pribadi tiga hari dari Moshi atau Arusha ke Lake Natron: jalan kaki ke air terjun, pendakian malam ke gunung api aktif, dan matahari terbit di puncak."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Trekking Ol Doinyo Lengai dan safari, 5 hari",
+    "description": "Lima hari: pendakian malam Ol Doinyo Lengai di Lake Natron, lalu safari di Lake Manyara National Park dan Kawah Ngorongoro."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Trekking di Ngorongoro Conservation Area",
+    "description": "Jalan kaki dan safari di dataran tinggi Ngorongoro: sehari di kawah, mendaki Olmoti, turun ke kawah Empakaai, dan mengunjungi desa Maasai."
+  },
+  "/safaris": {
+    "title": "Safari Tanzania dari Moshi dan Arusha",
+    "description": "Safari dua sampai delapan hari di Tarangire, Lake Manyara, Serengeti, dan Kawah Ngorongoro, dalam kelas hemat, menengah, atau mewah."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Safari Tarangire dan Ngorongoro 2 hari",
+    "description": "Safari singkat dari Moshi atau Arusha: setengah hari di Tarangire National Park dan setengah hari di dasar Kawah Ngorongoro."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Safari Lake Manyara, Ngorongoro, Tarangire 3 hari",
+    "description": "Tiga hari safari: sehari penuh di Lake Manyara National Park, dasar Kawah Ngorongoro, dan setengah hari di Tarangire. Jadwal dan harga."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Safari Tarangire, Serengeti, Ngorongoro 4 hari",
+    "description": "Empat hari di Tarangire National Park, kawasan Seronera di Serengeti tengah, dan Kawah Ngorongoro. Jadwal dan harga."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Safari Tarangire, Serengeti, Ngorongoro 5 hari",
+    "description": "Lima hari dengan dua hari penuh di Serengeti dan peluang melihat migrasi besar, ditambah Tarangire dan Kawah Ngorongoro."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Migrasi Serengeti: safari berkemah 6 hari",
+    "description": "Safari berkemah enam hari dari Arusha melewati Tarangire, Lake Manyara, Serengeti, dan Kawah Ngorongoro, berakhir di Kilimanjaro Airport."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Safari Lake Natron dan Lake Manyara 7 hari",
+    "description": "Tujuh hari melewati Tarangire, Rift Valley yang terpencil di Lake Natron, Serengeti, Kawah Ngorongoro, dan Lake Manyara National Park."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "Migrasi wildebeest: safari 8 hari",
+    "description": "Delapan hari dari Tarangire lewat Serengeti tengah ke Mara River, yang diseberangi kawanan dari pertengahan Juni hingga September, lalu Ngorongoro."
+  },
+  "/day-trips": {
+    "title": "Wisata sehari dari Moshi",
+    "description": "Wisata sehari dari Moshi: air terjun Materuni dan kebun kopi, mata air Chemka, serta safari seharian di Tarangire dan Kawah Ngorongoro."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Air terjun Materuni: jalan kaki dari Moshi",
+    "description": "Jalan kaki berpemandu melewati desa Chagga, kebun pisang dan kopi, serta hutan di lereng bawah Kilimanjaro menuju air terjun Materuni."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: wisata sehari dari Moshi",
+    "description": "Sehari di Chemka Hot Springs, kolam hangat yang jernih di bawah pohon palem dan ara di dataran kering kaki Kilimanjaro, dengan piknik."
+  },
+  "/day-trips/tarangire": {
+    "title": "Safari sehari di Tarangire National Park",
+    "description": "Safari seharian di Tarangire National Park, terkenal dengan pohon baobab dan kawanan gajah besar, dengan jemput dan antar di Moshi atau Arusha."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Wisata sehari ke Kawah Ngorongoro",
+    "description": "Sehari penuh dari Moshi atau Arusha di Kawah Ngorongoro, dengan safari di dasar kawah dan bekal makan siang di area piknik."
+  },
+  "/zanzibar": {
+    "title": "Liburan pantai di Zanzibar",
+    "description": "Bersantai di Zanzibar setelah pendakian atau safari: pantai pasir koral, terumbu untuk menyelam dan snorkeling, serta kota dagang tua Stone Town."
+  },
+  "/about": {
+    "title": "Tentang Maua Adventures, operator tur di Moshi",
+    "description": "Maua Adventures adalah operator tur lokal di Moshi, di kaki Kilimanjaro. Kenali para pemandu dan tim di balik perjalanan kami."
+  },
+  "/community": {
+    "title": "Dukungan komunitas di Moshi",
+    "description": "Kami mendukung sebuah pusat di Moshi yang menyekolahkan anak rentan dan yatim piatu. Cara mengunjunginya atau membantu selama perjalanan Anda."
+  },
+  "/travel-documents": {
+    "title": "Dokumen perjalanan ke Tanzania",
+    "description": "Paspor, visa, demam kuning, asuransi, dan uang: dokumen dan hal penting untuk pendakian Kilimanjaro atau safari di Tanzania."
+  },
+  "/terms": {
+    "title": "Syarat dan ketentuan",
+    "description": "Cara kerja pemesanan, uang muka, pembayaran, dan pembatalan di Maua Adventures, serta apa yang berlaku jika tarif taman nasional berubah."
+  },
+  "/contact": {
+    "title": "Hubungi Maua Adventures di Moshi",
+    "description": "Kirim pesan ke Maua Adventures lewat WhatsApp atau email untuk merencanakan pendakian, trekking, atau safari Anda. Kantor kami di Shanti Town, Moshi."
+  },
+  "/impressum": {
+    "title": "Info legal",
+    "description": "Siapa yang mengelola situs Maua Adventures dan cara menghubunginya, dengan informasi yang diwajibkan hukum, dalam bahasa Jerman dan Inggris."
+  },
+  "/datenschutz": {
+    "title": "Privasi",
+    "description": "Data apa yang diproses situs Maua Adventures, untuk apa dan berapa lama, serta hak Anda menurut GDPR, dalam bahasa Jerman dan Inggris."
+  }
+}

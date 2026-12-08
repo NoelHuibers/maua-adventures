@@ -1,4 +1,5 @@
-import { baseLocale, locales } from "#/paraglide/runtime.js";
+import { type Locale, locales } from "#/paraglide/runtime.js";
+import { isSiteLocale } from "./locales.ts";
 
 /** The cookie that keeps the language a visitor picked with the language switch. */
 export const localeCookie = "maua-locale";
@@ -14,10 +15,13 @@ export const localeCookieMaxAgeSeconds = 31_536_000;
  */
 export const unprefixedPagePath = `^/(?!(?:${locales.join("|")})(?:/|$))(?![_.])[^.]*$`;
 
-/**
- * An `Accept-Language` header that names a language of the site other than English, as a
- * regular expression source. Vercel uses it to send only those visitors to the server.
- */
-export const otherLanguageHeader = `(?:^|,)\\s*(?:${[
-  ...new Set(locales.filter((locale) => locale !== baseLocale).map((l) => l.split("-")[0])),
-].join("|")})(?:[-;,\\s]|$)`;
+/** The language kept in the language cookie, if the cookie header has a valid one. */
+export function pickedLocale(cookieHeader: string | null): Locale | undefined {
+  for (const pair of (cookieHeader ?? "").split(";")) {
+    const [name = "", value = ""] = pair.split("=").map((part) => part.trim());
+    if (name === localeCookie && isSiteLocale(value)) {
+      return value;
+    }
+  }
+  return undefined;
+}

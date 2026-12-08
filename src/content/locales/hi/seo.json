@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Moshi से Kilimanjaro चढ़ाई और सफ़ारी | Maua Adventures",
+    "description": "Moshi, तंज़ानिया की स्थानीय टूर कंपनी: सात रास्तों से Kilimanjaro, Mount Meru और Ol Doinyo Lengai ट्रेक, सफ़ारी और Zanzibar।"
+  },
+  "/kilimanjaro": {
+    "title": "Kilimanjaro चढ़ाई: सातों रास्तों की तुलना",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe और Northern Circuit की तुलना: दिन, दूरी, कठिनाई और कीमत। हर यात्रा Moshi से शुरू होती है।"
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "8 दिन का Lemosho Route: Kilimanjaro चढ़ाई",
+    "description": "8 दिन में Lemosho Route से Kilimanjaro: वर्षावन, Shira पठार, Barranco Wall और Barafu से शिखर। इस रास्ते पर हमारी पहली पसंद।"
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "7 दिन का Lemosho Route: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Lemosho Route: शांत पश्चिमी ओर से शुरुआत, फिर Shira पठार और Southern Circuit से Uhuru Peak तक। कार्यक्रम और कीमतें।"
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "7 दिन का Machame Route: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Machame Route: वन, Lava Tower, Barranco Wall और शिखर से पहले अनुकूलन के लिए Karanga में एक रात। कार्यक्रम और कीमतें।"
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "6 दिन का Machame Route: Kilimanjaro चढ़ाई",
+    "description": "6 दिन का Machame Route, Barranco से सीधे Barafu: Kilimanjaro के सबसे लोकप्रिय रास्ते का छोटा रूप। कार्यक्रम और कीमतें।"
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "7 दिन का Shira Route: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Shira Route: लगभग 3,600 मीटर पर Shira पठार से शुरुआत, फिर Lava Tower और Barranco Wall से Uhuru Peak तक। कार्यक्रम और कीमतें।"
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "6 दिन का Umbwe Route: Kilimanjaro चढ़ाई",
+    "description": "6 दिन का Umbwe Route, Kilimanjaro का सबसे खड़ा रास्ता, Western Breach से होकर शिखर के क्रेटर में एक रात। फ़िट और अनुभवी लोगों के लिए।"
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "5 दिन का Marangu Route: झोपड़ियों वाला Kilimanjaro",
+    "description": "5 दिन का Marangu Route, Kilimanjaro का अकेला रास्ता जहाँ टेंट की जगह झोपड़ियों में रुकते हैं, Marangu Gate से ऊपर और नीचे। कार्यक्रम और कीमतें।"
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "7 दिन का Rongai Route: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Rongai Route, केन्या सीमा के पास शांत उत्तर-पूर्व से, Mawenzi Tarn पर एक रात और Marangu Route से उतराई।"
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "9 दिन का Northern Circuit: Kilimanjaro चढ़ाई",
+    "description": "Kilimanjaro का सबसे लंबा रास्ता: पश्चिम में Lemosho से शुरू होकर उत्तरी ढलानों पर नौ दिन, Moir Camp में एक अतिरिक्त रात के साथ।"
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "8 दिन का Northern Circuit: Kilimanjaro चढ़ाई",
+    "description": "Londorossi Gate से Kilimanjaro की शांत उत्तरी ढलानों पर आठ दिन, School Hut से शिखर की चढ़ाई। कार्यक्रम और कीमतें।"
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: अक्सर पूछे जाने वाले सवाल",
+    "description": "हमसे सबसे ज़्यादा पूछे जाने वाले सवालों के जवाब: ऊँचाई की बीमारी, सही मौसम और रास्ता, सामान, टिप, गाइड और सफ़ारी।"
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Kilimanjaro के लिए सामान की सूची",
+    "description": "Kilimanjaro के लिए क्या ले जाएँ: परतों में कपड़े, जूते, स्लीपिंग बैग और छोटी चीज़ें; क्या ज़रूरी है और Moshi में क्या किराए पर मिलता है।"
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Kilimanjaro चढ़ाई की तैयारी",
+    "description": "अपनी चढ़ाई की योजना बनाएँ: सबसे अच्छे महीने, रास्ते का चुनाव, कितने दिन चाहिए और पहले के महीनों में कैसे अभ्यास करें।"
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Kilimanjaro चढ़ने का सबसे अच्छा समय",
+    "description": "Kilimanjaro पर साल भर चढ़ाई होती है, सबसे अच्छा जनवरी से मार्च और जून से अक्टूबर। सूखे और बारिश के मौसम में क्या उम्मीद करें।"
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Kilimanjaro का कौन-सा रास्ता चुनें",
+    "description": "Kilimanjaro के रास्ते नज़ारों, भीड़, कठिनाई और अनुकूलन में कैसे अलग हैं, और कौन-सा आपके समय और अनुभव के हिसाब से सही है।"
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Kilimanjaro के लिए कितने दिन चाहिए",
+    "description": "ज़्यादातर लोगों को अच्छे अनुकूलन के लिए Kilimanjaro पर सात से नौ दिन चाहिए। ज़्यादा दिन शिखर तक पहुँचने की संभावना क्यों बढ़ाते हैं।"
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Kilimanjaro के लिए शारीरिक तैयारी",
+    "description": "Kilimanjaro के लिए सबसे अच्छा अभ्यास पैदल चलना है। कम से कम दो महीने पहले शुरू करें, धीरे-धीरे बढ़ाएँ और अपने जूतों में लंबे दिन चलें।"
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "समूह के साथ Kilimanjaro चढ़ाई",
+    "description": "Moshi से तय तारीखों वाली यात्राएँ, जिनसे जुड़कर आप दूसरे यात्रियों के साथ Kilimanjaro चढ़ सकते हैं: तारीखें, रास्ते और सीट बुकिंग।"
+  },
+  "/treks": {
+    "title": "Mount Meru और Ol Doinyo Lengai ट्रेक",
+    "description": "Moshi के गाइडों के साथ अन्य ट्रेक: 3 या 4 दिन में Mount Meru, Lake Natron के पास Ol Doinyo Lengai ज्वालामुखी और Ngorongoro के पठार।"
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "3 दिन का Mount Meru ट्रेक",
+    "description": "Momella Gate से झोपड़ियों में रुकते हुए Mount Meru की छोटी चढ़ाई, रात में शिखर की ओर चढ़ाई और Momella झीलों पर वन्यजीव।"
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "4 दिन का Mount Meru ट्रेक",
+    "description": "Momella Gate से Mount Meru पर चार दिन: Socialist Peak पर सूर्योदय, चाहें तो Little Meru, और पैदल चलते हुए जानवर देखने का अच्छा मौका।"
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Lake Natron पर Ol Doinyo Lengai ट्रेक, 3 दिन",
+    "description": "Moshi या Arusha से Lake Natron तक तीन दिन की निजी यात्रा: झरने तक पैदल सैर, सक्रिय ज्वालामुखी पर रात की चढ़ाई और ऊपर से सूर्योदय।"
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai ट्रेक और सफ़ारी, 5 दिन",
+    "description": "पाँच दिन: Lake Natron पर Ol Doinyo Lengai की रात की चढ़ाई, फिर Lake Manyara National Park और Ngorongoro क्रेटर में सफ़ारी।"
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Ngorongoro Conservation Area में ट्रेकिंग",
+    "description": "Ngorongoro के पठारों पर पैदल सैर और सफ़ारी: क्रेटर में एक दिन, Olmoti की चढ़ाई, Empakaai क्रेटर में उतराई और एक मासाई गाँव।"
+  },
+  "/safaris": {
+    "title": "Moshi और Arusha से तंज़ानिया सफ़ारी",
+    "description": "Tarangire, Lake Manyara, Serengeti और Ngorongoro क्रेटर में दो से आठ दिन की सफ़ारी, बजट, मिड-रेंज या लग्ज़री।"
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "2 दिन की Tarangire और Ngorongoro सफ़ारी",
+    "description": "Moshi या Arusha से छोटी सफ़ारी: Tarangire National Park में आधा दिन और Ngorongoro क्रेटर के तल पर आधा दिन।"
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "3 दिन की Lake Manyara, Ngorongoro, Tarangire सफ़ारी",
+    "description": "तीन दिन की सफ़ारी: Lake Manyara National Park में पूरा दिन, Ngorongoro क्रेटर का तल और Tarangire में आधा दिन।"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "4 दिन की Tarangire, Serengeti, Ngorongoro सफ़ारी",
+    "description": "Tarangire National Park, मध्य Serengeti के Seronera क्षेत्र और Ngorongoro क्रेटर में चार दिन। कार्यक्रम और कीमतें।"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "5 दिन की Tarangire, Serengeti, Ngorongoro सफ़ारी",
+    "description": "पाँच दिन, जिनमें Serengeti में दो पूरे दिन और महान प्रवास देखने का मौका, साथ में Tarangire और Ngorongoro क्रेटर।"
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Serengeti प्रवास: 6 दिन की कैंपिंग सफ़ारी",
+    "description": "Arusha से छह दिन की कैंपिंग सफ़ारी: Tarangire, Lake Manyara, Serengeti और Ngorongoro क्रेटर, अंत Kilimanjaro Airport पर।"
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "7 दिन की Lake Natron और Lake Manyara सफ़ारी",
+    "description": "Tarangire, Lake Natron के पास सुनसान Rift Valley, Serengeti, Ngorongoro क्रेटर और Lake Manyara National Park में सात दिन।"
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "वाइल्डबीस्ट प्रवास: 8 दिन की सफ़ारी",
+    "description": "Tarangire से मध्य Serengeti होते हुए Mara River तक आठ दिन, जिसे झुंड जून के मध्य से सितंबर तक पार करते हैं, फिर Ngorongoro।"
+  },
+  "/day-trips": {
+    "title": "Moshi से एक दिन की सैर",
+    "description": "Moshi से एक दिन की सैर: Materuni झरने और कॉफ़ी फ़ार्म, Chemka के गर्म झरने, और Tarangire व Ngorongoro क्रेटर में पूरे दिन की सफ़ारी।"
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Materuni झरने: Moshi से पैदल सैर",
+    "description": "Kilimanjaro की निचली ढलानों पर चग्गा गाँवों, केले और कॉफ़ी के बागों और जंगल से होकर Materuni झरने तक गाइड के साथ सैर।"
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: Moshi से एक दिन",
+    "description": "Chemka Hot Springs पर एक दिन: Kilimanjaro के नीचे सूखे मैदान में ताड़ और अंजीर के पेड़ों तले साफ़, गुनगुना कुंड, साथ में पिकनिक।"
+  },
+  "/day-trips/tarangire": {
+    "title": "Tarangire National Park में एक दिन की सफ़ारी",
+    "description": "बाओबाब पेड़ों और हाथियों के बड़े झुंडों के लिए मशहूर Tarangire National Park में पूरे दिन की सफ़ारी, Moshi या Arusha से आना-जाना शामिल।"
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Ngorongoro क्रेटर की एक दिन की सैर",
+    "description": "Moshi या Arusha से Ngorongoro क्रेटर में पूरा दिन: क्रेटर के तल पर सफ़ारी और पिकनिक स्थल पर पैक्ड लंच।"
+  },
+  "/zanzibar": {
+    "title": "Zanzibar में समुद्र तट की छुट्टी",
+    "description": "चढ़ाई या सफ़ारी के बाद Zanzibar में आराम: मूंगे की रेत वाले तट, गोताखोरी और स्नॉर्कलिंग के लिए रीफ़ और पुराना व्यापारिक शहर Stone Town।"
+  },
+  "/about": {
+    "title": "हमारे बारे में: Moshi की Maua Adventures",
+    "description": "Maua Adventures, Kilimanjaro की तलहटी में Moshi की एक स्थानीय टूर कंपनी है। हमारी यात्राओं के पीछे के गाइडों और टीम से मिलिए।"
+  },
+  "/community": {
+    "title": "Moshi में सामुदायिक सहयोग",
+    "description": "हम Moshi के एक केंद्र का साथ देते हैं जो ज़रूरतमंद और अनाथ बच्चों को स्कूल भेजता है। यात्रा के दौरान आप इसे कैसे देख सकते हैं या मदद कर सकते हैं।"
+  },
+  "/travel-documents": {
+    "title": "तंज़ानिया के लिए यात्रा दस्तावेज़",
+    "description": "पासपोर्ट, वीज़ा, पीत ज्वर, बीमा और पैसा: तंज़ानिया में Kilimanjaro चढ़ाई या सफ़ारी के लिए ज़रूरी दस्तावेज़ और काम की बातें।"
+  },
+  "/terms": {
+    "title": "नियम और शर्तें",
+    "description": "Maua Adventures के साथ बुकिंग, अग्रिम राशि, भुगतान और रद्द करना कैसे काम करता है, और पार्क शुल्क बदलने पर क्या होता है।"
+  },
+  "/contact": {
+    "title": "Moshi में Maua Adventures से संपर्क",
+    "description": "अपनी चढ़ाई, ट्रेक या सफ़ारी की योजना के लिए Maua Adventures को WhatsApp या ईमेल पर लिखें। हमारा दफ़्तर Shanti Town, Moshi में है।"
+  },
+  "/impressum": {
+    "title": "कानूनी सूचना",
+    "description": "Maua Adventures की वेबसाइट कौन चलाता है और उनसे कैसे संपर्क करें, क़ानून के अनुसार ज़रूरी जानकारी के साथ, जर्मन और अंग्रेज़ी में।"
+  },
+  "/datenschutz": {
+    "title": "गोपनीयता",
+    "description": "Maua Adventures की वेबसाइट कौन-सा डेटा, किस लिए और कितने समय तक प्रोसेस करती है, और GDPR के तहत आपके अधिकार, जर्मन और अंग्रेज़ी में।"
+  }
+}

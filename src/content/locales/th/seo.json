@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "พิชิต Kilimanjaro และซาฟารีจาก Moshi | Maua Adventures",
+    "description": "บริษัทนำเที่ยวท้องถิ่นใน Moshi ประเทศแทนซาเนีย: ปีน Kilimanjaro ได้เจ็ดเส้นทาง เดินป่า Mount Meru และ Ol Doinyo Lengai ซาฟารี และ Zanzibar"
+  },
+  "/kilimanjaro": {
+    "title": "ปีน Kilimanjaro: เปรียบเทียบเจ็ดเส้นทาง",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe และ Northern Circuit แบบเทียบกัน: จำนวนวัน ระยะทาง ความยาก และราคา ทุกทริปเริ่มที่ Moshi"
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "เส้นทาง Lemosho 8 วัน: ปีน Kilimanjaro",
+    "description": "ปีน Kilimanjaro ทางเส้น Lemosho 8 วัน: ป่าฝน ที่ราบสูง Shira, Barranco Wall และขึ้นยอดจาก Barafu ทริปที่เราแนะนำที่สุดในเส้นนี้"
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "เส้นทาง Lemosho 7 วัน: ปีน Kilimanjaro",
+    "description": "เส้นทาง Lemosho 7 วัน: เริ่มจากฝั่งตะวันตกที่เงียบสงบ ผ่านที่ราบสูง Shira และ Southern Circuit สู่ Uhuru Peak กำหนดการและราคา"
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "เส้นทาง Machame 7 วัน: ปีน Kilimanjaro",
+    "description": "เส้นทาง Machame 7 วัน: ป่าดิบ Lava Tower, Barranco Wall และค้างคืนที่ Karanga เพื่อปรับตัวก่อนขึ้นยอด กำหนดการและราคา"
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "เส้นทาง Machame 6 วัน: ปีน Kilimanjaro",
+    "description": "เส้นทาง Machame 6 วัน จาก Barranco ตรงไป Barafu: เวอร์ชันสั้นของเส้นทางที่คนนิยมที่สุดบน Kilimanjaro กำหนดการและราคา"
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "เส้นทาง Shira 7 วัน: ปีน Kilimanjaro",
+    "description": "เส้นทาง Shira 7 วัน: เริ่มบนที่ราบสูง Shira ราว 3,600 เมตร แล้วผ่าน Lava Tower และ Barranco Wall สู่ Uhuru Peak กำหนดการและราคา"
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "เส้นทาง Umbwe 6 วัน: ปีน Kilimanjaro",
+    "description": "เส้นทาง Umbwe 6 วัน ทางที่ชันที่สุดขึ้น Kilimanjaro ผ่าน Western Breach และค้างคืนในปล่องบนยอด สำหรับนักเดินป่าที่แข็งแรงและมีประสบการณ์"
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "เส้นทาง Marangu 5 วัน: ปีน Kilimanjaro พักกระท่อม",
+    "description": "เส้นทาง Marangu 5 วัน เส้นเดียวบน Kilimanjaro ที่พักในกระท่อมแทนเต็นท์ ขึ้นและลงที่ Marangu Gate กำหนดการและราคา"
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "เส้นทาง Rongai 7 วัน: ปีน Kilimanjaro",
+    "description": "เส้นทาง Rongai 7 วัน จากฝั่งตะวันออกเฉียงเหนือที่เงียบสงบใกล้ชายแดนเคนยา ค้างคืนที่ Mawenzi Tarn และลงทางเส้น Marangu"
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit 9 วัน: ปีน Kilimanjaro",
+    "description": "เส้นทางที่ยาวที่สุดบน Kilimanjaro: เก้าวันจากจุดเริ่ม Lemosho ทางตะวันตก อ้อมไหล่เขาด้านเหนือ พร้อมคืนเพิ่มที่ Moir Camp"
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit 8 วัน: ปีน Kilimanjaro",
+    "description": "แปดวันบนไหล่เขาด้านเหนือที่เงียบสงบของ Kilimanjaro จาก Londorossi Gate ขึ้นยอดจาก School Hut กำหนดการและราคา"
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: คำถามที่พบบ่อย",
+    "description": "คำตอบสำหรับคำถามที่เราได้รับบ่อยที่สุด: โรคแพ้ความสูง ช่วงเวลาและเส้นทางที่ดีที่สุด อุปกรณ์ ทิป ไกด์ และซาฟารี"
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "รายการสิ่งของสำหรับปีน Kilimanjaro",
+    "description": "ควรเตรียมอะไรไปปีน Kilimanjaro: เสื้อผ้าหลายชั้น รองเท้า ถุงนอน และของเล็กๆ น้อยๆ อะไรจำเป็น และอะไรเช่าได้ที่ Moshi"
+  },
+  "/kilimanjaro/preparation": {
+    "title": "เตรียมตัวปีน Kilimanjaro",
+    "description": "วางแผนการปีน: เดือนที่ดีที่สุด การเลือกเส้นทาง ต้องใช้กี่วัน และวิธีฝึกร่างกายในช่วงหลายเดือนก่อนเดินทาง"
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "ช่วงเวลาที่ดีที่สุดในการปีน Kilimanjaro",
+    "description": "ปีน Kilimanjaro ได้ตลอดปี ดีที่สุดช่วงมกราคมถึงมีนาคม และมิถุนายนถึงตุลาคม ฤดูแล้งและฤดูฝนบนภูเขาเป็นอย่างไร"
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "เลือกเส้นทาง Kilimanjaro แบบไหนดี",
+    "description": "เส้นทางบน Kilimanjaro ต่างกันอย่างไรในด้านวิว ความแออัด ความยาก และการปรับตัวกับความสูง และเส้นไหนเหมาะกับเวลาและประสบการณ์ของคุณ"
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "ปีน Kilimanjaro ต้องใช้กี่วัน",
+    "description": "คนส่วนใหญ่ต้องใช้เจ็ดถึงเก้าวันบน Kilimanjaro เพื่อปรับตัวกับความสูงได้ดี ทำไมวันที่เพิ่มขึ้นจึงช่วยเพิ่มโอกาสถึงยอด"
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "ฝึกร่างกายก่อนปีน Kilimanjaro",
+    "description": "การเดินคือการฝึกที่ดีที่สุดสำหรับ Kilimanjaro เริ่มก่อนอย่างน้อยสองเดือน ค่อยๆ เพิ่มความหนัก และเดินทั้งวันด้วยรองเท้าคู่ที่จะใช้จริง"
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "ปีน Kilimanjaro แบบร่วมกลุ่ม",
+    "description": "ทริปออกเดินทางตามวันที่กำหนดจาก Moshi ที่คุณร่วมปีน Kilimanjaro กับนักเดินทางคนอื่นได้: วันที่ เส้นทาง และการจองที่นั่ง"
+  },
+  "/treks": {
+    "title": "เดินป่า Mount Meru และ Ol Doinyo Lengai",
+    "description": "ทริปเดินป่าอื่นๆ กับไกด์จาก Moshi: Mount Meru 3 หรือ 4 วัน ภูเขาไฟ Ol Doinyo Lengai ที่ Lake Natron และที่ราบสูง Ngorongoro"
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "เดินป่า Mount Meru 3 วัน",
+    "description": "ทริปสั้นขึ้น Mount Meru พักกระท่อม เริ่มที่ Momella Gate ขึ้นยอดตอนกลางคืน และชมสัตว์ป่าที่ทะเลสาบ Momella กำหนดการและราคา"
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "เดินป่า Mount Meru 4 วัน",
+    "description": "สี่วันบน Mount Meru จาก Momella Gate: ชมพระอาทิตย์ขึ้นบน Socialist Peak, Little Meru เป็นทางเลือก และมีโอกาสเห็นสัตว์ระหว่างเดิน"
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "เดินป่า Ol Doinyo Lengai ที่ Lake Natron 3 วัน",
+    "description": "ทริปส่วนตัวสามวันจาก Moshi หรือ Arusha ไป Lake Natron: เดินไปน้ำตก ปีนภูเขาไฟที่ยังคุกรุ่นตอนกลางคืน และชมพระอาทิตย์ขึ้นบนยอด"
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "เดินป่า Ol Doinyo Lengai และซาฟารี 5 วัน",
+    "description": "ห้าวัน: ปีน Ol Doinyo Lengai ตอนกลางคืนที่ Lake Natron แล้วซาฟารีใน Lake Manyara National Park และปล่องภูเขาไฟ Ngorongoro"
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "เดินป่าใน Ngorongoro Conservation Area",
+    "description": "เดินป่าและซาฟารีบนที่ราบสูง Ngorongoro: หนึ่งวันในปล่องภูเขาไฟ ปีน Olmoti ลงสู่ปล่อง Empakaai และเยี่ยมหมู่บ้านมาไซ"
+  },
+  "/safaris": {
+    "title": "ซาฟารีแทนซาเนียจาก Moshi และ Arusha",
+    "description": "ซาฟารีสองถึงแปดวันใน Tarangire, Lake Manyara, Serengeti และปล่องภูเขาไฟ Ngorongoro แบบประหยัด ระดับกลาง หรือหรูหรา"
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "ซาฟารี Tarangire และ Ngorongoro 2 วัน",
+    "description": "ซาฟารีสั้นๆ จาก Moshi หรือ Arusha: ครึ่งวันใน Tarangire National Park และครึ่งวันที่ก้นปล่องภูเขาไฟ Ngorongoro"
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "ซาฟารี Lake Manyara, Ngorongoro, Tarangire 3 วัน",
+    "description": "ซาฟารีสามวัน: เต็มวันใน Lake Manyara National Park ก้นปล่องภูเขาไฟ Ngorongoro และครึ่งวันใน Tarangire กำหนดการและราคา"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "ซาฟารี Tarangire, Serengeti, Ngorongoro 4 วัน",
+    "description": "สี่วันใน Tarangire National Park เขต Seronera ใจกลาง Serengeti และปล่องภูเขาไฟ Ngorongoro กำหนดการและราคา"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "ซาฟารี Tarangire, Serengeti, Ngorongoro 5 วัน",
+    "description": "ห้าวัน รวมสองวันเต็มใน Serengeti พร้อมโอกาสชมการอพยพครั้งใหญ่ และยังมี Tarangire กับปล่องภูเขาไฟ Ngorongoro"
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "การอพยพใน Serengeti: ซาฟารีแคมปิ้ง 6 วัน",
+    "description": "ซาฟารีแคมปิ้งหกวันจาก Arusha ผ่าน Tarangire, Lake Manyara, Serengeti และปล่องภูเขาไฟ Ngorongoro สิ้นสุดที่ Kilimanjaro Airport"
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "ซาฟารี Lake Natron และ Lake Manyara 7 วัน",
+    "description": "เจ็ดวันผ่าน Tarangire, Rift Valley อันห่างไกลที่ Lake Natron, Serengeti, ปล่องภูเขาไฟ Ngorongoro และ Lake Manyara National Park"
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "การอพยพของวิลเดอบีสต์: ซาฟารี 8 วัน",
+    "description": "แปดวันจาก Tarangire ผ่านใจกลาง Serengeti ถึง Mara River ที่ฝูงสัตว์ข้ามระหว่างกลางมิถุนายนถึงกันยายน แล้วต่อด้วย Ngorongoro"
+  },
+  "/day-trips": {
+    "title": "ทริปไปเช้าเย็นกลับจาก Moshi",
+    "description": "ทริปไปเช้าเย็นกลับจาก Moshi: น้ำตก Materuni และไร่กาแฟ บ่อน้ำพุ Chemka และซาฟารีเต็มวันใน Tarangire และปล่องภูเขาไฟ Ngorongoro"
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "น้ำตก Materuni: เดินป่าวันเดียวจาก Moshi",
+    "description": "เดินกับไกด์ผ่านหมู่บ้านชาวชักกา สวนกล้วย สวนกาแฟ และป่าบนเชิงเขา Kilimanjaro ไปยังน้ำตก Materuni"
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: ทริปวันเดียวจาก Moshi",
+    "description": "หนึ่งวันที่ Chemka Hot Springs สระน้ำอุ่นใสใต้ต้นปาล์มและต้นมะเดื่อ กลางที่ราบแห้งแล้งเชิงเขา Kilimanjaro พร้อมปิกนิก"
+  },
+  "/day-trips/tarangire": {
+    "title": "ซาฟารีวันเดียวใน Tarangire National Park",
+    "description": "ซาฟารีเต็มวันใน Tarangire National Park ที่ขึ้นชื่อเรื่องต้นเบาบับและโขลงช้างขนาดใหญ่ รับส่งที่ Moshi หรือ Arusha"
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "ทริปวันเดียวสู่ปล่องภูเขาไฟ Ngorongoro",
+    "description": "เต็มวันจาก Moshi หรือ Arusha ในปล่องภูเขาไฟ Ngorongoro ซาฟารีบนพื้นปล่อง และอาหารกลางวันแบบกล่องที่จุดปิกนิก"
+  },
+  "/zanzibar": {
+    "title": "พักผ่อนริมทะเลที่ Zanzibar",
+    "description": "พักผ่อนที่ Zanzibar หลังปีนเขาหรือซาฟารี: หาดทรายปะการัง แนวปะการังสำหรับดำน้ำลึกและดำน้ำตื้น และเมืองการค้าเก่า Stone Town"
+  },
+  "/about": {
+    "title": "เกี่ยวกับ Maua Adventures บริษัทนำเที่ยวใน Moshi",
+    "description": "Maua Adventures คือบริษัทนำเที่ยวท้องถิ่นใน Moshi ที่เชิงเขา Kilimanjaro มารู้จักไกด์และทีมงานเบื้องหลังทริปของเรา"
+  },
+  "/community": {
+    "title": "การช่วยเหลือชุมชนใน Moshi",
+    "description": "เราสนับสนุนศูนย์แห่งหนึ่งใน Moshi ที่ช่วยให้เด็กกำพร้าและเด็กด้อยโอกาสได้ไปโรงเรียน คุณไปเยี่ยมหรือช่วยเหลือระหว่างการเดินทางได้อย่างไร"
+  },
+  "/travel-documents": {
+    "title": "เอกสารการเดินทางไปแทนซาเนีย",
+    "description": "หนังสือเดินทาง วีซ่า ไข้เหลือง ประกัน และเงิน: เอกสารและสิ่งที่ควรรู้ก่อนปีน Kilimanjaro หรือไปซาฟารีในแทนซาเนีย"
+  },
+  "/terms": {
+    "title": "ข้อกำหนดและเงื่อนไข",
+    "description": "การจอง เงินมัดจำ การชำระเงิน และการยกเลิกกับ Maua Adventures ทำงานอย่างไร และจะเป็นอย่างไรถ้าค่าธรรมเนียมอุทยานเปลี่ยน"
+  },
+  "/contact": {
+    "title": "ติดต่อ Maua Adventures ใน Moshi",
+    "description": "ส่งข้อความถึง Maua Adventures ทาง WhatsApp หรืออีเมล เพื่อวางแผนปีนเขา เดินป่า หรือซาฟารี สำนักงานของเราอยู่ที่ Shanti Town, Moshi"
+  },
+  "/impressum": {
+    "title": "ข้อมูลทางกฎหมาย",
+    "description": "ใครเป็นผู้ดูแลเว็บไซต์ Maua Adventures และติดต่ออย่างไร พร้อมข้อมูลที่กฎหมายกำหนด เป็นภาษาเยอรมันและภาษาอังกฤษ"
+  },
+  "/datenschutz": {
+    "title": "ความเป็นส่วนตัว",
+    "description": "เว็บไซต์ Maua Adventures ประมวลผลข้อมูลอะไร เพื่ออะไร และนานเท่าใด รวมถึงสิทธิของคุณตาม GDPR เป็นภาษาเยอรมันและภาษาอังกฤษ"
+  }
+}

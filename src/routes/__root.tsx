@@ -3,6 +3,7 @@ import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-r
 import { type ReactNode, useId } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
+import { LanguageSuggestionSlot } from "#/features/language-suggestion/suggestion-slot.tsx";
 import { textDirection } from "#/lib/locales.ts";
 import { scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { themeBootScript } from "#/lib/theme.ts";
@@ -79,6 +80,7 @@ function RootLayout() {
         </main>
         <SiteFooter />
       </div>
+      <LanguageSuggestionSlot />
     </DirectionProvider>
   );
 }

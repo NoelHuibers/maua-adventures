@@ -4,14 +4,9 @@ import { type MouseEvent, useState } from "react";
 import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "#/components/ui/popover.tsx";
 import { rememberLocale } from "#/lib/locale-cookie.ts";
 import { nativeNames, shortLabel } from "#/lib/locales.ts";
-import { cn } from "#/lib/utils.ts";
+import { cn, isPlainClick } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale, type Locale, locales, localizeHref } from "#/paraglide/runtime.js";
-
-/** A click that should open the link somewhere else (new tab, window, download) is left alone. */
-function isPlainClick(event: MouseEvent<HTMLAnchorElement>): boolean {
-  return event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
-}
 
 /**
  * The language switch in the header: a button with the language code that opens a Base UI

@@ -6,8 +6,10 @@ import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import viteReact, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
+import { contentDate, crawlerFiles } from "./scripts/seo/vite-plugin.ts";
 import { vercelOverrides } from "./src/build/static-pages.ts";
-import { legacyRoutes, localeRoutes } from "./src/build/vercel-routes.ts";
+import { headerRoutes, legacyRoutes, localeRoutes } from "./src/build/vercel-routes.ts";
+import { siteOrigin } from "./src/lib/site.ts";
 import { localizedSitePaths, sitePages } from "./src/lib/site-pages.ts";
 
 /** Libraries ship "use client" directives for RSC; they are meaningless in these bundles. */
@@ -20,9 +22,12 @@ function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => v
 /** Every page the build writes as static HTML. The list is the only source; nothing is crawled. */
 const prerenderedPaths = localizedSitePaths();
 
+const root = import.meta.dirname;
+const buildDate = new Date().toISOString().slice(0, 10);
+
 export default defineConfig({
   define: {
-    "import.meta.env.VITE_BUILD_DATE": JSON.stringify(new Date().toISOString().slice(0, 10)),
+    "import.meta.env.VITE_BUILD_DATE": JSON.stringify(buildDate),
   },
   build: {
     rolldownOptions: { onwarn },
@@ -38,11 +43,17 @@ export default defineConfig({
         config: {
           version: 3,
           overrides: vercelOverrides(prerenderedPaths),
-          routes: [...legacyRoutes(sitePages), ...localeRoutes()],
+          routes: [...headerRoutes(), ...legacyRoutes(sitePages), ...localeRoutes()],
         },
       },
     }),
     tailwindcss(),
+    crawlerFiles({
+      root,
+      origin: siteOrigin,
+      pages: sitePages,
+      lastmod: contentDate(root, buildDate),
+    }),
     tanstackStart({
       prerender: {
         enabled: true,

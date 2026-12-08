@@ -9,15 +9,15 @@ import { BookingCta } from "#/features/booking/booking-cta.tsx";
 import { BookingSheet } from "#/features/booking/booking-sheet.tsx";
 import type { BookingHandle } from "#/features/booking/booking-types.ts";
 import { IncludeLists } from "#/features/trips/include-lists.tsx";
-import { bookSearch, pageHead } from "#/lib/page-head.ts";
+import { bookSearch } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/zanzibar")({
   validateSearch: bookSearch,
   loader: () => loadZanzibar(getLocale()),
-  head: ({ loaderData }) =>
-    loaderData === undefined ? {} : pageHead(loaderData.title, loaderData.summary),
+  head: () => pageSeo("/zanzibar"),
   component: ZanzibarPage,
 });
 

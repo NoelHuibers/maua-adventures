@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Kilimanjaro e safáris a partir de Moshi | Maua Adventures",
+    "description": "Agência local em Moshi, Tanzânia: o Kilimanjaro por sete rotas, trekking no Mount Meru e no Ol Doinyo Lengai, safáris e Zanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "Escalar o Kilimanjaro: as sete rotas comparadas",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe e Northern Circuit lado a lado: dias, distância, dificuldade e preço. Saída de Moshi."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Rota Lemosho em 8 dias: subida ao Kilimanjaro",
+    "description": "O Kilimanjaro pela rota Lemosho em 8 dias: floresta, planalto de Shira, Barranco Wall e cume a partir de Barafu. A nossa escolha nesta rota."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Rota Lemosho em 7 dias: subida ao Kilimanjaro",
+    "description": "A rota Lemosho em 7 dias: início pelo oeste, mais calmo, depois o planalto de Shira e o Southern Circuit até Uhuru Peak. Roteiro e preços."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Rota Machame em 7 dias: subida ao Kilimanjaro",
+    "description": "A rota Machame em 7 dias: floresta, Lava Tower, Barranco Wall e uma noite em Karanga para aclimatar antes do cume. Roteiro e preços."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Rota Machame em 6 dias: subida ao Kilimanjaro",
+    "description": "A rota Machame em 6 dias, de Barranco direto para Barafu: a versão curta da rota mais procurada do Kilimanjaro. Roteiro e preços."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Rota Shira em 7 dias: subida ao Kilimanjaro",
+    "description": "A rota Shira em 7 dias: início no alto do planalto de Shira, a cerca de 3.600 m, depois Lava Tower e Barranco Wall até Uhuru Peak. Roteiro e preços."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Rota Umbwe em 6 dias: subida ao Kilimanjaro",
+    "description": "A rota Umbwe em 6 dias, a mais íngreme do Kilimanjaro, pelo Western Breach com uma noite na cratera do cume. Para caminhantes em boa forma."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Rota Marangu em 5 dias: o Kilimanjaro com abrigos",
+    "description": "A rota Marangu em 5 dias, a única do Kilimanjaro com abrigos em vez de tendas, subida e descida pelo Marangu Gate. Roteiro e preços."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Rota Rongai em 7 dias: subida ao Kilimanjaro",
+    "description": "A rota Rongai em 7 dias pelo nordeste tranquilo, perto da fronteira com o Quênia, com uma noite no Mawenzi Tarn e descida pela rota Marangu."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit em 9 dias: subida ao Kilimanjaro",
+    "description": "A rota mais longa do Kilimanjaro: nove dias desde o início Lemosho, a oeste, pelas encostas norte, com uma noite extra no Moir Camp."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit em 8 dias: subida ao Kilimanjaro",
+    "description": "Oito dias pelas encostas norte e tranquilas do Kilimanjaro desde o Londorossi Gate, com a subida ao cume a partir de School Hut. Roteiro e preços."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: perguntas frequentes",
+    "description": "Respostas ao que mais nos perguntam: mal da altitude, melhor época e rota, equipamento, gorjetas, guias e safáris."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Lista do que levar para o Kilimanjaro",
+    "description": "O que levar para o Kilimanjaro: roupas em camadas, botas, saco de dormir e pequenos itens, o que é essencial e o que dá para alugar em Moshi."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Preparar a subida ao Kilimanjaro",
+    "description": "Planeje a sua subida: os melhores meses, a escolha da rota, quantos dias são precisos e como treinar nos meses anteriores."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Quando escalar o Kilimanjaro",
+    "description": "O Kilimanjaro pode ser escalado o ano todo, de preferência de janeiro a março e de junho a outubro. O que esperar na estação seca e na das chuvas."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Qual rota escolher no Kilimanjaro",
+    "description": "Como as rotas do Kilimanjaro diferem em paisagem, movimento, dificuldade e aclimatação, e qual combina com o seu tempo e a sua experiência."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Quantos dias para escalar o Kilimanjaro",
+    "description": "A maioria precisa de sete a nove dias no Kilimanjaro para aclimatar bem. Por que dias a mais aumentam as suas chances de chegar ao cume."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Treino para o Kilimanjaro",
+    "description": "Caminhar é o melhor treino para o Kilimanjaro. Comece dois meses antes, aumente aos poucos e faça dias longos com as suas botas."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "Escalar o Kilimanjaro em grupo",
+    "description": "Saídas fixas a partir de Moshi para dividir a subida ao Kilimanjaro com outros viajantes: datas, rotas e como reservar um lugar."
+  },
+  "/treks": {
+    "title": "Trekking no Mount Meru e no Ol Doinyo Lengai",
+    "description": "Outros treks com guias de Moshi: o Mount Meru em 3 ou 4 dias, o vulcão Ol Doinyo Lengai no Lake Natron e as terras altas do Ngorongoro."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Trekking no Mount Meru em 3 dias",
+    "description": "Uma subida curta com abrigos ao Mount Meru desde o Momella Gate, com subida noturna ao cume e animais nos lagos Momella. Roteiro e preços."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Trekking no Mount Meru em 4 dias",
+    "description": "Quatro dias no Mount Meru desde o Momella Gate: nascer do sol no Socialist Peak, Little Meru opcional e boas chances de ver animais a pé."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Trekking no Ol Doinyo Lengai, Lake Natron, 3 dias",
+    "description": "Um trekking privado de três dias desde Moshi ou Arusha ao Lake Natron: caminhada até a cachoeira, subida noturna ao vulcão ativo e nascer do sol no topo."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Trekking no Ol Doinyo Lengai e safári, 5 dias",
+    "description": "Cinco dias: a subida noturna ao Ol Doinyo Lengai no Lake Natron e safáris no Lake Manyara National Park e na cratera do Ngorongoro."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Trekking na Ngorongoro Conservation Area",
+    "description": "Caminhadas e safári nas terras altas do Ngorongoro: um dia na cratera, o Olmoti, a descida à cratera Empakaai e uma aldeia masai."
+  },
+  "/safaris": {
+    "title": "Safáris na Tanzânia a partir de Moshi e Arusha",
+    "description": "Safáris de dois a oito dias por Tarangire, Lake Manyara, Serengeti e cratera do Ngorongoro, nas versões econômica, intermediária ou de luxo."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Safári Tarangire e Ngorongoro em 2 dias",
+    "description": "Um safári curto desde Moshi ou Arusha: meio dia no Tarangire National Park e meio dia no fundo da cratera do Ngorongoro."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Safári Lake Manyara, Ngorongoro, Tarangire: 3 dias",
+    "description": "Três dias de safári: um dia inteiro no Lake Manyara National Park, o fundo da cratera do Ngorongoro e meio dia em Tarangire."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Safári Tarangire, Serengeti, Ngorongoro: 4 dias",
+    "description": "Quatro dias pelo Tarangire National Park, a região de Seronera no Serengeti central e a cratera do Ngorongoro. Roteiro e preços."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Safári Tarangire, Serengeti, Ngorongoro: 5 dias",
+    "description": "Cinco dias com dois dias inteiros no Serengeti e a chance de ver a grande migração, além de Tarangire e do Ngorongoro."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Migração no Serengeti: safári de camping, 6 dias",
+    "description": "Um safári de camping de seis dias desde Arusha por Tarangire, Lake Manyara, Serengeti e cratera do Ngorongoro, terminando no Kilimanjaro Airport."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Safári Lake Natron e Lake Manyara em 7 dias",
+    "description": "Sete dias por Tarangire, o remoto Rift Valley no Lake Natron, o Serengeti, a cratera do Ngorongoro e o Lake Manyara National Park."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "Migração dos gnus: safári de 8 dias",
+    "description": "Oito dias de Tarangire ao Serengeti central até o Mara River, que as manadas cruzam de meados de junho a setembro, e depois o Ngorongoro."
+  },
+  "/day-trips": {
+    "title": "Passeios de um dia a partir de Moshi",
+    "description": "Passeios de um dia desde Moshi: as cachoeiras de Materuni e as fazendas de café, as fontes de Chemka e safáris em Tarangire e no Ngorongoro."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Cachoeiras de Materuni: caminhada desde Moshi",
+    "description": "Uma caminhada guiada por aldeias chagga, bananeiras, cafezais e floresta nas encostas baixas do Kilimanjaro até as cachoeiras de Materuni."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: passeio desde Moshi",
+    "description": "Um dia nas Chemka Hot Springs, uma piscina natural morna e cristalina sob palmeiras e figueiras, na planície seca ao pé do Kilimanjaro."
+  },
+  "/day-trips/tarangire": {
+    "title": "Safári de um dia no Tarangire National Park",
+    "description": "Um dia de safári no Tarangire National Park, famoso pelos baobás e grandes manadas de elefantes, com saída e volta em Moshi ou Arusha."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Um dia na cratera do Ngorongoro",
+    "description": "Um dia inteiro desde Moshi ou Arusha na cratera do Ngorongoro, com safári no fundo da cratera e almoço embalado numa área de piquenique."
+  },
+  "/zanzibar": {
+    "title": "Praia em Zanzibar",
+    "description": "Alguns dias em Zanzibar depois da subida ou do safári: praias de areia de coral, recifes para mergulho e snorkel e a cidade velha de Stone Town."
+  },
+  "/about": {
+    "title": "Sobre a Maua Adventures, agência em Moshi",
+    "description": "A Maua Adventures é uma agência local com sede em Moshi, ao pé do Kilimanjaro. Conheça os guias e a equipe por trás das nossas viagens."
+  },
+  "/community": {
+    "title": "Ação social em Moshi",
+    "description": "Apoiamos um centro em Moshi que coloca crianças vulneráveis e órfãs na escola. Como visitá-lo ou ajudar durante a sua viagem."
+  },
+  "/travel-documents": {
+    "title": "Documentos de viagem para a Tanzânia",
+    "description": "Passaporte, visto, febre amarela, seguro e dinheiro: os documentos e o essencial para subir o Kilimanjaro ou fazer um safári na Tanzânia."
+  },
+  "/terms": {
+    "title": "Termos e condições",
+    "description": "Como funcionam a reserva, o sinal, o pagamento e o cancelamento com a Maua Adventures, e o que vale se as taxas dos parques mudarem."
+  },
+  "/contact": {
+    "title": "Contato com a Maua Adventures em Moshi",
+    "description": "Escreva para a Maua Adventures por WhatsApp ou e-mail para planejar a sua subida, trekking ou safári. O nosso escritório fica em Shanti Town, Moshi."
+  },
+  "/impressum": {
+    "title": "Informações legais",
+    "description": "Quem mantém o site da Maua Adventures e como entrar em contato, em alemão e em inglês, com as informações exigidas por lei."
+  },
+  "/datenschutz": {
+    "title": "Privacidade",
+    "description": "Quais dados o site da Maua Adventures trata, para quê e por quanto tempo, e os seus direitos segundo o RGPD, em alemão e em inglês."
+  }
+}

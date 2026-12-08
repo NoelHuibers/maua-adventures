@@ -2,7 +2,9 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { loadSafaris, loadTour } from "#/content/load.ts";
 import { safaris, tourBySlug } from "#/content/tours.ts";
 import { TourPage } from "#/features/trips/tour-page.tsx";
-import { bookSearch, pageHead } from "#/lib/page-head.ts";
+import { bookSearch } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { tourGraph } from "#/lib/trip-graph.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
@@ -22,8 +24,14 @@ export const Route = createFileRoute("/safaris/$slug")({
       fallback: { inclusions: section.inclusions, exclusions: section.exclusions },
     };
   },
-  head: ({ loaderData }) =>
-    loaderData === undefined ? {} : pageHead(loaderData.text.title, loaderData.text.summary),
+  head: ({ loaderData }) => {
+    const tour = loaderData === undefined ? undefined : tourBySlug(safaris, loaderData.slug);
+    if (tour === undefined || loaderData === undefined) {
+      return {};
+    }
+    const path = `/safaris/${tour.slug}`;
+    return pageSeo(path, tourGraph(path, tour, loaderData.text));
+  },
   component: TourRoute,
 });
 

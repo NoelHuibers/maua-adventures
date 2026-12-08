@@ -72,7 +72,8 @@ it("the panel lists all 20 languages, marks the current one and closes on Escape
 }) => {
   await page.goto("/fr");
   await openLanguagePanel(page, "Langue");
-  const links = page.locator("a[hreflang]");
+  // Scoped to the panel: the language suggestion note links with hreflang too.
+  const links = page.getByRole("dialog").locator("a[hreflang]");
   await expect(links).toHaveCount(20);
   await expect(page.getByRole("link", { name: "Français" })).toHaveAttribute(
     "aria-current",
@@ -141,16 +142,15 @@ for (const [path, label] of [
 }
 
 it.describe("language redirect", () => {
-  it("sends a first visit to the browser's language", async ({ request }) => {
-    const response = await request.get("/", {
+  it("serves the page asked for whatever the browser's language", async ({ request }) => {
+    const response = await request.get("/kilimanjaro", {
       headers: { "accept-language": "pl-PL,pl;q=0.9,en;q=0.5" },
       maxRedirects: 0,
     });
-    expect(response.status()).toBe(302);
-    expect(response.headers()["location"]).toBe("/pl");
+    expect(response.status()).toBe(200);
   });
 
-  it("prefers the language cookie", async ({ request }) => {
+  it("follows a language picked before", async ({ request }) => {
     const response = await request.get("/?a=1", {
       headers: { "accept-language": "de", cookie: "maua-locale=ko" },
       maxRedirects: 0,

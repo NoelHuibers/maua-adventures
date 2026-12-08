@@ -2,8 +2,10 @@ import { describe, expect, it } from "vitest";
 import { locales } from "#/paraglide/runtime.js";
 import {
   isSiteLocale,
+  localeOfRange,
   nativeNames,
   ogLocales,
+  preferredLocale,
   prefixLocale,
   scriptFonts,
   shortLabel,
@@ -86,5 +88,35 @@ describe("isSiteLocale", () => {
     expect(isSiteLocale("zh-Hant")).toBe(true);
     expect(isSiteLocale("sw")).toBe(false);
     expect(isSiteLocale(undefined)).toBe(false);
+  });
+});
+
+describe("localeOfRange", () => {
+  it("maps a language tag to a site locale", () => {
+    expect(localeOfRange("de-AT")).toBe("de");
+    expect(localeOfRange("pt-PT")).toBe("pt");
+    expect(localeOfRange("EN-gb")).toBe("en");
+    expect(localeOfRange("zh-Hant")).toBe("zh-Hant");
+    expect(localeOfRange("zh-TW")).toBe("zh-Hant");
+    expect(localeOfRange("zh-HK")).toBe("zh-Hant");
+    expect(localeOfRange("zh-CN")).toBe("zh");
+    expect(localeOfRange("zh")).toBe("zh");
+  });
+
+  it("finds nothing for languages the site does not have", () => {
+    expect(localeOfRange("sw")).toBeUndefined();
+    expect(localeOfRange("*")).toBeUndefined();
+  });
+});
+
+describe("preferredLocale", () => {
+  it("takes the first language the site has", () => {
+    expect(preferredLocale(["sw-TZ", "de-DE", "en"])).toBe("de");
+    expect(preferredLocale(["en-GB", "de"])).toBe("en");
+  });
+
+  it("finds nothing when the site has none of them", () => {
+    expect(preferredLocale(["sw", "am"])).toBeUndefined();
+    expect(preferredLocale([])).toBeUndefined();
   });
 });

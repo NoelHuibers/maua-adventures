@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "从Moshi出发的Kilimanjaro登山与游猎 | Maua Adventures",
+    "description": "坦桑尼亚Moshi的本地旅行社：七条路线攀登Kilimanjaro，Mount Meru和Ol Doinyo Lengai徒步，游猎之旅，以及Zanzibar海岛度假。"
+  },
+  "/kilimanjaro": {
+    "title": "攀登Kilimanjaro：七条路线对比",
+    "description": "Lemosho、Machame、Marangu、Rongai、Shira、Umbwe和Northern Circuit并排对比：天数、距离、难度和价格。所有行程都从Moshi出发。"
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Lemosho Route 8天：攀登Kilimanjaro",
+    "description": "8天走Lemosho Route攀登Kilimanjaro：雨林、Shira高原、Barranco Wall，再从Barafu冲顶。这是我们在这条路线上最推荐的行程。"
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Lemosho Route 7天：攀登Kilimanjaro",
+    "description": "Lemosho Route 7天行程：从安静的西侧出发，经Shira高原和Southern Circuit登上Uhuru Peak。查看每日行程和价格。"
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Machame Route 7天：攀登Kilimanjaro",
+    "description": "Machame Route 7天行程：穿过森林、Lava Tower和Barranco Wall，冲顶前在Karanga多住一晚适应海拔。查看每日行程和价格。"
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Machame Route 6天：攀登Kilimanjaro",
+    "description": "Machame Route 6天行程，从Barranco直接前往Barafu，是Kilimanjaro最热门路线的较短版本。查看每日行程和价格。"
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Shira Route 7天：攀登Kilimanjaro",
+    "description": "Shira Route 7天行程：从海拔约3600米的Shira高原起步，再经Lava Tower和Barranco Wall登上Uhuru Peak。查看行程和价格。"
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Umbwe Route 6天：攀登Kilimanjaro",
+    "description": "Umbwe Route 6天行程，是Kilimanjaro最陡的路线，经Western Breach登顶，并在山顶火山口内住一晚。适合体能好、有经验的徒步者。"
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Marangu Route 5天：住小屋登Kilimanjaro",
+    "description": "Marangu Route 5天行程，是Kilimanjaro唯一住小屋而不是帐篷的路线，从Marangu Gate上山并原路下山。查看每日行程和价格。"
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Rongai Route 7天：攀登Kilimanjaro",
+    "description": "Rongai Route 7天行程，从靠近肯尼亚边境、安静的东北侧上山，在Mawenzi Tarn住一晚，再沿Marangu Route下山。"
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit 9天：攀登Kilimanjaro",
+    "description": "Kilimanjaro最长的路线：从西边的Lemosho起点出发，绕行北坡九天，并在Moir Camp多住一晚，适应海拔更充分。"
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit 8天：攀登Kilimanjaro",
+    "description": "从Londorossi Gate出发，在Kilimanjaro安静的北坡上走八天，最后从School Hut冲顶。查看这条北线的每日行程和价格。"
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro登山常见问题",
+    "description": "解答登山者最常问我们的问题：如何应对高原反应、最佳季节和路线、需要哪些装备、小费给多少、向导，以及登山前后的游猎安排。"
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Kilimanjaro登山装备清单",
+    "description": "攀登Kilimanjaro要带什么：分层穿着的衣物、登山鞋、睡袋和小物件，哪些是必备的，哪些可以在Moshi租到。"
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Kilimanjaro登山行前准备",
+    "description": "规划您的Kilimanjaro登山之旅：一年中最适合的月份、如何选择路线、一共需要几天，以及出发前几个月该怎样训练身体。"
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "攀登Kilimanjaro的最佳季节",
+    "description": "Kilimanjaro全年都可攀登，最好的时间是1月至3月和6月至10月。了解旱季和雨季山上的天气与路况。"
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Kilimanjaro路线怎么选",
+    "description": "Kilimanjaro各条路线在风景、人流、难度和高海拔适应上有什么不同，哪一条最适合您的时间和登山经验。"
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "攀登Kilimanjaro需要几天",
+    "description": "大多数人需要在Kilimanjaro上待七到九天才能充分适应海拔。为什么多走几天能明显提高登顶的成功率。"
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Kilimanjaro登山体能训练",
+    "description": "徒步是攀登Kilimanjaro最好的训练。至少提前两个月开始，循序渐进地增加强度，并穿着登山时要穿的鞋走上一整天。"
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "参团攀登Kilimanjaro",
+    "description": "从Moshi出发、日期固定的拼团行程，可以和其他旅行者一起攀登Kilimanjaro。查看出发日期、路线和预订名额的方式。"
+  },
+  "/treks": {
+    "title": "Mount Meru与Ol Doinyo Lengai徒步",
+    "description": "由Moshi向导带领的其他徒步行程：3天或4天的Mount Meru、Lake Natron旁的Ol Doinyo Lengai火山，以及Ngorongoro高地。"
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Mount Meru徒步 3天",
+    "description": "从Momella Gate出发、住山间小屋的Mount Meru短途登山，夜间冲顶，还能在Momella湖区看到野生动物。查看行程和价格。"
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Mount Meru徒步 4天",
+    "description": "从Momella Gate出发的Mount Meru四天行程：在Socialist Peak看日出，可选登Little Meru，步行途中很有机会遇到野生动物。"
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Lake Natron的Ol Doinyo Lengai徒步 3天",
+    "description": "从Moshi或Arusha前往Lake Natron的三天私人行程：步行到瀑布，夜里攀登活火山，并在山顶迎接日出。"
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai徒步与游猎 5天",
+    "description": "五天行程：在Lake Natron夜登Ol Doinyo Lengai，随后在Lake Manyara National Park和Ngorongoro火山口游猎。"
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Ngorongoro Conservation Area徒步",
+    "description": "在Ngorongoro高地徒步和游猎：在火山口里待一天，登Olmoti，下到Empakaai火山口，并拜访一个马赛村庄。"
+  },
+  "/safaris": {
+    "title": "从Moshi和Arusha出发的坦桑尼亚游猎",
+    "description": "两到八天的游猎之旅，游览Tarangire、Lake Manyara、Serengeti和Ngorongoro火山口，可选经济型、中档或豪华型。"
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Tarangire与Ngorongoro游猎 2天",
+    "description": "从Moshi或Arusha出发的短途游猎：在Tarangire National Park游猎半天，再到Ngorongoro火山口底部游猎半天。"
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Lake Manyara、Ngorongoro、Tarangire游猎 3天",
+    "description": "三天游猎：在Lake Manyara National Park待一整天，下到Ngorongoro火山口底部，再在Tarangire游猎半天。查看行程和价格。"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Tarangire、Serengeti、Ngorongoro游猎 4天",
+    "description": "四天游览Tarangire National Park、Serengeti中部的Seronera地区和Ngorongoro火山口。查看每日行程和价格。"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Tarangire、Serengeti、Ngorongoro游猎 5天",
+    "description": "五天行程，其中两整天在Serengeti，有机会看到动物大迁徙，另外还游览Tarangire和Ngorongoro火山口。"
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Serengeti大迁徙：露营游猎 6天",
+    "description": "从Arusha出发的六天露营游猎，途经Tarangire、Lake Manyara、Serengeti和Ngorongoro火山口，在Kilimanjaro Airport结束。"
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Lake Natron与Lake Manyara游猎 7天",
+    "description": "七天游览Tarangire、Lake Natron旁偏远的Rift Valley、Serengeti、Ngorongoro火山口和Lake Manyara National Park。"
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "角马大迁徙：游猎 8天",
+    "description": "八天从Tarangire经Serengeti中部前往Mara River，每年6月中旬到9月角马群在这里渡河，最后游览Ngorongoro。"
+  },
+  "/day-trips": {
+    "title": "Moshi出发的一日游",
+    "description": "从Moshi出发的一日游：Materuni瀑布和咖啡农场、Chemka温泉，以及在Tarangire和Ngorongoro火山口的全天游猎。"
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Materuni瀑布：Moshi出发的一日徒步",
+    "description": "由向导带领，穿过Kilimanjaro山脚的查加族村庄、香蕉园、咖啡园和森林，一路走到Materuni瀑布。"
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs：Moshi出发的一日游",
+    "description": "在Chemka Hot Springs度过一天：Kilimanjaro脚下干燥平原上一汪温暖清澈的泉水，四周是棕榈树和无花果树，还有野餐。"
+  },
+  "/day-trips/tarangire": {
+    "title": "Tarangire National Park一日游猎",
+    "description": "在以猴面包树和大象群闻名的Tarangire National Park全天游猎，含Moshi或Arusha的接送服务。"
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Ngorongoro火山口一日游",
+    "description": "从Moshi或Arusha出发，在Ngorongoro火山口待上一整天，在火山口底部游猎，并在野餐点享用打包午餐。"
+  },
+  "/zanzibar": {
+    "title": "Zanzibar海滩度假",
+    "description": "登山或游猎之后到Zanzibar放松：珊瑚沙海滩、适合潜水和浮潜的珊瑚礁，以及古老的贸易城市Stone Town。"
+  },
+  "/about": {
+    "title": "关于Maua Adventures：Moshi的本地旅行社",
+    "description": "Maua Adventures是一家扎根于Kilimanjaro脚下Moshi的本地旅行社。认识为我们每一次旅程付出的向导和团队。"
+  },
+  "/community": {
+    "title": "Moshi社区支持",
+    "description": "我们资助Moshi的一家中心，帮助弱势儿童和孤儿上学。了解旅途中如何前去参观，或者以其他方式提供帮助。"
+  },
+  "/travel-documents": {
+    "title": "坦桑尼亚旅行证件",
+    "description": "护照、签证、黄热病疫苗证明、保险和钱：在坦桑尼亚攀登Kilimanjaro或参加游猎所需的证件和须知。"
+  },
+  "/terms": {
+    "title": "条款与条件",
+    "description": "Maua Adventures的预订、定金、付款和取消是如何进行的，以及国家公园收费变动时如何处理。"
+  },
+  "/contact": {
+    "title": "联系Moshi的Maua Adventures",
+    "description": "通过WhatsApp或电子邮件联系Maua Adventures，规划您的登山、徒步或游猎行程。我们的办公室位于Moshi的Shanti Town。"
+  },
+  "/impressum": {
+    "title": "法律声明",
+    "description": "谁在运营Maua Adventures网站、如何与其联系，以及法律要求公布的信息，提供德语和英语两个版本。"
+  },
+  "/datenschutz": {
+    "title": "隐私政策",
+    "description": "Maua Adventures网站处理哪些数据、用于什么目的、保存多久，以及您在GDPR下享有的权利，提供德语和英语两个版本。"
+  }
+}

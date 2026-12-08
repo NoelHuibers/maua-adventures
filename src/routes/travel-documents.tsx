@@ -3,13 +3,12 @@ import { container } from "#/components/layout.ts";
 import { PageHeader } from "#/components/page-header.tsx";
 import { Prose } from "#/components/prose.tsx";
 import { loadTravelDocuments } from "#/content/load.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/travel-documents")({
   loader: () => loadTravelDocuments(getLocale()),
-  head: ({ loaderData }) =>
-    loaderData === undefined ? {} : pageHead(loaderData.title, loaderData.summary),
+  head: () => pageSeo("/travel-documents"),
   component: TravelDocumentsPage,
 });
 

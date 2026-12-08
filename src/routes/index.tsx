@@ -1,10 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { pageSeo } from "#/lib/seo.ts";
 import { m } from "#/paraglide/messages.js";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [{ title: m.site_name() }, { name: "description", content: m.home_meta_description() }],
-  }),
+  head: () => pageSeo("/"),
   component: Home,
 });
 

@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Moshi’den Kilimanjaro ve safari turları | Maua Adventures",
+    "description": "Moshi, Tanzanya’da yerel tur operatörü: yedi rotadan Kilimanjaro, Mount Meru ve Ol Doinyo Lengai yürüyüşleri, safariler ve Zanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "Kilimanjaro tırmanışı: yedi rotanın karşılaştırması",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe ve Northern Circuit yan yana: gün, mesafe, zorluk ve fiyat. Her tur Moshi’den başlar."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "8 günde Lemosho Route: Kilimanjaro tırmanışı",
+    "description": "8 günde Lemosho Route ile Kilimanjaro: yağmur ormanı, Shira Platosu, Barranco Wall ve Barafu’dan zirve. Bu rotada önerdiğimiz program."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "7 günde Lemosho Route: Kilimanjaro tırmanışı",
+    "description": "7 günde Lemosho Route: sakin batı yakasından başlangıç, ardından Shira Platosu ve Southern Circuit üzerinden Uhuru Peak. Program ve fiyatlar."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "7 günde Machame Route: Kilimanjaro tırmanışı",
+    "description": "7 günde Machame Route: orman, Lava Tower, Barranco Wall ve zirveden önce uyum için Karanga’da bir gece. Program ve fiyatlar."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "6 günde Machame Route: Kilimanjaro tırmanışı",
+    "description": "6 günde Machame Route, Barranco’dan doğrudan Barafu’ya: Kilimanjaro’nun en kalabalık rotasının kısa hali. Program ve fiyatlar."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "7 günde Shira Route: Kilimanjaro tırmanışı",
+    "description": "7 günde Shira Route: Shira Platosu’nda yaklaşık 3.600 m’den başlangıç, ardından Lava Tower ve Barranco Wall üzerinden Uhuru Peak. Program ve fiyatlar."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "6 günde Umbwe Route: Kilimanjaro tırmanışı",
+    "description": "6 günde Umbwe Route, Kilimanjaro’nun en dik yolu: Western Breach üzerinden zirve kraterinde bir gece. Formda ve deneyimli yürüyüşçüler için."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "5 günde Marangu Route: kulübelerle Kilimanjaro",
+    "description": "5 günde Marangu Route, çadır yerine kulübede kalınan tek Kilimanjaro rotası; çıkış ve iniş Marangu Gate’ten. Program ve fiyatlar."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "7 günde Rongai Route: Kilimanjaro tırmanışı",
+    "description": "7 günde Rongai Route: Kenya sınırına yakın sakin kuzeydoğudan çıkış, Mawenzi Tarn’da bir gece ve Marangu Route üzerinden iniş."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "9 günde Northern Circuit: Kilimanjaro tırmanışı",
+    "description": "Kilimanjaro’nun en uzun rotası: batıdaki Lemosho başlangıcından kuzey yamaçları dolaşan dokuz gün, Moir Camp’te fazladan bir gece ile."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "8 günde Northern Circuit: Kilimanjaro tırmanışı",
+    "description": "Londorossi Gate’ten Kilimanjaro’nun sakin kuzey yamaçlarında sekiz gün, zirve tırmanışı School Hut’tan. Program ve fiyatlar."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: sık sorulan sorular",
+    "description": "En sık sorulan sorulara yanıtlar: yükseklik hastalığı, en iyi zaman ve rota, ekipman, bahşiş, rehberler ve safariler."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Kilimanjaro için eşya listesi",
+    "description": "Kilimanjaro için ne götürmeli: katmanlı giysiler, botlar, uyku tulumu ve küçük eşyalar; neyin şart olduğu ve Moshi’de neyin kiralanabildiği."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Kilimanjaro tırmanışına hazırlık",
+    "description": "Tırmanışınızı planlayın: en iyi aylar, rota seçimi, kaç güne ihtiyacınız olduğu ve önceki aylarda nasıl antrenman yapacağınız."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Kilimanjaro’ya ne zaman tırmanılır",
+    "description": "Kilimanjaro’ya yıl boyunca tırmanılabilir; en iyisi ocak–mart ve haziran–ekim arası. Kurak ve yağmurlu mevsimde sizi neler bekliyor."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Hangi Kilimanjaro rotası size uygun",
+    "description": "Kilimanjaro rotalarının manzara, kalabalık, zorluk ve uyum açısından farkları ve hangisinin zamanınıza ve deneyiminize uyduğu."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Kilimanjaro için kaç gün gerekir",
+    "description": "Çoğu kişinin iyi uyum sağlamak için Kilimanjaro’da yedi ila dokuz güne ihtiyacı vardır. Fazladan günlerin zirve şansınızı neden artırdığı."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Kilimanjaro için antrenman",
+    "description": "Kilimanjaro için en iyi antrenman yürüyüştür. En az iki ay önce başlayın, yavaş yavaş artırın ve kendi botlarınızla uzun günler yürüyün."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "Kilimanjaro’ya grupla tırmanın",
+    "description": "Kilimanjaro tırmanışını başka gezginlerle paylaşmak için Moshi’den katılabileceğiniz sabit tarihli turlar: tarihler, rotalar ve yer ayırtma."
+  },
+  "/treks": {
+    "title": "Mount Meru ve Ol Doinyo Lengai yürüyüşleri",
+    "description": "Moshi’li rehberlerle diğer yürüyüşler: 3 veya 4 günde Mount Meru, Lake Natron’daki Ol Doinyo Lengai yanardağı ve Ngorongoro yaylaları."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "3 günde Mount Meru yürüyüşü",
+    "description": "Momella Gate’ten kulübelerde konaklamalı kısa bir Mount Meru tırmanışı; gece zirve çıkışı ve Momella göllerinde yaban hayatı. Program ve fiyatlar."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "4 günde Mount Meru yürüyüşü",
+    "description": "Momella Gate’ten Mount Meru’da dört gün: Socialist Peak’te gün doğumu, isteğe bağlı Little Meru ve yürürken yaban hayatı görme şansı."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Lake Natron’da Ol Doinyo Lengai yürüyüşü, 3 gün",
+    "description": "Moshi veya Arusha’dan Lake Natron’a üç günlük özel tur: şelaleye yürüyüş, aktif yanardağa gece tırmanışı ve zirvede gün doğumu."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai yürüyüşü ve safari, 5 gün",
+    "description": "Beş gün: Lake Natron’da Ol Doinyo Lengai’ye gece tırmanışı, ardından Lake Manyara National Park ve Ngorongoro Krateri’nde safari."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Ngorongoro Conservation Area’da yürüyüş",
+    "description": "Ngorongoro yaylalarında yürüyüş ve safari: kraterde bir gün, Olmoti tırmanışı, Empakaai Krateri’ne iniş ve bir Masai köyü ziyareti."
+  },
+  "/safaris": {
+    "title": "Moshi ve Arusha’dan Tanzanya safarileri",
+    "description": "Tarangire, Lake Manyara, Serengeti ve Ngorongoro Krateri’nde iki ila sekiz günlük safariler; ekonomik, orta sınıf veya lüks."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "2 günde Tarangire ve Ngorongoro safarisi",
+    "description": "Moshi veya Arusha’dan kısa bir safari: Tarangire National Park’ta yarım gün ve Ngorongoro Krateri’nin tabanında yarım gün."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "3 günde Lake Manyara, Ngorongoro, Tarangire",
+    "description": "Üç gün safari: Lake Manyara National Park’ta tam bir gün, Ngorongoro Krateri’nin tabanı ve Tarangire’de yarım gün. Program ve fiyatlar."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "4 günde Tarangire, Serengeti, Ngorongoro safarisi",
+    "description": "Tarangire National Park, orta Serengeti’deki Seronera bölgesi ve Ngorongoro Krateri’nde dört gün. Program ve fiyatlar."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "5 günde Tarangire, Serengeti, Ngorongoro safarisi",
+    "description": "Serengeti’de iki tam gün ve büyük göçü görme şansıyla beş gün; ayrıca Tarangire ve Ngorongoro Krateri. Program ve fiyatlar."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Serengeti göçü: 6 günlük kamp safarisi",
+    "description": "Arusha’dan Tarangire, Lake Manyara, Serengeti ve Ngorongoro Krateri’ne altı günlük kamp safarisi; dönüş Kilimanjaro Airport’ta."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "7 günde Lake Natron ve Lake Manyara safarisi",
+    "description": "Tarangire, Lake Natron’daki ıssız Rift Valley, Serengeti, Ngorongoro Krateri ve Lake Manyara National Park’ta yedi gün."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "Gnu göçü: 8 günlük safari",
+    "description": "Tarangire’den orta Serengeti’ye ve sürülerin haziran ortasından eylüle kadar geçtiği Mara River’a sekiz gün, ardından Ngorongoro."
+  },
+  "/day-trips": {
+    "title": "Moshi’den günübirlik geziler",
+    "description": "Moshi’den günübirlik geziler: Materuni şelaleleri ve kahve çiftlikleri, Chemka kaplıcaları, Tarangire ve Ngorongoro’da tam gün safari."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Materuni şelaleleri: Moshi’den yürüyüş",
+    "description": "Kilimanjaro’nun alt yamaçlarında Chagga köyleri, muz ve kahve bahçeleri ve ormandan geçerek Materuni şelalelerine rehberli yürüyüş."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: Moshi’den günübirlik gezi",
+    "description": "Kilimanjaro’nun eteklerindeki kurak ovada, palmiye ve incir ağaçları altında berrak ve ılık bir havuz olan Chemka Hot Springs’te piknikli bir gün."
+  },
+  "/day-trips/tarangire": {
+    "title": "Tarangire National Park’ta günübirlik safari",
+    "description": "Baobabları ve büyük fil sürüleriyle bilinen Tarangire National Park’ta tam gün safari; Moshi veya Arusha’dan alış ve dönüş dahil."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Ngorongoro Krateri’ne günübirlik gezi",
+    "description": "Moshi veya Arusha’dan Ngorongoro Krateri’nde tam bir gün: krater tabanında safari ve piknik alanında paket öğle yemeği."
+  },
+  "/zanzibar": {
+    "title": "Zanzibar’da plaj tatili",
+    "description": "Tırmanış ya da safariden sonra Zanzibar’da dinlenin: mercan kumlu plajlar, dalış ve şnorkel için resifler ve eski ticaret kenti Stone Town."
+  },
+  "/about": {
+    "title": "Hakkımızda: Moshi’de Maua Adventures",
+    "description": "Maua Adventures, Kilimanjaro’nun eteğindeki Moshi’de yerleşik yerel bir tur operatörüdür. Turlarımızın arkasındaki rehberler ve ekiple tanışın."
+  },
+  "/community": {
+    "title": "Moshi’de toplumsal destek",
+    "description": "Moshi’de korunmaya muhtaç ve yetim çocukları okula gönderen bir merkezi destekliyoruz. Seyahatinizde merkezi ziyaret edebilir ya da yardım edebilirsiniz."
+  },
+  "/travel-documents": {
+    "title": "Tanzanya için seyahat belgeleri",
+    "description": "Pasaport, vize, sarı humma, sigorta ve para: Tanzanya’da Kilimanjaro tırmanışı veya safari için gereken belgeler ve bilmeniz gerekenler."
+  },
+  "/terms": {
+    "title": "Şartlar ve koşullar",
+    "description": "Maua Adventures’ta rezervasyon, ön ödeme, ödeme ve iptalin nasıl işlediği ve park ücretleri değişirse ne olacağı."
+  },
+  "/contact": {
+    "title": "Moshi’de Maua Adventures ile iletişim",
+    "description": "Tırmanışınızı, yürüyüşünüzü veya safarinizi planlamak için Maua Adventures’a WhatsApp ya da e-posta ile yazın. Ofisimiz Shanti Town, Moshi’de."
+  },
+  "/impressum": {
+    "title": "Künye",
+    "description": "Maua Adventures web sitesini kimin işlettiği ve kendisine nasıl ulaşılacağı; yasal olarak gereken bilgiler, Almanca ve İngilizce."
+  },
+  "/datenschutz": {
+    "title": "Gizlilik",
+    "description": "Maua Adventures web sitesinin hangi verileri, ne amaçla ve ne kadar süre işlediği ve GDPR kapsamındaki haklarınız; Almanca ve İngilizce."
+  }
+}

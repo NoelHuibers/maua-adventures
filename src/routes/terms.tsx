@@ -2,13 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader, PageSection } from "#/components/page-header.tsx";
 import { Prose } from "#/components/prose.tsx";
 import { loadTerms } from "#/content/load.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/terms")({
   loader: () => loadTerms(getLocale()),
-  head: ({ loaderData }) =>
-    loaderData === undefined ? {} : pageHead(loaderData.title, loaderData.summary),
+  head: () => pageSeo("/terms"),
   component: TermsPage,
 });
 

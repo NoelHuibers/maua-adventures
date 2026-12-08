@@ -3,7 +3,9 @@ import { climbBySlug } from "#/content/kilimanjaro/climbs.ts";
 import { loadClimb, loadKilimanjaro } from "#/content/load.ts";
 import { ClimbPage } from "#/features/kilimanjaro/climb-page.tsx";
 import { climbLabel } from "#/features/kilimanjaro/labels.ts";
-import { bookSearch, pageHead } from "#/lib/page-head.ts";
+import { bookSearch } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { climbGraph } from "#/lib/trip-graph.ts";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/kilimanjaro/$slug")({
@@ -20,11 +22,11 @@ export const Route = createFileRoute("/kilimanjaro/$slug")({
     ]);
     return { slug: climb.slug, text, shared };
   },
-  head: ({ loaderData }) => {
-    const climb = loaderData === undefined ? undefined : climbBySlug(loaderData.slug);
-    return climb === undefined || loaderData === undefined
+  head: ({ params }) => {
+    const climb = climbBySlug(params.slug);
+    return climb === undefined
       ? {}
-      : pageHead(climbLabel(getLocale(), climb), loaderData.text.summary);
+      : pageSeo(`/kilimanjaro/${climb.slug}`, climbGraph(climb, climbLabel(getLocale(), climb)));
   },
   component: ClimbRoute,
 });

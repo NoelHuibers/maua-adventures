@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Moshi発のKilimanjaro登山とサファリ | Maua Adventures",
+    "description": "タンザニアのMoshiにある地元のツアー会社です。7つのルートでのKilimanjaro登山、Mount MeruとOl Doinyo Lengaiのトレッキング、サファリ、Zanzibarをご案内します。"
+  },
+  "/kilimanjaro": {
+    "title": "Kilimanjaro登山：7つのルートを比較",
+    "description": "Lemosho、Machame、Marangu、Rongai、Shira、Umbwe、Northern Circuitを日数、距離、難易度、料金で比較。どのツアーもMoshiから出発します。"
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Lemosho Route 8日間：Kilimanjaro登山",
+    "description": "Lemosho RouteでKilimanjaroへ8日間。熱帯雨林、Shira高原、Barranco Wallを経て、Barafuから山頂を目指します。このルートで私たちが一番おすすめする日程です。"
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Lemosho Route 7日間：Kilimanjaro登山",
+    "description": "Lemosho Routeの7日間プラン。静かな西側から歩き始め、Shira高原とSouthern Circuitを通ってUhuru Peakへ。日程と料金をご紹介します。"
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Machame Route 7日間：Kilimanjaro登山",
+    "description": "Machame Routeの7日間プラン。森林、Lava Tower、Barranco Wallを越え、山頂の前にKarangaで一泊して高度に順応します。日程と料金はこちら。"
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Machame Route 6日間：Kilimanjaro登山",
+    "description": "Machame Routeの6日間プラン。BarrancoからBarafuへ直接進む、Kilimanjaroで最も人気のあるルートの短縮版です。日程と料金はこちら。"
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Shira Route 7日間：Kilimanjaro登山",
+    "description": "Shira Routeの7日間プラン。標高約3,600 mのShira高原から歩き始め、Lava TowerとBarranco Wallを経てUhuru Peakへ。日程と料金はこちら。"
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Umbwe Route 6日間：Kilimanjaro登山",
+    "description": "Kilimanjaroで最も急なUmbwe Routeの6日間プラン。Western Breachを登り、山頂のクレーター内で一泊します。体力と経験のある方向けです。"
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Marangu Route 5日間：山小屋泊のKilimanjaro",
+    "description": "Marangu Routeの5日間プラン。テントではなく山小屋に泊まるKilimanjaro唯一のルートで、Marangu Gateから登り、同じ道を下ります。"
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Rongai Route 7日間：Kilimanjaro登山",
+    "description": "ケニア国境に近い静かな北東側から登るRongai Routeの7日間プラン。Mawenzi Tarnで一泊し、Marangu Routeを下山します。日程と料金はこちら。"
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit 9日間：Kilimanjaro登山",
+    "description": "Kilimanjaroで最も長いルート。西側のLemosho登山口から北斜面を回る9日間で、Moir Campでもう一泊して高度に順応します。"
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit 8日間：Kilimanjaro登山",
+    "description": "Londorossi Gateから静かな北斜面を歩く8日間。School Hutから山頂を目指します。Kilimanjaroの北側を歩くプランの日程と料金です。"
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro登山のよくある質問",
+    "description": "登山者からよくいただく質問にお答えします。高山病、ベストシーズンとルート選び、装備、チップ、ガイド、サファリについて。"
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Kilimanjaro登山の持ち物リスト",
+    "description": "Kilimanjaroに持っていくもの。重ね着できる服、登山靴、寝袋、小物類など、必携品とMoshiでレンタルできるものをまとめました。"
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Kilimanjaro登山の準備",
+    "description": "登山の計画に必要なこと。ベストシーズン、ルートの選び方、必要な日数、出発前の数か月間のトレーニング方法をご紹介します。"
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Kilimanjaro登山のベストシーズン",
+    "description": "Kilimanjaroは一年中登れますが、おすすめは1月から3月と6月から10月です。乾季と雨季に山でどんな天気になるかを解説します。"
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Kilimanjaroのルートの選び方",
+    "description": "Kilimanjaroの各ルートは景色、混雑、難易度、高度順応のしやすさが違います。日程や経験に合ったルートを選ぶポイントを解説します。"
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Kilimanjaro登山に必要な日数",
+    "description": "ほとんどの方は、しっかり高度に順応するためにKilimanjaroで7日から9日が必要です。日数を増やすと登頂の可能性が上がる理由を説明します。"
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Kilimanjaro登山のためのトレーニング",
+    "description": "Kilimanjaroに向けた一番のトレーニングは歩くことです。少なくとも2か月前から始め、少しずつ負荷を上げ、本番の靴で長い距離を歩きましょう。"
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "グループでKilimanjaroに登る",
+    "description": "Moshi発の出発日が決まったツアーに参加して、ほかの旅行者と一緒にKilimanjaroに登れます。出発日、ルート、席の予約方法をご案内します。"
+  },
+  "/treks": {
+    "title": "Mount MeruとOl Doinyo Lengaiのトレッキング",
+    "description": "Moshiのガイドと行くKilimanjaro以外のトレッキング。3日間または4日間のMount Meru、Lake NatronのOl Doinyo Lengai火山、Ngorongoroの高地。"
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Mount Meruトレッキング 3日間",
+    "description": "Momella Gateから山小屋に泊まって登る短いMount Meru登山。夜に山頂を目指し、Momellaの湖では野生動物にも出会えます。日程と料金はこちら。"
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Mount Meruトレッキング 4日間",
+    "description": "Momella Gateから登るMount Meruの4日間。Socialist Peakで日の出を見て、希望すればLittle Meruにも登れます。歩きながら野生動物に会えることも。"
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Lake NatronのOl Doinyo Lengaiトレッキング 3日間",
+    "description": "MoshiまたはArushaからLake Natronへ行く3日間のプライベートツアー。滝までのハイキング、活火山の夜間登山、山頂での日の出が楽しめます。"
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengaiトレッキングとサファリ 5日間",
+    "description": "Lake NatronでOl Doinyo Lengaiに夜間登山し、そのあとLake Manyara National ParkとNgorongoroクレーターでサファリを楽しむ5日間です。"
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Ngorongoro Conservation Areaのトレッキング",
+    "description": "Ngorongoro高地でのウォーキングとサファリ。クレーターで一日過ごし、Olmotiに登り、Empakaaiクレーターへ下り、マサイの村を訪ねます。"
+  },
+  "/safaris": {
+    "title": "Moshi・Arusha発のタンザニアサファリ",
+    "description": "Tarangire、Lake Manyara、Serengeti、Ngorongoroクレーターを巡る2日間から8日間のサファリ。エコノミー、スタンダード、ラグジュアリーから選べます。"
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Tarangire・Ngorongoroサファリ 2日間",
+    "description": "MoshiまたはArusha発の短いサファリ。Tarangire National Parkで半日、Ngorongoroクレーターの底で半日、野生動物を探します。"
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Lake Manyara・Ngorongoro・Tarangire 3日間",
+    "description": "3日間のサファリ。Lake Manyara National Parkで丸一日、Ngorongoroクレーターの底、そしてTarangireで半日過ごします。日程と料金はこちら。"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Tarangire・Serengeti・Ngorongoroサファリ 4日間",
+    "description": "Tarangire National Park、Serengeti中央部のSeroneraエリア、Ngorongoroクレーターを巡る4日間のサファリです。日程と料金はこちら。"
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Tarangire・Serengeti・Ngorongoroサファリ 5日間",
+    "description": "Serengetiで丸2日過ごし、大移動に出会えるチャンスもある5日間。TarangireとNgorongoroクレーターも訪れます。日程と料金はこちら。"
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Serengetiの大移動：キャンプサファリ 6日間",
+    "description": "Arusha発、Tarangire、Lake Manyara、Serengeti、Ngorongoroクレーターを巡る6日間のキャンプサファリ。Kilimanjaro Airportで解散します。"
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Lake Natron・Lake Manyaraサファリ 7日間",
+    "description": "Tarangire、Lake Natron周辺の人里離れたRift Valley、Serengeti、Ngorongoroクレーター、Lake Manyara National Parkを巡る7日間です。"
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "ヌーの大移動：サファリ 8日間",
+    "description": "TarangireからSerengeti中央部を経てMara Riverへ。6月中旬から9月に群れが川を渡る場所を訪れ、最後にNgorongoroへ向かう8日間です。"
+  },
+  "/day-trips": {
+    "title": "Moshi発の日帰りツアー",
+    "description": "Moshi発の日帰りツアー。Materuniの滝とコーヒー農園、Chemkaの温泉、TarangireとNgorongoroクレーターでの終日サファリがあります。"
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Materuniの滝：Moshi発の日帰りハイキング",
+    "description": "Kilimanjaroのふもとで、チャガ族の村、バナナとコーヒーの畑、森を抜けてMateruniの滝まで歩くガイド付きハイキングです。"
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs：Moshi発の日帰りツアー",
+    "description": "Kilimanjaroのふもとの乾いた平野にあるChemka Hot Springsで過ごす一日。ヤシとイチジクの木陰の、温かく澄んだ泉でピクニックも楽しめます。"
+  },
+  "/day-trips/tarangire": {
+    "title": "Tarangire National Park日帰りサファリ",
+    "description": "バオバブの木とゾウの大きな群れで知られるTarangire National Parkで終日サファリ。MoshiまたはArushaでの送迎付きです。"
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Ngorongoroクレーター日帰りツアー",
+    "description": "MoshiまたはArushaからNgorongoroクレーターへ行く一日ツアー。クレーターの底でサファリをし、ピクニックサイトでお弁当を食べます。"
+  },
+  "/zanzibar": {
+    "title": "Zanzibarでビーチ休暇",
+    "description": "登山やサファリのあとはZanzibarでのんびり。サンゴ砂のビーチ、ダイビングやシュノーケリングができるリーフ、古い交易の町Stone Townが待っています。"
+  },
+  "/about": {
+    "title": "Maua Adventuresについて：Moshiのツアー会社",
+    "description": "Maua Adventuresは、Kilimanjaroのふもとの町Moshiを拠点とする地元のツアー会社です。私たちの旅を支えるガイドとチームをご紹介します。"
+  },
+  "/community": {
+    "title": "Moshiでの地域支援",
+    "description": "Moshiで、弱い立場の子どもや孤児が学校に通えるよう支えているセンターを支援しています。旅行中の訪問方法や支援の方法をご案内します。"
+  },
+  "/travel-documents": {
+    "title": "タンザニアの渡航書類",
+    "description": "パスポート、ビザ、黄熱病の証明書、保険、お金。タンザニアでKilimanjaro登山やサファリをするために必要な書類と知っておきたいことです。"
+  },
+  "/terms": {
+    "title": "利用規約",
+    "description": "Maua Adventuresでの予約、手付金、支払い、キャンセルの流れと、国立公園の入園料が変わった場合の扱いについて説明します。"
+  },
+  "/contact": {
+    "title": "Maua Adventures（Moshi）へのお問い合わせ",
+    "description": "登山、トレッキング、サファリの計画は、WhatsAppまたはメールでMaua Adventuresにご連絡ください。オフィスはMoshiのShanti Townにあります。"
+  },
+  "/impressum": {
+    "title": "運営者情報",
+    "description": "Maua Adventuresのウェブサイトを運営している人と連絡方法、そして法律で求められる情報をドイツ語と英語で掲載しています。"
+  },
+  "/datenschutz": {
+    "title": "プライバシー",
+    "description": "Maua Adventuresのウェブサイトがどんなデータを、何のために、どれくらいの期間扱うか、そしてGDPRに基づくあなたの権利をドイツ語と英語で説明します。"
+  }
+}
