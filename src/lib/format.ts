@@ -42,11 +42,12 @@ export function formatHours(locale: string, [min, max]: readonly [number, number
   return min === max ? format.format(min) : format.formatRange(min, max);
 }
 
-/** A calendar date from an ISO day such as 2027-01-06: "6 January 2027". */
+/** A calendar date from an ISO day such as 2027-01-06: "6 January 2027" (British, like the texts). */
 export function formatDate(locale: string, isoDay: string): string {
-  return new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" }).format(
-    new Date(`${isoDay}T00:00:00Z`),
-  );
+  return new Intl.DateTimeFormat(locale === "en" ? "en-GB" : locale, {
+    dateStyle: "long",
+    timeZone: "UTC",
+  }).format(new Date(`${isoDay}T00:00:00Z`));
 }
 
 /** A group-size range: "1", "2–3", "6+". */
