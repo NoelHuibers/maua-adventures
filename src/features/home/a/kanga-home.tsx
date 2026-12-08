@@ -29,7 +29,7 @@ function Cloth({
   readonly children: ReactNode;
 }) {
   return (
-    <section className="kanga-cloth" id={id}>
+    <section className="kanga-cloth render-near-view" id={id}>
       <header className="kanga-cloth-head">
         <h2 className="mx-auto flex max-w-6xl flex-col gap-2 px-4 sm:px-6">
           <span className="heading text-[clamp(1.8rem,1.1rem+3vw,3.6rem)]" lang="sw">
@@ -122,7 +122,7 @@ export function KangaHome({ text }: { readonly text: HomeText }) {
       <Cloth gloss={m.kanga_before_gloss()} saying={sayings.before}>
         <PlanIndex />
       </Cloth>
-      <section className="kanga-ask">
+      <section className="kanga-ask render-near-view">
         <HomeEnquiry
           className="mx-auto max-w-6xl"
           heading={

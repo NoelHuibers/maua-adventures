@@ -69,7 +69,7 @@ const iconClass = "footer-icon size-5 shrink-0";
  */
 export function SiteFooter() {
   return (
-    <footer className="site-footer relative mt-auto">
+    <footer className="site-footer render-near-view relative mt-auto">
       <Pindo edge="top" />
       <div className="footer-grid mx-auto max-w-6xl px-4 sm:px-6">
         <div className="footer-brand">
