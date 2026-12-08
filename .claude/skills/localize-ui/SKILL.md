@@ -44,8 +44,8 @@ Visitors are customers of a tour company. Polite, warm, never stiff.
 | id | Anda (capital A); names in Latin script |
 | vi | bạn; quý khách only in the booking form (`booking_*`) and on legal pages; route is *cung đường*, *cung* before a name |
 | th | polite, without gendered particles (ครับ/ค่ะ); *คุณ* only where needed; a space around Latin names (*ปีน Kilimanjaro และซาฟารี*) |
-| ja | です・ます |
-| ko | 합니다체 for sentences, nouns for labels |
+| ja | です・ます without honorific chains (no *いたします*, *させていただきます*); no *あなた*; full-width 、。「」（）, no space between Japanese and a Latin name (*Moshi発*, *Lemoshoルート*); names in Latin script |
+| ko | 합니다체 for sentences, *-세요* / *-해 주세요* for requests (not *-십시오*), nouns for labels; particles follow the name's pronunciation (*Kilimanjaro를*, *Kibo Hut으로*); names in Latin script |
 | zh, zh-Hant | 您 |
 
 ## Rules

@@ -1,0 +1,15 @@
+{
+  "intro": "저희와 함께 오를 수 있는 산은 Kilimanjaro만이 아닙니다. 탄자니아에서 두 번째로 높은 Mount Meru를 트레킹하거나, Lake Natron 위로 솟은 활화산 Ol Doinyo Lengai에 오르거나, Ngorongoro Conservation Area에서 하이킹을 할 수 있습니다.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru는 높이 4,566m로 탄자니아에서 두 번째, 아프리카에서 다섯 번째로 높은 산입니다. 약 25만 년 전 거대한 화산 폭발로 동쪽 사면이 날아가면서 오늘날 보이는 말굽 모양의 분화구가 생겼습니다. 풍경과 달라지는 식생 외에도, 이 트레킹은 워킹 사파리이기도 합니다.\n\n가는 길에 기린, 버펄로, 개코원숭이, 코끼리, 영양, 콜로부스원숭이를 볼 수 있습니다. 울창한 열대우림이 히스와 황야, 그리고 마지막으로 고산 사막으로 바뀌면서 동물은 줄어들고 풍경이 주인공이 됩니다. 트레킹 내내 무장한 공원 레인저가 함께 걷습니다."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai는 마사이어로 “신의 산”이라는 뜻입니다. 이 성층화산의 정상은 해발 2,962m로, 탄자니아에서 유일하게 공식 인정된 활화산이자 세계 유일의 카보내타이트 화산의 분화구를 바로 내려다봅니다. 1883년부터 분화가 기록되어 왔습니다. 가장 큰 분화 때는 북서쪽 케냐 국경 근처, 100km 떨어진 Loliondo까지 화산재가 날아갔습니다.\n\n산은 탄자니아 북부, 리프트 밸리의 Lake Natron 바로 남쪽에 있습니다. 이곳은 마사이 땅의 한가운데이며, 마사이족은 이 산을 신성하게 여깁니다. 정상에서는 북쪽으로 뜨겁고 헐벗은 Lake Natron의 소금 평원이 내려다보입니다. 남쪽으로는 분화구 고원과 Ngorongoro Conservation Area, 동쪽으로는 Kilimanjaro, 서쪽으로는 숲이 덮인 리프트 밸리 절벽이 있습니다."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "탄자니아 북부의 Ngorongoro Conservation Area는 유네스코 세계유산이자 Serengeti 생태계의 일부로, 초원과 화구호, 화산 봉우리가 있습니다. Ngorongoro 분화구에서 하루 사파리를 하는 것 외에도 Olmoti 화산을 오르거나, 플라밍고가 모이는 Empakaai 분화구의 호수까지 걸어 내려가거나, 마을을 찾아 마사이 문화를 배울 수 있습니다."
+  }
+}

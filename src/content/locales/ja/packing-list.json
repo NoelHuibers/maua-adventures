@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaroは赤道から南にわずか3度の位置にありますが、天気は標高によって大きく変わります。日中は晴れて蒸し暑いこともあれば、高い所では日が沈む前から気温が氷点下をかなり下回ることもあります。初日は軽い服装で十分ですが、山頂アタックの日には、持っている服をすべて重ね着してもまだ寒いと感じる登山者がたくさんいます。\n\nこのリストはKilimanjaroとMount Meruのどちらにも使えます。ほとんどの装備はタンザニアの登山用品店で借りられますが、いちばん快適に過ごすには自分の装備を持ってくることをおすすめします。このリストは目安です。登山が確定したら、詳しいチェックリストをお送りします。\n\nダッフルバッグはポーターが運びます。中身を含めて15 kg（32 lb）以下にしてください。下山後に着る清潔な服など、余分な荷物はMoshiのホテルに預けておけます。",
+  "categories": [
+    {
+      "title": "機能性ウェア",
+      "items": [
+        {
+          "name": "防水透湿ジャケット（フード付き）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "保温ジャケット（化繊またはダウン）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "ソフトジャケット（フリースまたはソフトシェル）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "長袖シャツ（軽量、吸汗速乾素材）",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "半袖シャツ（軽量、吸汗速乾素材）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "防水透湿パンツ（サイドジッパー付きがおすすめ）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "トレッキングパンツ（ショートパンツにもなるタイプがおすすめ）",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "フリースパンツ",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "ショートパンツ",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "タイツ・長袖アンダーウェア（吸汗速乾素材がおすすめ）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "下着（吸汗速乾素材がおすすめ）",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "スポーツブラ（女性）",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "小物",
+      "items": [
+        {
+          "name": "サングラスまたはゴーグル",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "防水ザックカバー",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "ポンチョ（雨季用）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "水筒（Nalgene、32 ozがおすすめ）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "ハイドレーションパック（CamelBakタイプ）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "タオル（軽量、速乾）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "夜にテントの外へ出なくて済むよう、尿用ボトル（強くおすすめ）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "装備を濡らさず分けて収納するための、さまざまなサイズのスタッフバッグまたはドライバッグ",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "その他",
+      "items": [
+        {
+          "name": "洗面用具",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "処方薬",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "日焼け止め",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "リップクリーム",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "DEET入りの虫よけ",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "救急セット",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "手指消毒剤",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "トイレットペーパー",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "ウェットティッシュ（おすすめ）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "軽くて高カロリー、エネルギー補給になる行動食",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "旅の記録用の小さなノートと鉛筆",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "カメラ（予備バッテリー付き）",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "足回り",
+      "items": [
+        {
+          "name": "登山靴（暖かく、防水で、履き慣らしたもの。予備の靴ひもも）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "キャンプで履くスニーカー",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "厚手の靴下（ウールまたは化繊）",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "インナーソックス（薄手でぴったりした化繊製。靴擦れを防ぐため靴下の下に履く）",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "防水ゲイター（スパッツ）",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "装備",
+      "items": [
+        {
+          "name": "暖かい4シーズン用の寝袋",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "保温性を高める寝袋用インナーシーツ",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "スリーピングマット（自動膨張式またはクローズドセルフォーム。Maranguルートでは不要）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "トレッキングポール（強くおすすめ）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "ヘッドランプ（予備の電池付き）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "ポーターが装備を運ぶためのダッフルバッグ",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "身の回り品を自分で持つためのデイパック",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "書類",
+      "items": [
+        {
+          "name": "ツアーの領収書",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "パスポート",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "ビザ",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "予防接種証明書",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "保険の書類",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "帽子類",
+      "items": [
+        {
+          "name": "日よけ用のつば付き帽子",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "防寒用のニット帽",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "顔を覆うバラクラバ（目出し帽）",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "バンダナ",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "手袋類",
+      "items": [
+        {
+          "name": "暖かい手袋（防水がおすすめ）",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "保温性を高めるため手袋の下にはめる、薄手の化繊インナーグローブ",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

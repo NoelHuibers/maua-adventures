@@ -1,0 +1,21 @@
+{
+  "title": "Tarangire, Ngorongoro 사파리 2일",
+  "summary": "Moshi나 Arusha에서 출발하는 짧은 사파리로, Tarangire National Park에서 반나절 게임 드라이브를 하고 Ngorongoro 분화구 바닥에서 반나절을 보냅니다.",
+  "overview": "이 짧은 사파리는 이틀 동안 국립공원 두 곳을 둘러봅니다. 도착한 날 밤을 보낸 뒤 Tarangire National Park로 가서 반나절 게임 드라이브를 하고, Mto wa Mbu나 Karatu에서 하룻밤 묵습니다.\n\n다음 날 아침에는 Ngorongoro 분화구 가장자리에 들렀다가 분화구 바닥으로 내려가 반나절 게임 드라이브를 합니다. 코뿔소와 사자를 볼 가능성이 높으며, 그 뒤 Moshi로 돌아갑니다.",
+  "days": {
+    "1": {
+      "title": "도착과 공항 픽업",
+      "text": "운전기사가 공항에서 맞이해 롯지로 모셔다 드립니다. 롯지에서 여행에 필요한 모든 정보를 안내받고, 저녁을 먹고 하룻밤 묵습니다.",
+      "stay": "Moshi 또는 Arusha"
+    },
+    "2": {
+      "title": "Moshi 또는 Arusha → Tarangire National Park",
+      "text": "이른 아침 식사 후 Moshi나 Arusha에서 Tarangire National Park로 갑니다. 마르지 않는 Tarangire강 주변에는 많은 동물이 모여듭니다. 공원에서 반나절 게임 드라이브를 하고 피크닉 점심을 먹은 뒤, 늦은 오후에 Mto wa Mbu나 Karatu의 캠프로 이동해 저녁을 먹고 하룻밤 묵습니다.",
+      "stay": "Mto wa Mbu 또는 Karatu"
+    },
+    "3": {
+      "title": "Ngorongoro 분화구와 Moshi 귀환",
+      "text": "이른 아침 식사 후 Mto wa Mbu나 Karatu에서 Ngorongoro Conservation Area를 지나 이동합니다. 분화구 가장자리에 들러 경치를 즐긴 뒤 분화구 바닥으로 내려가 반나절 게임 드라이브를 합니다.\n\nNgorongoro는 희귀한 코뿔소와, 갈기가 검은 사자를 포함한 사자 무리를 볼 수 있는 세계에서 몇 안 되는 곳 중 하나입니다. 표범, 하마, 플라밍고, 영양, 작은 포유류 등 다른 동물과 새도 많이 볼 수 있을 것입니다. 점심 후 Moshi로 돌아갑니다."
+    }
+  }
+}

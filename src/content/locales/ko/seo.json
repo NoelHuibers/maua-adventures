@@ -5,39 +5,39 @@
   },
   "/kilimanjaro": {
     "title": "Kilimanjaro 등반: 7개 루트 비교",
-    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe, Northern Circuit를 일수, 거리, 난이도, 가격으로 비교합니다. 모든 투어는 Moshi에서 출발합니다."
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe, Northern Circuit을 일수, 거리, 난이도, 가격으로 비교합니다. 모든 투어는 Moshi에서 출발합니다."
   },
   "/kilimanjaro/lemosho-8-days": {
-    "title": "Lemosho Route 8일: Kilimanjaro 등반",
-    "description": "Lemosho Route로 오르는 8일 Kilimanjaro 등반. 열대우림, Shira 고원, Barranco Wall을 지나 Barafu에서 정상에 오릅니다. 이 루트에서 가장 추천하는 일정입니다."
+    "title": "Lemosho 루트 8일: Kilimanjaro 등반",
+    "description": "Lemosho 루트로 오르는 8일 Kilimanjaro 등반. 열대우림, Shira 고원, Barranco Wall을 지나 Barafu에서 정상에 오릅니다. 이 루트에서 가장 추천하는 일정입니다."
   },
   "/kilimanjaro/lemosho-7-days": {
-    "title": "Lemosho Route 7일: Kilimanjaro 등반",
-    "description": "Lemosho Route 7일 일정. 조용한 서쪽에서 출발해 Shira 고원과 Southern Circuit를 거쳐 Uhuru Peak에 오릅니다. 일정과 가격을 확인하세요."
+    "title": "Lemosho 루트 7일: Kilimanjaro 등반",
+    "description": "Lemosho 루트 7일 일정. 조용한 서쪽에서 출발해 Shira 고원과 Southern Circuit을 거쳐 Uhuru Peak에 오릅니다. 일정과 가격을 확인하세요."
   },
   "/kilimanjaro/machame-7-days": {
-    "title": "Machame Route 7일: Kilimanjaro 등반",
-    "description": "Machame Route 7일 일정. 숲, Lava Tower, Barranco Wall을 지나 정상 전에 Karanga에서 하룻밤 묵으며 고도에 적응합니다. 일정과 가격 안내."
+    "title": "Machame 루트 7일: Kilimanjaro 등반",
+    "description": "Machame 루트 7일 일정. 숲, Lava Tower, Barranco Wall을 지나 정상 전에 Karanga에서 하룻밤 묵으며 고도에 적응합니다. 일정과 가격 안내."
   },
   "/kilimanjaro/machame-6-days": {
-    "title": "Machame Route 6일: Kilimanjaro 등반",
-    "description": "Machame Route 6일 일정. Barranco에서 Barafu로 바로 이어지는, Kilimanjaro에서 가장 인기 있는 루트의 짧은 버전입니다. 일정과 가격 안내."
+    "title": "Machame 루트 6일: Kilimanjaro 등반",
+    "description": "Machame 루트 6일 일정. Barranco에서 Barafu로 바로 이어지는, Kilimanjaro에서 가장 인기 있는 루트의 짧은 버전입니다. 일정과 가격 안내."
   },
   "/kilimanjaro/shira-7-days": {
-    "title": "Shira Route 7일: Kilimanjaro 등반",
-    "description": "Shira Route 7일 일정. 해발 약 3,600 m의 Shira 고원에서 출발해 Lava Tower와 Barranco Wall을 거쳐 Uhuru Peak에 오릅니다. 일정과 가격 안내."
+    "title": "Shira 루트 7일: Kilimanjaro 등반",
+    "description": "Shira 루트 7일 일정. 해발 약 3,600m의 Shira 고원에서 출발해 Lava Tower와 Barranco Wall을 거쳐 Uhuru Peak에 오릅니다. 일정과 가격 안내."
   },
   "/kilimanjaro/umbwe-6-days": {
-    "title": "Umbwe Route 6일: Kilimanjaro 등반",
-    "description": "Kilimanjaro에서 가장 가파른 Umbwe Route 6일 일정. Western Breach로 올라 정상 분화구에서 하룻밤을 보냅니다. 체력과 경험이 있는 분께 맞습니다."
+    "title": "Umbwe 루트 6일: Kilimanjaro 등반",
+    "description": "Kilimanjaro에서 가장 가파른 Umbwe 루트 6일 일정. Western Breach로 올라 정상 분화구에서 하룻밤을 보냅니다. 체력과 경험이 있는 분께 맞습니다."
   },
   "/kilimanjaro/marangu-5-days": {
-    "title": "Marangu Route 5일: 산장에서 묵는 Kilimanjaro",
-    "description": "Marangu Route 5일 일정. 텐트 대신 산장에서 묵는 Kilimanjaro의 유일한 루트로, Marangu Gate에서 오르고 같은 길로 내려옵니다. 일정과 가격 안내."
+    "title": "Marangu 루트 5일: 산장에서 묵는 Kilimanjaro",
+    "description": "Marangu 루트 5일 일정. 텐트 대신 산장에서 묵는 Kilimanjaro의 유일한 루트로, Marangu Gate에서 오르고 같은 길로 내려옵니다. 일정과 가격 안내."
   },
   "/kilimanjaro/rongai-7-days": {
-    "title": "Rongai Route 7일: Kilimanjaro 등반",
-    "description": "케냐 국경 가까운 조용한 북동쪽에서 오르는 Rongai Route 7일 일정. Mawenzi Tarn에서 하룻밤 묵고 Marangu Route로 하산합니다."
+    "title": "Rongai 루트 7일: Kilimanjaro 등반",
+    "description": "케냐 국경 가까운 조용한 북동쪽에서 오르는 Rongai 루트 7일 일정. Mawenzi Tarn에서 하룻밤 묵고 Marangu 루트로 하산합니다."
   },
   "/kilimanjaro/northern-circuit-9-days": {
     "title": "Northern Circuit 9일: Kilimanjaro 등반",
@@ -129,7 +129,7 @@
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "Lake Natron·Lake Manyara 사파리 7일",
-    "description": "Tarangire, Lake Natron 주변의 외딴 Rift Valley, Serengeti, Ngorongoro 분화구, Lake Manyara National Park를 도는 7일 일정입니다."
+    "description": "Tarangire, Lake Natron 주변의 외딴 리프트 밸리, Serengeti, Ngorongoro 분화구, Lake Manyara National Park를 도는 7일 일정입니다."
   },
   "/safaris/wildebeest-migration-8-days": {
     "title": "누 대이동 사파리 8일",

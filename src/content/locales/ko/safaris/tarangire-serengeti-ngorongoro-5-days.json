@@ -1,0 +1,35 @@
+{
+  "title": "Tarangire, Serengeti, Ngorongoro 사파리 5일",
+  "summary": "Tarangire National Park, 대이동을 볼 기회가 있는 Serengeti에서의 이틀, Ngorongoro 분화구를 도는 5일 사파리입니다.",
+  "overview": "이 사파리는 바오밥 나무와 코끼리로 유명한 Tarangire National Park에서 시작합니다. 그곳에서 Ngorongoro 고원을 넘어 Serengeti 중부의 Seronera 지역으로 가서 하루 종일 게임 드라이브를 하며, 시기에 따라 대이동을 볼 기회도 있습니다.\n\nSerengeti에서 마지막 아침을 보낸 뒤 Ngorongoro Conservation Area로 이동합니다. 마지막 날에는 Ngorongoro 분화구로 내려가며, 운이 좋으면 몇 시간 만에 빅 파이브를 모두 볼 수 있습니다.",
+  "days": {
+    "1": {
+      "title": "도착과 공항 픽업",
+      "text": "운전기사가 공항에서 맞이해 롯지로 모셔다 드립니다. 롯지에서 여행에 필요한 모든 정보를 안내받고, 저녁을 먹고 하룻밤 묵습니다.",
+      "stay": "Moshi 또는 Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "오전 7시에 Moshi나 Arusha의 호텔에서 픽업해 Tarangire National Park로 가서 첫 게임 드라이브를 합니다. 바오밥 나무, 대형 포유류, 다양한 새로 유명한 공원이며, 코끼리 밀도가 탄자니아에서 가장 높은 곳 중 하나입니다. 게임 드라이브 후 캠프장이나 롯지로 가서 하룻밤 묵습니다."
+    },
+    "3": {
+      "title": "Tarangire → Serengeti",
+      "text": "아침 식사 후 Karatu의 푸른 고원 농장과 Ngorongoro Conservation Area를 지나 Serengeti National Park로 향합니다. 고원을 뒤로하고 Serengeti로 내려가면 끝없는 평원이 지평선까지 펼쳐집니다.\n\n목적지는 공원 한가운데에 있는, 야생동물이 가장 풍부한 서식지 중 하나인 Seronera 지역입니다. Seronera강은 귀중한 물줄기여서 Serengeti에 사는 동물 대부분이 이 지역으로 모여듭니다. 점심에 맞춰 도착해 오후 게임 드라이브를 하고 캠프장이나 롯지로 가서 하룻밤 묵습니다.",
+      "stay": "Serengeti 중부"
+    },
+    "4": {
+      "title": "Serengeti에서 보내는 하루",
+      "text": "아침 식사 후 하루 종일 Serengeti National Park에서 게임 드라이브를 하며, 도중에 피크닉 점심을 먹습니다. 시기에 따라 수십만 마리의 누, 얼룩말, 톰슨가젤이 움직이는 대이동을 볼 수도 있습니다.\n\n10월과 11월의 짧은 우기에는 무리가 보통 케냐의 Maasai Mara에서 Serengeti 북서부를 거쳐 남쪽 평원으로 이동합니다. 4월, 5월, 6월의 긴 우기가 지나면 Serengeti 서부와 북서부를 거쳐 천천히 돌아갑니다. 강수량이 해마다 달라서 이동 시기와 경로도 해마다 바뀔 수 있습니다.\n\n가이드는 동물과 가장 잘 볼 수 있는 자리를 찾기 위해 최선을 다합니다. 대이동은 포식자도 끌어들이니, 운이 좋으면 사냥 장면을 볼 수도 있습니다.",
+      "stay": "Serengeti 중부"
+    },
+    "5": {
+      "title": "Serengeti → Ngorongoro",
+      "text": "새벽은 야생동물을 보기 좋은 시간이라 일찍 일어나 아침 게임 드라이브에 나섭니다. 캠프로 돌아와 아침을 먹고 다시 게임 드라이브를 떠납니다. Seronera 지역에서는 사자와 표범, 치타 같은 포식자 가까이에 누와 얼룩말이 있는 모습을 자주 봅니다. 피크닉 점심 후 Ngorongoro Conservation Area로 이동해 하룻밤 묵습니다.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Ngorongoro 분화구와 Moshi 귀환",
+      "text": "이른 아침 식사 후 가파르고 좁은 길을 따라 분화구 안으로 내려갑니다. 비탈은 숲으로 덮여 있지만, 풍경은 곧 사바나로 탁 트입니다. 운이 조금 따르면 몇 시간 만에 빅 파이브(사자, 코끼리, 버펄로, 코뿔소, 표범)를 볼 수 있습니다. 혹멧돼지, 누, 얼룩말, 하마와 이 지역에 사는 500종이 넘는 새 가운데 일부도 볼 수 있을 것입니다. 오전 동안 동물을 관찰하고 피크닉 점심을 먹은 뒤, 이른 오후에 분화구를 나와 Moshi나 Arusha로 돌아가 이른 저녁에 도착합니다."
+    }
+  }
+}

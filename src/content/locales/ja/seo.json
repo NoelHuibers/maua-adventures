@@ -8,36 +8,36 @@
     "description": "Lemosho、Machame、Marangu、Rongai、Shira、Umbwe、Northern Circuitを日数、距離、難易度、料金で比較。どのツアーもMoshiから出発します。"
   },
   "/kilimanjaro/lemosho-8-days": {
-    "title": "Lemosho Route 8日間：Kilimanjaro登山",
-    "description": "Lemosho RouteでKilimanjaroへ8日間。熱帯雨林、Shira高原、Barranco Wallを経て、Barafuから山頂を目指します。このルートで私たちが一番おすすめする日程です。"
+    "title": "Lemoshoルート 8日間：Kilimanjaro登山",
+    "description": "LemoshoルートでKilimanjaroへ8日間。熱帯雨林、Shira高原、Barranco Wallを経て、Barafuから山頂を目指します。このルートで私たちが一番おすすめする日程です。"
   },
   "/kilimanjaro/lemosho-7-days": {
-    "title": "Lemosho Route 7日間：Kilimanjaro登山",
-    "description": "Lemosho Routeの7日間プラン。静かな西側から歩き始め、Shira高原とSouthern Circuitを通ってUhuru Peakへ。日程と料金をご紹介します。"
+    "title": "Lemoshoルート 7日間：Kilimanjaro登山",
+    "description": "Lemoshoルートの7日間プラン。静かな西側から歩き始め、Shira高原とSouthern Circuitを通ってUhuru Peakへ。日程と料金をご紹介します。"
   },
   "/kilimanjaro/machame-7-days": {
-    "title": "Machame Route 7日間：Kilimanjaro登山",
-    "description": "Machame Routeの7日間プラン。森林、Lava Tower、Barranco Wallを越え、山頂の前にKarangaで一泊して高度に順応します。日程と料金はこちら。"
+    "title": "Machameルート 7日間：Kilimanjaro登山",
+    "description": "Machameルートの7日間プラン。森林、Lava Tower、Barranco Wallを越え、山頂の前にKarangaで一泊して高度に順応します。日程と料金はこちら。"
   },
   "/kilimanjaro/machame-6-days": {
-    "title": "Machame Route 6日間：Kilimanjaro登山",
-    "description": "Machame Routeの6日間プラン。BarrancoからBarafuへ直接進む、Kilimanjaroで最も人気のあるルートの短縮版です。日程と料金はこちら。"
+    "title": "Machameルート 6日間：Kilimanjaro登山",
+    "description": "Machameルートの6日間プラン。BarrancoからBarafuへ直接進む、Kilimanjaroで最も人気のあるルートの短縮版です。日程と料金はこちら。"
   },
   "/kilimanjaro/shira-7-days": {
-    "title": "Shira Route 7日間：Kilimanjaro登山",
-    "description": "Shira Routeの7日間プラン。標高約3,600 mのShira高原から歩き始め、Lava TowerとBarranco Wallを経てUhuru Peakへ。日程と料金はこちら。"
+    "title": "Shiraルート 7日間：Kilimanjaro登山",
+    "description": "Shiraルートの7日間プラン。標高約3,600 mのShira高原から歩き始め、Lava TowerとBarranco Wallを経てUhuru Peakへ。日程と料金はこちら。"
   },
   "/kilimanjaro/umbwe-6-days": {
-    "title": "Umbwe Route 6日間：Kilimanjaro登山",
-    "description": "Kilimanjaroで最も急なUmbwe Routeの6日間プラン。Western Breachを登り、山頂のクレーター内で一泊します。体力と経験のある方向けです。"
+    "title": "Umbweルート 6日間：Kilimanjaro登山",
+    "description": "Kilimanjaroで最も急なUmbweルートの6日間プラン。Western Breachを登り、山頂のクレーター内で一泊します。体力と経験のある方向けです。"
   },
   "/kilimanjaro/marangu-5-days": {
-    "title": "Marangu Route 5日間：山小屋泊のKilimanjaro",
-    "description": "Marangu Routeの5日間プラン。テントではなく山小屋に泊まるKilimanjaro唯一のルートで、Marangu Gateから登り、同じ道を下ります。"
+    "title": "Maranguルート 5日間：山小屋泊のKilimanjaro",
+    "description": "Maranguルートの5日間プラン。テントではなく山小屋に泊まるKilimanjaro唯一のルートで、Marangu Gateから登り、同じ道を下ります。"
   },
   "/kilimanjaro/rongai-7-days": {
-    "title": "Rongai Route 7日間：Kilimanjaro登山",
-    "description": "ケニア国境に近い静かな北東側から登るRongai Routeの7日間プラン。Mawenzi Tarnで一泊し、Marangu Routeを下山します。日程と料金はこちら。"
+    "title": "Rongaiルート 7日間：Kilimanjaro登山",
+    "description": "ケニア国境に近い静かな北東側から登るRongaiルートの7日間プラン。Mawenzi Tarnで一泊し、Maranguルートを下山します。日程と料金はこちら。"
   },
   "/kilimanjaro/northern-circuit-9-days": {
     "title": "Northern Circuit 9日間：Kilimanjaro登山",
@@ -85,7 +85,7 @@
   },
   "/treks/mount-meru-3-days": {
     "title": "Mount Meruトレッキング 3日間",
-    "description": "Momella Gateから山小屋に泊まって登る短いMount Meru登山。夜に山頂を目指し、Momellaの湖では野生動物にも出会えます。日程と料金はこちら。"
+    "description": "Momella Gateから山小屋に泊まって登る短いMount Meru登山。夜に山頂を目指し、Momella湖群では野生動物にも出会えます。日程と料金はこちら。"
   },
   "/treks/mount-meru-4-days": {
     "title": "Mount Meruトレッキング 4日間",
@@ -101,7 +101,7 @@
   },
   "/treks/ngorongoro-conservation-area": {
     "title": "Ngorongoro Conservation Areaのトレッキング",
-    "description": "Ngorongoro高地でのウォーキングとサファリ。クレーターで一日過ごし、Olmotiに登り、Empakaaiクレーターへ下り、マサイの村を訪ねます。"
+    "description": "Ngorongoro高地でのウォーキングとサファリ。クレーターで一日過ごし、Olmotiに登り、Empakaaiクレーターへ下り、マサイ族の村を訪ねます。"
   },
   "/safaris": {
     "title": "Moshi・Arusha発のタンザニアサファリ",
@@ -129,7 +129,7 @@
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "Lake Natron・Lake Manyaraサファリ 7日間",
-    "description": "Tarangire、Lake Natron周辺の人里離れたRift Valley、Serengeti、Ngorongoroクレーター、Lake Manyara National Parkを巡る7日間です。"
+    "description": "Tarangire、Lake Natron周辺の人里離れた大地溝帯、Serengeti、Ngorongoroクレーター、Lake Manyara National Parkを巡る7日間です。"
   },
   "/safaris/wildebeest-migration-8-days": {
     "title": "ヌーの大移動：サファリ 8日間",
@@ -185,6 +185,6 @@
   },
   "/datenschutz": {
     "title": "プライバシー",
-    "description": "Maua Adventuresのウェブサイトがどんなデータを、何のために、どれくらいの期間扱うか、そしてGDPRに基づくあなたの権利をドイツ語と英語で説明します。"
+    "description": "Maua Adventuresのウェブサイトがどんなデータを、何のために、どれくらいの期間扱うか、そしてGDPRに基づく利用者の権利をドイツ語と英語で説明します。"
   }
 }

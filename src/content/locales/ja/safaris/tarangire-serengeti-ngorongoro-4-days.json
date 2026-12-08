@@ -1,0 +1,31 @@
+{
+  "title": "Tarangire・Serengeti・Ngorongoroサファリ 4日間",
+  "summary": "Tarangire National Park、Serengeti中央部のSeroneraエリア、Ngorongoroクレーターを巡る4日間のサファリです。",
+  "overview": "タンザニア北部で特に有名な3つの国立公園を訪れるサファリです。バオバブの木とゾウで有名なTarangire National Parkから始め、Ngorongoro高地を越えて、Serengeti中央部のSeroneraエリアへ向かいます。公園内でも特に野生動物の多い地域です。\n\nSerengetiで朝のゲームドライブをしたあと、Ngorongoro Conservation Areaへ移動します。最終日はNgorongoroクレーターへ下ります。運がよければ、数時間でビッグファイブをすべて見ることができます。",
+  "days": {
+    "1": {
+      "title": "到着と空港でのお迎え",
+      "text": "ドライバーが空港でお迎えし、ロッジまでお送りします。ロッジで旅に必要な情報をすべてお伝えし、夕食をとって1泊します。",
+      "stay": "MoshiまたはArusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "7:00にMoshiまたはArushaのホテルへお迎えに行き、Tarangire National Parkへ向かって最初のゲームドライブをします。バオバブの木、大型の哺乳類、多くの種類の鳥で有名な公園で、ゾウの密度は国内でも有数です。ゲームドライブのあと、キャンプ場かロッジへ向かい、1泊します。",
+      "stay": "Mto wa MbuまたはKaratu"
+    },
+    "3": {
+      "title": "Mto wa MbuまたはKaratu → Serengeti",
+      "text": "朝食後、Karatuの緑豊かな高地の農地とNgorongoro Conservation Areaを抜けて、Serengeti National Parkへ向かいます。高地をあとにしてSerengetiへ下ると、果てしない平原が地平線まで続いています。\n\n目指すのは、公園の中心にあり、特に野生動物の多い生息地のひとつであるSeroneraエリアです。Seronera川は貴重な水源なので、Serengetiにすむ動物のほとんどの種がこの地域に集まります。昼食に間に合うように着き、午後のゲームドライブをしてから、キャンプ場かロッジへ向かって1泊します。",
+      "stay": "Serengeti中央部"
+    },
+    "4": {
+      "title": "Serengeti → Ngorongoro",
+      "text": "夜明けは野生動物を見るのによい時間なので、早起きして朝のゲームドライブに出かけます。キャンプに戻って朝食をとり、もう一度ゲームドライブに出ます。Seroneraエリアでは、ライオンや、ヒョウ、チーターなどの肉食動物のすぐ近くにヌーやシマウマがいるのをよく見かけます。ピクニックランチのあと、Ngorongoro Conservation Areaへ向かって1泊します。",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "NgorongoroクレーターとMoshiへの帰路",
+      "text": "朝食を早めにとったら、急で細い道を下ってクレーターに入ります。斜面は森に覆われていますが、景色はすぐにサバンナへと開けます。少し運があれば、わずか数時間でビッグファイブ（ライオン、ゾウ、バッファロー、サイ、ヒョウ）を見ることができます。イボイノシシ、ヌー、シマウマ、カバや、この地域に生息する500種以上の鳥の一部も見られるでしょう。午前中の動物観察とピクニックランチのあと、午後の早い時間にクレーターを出てMoshiまたはArushaへ戻り、夕方の早い時間に到着します。"
+    }
+  }
+}
