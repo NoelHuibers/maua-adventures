@@ -34,3 +34,4 @@ blob-report
 *.pem
 *.log
 *.tsbuildinfo
+.env*
