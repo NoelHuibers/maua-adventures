@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useRef } from "react";
+import { Button } from "#/components/ui/button.tsx";
 import { climbOf, priceFrom } from "#/content/kilimanjaro/climbs.ts";
 import type { Departure } from "#/content/kilimanjaro/departures.ts";
 import { climbRoutes } from "#/content/kilimanjaro/variants.ts";
@@ -59,13 +60,13 @@ export function DepartureList({ departures }: { readonly departures: readonly De
                   ? m.price_on_request()
                   : m.price_from({ price: formatUsd(locale, from) })}
               </p>
-              <button
-                className="bg-secondary hover:bg-muted inline-flex min-h-11 items-center justify-center rounded-lg border px-4 text-sm font-semibold"
+              <Button
+                className="h-11 px-4 font-semibold"
                 onClick={() => sheet.current?.open({ option: idOf(d), date: d.date })}
-                type="button"
+                variant="outline"
               >
                 {m.join_button({ date: formatDate(locale, d.date) })}
-              </button>
+              </Button>
             </li>
           );
         })}

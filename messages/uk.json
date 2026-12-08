@@ -116,7 +116,7 @@
   "booking_open": "Забронювати тур",
   "booking_title": "Бронювання туру",
   "booking_intro": "Заповніть те, що вже знаєте. Повідомлення відкриється у WhatsApp або в поштовому застосунку, готове до надсилання в Maua Adventures.",
-  "booking_close": "Закрити",
+  "close": "Закрити",
   "booking_trip": "Тур",
   "booking_date": "Бажана дата початку",
   "booking_group": "Розмір групи",

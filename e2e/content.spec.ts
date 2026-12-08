@@ -95,14 +95,19 @@ it("the mobile menu opens, navigates and closes", async ({ page }) => {
   await page.goto("/");
   await waitForHydration(page);
   const button = page.getByRole("button", { name: "Menu" });
+  const menu = page.getByRole("dialog", { name: "Menu" });
+  await expect(button).toHaveAttribute("aria-expanded", "false");
   await button.click();
-  await expect(button).toHaveAttribute("aria-expanded", "true");
-  await page.getByRole("link", { name: "Packing list" }).click();
+  await expect(menu).toBeVisible();
+  await menu.getByRole("link", { name: "Packing list" }).click();
   await expect(page).toHaveURL(/\/kilimanjaro\/packing-list$/u);
+  await expect(menu).toBeHidden();
   await expect(button).toHaveAttribute("aria-expanded", "false");
   await button.click();
+  await expect(menu).toBeVisible();
   await page.keyboard.press("Escape");
-  await expect(button).toHaveAttribute("aria-expanded", "false");
+  await expect(menu).toBeHidden();
+  await expect(button).toBeFocused();
 });
 
 it("the footer lists every climb", async ({ page }) => {

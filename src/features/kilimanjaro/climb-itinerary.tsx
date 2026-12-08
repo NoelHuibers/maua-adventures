@@ -1,4 +1,3 @@
-import { Prose } from "#/components/prose.tsx";
 import { camps } from "#/content/kilimanjaro/camps.ts";
 import type { ClimbDay } from "#/content/kilimanjaro/days.ts";
 import type { ClimbText, KilimanjaroText } from "#/content/text.ts";
@@ -6,6 +5,7 @@ import { formatHours, formatKm, formatMetres } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import { mealsText, sleepText } from "../trips/day-facts.ts";
+import { ItineraryDays } from "../trips/itinerary-days.tsx";
 
 function campLabel(locale: string, id: keyof typeof camps): string {
   const { name, altM } = camps[id];
@@ -72,26 +72,14 @@ type Props = {
 export function ClimbItinerary({ days, text, shared }: Props) {
   const locale = getLocale();
   return (
-    <ol className="flex flex-col">
-      {days.map((day) => (
-        <li className="grid gap-x-4 border-t py-5 sm:grid-cols-[6rem_minmax(0,1fr)]" key={day.day}>
-          <p className="text-muted-foreground text-sm font-semibold tracking-wide uppercase">
-            {m.day_number({ day: String(day.day) })}
-          </p>
-          <div className="flex flex-col gap-3">
-            <h3 className="text-lg font-semibold text-balance">{dayTitle(day)}</h3>
-            <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1 text-sm sm:grid-cols-[auto_minmax(0,1fr)_auto_minmax(0,1fr)]">
-              {dayFacts(locale, day).map(([label, value]) => (
-                <div className="contents" key={label}>
-                  <dt className="text-muted-foreground">{label}</dt>
-                  <dd className="font-medium">{value}</dd>
-                </div>
-              ))}
-            </dl>
-            <Prose text={dayText(day, text, shared)} />
-          </div>
-        </li>
-      ))}
-    </ol>
+    <ItineraryDays
+      days={days.map((day) => ({
+        key: day.day,
+        label: m.day_number({ day: String(day.day) }),
+        title: dayTitle(day),
+        facts: dayFacts(locale, day),
+        text: dayText(day, text, shared),
+      }))}
+    />
   );
 }

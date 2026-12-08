@@ -116,7 +116,7 @@
   "booking_open": "預訂此行程",
   "booking_title": "預訂行程",
   "booking_intro": "填寫您已知的資訊即可。訊息會在WhatsApp或您的郵件應用程式中開啟，可直接傳送給Maua Adventures。",
-  "booking_close": "關閉",
+  "close": "關閉",
   "booking_trip": "行程",
   "booking_date": "希望出發日期",
   "booking_group": "團體人數",

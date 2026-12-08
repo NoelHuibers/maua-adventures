@@ -1,7 +1,8 @@
 import process from "node:process";
 import { defineConfig, devices } from "@playwright/test";
 
-const PORT = 3231;
+/** Another port (E2E_PORT) lets two worktrees run the tests at the same time. */
+const PORT = Number(process.env["E2E_PORT"] ?? 3231);
 const BASE_URL = `http://127.0.0.1:${PORT}`;
 
 /** End-to-end tests run against a production build served by the Node server. */

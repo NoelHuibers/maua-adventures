@@ -116,7 +116,7 @@
   "booking_open": "Book this trip",
   "booking_title": "Book your trip",
   "booking_intro": "Fill in what you know. Your message opens in WhatsApp or your e-mail app, ready to send to Maua Adventures.",
-  "booking_close": "Close",
+  "close": "Close",
   "booking_trip": "Trip",
   "booking_date": "Preferred start date",
   "booking_group": "Group size",

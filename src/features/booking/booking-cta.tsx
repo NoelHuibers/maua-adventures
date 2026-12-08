@@ -1,4 +1,5 @@
 import { container } from "#/components/layout.ts";
+import { Button } from "#/components/ui/button.tsx";
 import { company } from "#/lib/site.ts";
 import { m } from "#/paraglide/messages.js";
 
@@ -11,13 +12,9 @@ export function BookingCta({ onBook }: { readonly onBook: () => void }) {
           <h2 className="text-2xl font-semibold tracking-tight">{m.cta_title()}</h2>
           <p className="text-muted-foreground">{m.cta_body({ email: company.email })}</p>
         </div>
-        <button
-          className="bg-primary text-primary-foreground inline-flex min-h-12 shrink-0 items-center justify-center rounded-lg px-5 font-semibold hover:opacity-90"
-          onClick={onBook}
-          type="button"
-        >
+        <Button className="h-12 shrink-0 px-5 text-base font-semibold" onClick={onBook}>
           {m.booking_open()}
-        </button>
+        </Button>
       </div>
     </section>
   );

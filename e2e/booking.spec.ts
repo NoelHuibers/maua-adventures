@@ -11,7 +11,7 @@ it("the booking sheet opens on a phone and builds the WhatsApp and e-mail messag
   await page.getByRole("button", { name: "Book this trip" }).first().click();
   const sheet = page.getByRole("dialog", { name: "Book your trip" });
   await expect(sheet).toBeVisible();
-  await expect(sheet.getByLabel("Trip")).toHaveValue("lemosho-8-days");
+  await expect(sheet.getByRole("combobox", { name: "Trip" })).toHaveText("Lemosho Route, 8 days");
   await sheet.getByLabel("Preferred start date").fill("2027-03-10");
   await sheet.getByRole("button", { name: "One person more" }).click();
   await sheet.getByRole("button", { name: "One person more" }).click();
@@ -27,7 +27,8 @@ it("the booking sheet opens on a phone and builds the WhatsApp and e-mail messag
   expect(text).toContain("Trip: Lemosho Route, 8 days");
   expect(text).toContain("Preferred start date: 10 March 2027");
   expect(text).toContain("Group size: 4");
-  expect(text).toContain("Price shown: USD 1,855 per person");
+  // Intl puts a no-break space between the currency code and the amount.
+  expect(text).toMatch(/Price shown: USD\s1,855 per person/u);
   expect(text).toContain("Name: Zoë Ångström");
   expect(text).toContain("Vegetarian, please & thanks");
   expect(text).toMatch(/Page: http:\/\/127\.0\.0\.1:\d+\/kilimanjaro\/lemosho-8-days$/u);
@@ -47,7 +48,9 @@ it("?book=1 opens the sheet, and another length can be picked", async ({ page })
   await page.goto("/kilimanjaro/machame-7-days?book=1");
   const sheet = page.getByRole("dialog", { name: "Book your trip" });
   await expect(sheet).toBeVisible();
-  await sheet.getByLabel("Trip").selectOption("machame-6-days");
+  await sheet.getByRole("combobox", { name: "Trip" }).click();
+  await page.getByRole("option", { name: "Machame Route, 6 days" }).click();
+  await expect(sheet.getByRole("combobox", { name: "Trip" })).toHaveText("Machame Route, 6 days");
   const href =
     (await sheet.getByRole("link", { name: "Send via WhatsApp" }).getAttribute("href")) ?? "";
   expect(new URL(href).searchParams.get("text")).toContain("Trip: Machame Route, 6 days");
@@ -68,6 +71,7 @@ it("a safari offers each comfort level with its own price", async ({ page }) => 
   await page.goto("/safaris/wildebeest-migration-8-days?book=1");
   const sheet = page.getByRole("dialog", { name: "Book your trip" });
   await expect(sheet).toBeVisible();
-  await sheet.getByLabel("Trip").selectOption({ index: 1 });
+  await sheet.getByRole("combobox", { name: "Trip" }).click();
+  await page.getByRole("option").nth(1).click();
   await expect(sheet).toContainText("USD 3,344 per person for a group size of 2");
 });

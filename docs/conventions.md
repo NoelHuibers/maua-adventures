@@ -365,6 +365,36 @@ jobs:
   (Entwirren CONTRIBUTING.md). Vercel's own check covers the preview build.
 - Workflow comments explain why, in full sentences (Hashi's `ci.yml` is the model).
 
+## UI components (shadcn on Base UI)
+
+Interactive components come from shadcn's `base-nova` style, which builds on Base UI
+(`@base-ui/react`), set up as in nueslify:
+
+- `components.json`: style `base-nova`, base colour `neutral`, CSS variables on, icon library
+  `phosphor`, aliases `#/components`, `#/components/ui`, `#/lib/utils`. The `shadcn` CLI is a
+  dev dependency: `pnpm dlx shadcn add <name>` (or `pnpm exec shadcn add`) copies a component
+  into `src/components/ui/`. Biome has an override for that folder (as in nueslify), so the
+  generated files stay close to upstream.
+- After adding a component, adapt it the same way as the existing ones: import `cn` from
+  `#/lib/utils.ts`; Phosphor icons from `@phosphor-icons/react/dist/ssr/<Name>` (server
+  rendering); logical classes (`ms-`/`me-`, `start-`/`end-`, `border-s`/`border-e`) so Arabic
+  flips; overlays in `bg-foreground/…` instead of `bg-black/…`; tap targets of at least 44 px
+  (close buttons are `size-11`); visible labels such as "Close" come in as props so they are
+  translated (`closeLabel={m.close()}`).
+- Theming: the components use only the semantic colours (`bg-popover`, `bg-primary`,
+  `text-muted-foreground`, `border-input`, `ring-ring`, …). Those are mapped in `styles.css` to
+  the tokens in `src/styles/tokens.css`, so a design direction re-skins them by changing tokens,
+  never the components. `src/styles/contrast.test.ts` checks every text/background pair,
+  including popover, accent and destructive.
+- `DirectionProvider` in `__root.tsx` tells Base UI the page's direction, so `align="end"` and
+  keyboard navigation follow RTL.
+- In use: `dialog` (booking sheet: a bottom sheet on phones, centred from `sm`), `sheet` (the
+  mobile menu, from the inline end), `select`, `input`, `textarea`, `label`, `button` (booking
+  form and calls to action), `accordion` (FAQ, itinerary days; `hiddenUntilFound` keeps closed
+  panels in the HTML for crawlers and find-in-page), `popover` (language switch).
+- The theme switch stays hand-built: its thumb follows the arrow keys the way they point, also
+  in RTL (see "Theme switch"), which Base UI's `Switch` does not do.
+
 ## Theme switch (field)
 
 One light/dark switch. No "system" option on screen, no high-contrast mode (field has one;
@@ -434,12 +464,17 @@ Phosphor `GlobeIcon` here) plus the current language code in uppercase (`EN`, `D
 Simplified Chinese shows `简`, Traditional `繁`). Below `sm` only the icon. 44 px square below
 `lg`, 40 px from `lg` (`h-11 min-w-11 lg:h-10 lg:min-w-10`), `rounded-lg border bg-card px-2
 text-xs font-bold uppercase`, lifts 2 px on hover, `ring-2 ring-primary` while open.
-`aria-haspopup="true"`, `aria-expanded`, `aria-label` and tooltip = translated "Language".
+`aria-haspopup`, `aria-expanded`, `aria-label` and tooltip = translated "Language".
+Maua: the button is Base UI's `Popover.Trigger` (`aria-haspopup="dialog"`), the panel its
+`Popover.Popup` (see "UI components" below).
 
 **Panel.** On phones a fixed panel across the screen right under the header (`fixed inset-x-3
 top-[calc(4.25rem+var(--safe-top))]`), because the button is not at the screen edge. From `sm` a
 dropdown under the button, aligned to the inline end (`sm:absolute sm:end-0 sm:top-full sm:mt-2
-sm:w-[26rem]`, logical so it flips in RTL). `rounded-xl border bg-card p-2 shadow-2xl`, fades
+sm:w-[26rem]`, logical so it flips in RTL). Maua: Base UI positions the popover under the
+button with `align="end"` (flipped in Arabic by the `DirectionProvider` in `__root.tsx`); on
+phones it is `calc(100vw - 1.5rem)` wide with a 12 px collision padding, which gives the same
+full-width panel under the header. `rounded-xl border bg-card p-2 shadow-2xl`, fades
 and zooms in from 95 %. A small muted heading (Hashi: `言語 · Language` in its pixel font;
 here the translated word for "Language"; whether to add Swahili "Lugha" is a design decision).
 
@@ -461,7 +496,7 @@ inside the list (Tab moves through the links), **no** "we detected your language
   hydration and crawlers follow them (Hashi's reason). Clicking sets the locale and closes the
   panel.
 - Closes on a pointer-down outside the panel and on Escape; Escape returns focus to the button
-  (Hashi `use_dismiss`).
+  (Hashi `use_dismiss`; in Maua Base UI's popover does both).
 - The URL is the source of truth for the page's language: English has no prefix (`/`,
   `/kilimanjaro`), every other language has its code (`/de`, `/de/kilimanjaro`,
   `/zh-Hant/kilimanjaro`). `/en/...` redirects 301 to the unprefixed path.

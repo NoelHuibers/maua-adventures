@@ -116,7 +116,7 @@
   "booking_open": "Réserver ce voyage",
   "booking_title": "Réserver votre voyage",
   "booking_intro": "Remplissez ce que vous savez déjà. Votre message s’ouvre dans WhatsApp ou votre messagerie, prêt à être envoyé à Maua Adventures.",
-  "booking_close": "Fermer",
+  "close": "Fermer",
   "booking_trip": "Voyage",
   "booking_date": "Date de départ souhaitée",
   "booking_group": "Taille du groupe",

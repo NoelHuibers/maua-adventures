@@ -1,6 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader, PageSection } from "#/components/page-header.tsx";
 import { Prose } from "#/components/prose.tsx";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "#/components/ui/accordion.tsx";
 import { loadFaq } from "#/content/load.ts";
 import { pageHead } from "#/lib/page-head.ts";
 import { m } from "#/paraglide/messages.js";
@@ -25,18 +31,20 @@ function FaqPage() {
       />
       {categories.map((category) => (
         <PageSection key={category} title={category}>
-          <div className="flex flex-col">
+          <Accordion className="border-y" hiddenUntilFound={true} multiple={true}>
             {items
               .filter((item) => item.category === category)
               .map((item) => (
-                <details className="group border-t py-1 last:border-b" key={item.question}>
-                  <summary className="flex min-h-12 cursor-pointer items-center py-2 font-semibold">
+                <AccordionItem key={item.question} value={item.question}>
+                  <AccordionTrigger className="min-h-12 items-center py-3 text-base font-semibold hover:no-underline">
                     {item.question}
-                  </summary>
-                  <Prose className="pb-4" text={item.answer} />
-                </details>
+                  </AccordionTrigger>
+                  <AccordionContent className="pb-4 text-base">
+                    <Prose text={item.answer} />
+                  </AccordionContent>
+                </AccordionItem>
               ))}
-          </div>
+          </Accordion>
         </PageSection>
       ))}
     </>

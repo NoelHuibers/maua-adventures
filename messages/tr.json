@@ -116,7 +116,7 @@
   "booking_open": "Bu turu rezerve edin",
   "booking_title": "Turunuzu rezerve edin",
   "booking_intro": "Bildiklerinizi doldurun. Mesajınız WhatsApp’ta veya e-posta uygulamanızda açılır; Maua Adventures’a gönderilmeye hazırdır.",
-  "booking_close": "Kapat",
+  "close": "Kapat",
   "booking_trip": "Tur",
   "booking_date": "Tercih edilen başlangıç tarihi",
   "booking_group": "Grup büyüklüğü",

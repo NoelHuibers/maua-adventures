@@ -1,14 +1,13 @@
 import { ListIcon } from "@phosphor-icons/react/dist/ssr/List";
-import { XIcon } from "@phosphor-icons/react/dist/ssr/X";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useState } from "react";
+import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "#/components/ui/sheet.tsx";
 import { cn } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
 import { type NavLink, planLinks, primaryLinks } from "./nav-links.ts";
-import { useDismiss } from "./use-dismiss.ts";
 
 const itemClass =
-  "hover:bg-secondary aria-[current=page]:bg-secondary flex min-h-12 items-center rounded-lg px-3 font-medium";
+  "hover:bg-secondary aria-[current=page]:bg-secondary flex min-h-12 items-center rounded-lg px-3 text-base font-medium";
 
 function Group({ title, links }: { readonly title: string; readonly links: readonly NavLink[] }) {
   return (
@@ -16,7 +15,7 @@ function Group({ title, links }: { readonly title: string; readonly links: reado
       <p className="text-muted-foreground px-3 pt-2 text-xs font-semibold tracking-wider uppercase">
         {title}
       </p>
-      <ul className="grid gap-1 sm:grid-cols-2">
+      <ul className="grid gap-1">
         {links.map((link) => (
           <li key={link.to}>
             <Link className={itemClass} to={link.to}>
@@ -30,55 +29,40 @@ function Group({ title, links }: { readonly title: string; readonly links: reado
 }
 
 /**
- * The navigation below the `xl` breakpoint: a menu button that opens a panel under the header
- * with the main sections and the planning pages. It closes on navigation, Escape and a tap
- * outside.
+ * The navigation below the `xl` breakpoint: a menu button that opens a Base UI sheet from the
+ * inline end with the main sections and the planning pages. It closes on navigation, Escape,
+ * the close button and a tap on the backdrop.
  */
 export function MobileMenu() {
   const [open, setOpen] = useState(false);
-  const menuId = useId();
-  const root = useRef<HTMLDivElement>(null);
-  const button = useRef<HTMLButtonElement>(null);
-  const close = () => setOpen(false);
-  useDismiss(open, close, root, button);
   const path = useRouterState({ select: (state) => state.location.pathname });
   // biome-ignore lint/correctness/useExhaustiveDependencies: close whenever the page changes
   useEffect(() => setOpen(false), [path]);
   return (
-    <div className="xl:hidden" ref={root}>
-      <button
-        aria-controls={menuId}
-        aria-expanded={open}
+    <Sheet onOpenChange={setOpen} open={open}>
+      <SheetTrigger
         className={cn(
-          "bg-card grid h-11 min-w-11 place-items-center rounded-lg border px-2",
+          "bg-card grid h-11 min-w-11 place-items-center rounded-lg border px-2 xl:hidden",
           open && "ring-primary ring-2",
         )}
-        onClick={() => setOpen((value) => !value)}
-        ref={button}
-        type="button"
       >
         <span className="flex items-center gap-1.5 text-sm font-semibold">
-          {open ? (
-            <XIcon aria-hidden="true" className="size-5" weight="bold" />
-          ) : (
-            <ListIcon aria-hidden="true" className="size-5" weight="bold" />
-          )}
+          <ListIcon aria-hidden="true" className="size-5" weight="bold" />
           <span className="hidden sm:inline">{m.menu()}</span>
           <span className="sr-only sm:hidden">{m.menu()}</span>
         </span>
-      </button>
-      <div
-        className={cn(
-          "bg-card fixed inset-x-0 top-[calc(4.25rem+var(--safe-top))] z-50 max-h-[calc(100dvh-4.25rem-var(--safe-top))] overflow-y-auto border-b p-3 shadow-2xl",
-          !open && "hidden",
-        )}
-        id={menuId}
+      </SheetTrigger>
+      <SheetContent
+        className="w-[min(22rem,88vw)] gap-0 overflow-y-auto pt-(--safe-top)"
+        closeLabel={m.close()}
+        side="right"
       >
-        <nav aria-label={m.nav_label()} className="mx-auto flex max-w-6xl flex-col gap-3">
+        <SheetTitle className="px-6 pt-5 pb-2 text-lg font-semibold">{m.menu()}</SheetTitle>
+        <nav aria-label={m.nav_label()} className="flex flex-col gap-3 px-3 pb-6">
           <Group links={primaryLinks} title={m.nav_sections()} />
           <Group links={planLinks} title={m.nav_plan()} />
         </nav>
-      </div>
-    </div>
+      </SheetContent>
+    </Sheet>
   );
 }
