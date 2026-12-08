@@ -1,0 +1,45 @@
+{
+  "title": "Safari gnoemigratie, 8 dagen",
+  "summary": "Een safari van acht dagen van Tarangire door de centrale Serengeti naar de Mara-rivier in het noorden, waar de kuddes van half juni tot september oversteken, met als slot de Ngorongoro-krater.",
+  "overview": "Deze safari volgt de grote migratie naar de noordelijke Serengeti. Na Tarangire National Park en het Seronera-gebied in de centrale Serengeti rijd je naar het noorden, richting de regio Kogatende, en breng je twee hele dagen door rond de Mara-rivier, waar de kuddes van half juni tot september de rivier oversteken.\n\nOp de terugweg rijd je door het Lobo-gebied naar de centrale Serengeti en steek je over naar de Ngorongoro Conservation Area voor een laatste wildrit in de Ngorongoro-krater voordat je terugkeert naar Moshi of Arusha.",
+  "days": {
+    "1": {
+      "title": "Aankomst en ophalen van het vliegveld",
+      "text": "Onze chauffeur haalt je op van het vliegveld en brengt je naar je lodge. Daar krijg je alle informatie die je nodig hebt over je reis, eet je en overnacht je.",
+      "stay": "Moshi of Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We halen je om 7.00 uur op bij je hotel in Moshi of Arusha en rijden naar Tarangire National Park voor je eerste wildrit. Het park is beroemd om zijn baobabs, zijn grote zoogdieren en zijn vele vogelsoorten, en er leven meer olifanten bij elkaar dan bijna nergens anders in het land. Na de wildrit ga je naar je camping of lodge voor de nacht."
+    },
+    "3": {
+      "title": "Tarangire – centrale Serengeti",
+      "text": "Na het ontbijt rijd je richting Serengeti National Park, door de groene boerderijen van de hooglanden rond Karatu en de Ngorongoro Conservation Area. Als je de hooglanden achter je laat, daal je af naar de Serengeti, met zijn eindeloze vlakten tot aan de horizon.\n\nJe gaat naar het Seronera-gebied in het midden van het park, een van de rijkste leefgebieden voor wilde dieren. De Seronera-rivier is een belangrijke waterbron, dus het gebied trekt de meeste diersoorten van de Serengeti aan. Je komt aan op tijd voor de lunch, gaat ’s middags op wildrit en dan naar je camping of lodge voor de nacht.",
+      "stay": "Centrale Serengeti"
+    },
+    "4": {
+      "title": "Centrale – noordelijke Serengeti",
+      "text": "Na een goed ontbijt vertrek je om 8.00 uur, verken je de centrale Serengeti en trek je dan naar het noorden. Op weg naar de regio Kogatende zie je een deel van het wild dat hier het hele jaar leeft. Als je het noorden nadert, maakt het open grasland plaats voor heuvelachtiger, grillig terrein. In de noordelijke Serengeti leeft veel standwild, zoals zebra’s, topi’s, gazellen, buffels, luipaarden en leeuwen. Onderweg heb je een picknicklunch en, afhankelijk van wanneer je aankomt, een paar uur bij de Mara-rivier. De dag eindigt met een stevig diner en een goede nachtrust.",
+      "stay": "Noord-Serengeti"
+    },
+    "5": {
+      "title": "Noordelijke Serengeti en de Mara-rivier",
+      "text": "Je brengt twee hele dagen door in de noordelijke Serengeti en begint elke dag om 8.00 uur na het ontbijt. Van half juni tot september is de migratie in deze regio, en bij de Mara-rivier vinden de spectaculairste oversteken van het jaar plaats. De rivier is diep, snel en gevoed door de regen, en eist een zware tol van de gnoes: sommige verdrinken en andere worden een prooi voor de wachtende krokodillen. Met geluk zie je een oversteek.\n\nAls je de kuddes volgt, ga je misschien ook naar de Lobo-vallei, met bos, vlakten, heuvels en granieten kopjes. Het gebied is bekend om de grote katten, met veel leeuwen, luipaarden en jachtluipaarden. In het droge seizoen trekt het permanente water veel standwild en trekkende dieren aan, wat zorgt voor uitstekend wild spotten.\n\nTijdens de wildritten van een hele dag stop je voor een picknicklunch, en elke dag eindigt met het diner en een goede nachtrust.",
+      "stay": "Noord-Serengeti"
+    },
+    "7": {
+      "title": "Noordelijke – centrale Serengeti",
+      "text": "Je vertrekt om 8.00 uur na het ontbijt en rijdt naar het zuiden, naar de centrale Serengeti. De rit van ongeveer vier uur brengt je van de vallei van de Mara-rivier door heuvelland, het Lobo-gebied en bos terug naar het Seronera-gebied, met onderweg wat wild spotten. Hoe dichterbij je komt, hoe meer het heuvelachtige, grillige terrein weer plaatsmaakt voor open grasland.\n\nHet Seronera-gebied is een van de rijkste leefgebieden voor wilde dieren in het park. De Seronera-rivier is een belangrijke waterbron, dus het gebied trekt de meeste diersoorten van de Serengeti aan. Let op de vele leeuwentroepen die hier leven; ze zijn het hele jaar de moeite waard. Onderweg heb je een picknicklunch, en de dag eindigt met het diner en een goede nachtrust.",
+      "stay": "Centrale Serengeti"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "De dageraad is een goed moment om dieren te zien, dus je staat vroeg op voor een ochtendwildrit. Je keert terug naar het kamp voor het ontbijt en gaat daarna weer op wildrit. In het Seronera-gebied zie je vaak gnoes en zebra’s vlak bij leeuwen en andere roofdieren zoals luipaarden en jachtluipaarden. Na een picknicklunch rijd je verder naar de Ngorongoro Conservation Area voor de nacht.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Ngorongoro-krater en terug naar Moshi",
+      "text": "Na een vroeg ontbijt rijd je over de steile, smalle weg de krater in. De hellingen zijn bebost, maar het landschap gaat al snel over in savanne. Met een beetje geluk zie je in een paar uur de Big Five (leeuw, olifant, buffel, neushoorn en luipaard). Je ziet waarschijnlijk ook wrattenzwijnen, gnoes, zebra’s, nijlpaarden en een paar van de meer dan 500 vogelsoorten in het gebied. Na een ochtend wild spotten en een picknicklunch verlaat je vroeg in de middag de krater en rijd je terug naar Moshi of Arusha, waar je vroeg in de avond aankomt."
+    }
+  }
+}

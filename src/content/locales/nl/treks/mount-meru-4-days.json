@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru, 4 dagen",
+  "summary": "Een tocht van vier dagen op Mount Meru vanaf de Momella Gate, met zonsopgang op Socialist Peak, een facultatieve wandeling naar Little Meru en een goede kans om te voet wild te zien.",
+  "overview": "Op deze tocht beklim je Mount Meru vanaf de Momella Gate met een gewapende parkranger. Je slaapt in Miriakamba Hut en Saddle Hut, en op de tweede middag kun je Little Meru (3.820 m) op lopen voor uitzicht over Arusha National Park en de Kilimanjaro.\n\nDe toppoging begint net na middernacht, zodat je Socialist Peak bereikt op tijd om de zon boven de Kilimanjaro te zien opkomen. Dezelfde dag daal je af naar Miriakamba Hut, en op de laatste ochtend loop je naar de Momella Gate, met opnieuw kans op giraffen, buffels, olifanten en franjeapen.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "’s Ochtends halen we je op bij je hotel. Na uitleg over de tocht rijd je naar Arusha National Park. Bij de ingang regelt je gids de registratie en brengt hij het team bij elkaar, en je begint met een gewapende parkranger aan de klim op Mount Meru. Op de zuidelijke route loop je door grasland naar het acaciabos, waar je misschien giraffen en buffels ziet grazen.\n\nOngeveer halverwege bereik je de Maio Falls, een goede plek om je benen te strekken en te picknicken. Het pad gaat daarna door de “vijgenboog”, een ongewone vorm van de wilde vijg Ficus thonningii. In Miriakamba Hut, waar je overnacht, staan thee en snacks voor je klaar.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Na het ontbijt klim je over houten treden langs een steil pad. Naarmate je hoger komt, daalt de temperatuur, waardoor het lopen soms makkelijker aanvoelt. Lage wolken hullen het regenwoud vaak in mist. Na ongeveer 2 uur bereik je Mgongo wa Tembo (“olifantenrug”) op 3.200 m, een goede plek om uit te rusten en van het uitzicht te genieten, voordat je verdergaat naar Saddle Hut (3.550 m).\n\nOnderweg maakt het regenwoud plaats voor heide en hoogveen. Vanaf Saddle Hut kun je Little Meru (3.820 m) op lopen, 1–1½ uur verderop, voor uitzicht over Arusha National Park en de Kilimanjaro, die ongeveer 80 km verderop ligt. Terug in Saddle Hut wachten een warme maaltijd en een vroege nacht, want je wordt net na middernacht gewekt.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak en afdaling naar Miriakamba Hut",
+      "text": "Je wordt gewekt met een kleine snack en hete thee en begint dan bij het licht van je hoofdlamp aan de laatste klim. Het pad gaat door struikgewas naar Rhino Point (3.821 m). Daarna wordt het pad zwaarder, en op sommige plekken moet je klauteren. Je volgt de kraterrand over bevroren vulkanische as en rots en bereikt na ongeveer 4–5 uur de top, Socialist Peak.\n\nVanaf de top zie je de zon boven de Kilimanjaro opkomen en kijk je in de krater van Mount Meru, met zijn steile wanden en de askegel in het midden. Daarna daal je langs dezelfde weg af naar Saddle Hut (3.550 m) voor hete soep en thee. Na een rustpauze daal je verder af naar Miriakamba Hut (2.500 m), waar het diner en een welverdiende nachtrust op je wachten.",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut – Momella Gate",
+      "text": "Na het ontbijt loop je het laatste stuk over de noordelijke route terug naar de Momella Gate. Onderweg heb je opnieuw kans op giraffen, buffels, olifanten en zwart-witte franjeapen. Bij de ingang neem je afscheid van je team en rijd je terug naar Moshi."
+    }
+  },
+  "inclusions": [
+    "Professionele Engelstalige gids en parkranger",
+    "Bergteam (kok en dragers)",
+    "Maaltijden zoals vermeld in het reisschema",
+    "Drinkwater",
+    "Overnachtingen in berghutten",
+    "Alle parkgelden",
+    "Alle transfers die in het reisschema staan"
+  ],
+  "exclusions": [
+    "Slaapzak",
+    "Vluchten",
+    "Facultatieve activiteiten",
+    "Alcoholische en frisdranken",
+    "Visumkosten",
+    "Fooien",
+    "Persoonlijk zakgeld, bijvoorbeeld voor souvenirs",
+    "Reisverzekering"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Over ons",
+  "summary": "Maua Adventures is een lokale reisorganisatie in Moshi, aan de voet van de Kilimanjaro. We organiseren beklimmingen, trektochten, safari’s en strandvakanties.",
+  "text": "Maua Adventures Limited is op 23 november 2016 ingeschreven onder CAP 212 van de Verenigde Republiek Tanzania, met registratienummer 131414. We zijn een verantwoorde reisorganisatie in Moshi, een kleine stad op de hellingen van de Kilimanjaro. Als lokale gidsen organiseren we beklimmingen van de Kilimanjaro, trektochten op Mount Meru en Ol Doinyo Lengai, safari’s, strandvakanties en programma’s voor cultureel toerisme in Tanzania. Maua is het Swahili-woord voor bloem.\n\nWil je de lokale gemeenschap steunen, dan brengen we je in contact met de juiste mensen. Vertel ons waar je interesse ligt.\n\nTanzania heeft wilde dieren, vogels en zandstranden, en accommodatie in elke soort en stijl. Sommige kampen en lodges zijn op zich al de reis waard, bijna net zo interessant als de dieren eromheen.\n\nWe stellen je reisschema samen rond je eigen ideeën en wensen, dus laat ons weten wat die zijn.\n\nWe kijken niet weg van de problemen waar Tanzania voor staat. We proberen deel van de oplossing te zijn en zoeken in elk onderdeel van ons dagelijks werk naar nieuwe manieren om ze aan te pakken.\n\nWe zijn klein genoeg om je persoonlijk te begeleiden en groot genoeg om onze prijzen scherp te houden.\n\nIn onze safariwagens is plaats voor maximaal 7 reizigers, maar gemiddeld zitten er maar 5 mensen in een wagen, dus je hebt ruimte. Dankzij het klapdak kun je rechtop staan voor uitzicht rondom (360°), en er is geen kilometerlimiet: we gaan waar de dieren zijn.\n\nVan strandkampen tot safarilodges: we hebben luxe accommodatie, vijfsterren-boetiekhotels en andere verblijven in Tanzania uitgezocht. Wil je meer weten over een ervan, bel ons dan. Je vindt ons ook op [SafariBookings](https://www.safaribookings.com/).\n\nOnze chauffeur-gidsen hebben gemiddeld 7 jaar ervaring. Het zijn allemaal Tanzanianen uit de streek die vloeiend Engels, Frans en Spaans spreken, en de meesten hebben een gevorderd natuurdiploma van een erkende opleiding. We kiezen zorgvuldig wie we aannemen en houden, en onze gidsen kennen hun vak en werken hard.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Directeur",
+      "bio": "Jackson is eigenaar van Maua Adventures en heeft meer dan zeven jaar ervaring op de Kilimanjaro, Mount Meru en Ol Doinyo Lengai en met het organiseren van safari’s en strandvakanties. Hij begon als drager op de bergen, werd kampmanager en daarna professioneel gids, en heeft sindsdien veel klimmers naar de top gebracht."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Secretariaat en reserveringen",
+      "bio": "Lilian is slim en leert snel. Zij regelt alle boekingen van vluchten, hotels en lodges, en zorgt dat alles altijd op tijd klaar is."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Safarigids",
+      "bio": "Gasten onthouden Chrispin om zijn humor, zijn gevatheid en zijn verhalen. Hij houdt van de bush en zorgt goed voor zijn gasten."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Berggids",
+      "bio": "Justine is een ervaren gids met 8 jaar ervaring en heeft verschillende cursussen over hoogteziekte gevolgd. Hij heeft veel zware beklimmingen geleid, allemaal met succes."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Berggids",
+      "bio": "Fadhir is een ervaren gids met 12 jaar ervaring en heeft verschillende cursussen over hoogteziekte gevolgd. Hij heeft beklimmingen geleid in zeer zwaar weer en afdalingen in de krater, allemaal met succes."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Safarigids",
+      "bio": ""
+    }
+  ]
+}

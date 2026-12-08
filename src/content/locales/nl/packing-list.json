@@ -1,0 +1,320 @@
+{
+  "intro": "De Kilimanjaro ligt maar 3 graden ten zuiden van de evenaar, maar het weer verandert sterk met de hoogte. Overdag kan het zonnig en vochtig zijn, terwijl het hoger op de berg al flink kan vriezen voordat de zon onder is. Op de eerste dag heb je alleen lichte kleding nodig, maar op de topdag dragen veel klimmers elke laag die ze hebben en hebben ze het nog steeds koud.\n\nDeze lijst geldt voor zowel de Kilimanjaro als Mount Meru. De meeste uitrusting kun je huren in bergsportwinkels in Tanzania, maar voor het meeste comfort raden we aan je eigen spullen mee te nemen. De lijst is een richtlijn: zodra je beklimming bevestigd is, sturen we je een volledige checklist.\n\nDe dragers dragen je plunjezak. Houd die, met inhoud, op 15 kg (32 lb) of minder. Extra bagage, zoals schone kleren voor na de beklimming, kun je in je hotel in Moshi achterlaten.",
+  "categories": [
+    {
+      "title": "Technische kleding",
+      "items": [
+        {
+          "name": "Waterdichte jas, ademend, met capuchon",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Geïsoleerde jas, synthetisch of dons",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Zachte jas, fleece of softshell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Shirt met lange mouwen, licht, vochtafvoerend materiaal",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Shirt met korte mouwen, licht, vochtafvoerend materiaal",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Waterdichte broek, ademend (ritsen aan de zijkant aanbevolen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Wandelbroek (afritsbroek aanbevolen)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Fleecebroek",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Korte broek",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Thermo-ondergoed (vochtafvoerend materiaal aanbevolen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Ondergoed (vochtafvoerend materiaal aanbevolen)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Sportbeha (voor vrouwen)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Accessoires",
+      "items": [
+        {
+          "name": "Zonnebril of skibril",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Regenhoes voor je rugzak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Poncho, voor het regenseizoen",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Drinkfles (Nalgene, 32 oz aanbevolen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Drinkzak, type CamelBak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Handdoek, licht en sneldrogend",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Plasfles, zodat je ’s nachts de tent niet uit hoeft (sterk aanbevolen)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Opbergzakken of drybags in verschillende maten, om je spullen droog en gescheiden te houden",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Overig",
+      "items": [
+        {
+          "name": "Toiletartikelen",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Medicijnen op recept",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Zonnebrandcrème",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Lippenbalsem",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Insectenwerend middel met DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "EHBO-set",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Handgel",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Wc-papier",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Vochtige doekjes (aanbevolen)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Snacks, licht, calorierijk en met veel energie",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Klein notitieboekje en potlood, voor een reisdagboek",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Camera, met reservebatterijen",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Schoeisel",
+      "items": [
+        {
+          "name": "Bergschoenen, warm, waterdicht en ingelopen, met reserveveters",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Sportschoenen, voor in het kamp",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Sokken, dik, wol of synthetisch",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Binnensokken, dun, nauwsluitend en synthetisch, onder je sokken tegen blaren",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Beenkappen, waterdicht",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Uitrusting",
+      "items": [
+        {
+          "name": "Slaapzak, warm, viersezoenen",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Lakenzak, voor extra warmte",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Slaapmat, zelfopblazend of van schuim (niet nodig op de Marangu-route)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Wandelstokken (sterk aanbevolen)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Hoofdlamp, met reservebatterijen",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Plunjezak, waarin de dragers je spullen dragen",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Dagrugzak, waarin je zelf je persoonlijke spullen draagt",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Papieren",
+      "items": [
+        {
+          "name": "Betalingsbewijs van de reis",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Paspoort",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Visum",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Vaccinatiebewijzen",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Verzekeringspapieren",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Hoofddeksels",
+      "items": [
+        {
+          "name": "Hoed met rand, tegen de zon",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Gebreide muts, voor warmte",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bivakmuts, om je gezicht te bedekken",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Handen",
+      "items": [
+        {
+          "name": "Handschoenen, warm (waterdicht aanbevolen)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Binnenhandschoenen, dun en synthetisch, onder je handschoenen voor extra warmte",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

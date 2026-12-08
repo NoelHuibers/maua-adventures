@@ -1,0 +1,72 @@
+{
+  "intro": "De Kilimanjaro is met 5.895 m de hoogste berg van Afrika. Je kunt de top via verschillende routes bereiken, elk met een eigen startpunt, landschap en aantal dagen. Elke beklimming begint en eindigt in Moshi, met een nacht in een hotel voor en na de berg. Vergelijk hieronder de routes en open er een voor het volledige dagprogramma.",
+  "arrival": "Iemand van Maua Adventures haalt je op van Kilimanjaro International Airport (JRO) en brengt je naar je hotel in Moshi. Je gids vertelt je over de beklimming en controleert of je alle uitrusting hebt die je op de berg nodig hebt. Wat ontbreekt, kun je deze dag huren.",
+  "departure": "Deze dag is vrij om na de beklimming uit te rusten voor je vlucht naar huis. Afhankelijk van je vluchttijd kun je Moshi verkennen en souvenirs kopen voordat je naar het vliegveld gaat.\n\nWil je meer van Tanzania zien, dan kun je er een safari of een verblijf op Zanzibar aan vastplakken.",
+  "inclusions": [
+    "Privétransfers tussen Kilimanjaro International Airport en je accommodatie in Moshi",
+    "2 overnachtingen in Moshi",
+    "Vervoer van en naar de ingang van het park",
+    "Entreegelden voor het park",
+    "Kampeergelden",
+    "Reddingskosten van Team Kilimanjaro",
+    "18% btw over reissom en diensten",
+    "Viersezoenen-bergtenten",
+    "Dubbellaagse slaapmatjes",
+    "3 warme maaltijden per dag op de berg",
+    "Genoeg behandeld en gefilterd drinkwater voor de hele beklimming",
+    "Warm water om je te wassen",
+    "Eerlijke lonen voor het bergteam, zoals goedgekeurd door de Kilimanjaro National Park Authority (KINAPA) en de Kilimanjaro Association of Tour Operators (KIATO)",
+    "Overheidsbelastingen",
+    "Draagbare zuurstofflessen en saturatiemeter",
+    "EHBO-set voor noodgevallen"
+  ],
+  "exclusions": [
+    "Lunches, diners en drankjes in je hotel voor en na de beklimming",
+    "Reisverzekering",
+    "Draagbaar spoeltoilet met toilettent (te huur voor USD 70 extra voor de hele tocht)",
+    "Vluchten",
+    "Was (mogelijk in het hotel)",
+    "Persoonlijke spullen en toiletartikelen",
+    "Fooien voor gidsen, dragers en kok"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Vanuit het westen, via de Londorossi Gate",
+      "difficulty": "Rustig en mooi, met geleidelijke acclimatisatie",
+      "success": "Hoog slagingspercentage voor de top; 8 dagen is beter voor de acclimatisatie"
+    },
+    "machame": {
+      "approach": "Vanuit het zuidwesten, via de Machame Gate",
+      "difficulty": "Zwaarder dan Marangu: steilere paden en langere dagen",
+      "success": "Een van de hoogste slagingspercentages, dankzij het profiel van hoog lopen, laag slapen"
+    },
+    "marangu": {
+      "approach": "Vanuit het zuidoosten, via de Marangu Gate",
+      "difficulty": "Niet zo makkelijk als zijn reputatie; de enige route met hutten",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Vanuit het westen, met een hoge start op het Shira-plateau op ongeveer 3.600 m",
+      "difficulty": "Niet ideaal zonder ervaring op grote hoogte, omdat de route hoog begint",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Vanuit het noordoosten, bij de grens met Kenia",
+      "difficulty": "De makkelijkste kampeerroute naar Uhuru Peak",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Vanuit het zuiden, via de Umbwe Gate",
+      "difficulty": "De steilste en zwaarste route; alleen voor sterke wandelaars",
+      "success": "Lager slagingspercentage, omdat de snelle klim weinig tijd laat om te acclimatiseren"
+    },
+    "northern-circuit": {
+      "approach": "Vanuit het westen, via de Londorossi Gate, dan rond de noordflanken",
+      "difficulty": "Gemiddeld; lang, maar met de meeste tijd om te acclimatiseren",
+      "success": "De beste acclimatisatie en het hoogste slagingspercentage voor de top"
+    }
+  },
+  "hotelNote": "Kleiner budget? Je kunt om goedkopere accommodatie vragen, of om een pakket zonder accommodatie.",
+  "tipping": "Het Kilimanjaro Porters Assistance Project publiceert richtlijnen voor fooien voor gidsen, dragers en koks.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

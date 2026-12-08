@@ -1,0 +1,44 @@
+{
+  "intro": "We organiseren safari’s in het noorden van Tanzania, van een tweedaagse tocht naar Tarangire en de Ngorongoro-krater tot acht dagen achter de migratie van de gnoes aan door de Serengeti. Je kiest zelf hoe je wilt overnachten, van eenvoudig kamperen tot vijfsterrenlodges, en een ervaren lokale chauffeur-gids rijdt je rond in een 4x4 Land Cruiser met klapdak.",
+  "categories": [
+    {
+      "name": "Budgetkamperen",
+      "description": "Budgetkamperen is voor wie het niet erg vindt om het wat eenvoudiger te hebben. Je slaapt in ruime koepeltenten voor twee, met matrassen op een vastgenaaid grondzeil en insectengaas voor de ramen, en deelt de eenvoudige wasruimtes op openbare campings. De voorzieningen zijn simpel, en je zit zo dicht bij de wildernis als een safari maar kan."
+    },
+    {
+      "name": "Middenklasse",
+      "description": "Op een middenklassesafari verblijf je in lodges en soms in tentenkampen, met eigen kamers of huisjes, een eigen badkamer, een restaurant en een lounge; sommige hebben een zwembad. De service is van twee- tot driesterrenniveau: het nodige, met een goed comfort."
+    },
+    {
+      "name": "Luxe",
+      "description": "Op een luxe safari verblijf je in lodges en tentenkampen met volledige service, eigen badkamers, restaurants en lounges, sommige met zwembad. De service is van viersterrenniveau, met meer voorzieningen, een verzorgd ontwerp en personeel dat zich inzet voor een comfortabel verblijf."
+    },
+    {
+      "name": "Superluxe",
+      "description": "Superluxe is ons hoogste niveau, met vijfsterrenlodges en -kampen. Je krijgt persoonlijke service, veel voorzieningen en de meest verfijnde accommodatie."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Onze safariwagens zijn 4x4 Toyota Land Cruisers met een klapdak, zodat je kunt opstaan en rondom (360°) uitzicht hebt. We hebben er voor het comfort volwaardige stoelen in gezet. Er is plaats voor maximaal 7 reizigers, maar gemiddeld zitten er maar 5 in een wagen, dus je hebt ruimte. Er is geen kilometerlimiet: je gaat waar de dieren zijn.",
+    "guides": "Onze chauffeur-gidsen hebben gemiddeld 7 jaar ervaring. Het zijn allemaal Tanzanianen uit de streek die Engels, Frans en Spaans spreken, en de meesten hebben een gevorderd natuurdiploma van een Tanzaniaanse natuuropleiding."
+  },
+  "inclusions": [
+    "Transfers heen en terug tussen de internationale luchthaven en Moshi",
+    "Eén hotelovernachting in Moshi of Arusha",
+    "Verlengde 4x4-safariwagen met klapdak om wild te spotten",
+    "Professionele safarigids",
+    "Entreegelden voor alle nationale parken",
+    "Culturele rondleiding bij de Maasai, als je daar interesse in hebt",
+    "Gelden voor de Ngorongoro-krater",
+    "18% btw over de entreegelden",
+    "Alle maaltijden en koud drinkwater tijdens de safari",
+    "Overheidsbelastingen, btw en servicekosten voor accommodatie en inbegrepen maaltijden",
+    "Alle basiskampeeruitrusting, zoals tenten, stoelen, tafels en slaapmatjes"
+  ],
+  "exclusions": [
+    "Visum voor Tanzania: USD 50 per persoon bij aankomst, USD 100 voor houders van een Amerikaans of Canadees paspoort",
+    "Persoonlijke uitgaven (bijvoorbeeld was, telefoon en drankjes)",
+    "Facultatieve excursies (bijvoorbeeld een ballonvaart, USD 570 per persoon)",
+    "Fooien voor je safarigids en kok"
+  ]
+}

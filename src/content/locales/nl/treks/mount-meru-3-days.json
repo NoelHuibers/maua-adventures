@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 dagen",
+  "summary": "Een korte huttentocht op Mount Meru vanaf de Momella Gate, met een nachtelijke klim naar de top en wild spotten bij de Momella-meren op de terugweg naar Moshi.",
+  "overview": "Deze korte tocht brengt je vanaf de Momella Gate Mount Meru op, met overnachtingen in Miriakamba Hut en Saddle Hut. Op de tweede middag kun je Little Meru beklimmen als je daar zin in hebt.\n\nRond middernacht vertrek je naar de top, je komt terug in Saddle Hut voor het ontbijt en loopt dezelfde dag helemaal af naar de Momella Gate. Op de rit terug naar Moshi kom je langs de Momella-meren om wild te spotten.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Na het ontbijt vertrek je rond 8.30 uur uit Moshi en rijd je naar de Momella Gate. Als de registratie klaar is, begin je te lopen naar de eerste hut, Miriakamba Hut, met onderweg een picknicklunch.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Na het ontbijt klim je verder naar de tweede hut, Saddle Hut. Dit stuk is veel steiler dan de eerste dag. ’s Middags kun je ervoor kiezen Little Meru op en weer af te lopen.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Top en afdaling naar de Momella Gate",
+      "text": "Rond middernacht word je wakker en drink je een kop thee voordat je naar de top van Mount Meru vertrekt, over rotsig terrein omhoog. Daarna keer je terug naar Saddle Hut voor een uitgebreid ontbijt en een korte rust.\n\nVervolgens daal je via Miriakamba Hut af naar de Momella Gate. Op de rit terug naar Moshi kom je langs de Momella-meren om wild te spotten."
+    }
+  },
+  "inclusions": [
+    "Professionele Engelstalige gids en parkranger",
+    "Bergteam (kok en dragers)",
+    "Maaltijden zoals vermeld in het reisschema",
+    "Drinkwater",
+    "Overnachtingen in berghutten",
+    "Alle parkgelden",
+    "Alle transfers die in het reisschema staan"
+  ],
+  "exclusions": [
+    "Slaapzak",
+    "Vluchten",
+    "Facultatieve activiteiten",
+    "Alcoholische en frisdranken",
+    "Visumkosten",
+    "Fooien",
+    "Persoonlijk zakgeld, bijvoorbeeld voor souvenirs",
+    "Reisverzekering"
+  ]
+}
