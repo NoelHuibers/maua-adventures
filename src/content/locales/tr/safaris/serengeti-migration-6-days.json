@@ -1,0 +1,36 @@
+{
+  "title": "Serengeti göç safarisi, 6 gün",
+  "summary": "Arusha’dan başlayıp Tarangire, Lake Manyara, Serengeti ve Ngorongoro Krateri’nden geçen ve Kilimanjaro Airport’ta sona eren altı günlük bir kamp safarisi.",
+  "overview": "Bu safari Arusha’dan başlar ve altı günde dört park ziyaret eder; geceler yol üzerindeki kamp alanlarında geçer. Her ikisine de Twiga Campsite’tan gidilen Tarangire National Park ve Lake Manyara National Park ile başlarsınız.\n\nArdından Ngorongoro Krateri’nin kenarını aşarak iki günlük safari turları için Serengeti’ye geçersiniz; dönüşte isteğe bağlı olarak Olduvai Gorge’da mola verebilirsiniz. Son gün, Arusha’ya ve Kilimanjaro Airport’a gitmeden önce Ngorongoro Krateri’nin tabanında geçer.",
+  "days": {
+    "1": {
+      "title": "Arusha – Tarangire National Park",
+      "text": "Sizi kararlaştırılan saatte Arusha’daki otelinizden alır ve tam gün safari turu için Tarangire National Park’a (2.850 km²) gideriz. Kurak mevsimde 300 file kadar varan sürüler yeraltı suyu için kuru nehir yatağını kazarken, göç eden gnular, zebralar, mandalar, impalalar, ceylanlar, kongoniler ve elandlar küçülen göletlerin çevresinde toplanır. Burası Serengeti ekosisteminin dışındaki en büyük yaban hayatı yoğunluğudur ve Tanzanya’da püsküllü kulaklı oriks ve uzun boyunlu gerenuk gibi kurak bölge antiloplarının düzenli olarak görüldüğü tek yerdir.\n\nKuş meraklıları, gürültülü sürüler halindeki parlak renkli sarı yakalı cennet papağanlarını ve daha sade renkli kızıl kuyruklu dokumacı kuşu ile kül rengi sığırcığı arayabilir; bunların hepsi kuzey-orta Tanzanya’nın kurak savanına endemiktir.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Kahvaltıdan sonra tam gün safari turu için Büyük Rift Vadisi’nin eteğindeki Lake Manyara National Park’a (330 km²) gidersiniz. Park, pas rengindeki 600 m yüksekliğindeki Rift Vadisi sarp yamacının dibi boyunca 50 km uzanır. Ernest Hemingway burası için “Afrika’da gördüğüm en güzel yer” demiştir.\n\nGiriş kapısından itibaren yol, babun gruplarının yol kenarında tembellik ettiği, mavi maymunların yaşlı maun ağaçları arasında sıçradığı, çalı antiloplarının gölgelerde temkinle ilerlediği ve büyük boynuzgagaların ağaç tepelerinden seslendiği gür bir yeraltı suyu ormanının içinden kıvrılarak ilerler. Manyara, Tanzanya’nın kuşlarına iyi bir giriş sunar.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite – Serengeti",
+      "text": "Kahvaltıdan sonra bir safari turu için Ngorongoro Krateri’nin kenarı üzerinden Serengeti National Park’a (14.763 km²) gidersiniz. Tanzanya’nın en eski ve en popüler milli parkı bir Dünya Mirası alanıdır ve 200.000’den fazla zebranın ve 300.000 Thomson ceylanının taze otlak arayışında gnulara katıldığı yıllık göçüyle ünlüdür.\n\nGöçün sakin olduğu dönemlerde bile Serengeti, Afrika’nın en iyi hayvan gözlemi olanaklarından bazılarını sunar. Aslan sürüleri çok sayıdaki otlayan hayvanla beslenir, leoparlar Seronera Nehri boyunca akasya ağaçlarında dinlenir ve pek çok çita güneydoğu ovalarında avlanır.",
+      "stay": "Seronera veya Lobo Campsite"
+    },
+    "4": {
+      "title": "Serengeti’de tam gün",
+      "text": "Güne çok erken bir safari turuyla başlar ve saat 09:00 civarında kamp alanında kahvaltı yaparsınız. Ardından Serengeti’de sabah ve öğleden sonra safari turlarıyla devam edersiniz. Yaban hayatı kadar akılda kalan bir şey de uçsuz bucaksızlık duygusudur: ovalar güneşte yanmış savan boyunca altın rengi bir ufka uzanır.\n\nYağmurlardan sonra otlar kır çiçekleriyle bezeli yeşil bir halıya dönüşür. Ağaçlık tepeler, yüksek termit tepecikleri, kıyıları incir ağaçlarıyla çevrili nehirler ve akasya korulukları da vardır. Serengeti o kadar büyüktür ki bir aslan sürüsü bir sonraki avını planlarken onu izleyen tek kişiler siz olabilirsiniz.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro Krateri kenarı",
+      "text": "Sabah safari turu için erken kalkar, brunch için kamp alanına döner, ardından geceyi geçireceğiniz Ngorongoro Krateri kenarına giderken hayvan gözlemine devam edersiniz.\n\nYolda (isteğe bağlı olarak) Louis ve Mary Leakey’nin öncü kazılar yürüttüğü Olduvai Gorge’da mola verebilirsiniz. İnsan evrimine dair en eski arkeolojik kanıtlardan bazıları burada 1960’larda bulunmuştur ve küçük bir müze bu buluntuları belgeler. Vakit varsa Shifting Sands’i de ziyaret edebilirsiniz.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Ngorongoro Krateri – Arusha",
+      "text": "Kahvaltıdan sonra Ngorongoro Krateri’ne (19,2 km çapında, 610 m derinliğinde, 304 km²) gider ve bir safari turu için krater tabanına inersiniz. Kratere çoğu zaman “Afrika’nın Cennet Bahçesi” denir. Otlakları, tatlı su kaynakları ve büyük soda gölü hem yırtıcıları hem avları besler.\n\nBüyük Beşli’nin (gergedan, aslan, leopar, manda ve fil) hepsi, pek çok başka memeliyle birlikte kraterde yaşar. Kuşlar arasında soda gölündeki flamingolar, kazlar, leylekler ve akbabalar vardır. Safari turundan sonra asfalt yoldan Arusha’ya döner, sizi eve ya da Zanzibar’a uçuşunuz için saat 17:00’den önce Kilimanjaro Airport’a bırakırız."
+    }
+  }
+}

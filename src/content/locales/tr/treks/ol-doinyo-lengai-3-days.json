@@ -1,0 +1,39 @@
+{
+  "title": "Ol Doinyo Lengai yürüyüşü, 3 gün",
+  "summary": "Moshi’den ya da Arusha’dan Lake Natron’a üç günlük özel bir yürüyüş: şelale yürüyüşü, Ol Doinyo Lengai’ye gece tırmanışı ve zirvede gün doğumu.",
+  "overview": "Bu özel yürüyüş Moshi’de ya da Arusha’da başlar ve biter, istediğiniz gün yola çıkabilir. İsterseniz Dar es Salaam’da da başlayıp bitebilir; sizin için ek konaklama ve iç hat uçuşları ayarlayabiliriz. Turu size göre uyarlamaktan memnuniyet duyarız.\n\nLake Natron’da tam hizmetli bir kampta kalırsınız; ekip her şeyi sizin için hazırlar: şilte ve yastıklı, dört mevsim iki kişilik çadırlar. Lake Natron’daki Moivaro Tented Camp’e geçebilirsiniz. Turun en güzel anları, Lake Natron çevresindeki vahşi, ıssız manzara ve Ol Doinyo Lengai zirvesinden gün doğumudur.",
+  "days": {
+    "1": {
+      "title": "Moshi veya Arusha – Lake Natron",
+      "text": "Sabah Moshi’den ya da Arusha’dan ayrılır ve Lake Natron’a gidersiniz. Vahşi ve ıssız göl, yerel Masailerin “Tanrı’nın Dağı” olan Ol Doinyo Lengai’nin eteğindedir. Lake Natron’u çevreleyen topraklar Afrika’nın en çetin ve en etkileyici yerlerindendir.\n\nRehberiniz ve yerel bir Masai rehberle Engero Sero şelalelerine yürürsünüz. Patika gölgeli bir boğazda kıvrılarak, kayadan aşağı dökülen kaynak suyuyla beslenen, dik kaya duvarları arasındaki doğal bir havuza çıkar. Burada yüzebilirsiniz.\n\nİsterseniz Lake Natron’daki Moivaro Tented Camp’e geçebilirsiniz.",
+      "stay": "Tam hizmetli kamp, Lake Natron"
+    },
+    "2": {
+      "title": "Lake Natron ve gece tırmanışı",
+      "text": "Lake Natron dünyanın en alkali göllerinden biridir. Binlerce flamingoyu çeken milyonlarca küçük kabukluya ev sahipliği yapar ve dünyanın en önemli flamingo üreme alanlarından biridir. Burada asıl çekici olan hayvanlardan çok manzaradır: gölün çevresindeki topraklar kuru, boş ve tuhaf biçimde güzeldir.\n\nKahvaltıdan sonra güneşte kurumuş çamurun üzerinden soda gölünün kıyısına yürürsünüz. Oradan dönüp tepelerin ve ovaların üzerinde yükselen Ol Doinyo Lengai’ye bakarsınız. Kül grisi rengi, onun hâlâ aktif bir yanardağ olduğunu hatırlatır. Öğle yemeği ve sakin bir öğleden sonra için kampa dönersiniz; ardından erken akşam yemeği yer ve dinlenmek için çadırınıza gidersiniz.\n\nSaat 23:00 civarında çay ya da kahve ve hafif bir atıştırmalıkla uyandırılırsınız. Dağ rehberinizle buluşur ve karanlıkta tırmanışa başlarsınız.\n\nİsterseniz Lake Natron’daki Moivaro Tented Camp’e geçebilirsiniz.",
+      "stay": "Tam hizmetli kamp, Lake Natron"
+    },
+    "3": {
+      "title": "Ol Doinyo Lengai zirvesi ve Moshi’ye dönüş",
+      "text": "Gecenin son saatlerinde tırmanır ve güneşin Büyük Rift Vadisi’nin üzerinden doğuşunu izlemek için zirveye zamanında ulaşırsınız. Kuzeyde Lake Natron’un tuz düzlüklerini ve uzakta Kenya sınırını görürsünüz. Doğuda Kilimanjaro ve Rift Vadisi, güneyde Ngorongoro Yaylaları ve Ngorongoro Krateri uzanır.\n\nİnişe geçmeden önce rehberinizle zirveyi keşfeder ve piknik kahvaltısı yaparsınız. Aşağıda sizi öğle yemeği bekler; ardından turun sona erdiği Moshi’ye ya da Arusha’ya dönersiniz."
+    }
+  },
+  "inclusions": [
+    "Uluslararası havalimanı ile Moshi arasında gidiş-dönüş transferler",
+    "Moshi’de ya da Arusha’da bir gece otel konaklaması",
+    "Hayvan gözlemi için açılır tavanlı, uzatılmış 4x4 safari aracı",
+    "Profesyonel safari rehberi",
+    "Tüm milli parkların giriş ücretleri",
+    "İlgilenirseniz Masai kültür turu",
+    "Giriş ücretlerinde %18 KDV",
+    "Safari boyunca tüm öğünler ve soğuk içme suyu",
+    "Konaklama ve dahil öğünler için devlet vergileri, KDV ve hizmet bedelleri",
+    "Çadır, sandalye, masa ve uyku matı gibi tüm temel kamp ekipmanı"
+  ],
+  "exclusions": [
+    "Tanzanya vizesi: varışta kişi başı USD 50, ABD ve Kanada pasaportu sahipleri için USD 100",
+    "Kişisel harcamalar (örneğin çamaşır, telefon ve içecekler)",
+    "İsteğe bağlı turlar (örneğin balon turu, kişi başı USD 570)",
+    "Safari rehberiniz ve aşçınız için bahşişler"
+  ]
+}

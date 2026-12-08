@@ -1,0 +1,45 @@
+{
+  "title": "Safari migrasi wildebeest, 8 hari",
+  "summary": "Safari delapan hari dari Tarangire melalui Serengeti tengah ke Mara River di utara, tempat kawanan menyeberang dari pertengahan Juni hingga September, berakhir di Kawah Ngorongoro.",
+  "overview": "Safari ini mengikuti migrasi besar ke Serengeti utara. Setelah Tarangire National Park dan kawasan Seronera di Serengeti tengah, Anda berkendara ke utara menuju wilayah Kogatende dan menghabiskan dua hari penuh di sekitar Mara River, tempat kawanan menyeberangi sungai dari pertengahan Juni hingga September.\n\nDalam perjalanan kembali Anda melewati kawasan Lobo ke Serengeti tengah, lalu menyeberang ke Ngorongoro Conservation Area untuk safari berkendara terakhir di Kawah Ngorongoro sebelum kembali ke Moshi atau Arusha.",
+  "days": {
+    "1": {
+      "title": "Kedatangan dan penjemputan di bandara",
+      "text": "Sopir kami menjemput Anda di bandara dan mengantar Anda ke lodge. Di sana Anda mendapatkan semua informasi yang diperlukan tentang perjalanan Anda, makan malam, dan bermalam.",
+      "stay": "Moshi atau Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Kami menjemput Anda di hotel di Moshi atau Arusha pukul 07.00 dan berkendara ke Tarangire National Park untuk safari berkendara pertama Anda. Taman ini terkenal dengan pohon baobab, mamalia besar, dan banyak spesies burungnya, dan memiliki salah satu konsentrasi gajah terbesar di negara ini. Setelah safari berkendara, Anda menuju area perkemahan atau lodge untuk bermalam."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti tengah",
+      "text": "Setelah sarapan Anda berkendara menuju Serengeti National Park, melewati ladang hijau dataran tinggi Karatu dan Ngorongoro Conservation Area. Meninggalkan dataran tinggi, Anda turun ke Serengeti, dengan dataran tanpa batasnya yang membentang hingga cakrawala.\n\nAnda menuju kawasan Seronera di tengah taman, salah satu habitat satwa liar terkaya di sana. Sungai Seronera adalah sumber air yang berharga, sehingga kawasan ini menarik sebagian besar spesies Serengeti. Anda tiba tepat waktu untuk makan siang, melakukan safari berkendara sore, lalu menuju area perkemahan atau lodge untuk bermalam.",
+      "stay": "Serengeti Tengah"
+    },
+    "4": {
+      "title": "Serengeti tengah – Serengeti utara",
+      "text": "Anda berangkat pukul 08.00 setelah sarapan yang enak, menjelajahi Serengeti tengah, lalu bergerak ke utara. Dalam perjalanan ke wilayah Kogatende Anda melihat sebagian satwa yang menetap di sana. Saat mendekati utara, padang rumput terbuka berganti menjadi medan yang lebih berbukit dan tidak rata. Serengeti utara memiliki banyak satwa penetap, seperti zebra, topi, gazel, kerbau, macan tutul, dan singa. Anda makan siang piknik di perjalanan dan, tergantung waktu kedatangan, menghabiskan beberapa jam di tepi Mara River. Hari diakhiri dengan makan malam yang mengenyangkan dan tidur malam yang nyenyak.",
+      "stay": "Serengeti Utara"
+    },
+    "5": {
+      "title": "Serengeti Utara dan Mara River",
+      "text": "Anda menghabiskan dua hari penuh di Serengeti utara, memulai setiap hari pukul 08.00 setelah sarapan. Dari pertengahan Juni hingga September migrasi berada di wilayah ini, dan Mara River menjadi tempat penyeberangan sungai paling dramatis sepanjang tahun. Sungainya dalam, deras, dan diberi makan hujan, dan memakan banyak korban di antara wildebeest: sebagian tenggelam dan yang lain menjadi mangsa buaya yang menunggu. Jika beruntung Anda akan menyaksikan penyeberangan.\n\nSambil mengikuti kawanan, Anda mungkin juga menuju lembah Lobo, dengan hutan, dataran, perbukitan, dan kopje granitnya. Lembah ini terkenal dengan kucing besar, dengan banyak singa, macan tutul, dan cheetah. Pada musim kemarau, airnya yang ada sepanjang tahun menarik banyak satwa penetap maupun yang bermigrasi, sehingga pengamatan satwanya sangat baik.\n\nAnda berhenti untuk makan siang piknik selama safari berkendara sehari penuh, dan setiap hari diakhiri dengan makan malam dan istirahat yang cukup.",
+      "stay": "Serengeti Utara"
+    },
+    "7": {
+      "title": "Serengeti utara – Serengeti tengah",
+      "text": "Anda berangkat pukul 08.00 setelah sarapan dan menuju selatan ke Serengeti tengah. Perjalanan sekitar empat jam membawa Anda dari lembah Mara River melalui perbukitan, kawasan Lobo, dan hutan kembali ke kawasan Seronera, dengan pengamatan satwa di sepanjang jalan. Semakin dekat, medan yang berbukit dan tidak rata kembali berganti menjadi padang rumput terbuka.\n\nKawasan Seronera adalah salah satu habitat satwa liar terkaya di taman ini. Sungai Seronera adalah sumber air yang berharga, sehingga kawasan ini menarik sebagian besar spesies Serengeti. Perhatikan banyaknya kawanan singa yang hidup di sini; mengamati mereka selalu menyenangkan sepanjang tahun. Anda makan siang piknik di perjalanan, dan hari diakhiri dengan makan malam dan istirahat yang cukup.",
+      "stay": "Serengeti Tengah"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Fajar adalah waktu yang baik untuk mengamati satwa liar, jadi Anda bangun pagi untuk safari berkendara pagi. Anda kembali ke kemah untuk sarapan lalu berangkat lagi untuk safari berkendara berikutnya. Di kawasan Seronera Anda sering melihat wildebeest dan zebra di dekat singa dan predator lain seperti macan tutul dan cheetah. Setelah makan siang piknik Anda melanjutkan perjalanan ke Ngorongoro Conservation Area untuk bermalam.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Kawah Ngorongoro dan kembali ke Moshi",
+      "text": "Setelah sarapan pagi-pagi Anda menuruni jalan yang curam dan sempit ke dalam kawah. Lerengnya berhutan, tetapi bentang alamnya segera terbuka menjadi sabana. Dengan sedikit keberuntungan Anda bisa melihat Big Five (singa, gajah, kerbau, badak, dan macan tutul) hanya dalam beberapa jam. Anda juga semestinya melihat babi hutan, wildebeest, zebra, kuda nil, dan sebagian dari lebih dari 500 spesies burung di kawasan ini. Setelah pagi yang diisi pengamatan satwa dan makan siang piknik, Anda meninggalkan kawah pada awal sore dan kembali ke Moshi atau Arusha, tiba pada awal malam."
+    }
+  }
+}

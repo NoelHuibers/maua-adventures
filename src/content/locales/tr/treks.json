@@ -1,0 +1,15 @@
+{
+  "intro": "Bizimle tırmanabileceğiniz tek dağ Kilimanjaro değil. Tanzanya’nın ikinci en yüksek dağı Mount Meru’ya yürüyebilir, Lake Natron’un üzerinde yükselen aktif yanardağ Ol Doinyo Lengai’ye tırmanabilir ya da Ngorongoro Conservation Area’da yürüyüşe çıkabilirsiniz.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru 4.566 m yüksekliğindedir; Tanzanya’nın ikinci, Afrika’nın beşinci en yüksek dağıdır. Yaklaşık 250.000 yıl önce büyük bir volkanik patlama doğu yamacını uçurmuş ve bugün gördüğünüz at nalı biçimindeki krateri bırakmıştır. Manzaraların ve değişen bitki örtüsünün yanı sıra bu yürüyüş aynı zamanda bir yürüyüş safarisidir.\n\nYolda zürafalar, mandalar, babunlar, filler, antiloplar ve kolobus maymunları görebilirsiniz. Sık yağmur ormanı yerini süpürge otlarına, fundalığa ve sonunda alpin çöle bıraktıkça daha az hayvan görür, manzaranın öne çıktığını fark edersiniz. Yürüyüş boyunca silahlı bir park korucusu sizinle birlikte yürür."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai, Masai dilinde “Tanrı’nın Dağı” demektir. Bu stratovolkanın zirvesi deniz seviyesinden 2.962 m yüksektedir ve Tanzanya’nın resmî olarak tanınan tek aktif yanardağının, dünyadaki tek karbonatit yanardağının kraterine doğrudan bakar. Patlamalar 1883’ten beri kayıt altındadır. En büyüğü, 100 km uzaktaki, kuzeybatıda Kenya sınırına yakın Loliondo’ya kül bırakmıştır.\n\nDağ kuzey Tanzanya’da, Rift Vadisi’ndeki Lake Natron’un hemen güneyindedir. Burası Masai topraklarının kalbidir ve Masailer dağı kutsal sayar. Zirveden kuzeye, Lake Natron’un sıcak, çıplak tuz düzlüklerine bakarsınız. Güneyde Krater Yaylaları ve Ngorongoro Conservation Area, doğuda Kilimanjaro, batıda da Rift Vadisi’nin ormanlık sarp yamacı uzanır."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "Kuzey Tanzanya’daki Ngorongoro Conservation Area, çimenli ovaları, krater gölleri ve volkanik zirveleriyle bir UNESCO Dünya Mirası alanı ve Serengeti ekosisteminin bir parçasıdır. Ngorongoro Krateri’nde bir günlük safarinin yanı sıra Olmoti yanardağına tırmanabilir, flamingoların toplandığı Empakaai Krateri’ndeki göle inebilir ya da Masai kültürünü tanımak için bir köyü ziyaret edebilirsiniz."
+  }
+}

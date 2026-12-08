@@ -1,0 +1,15 @@
+{
+  "intro": "Kilimanjaro bukan satu-satunya gunung yang bisa Anda daki bersama kami. Anda bisa trekking ke Mount Meru, gunung tertinggi kedua di Tanzania, mendaki gunung api aktif Ol Doinyo Lengai di atas Lake Natron, atau hiking di Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru setinggi 4.566 m, gunung tertinggi kedua di Tanzania dan tertinggi kelima di Afrika. Sekitar 250.000 tahun lalu, letusan gunung api yang dahsyat menghancurkan sisi timurnya dan meninggalkan kawah berbentuk tapal kuda yang Anda lihat sekarang. Selain pemandangan dan vegetasi yang berganti-ganti, trekking ini juga merupakan safari jalan kaki.\n\nDi perjalanan Anda mungkin melihat jerapah, kerbau, babun, gajah, antelop, dan monyet kolobus. Saat hutan hujan yang lebat berganti dengan heather, padang, dan akhirnya gurun alpin, Anda melihat lebih sedikit satwa dan bentang alamnya yang mengambil alih. Seorang jagawana bersenjata berjalan bersama Anda sepanjang trekking."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai berarti “Gunung Tuhan” dalam bahasa Maasai. Puncak gunung api strato ini berada 2.962 m di atas permukaan laut dan menghadap langsung ke kawah satu-satunya gunung api aktif yang diakui secara resmi di Tanzania, satu-satunya gunung api karbonatit di dunia. Letusannya tercatat sejak 1883. Letusan terbesar meninggalkan abu hingga 100 km jauhnya di Loliondo, dekat perbatasan Kenya di barat laut.\n\nGunung ini terletak di Tanzania utara, tepat di selatan Lake Natron di Lembah Rift. Inilah jantung tanah Maasai, dan suku Maasai menganggap gunung ini suci. Dari puncak Anda memandang ke utara ke dataran garam Lake Natron yang panas dan gersang. Di selatan terbentang Dataran Tinggi Kawah dan Ngorongoro Conservation Area, di timur Kilimanjaro, dan di barat tebing curam Lembah Rift yang berhutan."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "Ngorongoro Conservation Area di Tanzania utara adalah Situs Warisan Dunia UNESCO dan bagian dari ekosistem Serengeti, dengan padang rumput, danau kawah, dan puncak gunung api. Selain sehari bersafari di Kawah Ngorongoro, Anda bisa mendaki gunung api Olmoti, berjalan turun ke danau di Kawah Empakaai, tempat flamingo berkumpul, atau mengunjungi desa untuk mengenal budaya Maasai."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru, 4 gün",
+  "summary": "Momella Gate’ten Mount Meru’ya dört günlük bir yürüyüş: Socialist Peak’te gün doğumu, isteğe bağlı Little Meru yürüyüşü ve yürürken yaban hayatı görme şansı.",
+  "overview": "Bu yürüyüşte Mount Meru’ya Momella Gate’ten silahlı bir park korucusuyla tırmanırsınız. Miriakamba Hut’ta ve Saddle Hut’ta uyursunuz; ikinci günün öğleden sonrası Arusha National Park’ı ve Kilimanjaro’yu görmek için Little Meru’ya (3.820 m) çıkabilirsiniz.\n\nZirve denemesi gece yarısından hemen sonra başlar; böylece güneşin Kilimanjaro’nun üzerinden doğuşunu izlemek için Socialist Peak’e zamanında varırsınız. Aynı gün Miriakamba Hut’a iner, son sabah yine zürafa, manda, fil ve kolobus maymunu görme şansıyla Momella Gate’e yürürsünüz.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Sabah sizi otelinizde karşılarız. Yürüyüşle ilgili bir bilgilendirmenin ardından Arusha National Park’a gidersiniz. Girişte rehberiniz kaydı tamamlar ve ekibi toplar; silahlı bir park korucusuyla Mount Meru’ya tırmanmaya başlarsınız. Güney rotasında otlakların içinden, zürafaların ve mandaların otladığını görebileceğiniz akasya ormanına doğru yürürsünüz.\n\nYolun yaklaşık yarısında, bacaklarınızı esnetmek ve piknik öğle yemeği yemek için iyi bir yer olan Maio Falls’a varırsınız. Patika daha sonra yabani incir Ficus thonningii’nin alışılmadık bir oluşumu olan “incir ağacı kemeri”nin içinden geçer. Geceyi geçireceğiniz Miriakamba Hut’ta sizi ikindi çayı ve atıştırmalıklar bekler.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Kahvaltıdan sonra dik bir patika boyunca ahşap basamaklardan tırmanırsınız. Yükseldikçe sıcaklık düşer; bu da yürümeyi kolaylaştırabilir. Alçak bulutlar yağmur ormanını sık sık sise bürür. Yaklaşık 2 saat sonra, dinlenmek ve manzaranın tadını çıkarmak için iyi bir yer olan 3.200 m’deki Mgongo wa Tembo’ya (“fil sırtı”) varır, ardından Saddle Hut’a (3.550 m) devam edersiniz.\n\nYolda yağmur ormanı yerini süpürge otlarına ve fundalığa bırakır. Saddle Hut’tan 1–1½ saat uzaklıktaki Little Meru’ya (3.820 m) çıkarak Arusha National Park’ı ve yaklaşık 80 km uzaktaki Kilimanjaro’yu seyredebilirsiniz. Saddle Hut’a döndüğünüzde sizi sıcak bir yemek ve erken bir uyku bekler, çünkü uyandırma gece yarısından hemen sonradır.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak ve Miriakamba Hut’a iniş",
+      "text": "Küçük bir atıştırmalık ve sıcak çayla uyanır, ardından kafa lambası ışığında son tırmanışa başlarsınız. Patika çalılıkların içinden Rhino Point’e (3.821 m) gider. Ondan sonra yol zorlaşır ve yer yer tırmanmanız gerekir. Donmuş volkanik kül ve kayalar üzerinden krater kenarını izler ve yaklaşık 4–5 saat sonra zirveye, Socialist Peak’e ulaşırsınız.\n\nZirveden güneşin Kilimanjaro’nun üzerinden doğuşunu izler ve dik duvarları ve ortasındaki kül konisiyle Mount Meru’nun kraterine bakarsınız. Ardından sıcak çorba ve çay için aynı yoldan Saddle Hut’a (3.550 m) inersiniz. Dinlendikten sonra, sizi akşam yemeğinin ve hak edilmiş bir gece uykusunun beklediği Miriakamba Hut’a (2.500 m) inmeye devam edersiniz.",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut – Momella Gate",
+      "text": "Kahvaltıdan sonra kuzey rotasında son bölümü yürüyerek Momella Gate’e dönersiniz. Yolda yine zürafa, manda, fil ve siyah beyaz kolobus maymunu görme şansınız olur. Girişte ekibinizle vedalaşır ve Moshi’ye dönersiniz."
+    }
+  },
+  "inclusions": [
+    "Profesyonel, İngilizce konuşan rehber ve park korucusu",
+    "Dağ ekibi (aşçı ve taşıyıcılar)",
+    "Programda belirtilen öğünler",
+    "İçme suyu",
+    "Dağ kulübelerinde konaklama",
+    "Tüm milli park ücretleri",
+    "Programda belirtilen tüm transferler"
+  ],
+  "exclusions": [
+    "Uyku tulumu",
+    "Uçuşlar",
+    "İsteğe bağlı etkinlikler",
+    "Alkollü ve alkolsüz içecekler",
+    "Vize ücretleri",
+    "Bahşişler",
+    "Hediyelik eşya gibi kişisel harcamalar için para",
+    "Seyahat sigortası"
+  ]
+}

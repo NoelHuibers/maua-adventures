@@ -36,12 +36,12 @@ Visitors are customers of a tour company. Polite, warm, never stiff.
 | pt | você forms, Brazilian spelling (`pt_BR`), wording Portugal also accepts (see `docs/glossary.md`) |
 | nl | je |
 | pl | impersonal forms, *Państwo* where the reader must be named; never *ty* or *wy* in running text; short buttons may use the plain imperative (*Zarezerwuj*, *Wybierz*) |
-| tr | siz |
+| tr | siz; suffixes after a Latin name with ’ (*Moshi’den*, *Uhuru Peak’e*) |
 | ru | вы (lower case) |
 | uk | ви (lower case); Ukrainian wording, not Russian (*мапа*, *трекінг*, *сходження*) |
-| ar | Modern Standard Arabic, polite plural forms |
+| ar | Modern Standard Arabic, polite plural forms; buttons and hints use the plural imperative (*احجزوا*) or a verbal noun, never the singular imperative; names in Latin script (Kilimanjaro, Uhuru Peak) |
 | hi | आप |
-| id | Anda |
+| id | Anda (capital A); names in Latin script |
 | vi | bạn; quý khách in booking and legal context |
 | th | polite, without gendered particles (ครับ/ค่ะ) in UI labels |
 | ja | です・ます |

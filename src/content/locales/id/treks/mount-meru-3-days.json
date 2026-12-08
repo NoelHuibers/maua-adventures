@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 hari",
+  "summary": "Trekking singkat dari pondok ke pondok ke Mount Meru dari Momella Gate, dengan pendakian malam ke puncak dan pengamatan satwa di Danau Momella dalam perjalanan kembali ke Moshi.",
+  "overview": "Trekking singkat ini membawa Anda naik ke Mount Meru dari Momella Gate, dengan bermalam di Miriakamba Hut dan Saddle Hut. Pada sore hari kedua Anda bisa mendaki Little Meru jika berminat.\n\nAnda berangkat ke puncak sekitar tengah malam, kembali ke Saddle Hut untuk sarapan, dan turun sampai ke Momella Gate pada hari yang sama. Dalam perjalanan kembali ke Moshi Anda melewati Danau Momella untuk mengamati satwa.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Setelah sarapan Anda meninggalkan Moshi sekitar pukul 08.30 dan berkendara ke Momella Gate. Setelah pendaftaran selesai, Anda mulai berjalan ke pondok pertama, Miriakamba Hut, dengan makan siang piknik di perjalanan.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Setelah sarapan Anda mendaki ke pondok kedua, Saddle Hut. Bagian ini jauh lebih curam daripada hari pertama. Sore harinya Anda bisa memilih mendaki Little Meru lalu kembali.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Puncak dan turun ke Momella Gate",
+      "text": "Anda bangun sekitar tengah malam dan minum secangkir teh sebelum berangkat ke puncak Mount Meru, melintasi medan berbatu saat naik. Setelah itu Anda kembali ke Saddle Hut untuk sarapan lengkap dan istirahat sebentar.\n\nKemudian Anda turun melalui Miriakamba Hut ke Momella Gate. Dalam perjalanan kembali ke Moshi Anda melewati Danau Momella untuk mengamati satwa."
+    }
+  },
+  "inclusions": [
+    "Pemandu profesional berbahasa Inggris dan jagawana",
+    "Kru gunung (juru masak dan porter)",
+    "Makanan sesuai rencana perjalanan",
+    "Air minum",
+    "Menginap di pondok gunung",
+    "Semua biaya taman nasional",
+    "Semua transfer yang disebutkan dalam rencana perjalanan"
+  ],
+  "exclusions": [
+    "Kantong tidur",
+    "Penerbangan",
+    "Kegiatan opsional",
+    "Minuman beralkohol dan minuman ringan",
+    "Biaya visa",
+    "Tip",
+    "Uang saku pribadi, misalnya untuk suvenir",
+    "Asuransi perjalanan"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Safari Lake Natron dan Lake Manyara, 7 hari",
+  "summary": "Safari tujuh hari melewati Tarangire, Lembah Rift yang terpencil di Lake Natron, Serengeti, Kawah Ngorongoro, dan Lake Manyara National Park.",
+  "overview": "Safari ini menggabungkan taman-taman nasional klasik dengan Lembah Rift yang terpencil di sekitar Lake Natron. Setelah Tarangire National Park, Anda berkendara menyusuri tebing curam Lembah Rift ke desa Maasai Ngare Sero di Lake Natron, tempat Anda berjalan kaki ke air terjun bersama pemandu Maasai.\n\nDari Lake Natron Anda naik keluar dari Lembah Rift menuju Serengeti dan menghabiskan sehari penuh mencari kawanan satwa yang bermigrasi. Anda mengakhiri perjalanan dengan safari berkendara di Kawah Ngorongoro dan safari berkendara terakhir di Lake Manyara National Park dalam perjalanan kembali ke Moshi atau Arusha.",
+  "days": {
+    "1": {
+      "title": "Kedatangan dan penjemputan di bandara",
+      "text": "Sopir kami menjemput Anda di bandara dan mengantar Anda ke lodge. Di sana Anda mendapatkan semua informasi yang diperlukan tentang perjalanan Anda, makan malam, dan bermalam.",
+      "stay": "Moshi atau Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Kami menjemput Anda di hotel di Moshi atau Arusha pukul 07.00 dan berkendara ke Tarangire National Park untuk safari berkendara pertama Anda. Taman ini terkenal dengan pohon baobab, mamalia besar, dan banyak spesies burungnya, dan memiliki salah satu konsentrasi gajah terbesar di negara ini. Setelah safari berkendara, Anda menuju area perkemahan atau lodge untuk bermalam."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Setelah sarapan Anda meninggalkan kawasan Tarangire dan menuju desa multikultural Mto wa Mbu. Dari sini, jalan kerikil yang sangat bergelombang dengan pemandangan luas menyusuri tebing curam Lembah Rift, dengan Ol Doinyo Lengai, gunung suci suku Maasai, di kejauhan. Tujuan hari ini adalah desa Maasai Ngare Sero di Lembah Rift yang panas dan berdebu. Dari jauh Anda mungkin melihat rona merah muda flamingo yang mencari makan dan berbiak di danau. Menjelang sore Anda berjalan bersama pemandu Maasai ke air terjun terdekat, lalu kembali ke area perkemahan atau lodge untuk makan malam.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Setelah berangkat pagi-pagi, Anda menyusuri jalan tanah yang kasar dengan pemandangan luas saat kendaraan Anda naik keluar dari Lembah Rift, dan tiba di padang rumput Serengeti menjelang tengah hari. Dalam bahasa Maasai, Serengeti berarti “dataran tanpa batas”, dan padang rumputnya memang membentang hingga cakrawala, dihiasi satwa yang sedang merumput.\n\nDi Serengeti terjadi migrasi besar tahunan wildebeest, ketika kawanan besar berpindah mencari padang rumput segar dan air. Setelah safari berkendara Anda bermalam di bagian utara taman.",
+      "stay": "Serengeti Utara"
+    },
+    "5": {
+      "title": "Sehari penuh di Serengeti",
+      "text": "Sepanjang hari digunakan untuk pengamatan satwa di Serengeti National Park. Ke mana Anda pergi bergantung pada keberadaan kawanan yang bermigrasi, dan predator biasanya mengikuti dari dekat. Selama musim hujan pendek pada November dan Desember, kawanan berpindah dari perbukitan di utara ke dataran di selatan. Selama musim hujan panjang dari April hingga Juni, mereka kembali ke utara.\n\nKarena migrasi bergantung pada hujan, lokasi kawanan berbeda dari tahun ke tahun, tetapi pemandu Anda tahu di mana tempat terbaik untuk melihatnya. Setelah safari berkendara Anda kembali ke lodge atau area perkemahan.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Fajar adalah waktu yang baik untuk mengamati satwa liar, jadi Anda bangun pagi untuk safari berkendara pagi. Anda kembali ke kemah untuk sarapan lalu berangkat lagi untuk safari berkendara berikutnya. Di Serengeti Anda sering melihat wildebeest dan zebra di dekat singa dan predator lain seperti macan tutul dan cheetah. Setelah makan siang piknik Anda melanjutkan perjalanan ke Ngorongoro Conservation Area untuk bermalam.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Kawah Ngorongoro – Karatu",
+      "text": "Setelah sarapan saat fajar menyingsing, Anda turun ke dalam kawah. Di dalam kaldera Anda bisa melihat badak hitam, gazel Grant dan Thomson, singa dan macan tutul, serta gajah dan reedbuck gunung di hutan di lereng. Anda mungkin juga melihat kerbau, dubuk tutul, dan sebagian dari lebih dari 500 spesies burung di kawasan ini. Setelah safari berkendara yang panjang dan makan siang piknik, Anda meninggalkan kawah pada sore hari dan menuju area perkemahan atau lodge di Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park dan kembali ke Moshi",
+      "text": "Lake Manyara National Park berukuran kecil tetapi menjadi rumah bagi lebih dari 400 spesies burung, hutan yang penuh primata, dan padang rumput. Sebagian besar taman ini tertutup oleh Lake Manyara yang bersifat basa, rumah bagi koloni flamingo dan burung air lainnya. Selain jerapah, kuda nil, wildebeest, dan impala di dataran, Anda mungkin melihat singa yang beristirahat di pohon dan gajah yang memakan akasia di hutan. Kawanan monyet biru yang riuh memenuhi hutan di dekat danau, dan keluarga babun berkeliaran di sekitar jalan. Setelah safari berkendara Anda kembali ke Arusha atau Moshi menjelang sore."
+    }
+  }
+}

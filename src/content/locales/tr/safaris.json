@@ -1,0 +1,44 @@
+{
+  "intro": "Kuzey Tanzanya’da yaban hayatı safarileri düzenliyoruz: Tarangire’ye ve Ngorongoro Krateri’ne iki günlük bir turdan Serengeti’de gnu göçünü izleyen sekiz günlük turlara kadar. Basit kamptan beş yıldızlı lodge’lara kadar nasıl konaklamak istediğinizi siz seçersiniz; deneyimli yerel bir şoför-rehber sizi açılır tavanlı 4x4 bir Land Cruiser ile gezdirir.",
+  "categories": [
+    {
+      "name": "Ekonomik kamp",
+      "description": "Ekonomik kamp, biraz zorluğa katlanmayı sevenler içindir. Dikişli zemin brandası üzerinde şilteleri ve pencerelerinde sineklikleri olan, iki kişilik geniş açılır çadırlarda uyur, halka açık kamp alanlarındaki basit duş ve tuvaletleri paylaşırsınız. Olanaklar basittir ve bir safaride vahşi doğaya olabildiğince yakın olursunuz."
+    },
+    {
+      "name": "Orta sınıf",
+      "description": "Orta sınıf bir safaride, özel odaları ya da bungalovları, özel banyoları, restoranı ve oturma salonu olan lodge’larda, bazen de çadır kamplarda kalırsınız; bazılarında yüzme havuzu vardır. Hizmet iki ila üç yıldız düzeyindedir: iyi bir konfor seviyesinde temel ihtiyaçlar."
+    },
+    {
+      "name": "Lüks",
+      "description": "Lüks bir safaride, özel banyoları, restoranları ve oturma salonları olan, bazılarında yüzme havuzu bulunan tam hizmetli lodge’larda ve çadır kamplarda kalırsınız. Hizmet dört yıldız düzeyindedir; daha geniş olanaklar, kaliteli tasarım ve konaklamanızı rahat kılmaya odaklanmış bir personel sunar."
+    },
+    {
+      "name": "Süper lüks",
+      "description": "Süper lüks, beş yıldızlı lodge’lar ve kamplarla en üst seviyemizdir. Kişisel hizmet, geniş bir olanak yelpazesi ve en seçkin konaklamayı sunar."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Safari araçlarımız, ayağa kalkıp 360° manzara görebilmeniz için açılır tavanlı 4x4 Toyota Land Cruiser’lardır. Konfor için tam boy koltuklar taktık. En fazla 7 yolcuya yer vardır, ama bir araçta ortalama yalnızca 5 kişi bulunur; böylece rahatça yayılabilirsiniz. Kilometre sınırı yoktur: yaban hayatı neredeyse oraya gidersiniz.",
+    "guides": "Şoför-rehberlerimizin ortalama 7 yıllık deneyimi var. Hepsi İngilizce, Fransızca ve İspanyolca konuşan yerel Tanzanyalılardır ve çoğu, Tanzanya’daki yaban hayatı okullarından ileri düzey sertifikalara sahiptir."
+  },
+  "inclusions": [
+    "Uluslararası havalimanı ile Moshi arasında gidiş-dönüş transferler",
+    "Moshi’de ya da Arusha’da bir gece otel konaklaması",
+    "Hayvan gözlemi için açılır tavanlı, uzatılmış 4x4 safari aracı",
+    "Profesyonel safari rehberi",
+    "Tüm milli parkların giriş ücretleri",
+    "İlgilenirseniz Masai kültür turu",
+    "Ngorongoro Krateri ücretleri",
+    "Giriş ücretlerinde %18 KDV",
+    "Safari boyunca tüm öğünler ve soğuk içme suyu",
+    "Konaklama ve dahil öğünler için devlet vergileri, KDV ve hizmet bedelleri",
+    "Çadır, sandalye, masa ve uyku matı gibi tüm temel kamp ekipmanı"
+  ],
+  "exclusions": [
+    "Tanzanya vizesi: varışta kişi başı USD 50, ABD ve Kanada pasaportu sahipleri için USD 100",
+    "Kişisel harcamalar (örneğin çamaşır, telefon ve içecekler)",
+    "İsteğe bağlı turlar (örneğin balon turu, kişi başı USD 570)",
+    "Safari rehberiniz ve aşçınız için bahşişler"
+  ]
+}

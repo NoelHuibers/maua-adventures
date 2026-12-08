@@ -1,0 +1,45 @@
+{
+  "title": "Gnu göçü safarisi, 8 gün",
+  "summary": "Tarangire’den orta Serengeti üzerinden, sürülerin haziran ortasından eylüle kadar karşıya geçtiği kuzeydeki Mara River’a uzanan ve Ngorongoro Krateri’nde sona eren sekiz günlük bir safari.",
+  "overview": "Bu safari Büyük Göç’ü kuzey Serengeti’ye kadar izler. Tarangire National Park’tan ve orta Serengeti’deki Seronera bölgesinden sonra kuzeye, Kogatende bölgesine doğru gider ve sürülerin haziran ortasından eylüle kadar nehri geçtiği Mara River çevresinde iki tam gün geçirirsiniz.\n\nDönüşte Lobo bölgesinden geçerek orta Serengeti’ye gider, ardından Moshi’ye ya da Arusha’ya dönmeden önce Ngorongoro Krateri’nde son bir safari turu için Ngorongoro Conservation Area’ya geçersiniz.",
+  "days": {
+    "1": {
+      "title": "Varış ve havalimanında karşılama",
+      "text": "Şoförümüz sizi havalimanından alır ve lodge’unuza götürür. Orada turunuz hakkında ihtiyacınız olan tüm bilgileri alır, akşam yemeğinizi yer ve geceyi geçirirsiniz.",
+      "stay": "Moshi veya Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Sizi saat 07:00’de Moshi’deki ya da Arusha’daki otelinizden alır ve ilk safari turunuz için Tarangire National Park’a gideriz. Park baobab ağaçları, büyük memelileri ve çok sayıdaki kuş türüyle ünlüdür ve ülkedeki en yoğun fil topluluklarından birine ev sahipliği yapar. Safari turundan sonra geceyi geçirmek için kamp alanınıza ya da lodge’unuza gidersiniz."
+    },
+    "3": {
+      "title": "Tarangire – orta Serengeti",
+      "text": "Kahvaltıdan sonra Karatu’nun yeşil yayla çiftlikleri ve Ngorongoro Conservation Area üzerinden Serengeti National Park’a doğru yola çıkarsınız. Yaylaları geride bırakıp ufka uzanan sonsuz ovalarıyla Serengeti’ye inersiniz.\n\nParkın ortasındaki, en zengin yaban hayatı alanlarından biri olan Seronera bölgesine yönelirsiniz. Seronera Nehri değerli bir su kaynağıdır; bu yüzden bölge Serengeti’deki türlerin çoğunu çeker. Öğle yemeğine yetişir, öğleden sonra bir safari turuna çıkar ve ardından geceyi geçirmek üzere kamp alanınıza ya da lodge’unuza gidersiniz.",
+      "stay": "Orta Serengeti"
+    },
+    "4": {
+      "title": "Orta Serengeti – kuzey Serengeti",
+      "text": "İyi bir kahvaltının ardından saat 08:00’de yola çıkar, orta Serengeti’yi keşfeder ve ardından kuzeye ilerlersiniz. Kogatende bölgesine giderken bölgede yerleşik yaşayan hayvanların bazılarını görürsünüz. Kuzeye yaklaştıkça açık otlaklar yerini daha tepelik, engebeli bir araziye bırakır. Kuzey Serengeti’de zebra, topi, ceylan, manda, leopar ve aslan gibi bol miktarda yerleşik hayvan vardır. Yolda piknik öğle yemeği yer ve varış saatinize bağlı olarak Mara River kıyısında birkaç saat geçirirsiniz. Gün doyurucu bir akşam yemeği ve iyi bir gece uykusuyla sona erer.",
+      "stay": "Kuzey Serengeti"
+    },
+    "5": {
+      "title": "Kuzey Serengeti ve Mara River",
+      "text": "Her güne kahvaltıdan sonra saat 08:00’de başlayarak kuzey Serengeti’de iki tam gün geçirirsiniz. Haziran ortasından eylüle kadar göç bu bölgededir ve Mara River yılın en çarpıcı nehir geçişlerine sahne olur. Nehir derin, hızlı ve yağmurlarla beslenir; gnulara ağır bir bedel ödetir: kimi boğulur, kimi pusuda bekleyen timsahlara av olur. Şansınız varsa bir geçişe tanık olursunuz.\n\nSürüleri izlerken ormanlıkları, ovaları, tepeleri ve granit kopjeleriyle Lobo vadisine de gidebilirsiniz. Vadi büyük kedileriyle bilinir; çok sayıda aslan, leopar ve çita vardır. Kurak mevsimde kalıcı suyu pek çok yerleşik ve göçmen hayvanı çeker; bu da mükemmel hayvan gözlemi sağlar.\n\nTam gün safari turları sırasında piknik öğle yemeği için mola verirsiniz; her gün akşam yemeği ve iyi bir dinlenmeyle sona erer.",
+      "stay": "Kuzey Serengeti"
+    },
+    "7": {
+      "title": "Kuzey Serengeti – orta Serengeti",
+      "text": "Kahvaltıdan sonra saat 08:00’de yola çıkar ve güneye, orta Serengeti’ye yönelirsiniz. Yaklaşık dört saatlik yolculuk sizi Mara River vadisinden tepelik araziden, Lobo bölgesinden ve ormanlıktan geçirerek, yolda biraz hayvan gözlemiyle Seronera bölgesine geri götürür. Yaklaştıkça tepelik, engebeli arazi yerini yeniden açık otlaklara bırakır.\n\nSeronera bölgesi parkın yaban hayatı en zengin alanlarından biridir. Seronera Nehri değerli bir su kaynağıdır; bu yüzden bölge Serengeti’deki türlerin çoğunu çeker. Burada yaşayan çok sayıdaki aslan sürüsünü gözden kaçırmayın; onları izlemek yıl boyunca keyiflidir. Yolda piknik öğle yemeği yersiniz; gün akşam yemeği ve iyi bir dinlenmeyle sona erer.",
+      "stay": "Orta Serengeti"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Şafak, yaban hayatını izlemek için iyi bir zamandır; bu yüzden sabah safari turu için erken kalkarsınız. Kahvaltı için kampa döner, ardından bir safari turuna daha çıkarsınız. Seronera bölgesinde gnuları ve zebraları çoğu zaman aslanların ve leopar, çita gibi diğer yırtıcıların yakınında görürsünüz. Piknik öğle yemeğinden sonra geceyi geçirmek üzere Ngorongoro Conservation Area’ya devam edersiniz.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Ngorongoro Krateri ve Moshi’ye dönüş",
+      "text": "Erken bir kahvaltıdan sonra dik ve dar yoldan kratere inersiniz. Yamaçlar ormanlıktır, ama manzara kısa sürede savana açılır. Biraz şansla yalnızca birkaç saat içinde Büyük Beşli’yi (aslan, fil, manda, gergedan ve leopar) görebilirsiniz. Yaban domuzları, gnular, zebralar, su aygırları ve bölgedeki 500’den fazla kuş türünden bazılarını da görmeniz gerekir. Hayvan gözlemiyle geçen bir sabah ve piknik öğle yemeğinden sonra öğleden sonranın erken saatlerinde kraterden çıkar ve Moshi’ye ya da Arusha’ya dönersiniz; akşamüstü varırsınız."
+    }
+  }
+}

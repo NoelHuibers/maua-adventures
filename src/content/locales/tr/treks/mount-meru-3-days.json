@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 gün",
+  "summary": "Momella Gate’ten Mount Meru’ya kısa bir kulübeden kulübeye yürüyüş; zirveye gece tırmanışı ve Moshi’ye dönüş yolunda Momella göllerinde hayvan gözlemi.",
+  "overview": "Bu kısa yürüyüş sizi Momella Gate’ten Mount Meru’ya çıkarır; geceler Miriakamba Hut’ta ve Saddle Hut’ta geçer. İkinci günün öğleden sonrası isterseniz Little Meru’ya tırmanabilirsiniz.\n\nGece yarısı civarında zirveye doğru yola çıkar, kahvaltı için Saddle Hut’a döner ve aynı gün Momella Gate’e kadar inersiniz. Moshi’ye dönüş yolunda hayvan gözlemi için Momella göllerinden geçersiniz.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Kahvaltıdan sonra saat 08:30 civarında Moshi’den ayrılır ve Momella Gate’e gidersiniz. Kayıt işlemleri bitince yolda piknik öğle yemeğiyle ilk kulübe olan Miriakamba Hut’a yürümeye başlarsınız.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Kahvaltıdan sonra ikinci kulübe olan Saddle Hut’a tırmanırsınız. Bu bölüm ilk günden çok daha diktir. Öğleden sonra isterseniz Little Meru’ya tırmanıp geri dönebilirsiniz.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Zirve ve Momella Gate’e iniş",
+      "text": "Gece yarısı civarında uyanır, Mount Meru’nun zirvesine doğru yola çıkmadan önce bir fincan çay içersiniz; çıkarken kayalık zeminleri geçersiniz. Ardından tam bir kahvaltı ve kısa bir dinlenme için Saddle Hut’a dönersiniz.\n\nSonra Miriakamba Hut üzerinden Momella Gate’e inersiniz. Moshi’ye dönüş yolunda hayvan gözlemi için Momella göllerinden geçersiniz."
+    }
+  },
+  "inclusions": [
+    "Profesyonel, İngilizce konuşan rehber ve park korucusu",
+    "Dağ ekibi (aşçı ve taşıyıcılar)",
+    "Programda belirtilen öğünler",
+    "İçme suyu",
+    "Dağ kulübelerinde konaklama",
+    "Tüm milli park ücretleri",
+    "Programda belirtilen tüm transferler"
+  ],
+  "exclusions": [
+    "Uyku tulumu",
+    "Uçuşlar",
+    "İsteğe bağlı etkinlikler",
+    "Alkollü ve alkolsüz içecekler",
+    "Vize ücretleri",
+    "Bahşişler",
+    "Hediyelik eşya gibi kişisel harcamalar için para",
+    "Seyahat sigortası"
+  ]
+}

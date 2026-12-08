@@ -1,0 +1,25 @@
+{
+  "title": "Lake Manyara, Ngorongoro ve Tarangire safarisi, 3 gün",
+  "summary": "Lake Manyara National Park’ta tam gün, Ngorongoro Krateri tabanında bir safari turu ve Tarangire National Park’ta yarım gün içeren üç günlük bir safari.",
+  "overview": "Bu safaride üç günde üç park ziyaret edersiniz. Ormanları, ağaca tırmanan aslanları ve flamingolarıyla tanınan Lake Manyara National Park’ta tam bir gün geçirirsiniz. Ertesi gün Ngorongoro Krateri’nin tabanını keşfeder ve geceyi Karatu’da geçirirsiniz.\n\nSon gün, Arusha’ya dönmeden önce yarım günlük bir safari turu için baobab ağaçları ve büyük fil sürüleriyle ünlü Tarangire National Park’a gidersiniz.",
+  "days": {
+    "1": {
+      "title": "Varış ve havalimanında karşılama",
+      "text": "Şoförümüz sizi havalimanından alır ve lodge’unuza götürür. Orada turunuz hakkında ihtiyacınız olan tüm bilgileri alır, akşam yemeğinizi yer ve geceyi geçirirsiniz.",
+      "stay": "Moshi veya Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Sizi saat 08:00’de Moshi’deki ya da Arusha’daki otelinizden alır ve yolda piknik öğle yemeğiyle tam gün safari turu için Lake Manyara National Park’a gideriz. Parka girerken sizi akasya ve maun ağaçlarından oluşan gür bir orman karşılar. Mandaları, zürafaları, impalaları, babunları ve mavi maymunları gözden kaçırmayın.\n\nPark ağaca tırmanan aslanlarıyla da bilinir, ama onları görmek şans ister. Doğru mevsimde kıyı şeridi flamingolarla pembeye bürünür. Safari turundan sonra akşam yemeğinin sizi beklediği kampınıza ya da lodge’unuza gidersiniz."
+    },
+    "3": {
+      "title": "Ngorongoro Krateri",
+      "text": "Erken bir kahvaltıdan sonra 3–5 saatlik bir safari turu için krater tabanına inersiniz. Aslanlar, filler, zebralar, su aygırları, flamingolar, çakallar, gergedanlar, antiloplar ve kartallar, akbabalar, leylekler, kutsal aynak, kori toyu, demirci kızkuşu ve balıkçıllar gibi pek çok kuş görmeyi bekleyebilirsiniz.\n\nHippo Pool’da piknik öğle yemeğinden sonra kraterden dik yoldan çıkarsınız. Oradan Karatu’daki konaklama yerinize yaklaşık iki saat sürer; sizi taze pişmiş bir akşam yemeği bekler. İyi dinlenin: yarın safarinizin son günü.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "Son gün kahvaltıdan sonra saat 08:00’de başlar. Yarım günlük bir safari turu için Tarangire National Park’a gidersiniz. Park, manzarayı noktalayan ve altlarında beslenen hayvanları cüce gibi gösteren baobab ağaçlarıyla tanınır.\n\nTarangire Nehri, Afrika’nın en büyük fil sürülerinden bazılarıyla ünlü parkın tam ortasından akar. Aslanlar, leoparlar, çitalar, küçük kuduler, mandalar, oriksler, elandlar, zürafalar ve zebralar da görebilirsiniz. Öğleden sonranın ortasında Arusha’ya yönelirsiniz; orada sizi saat 18:00 civarında seçtiğiniz yere bırakır ve vedalaşırız."
+    }
+  }
+}

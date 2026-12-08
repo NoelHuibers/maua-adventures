@@ -1,0 +1,43 @@
+{
+  "title": "Tentang kami",
+  "summary": "Maua Adventures adalah operator tur milik warga lokal di Moshi, di kaki Kilimanjaro, yang menyelenggarakan pendakian, trekking, safari, dan liburan pantai.",
+  "text": "Maua Adventures Limited terdaftar berdasarkan CAP 212 Republik Persatuan Tanzania pada 23 November 2016, dengan nomor registrasi 131414. Kami adalah operator tur yang bertanggung jawab dan berbasis di Moshi, sebuah kota kecil di lereng Kilimanjaro. Sebagai pemandu lokal, kami menyelenggarakan pendakian Kilimanjaro, trekking Mount Meru dan Ol Doinyo Lengai, safari satwa liar, liburan pantai, serta program wisata budaya Tanzania. Maua adalah kata dalam bahasa Swahili yang berarti “bunga”.\n\nJika Anda ingin mendukung masyarakat setempat, kami dapat menghubungkan Anda dengan orang yang tepat. Ceritakan kepada kami apa yang Anda minati.\n\nTanzania punya satwa liar, burung, dan pantai berpasir, serta tempat menginap dari segala jenis dan gaya. Beberapa kemah dan lodge layak dikunjungi karena tempatnya sendiri, hampir sama menariknya dengan satwa liar di sekitarnya.\n\nKami menyusun rencana perjalanan Anda berdasarkan ide dan keinginan Anda sendiri, jadi ceritakan kepada kami apa saja itu.\n\nKami tidak menutup mata terhadap masalah yang dihadapi Tanzania. Kami berusaha menjadi bagian dari solusinya dan mencari cara baru untuk mengatasinya dalam setiap bagian pekerjaan kami sehari-hari.\n\nKami cukup kecil untuk melayani Anda secara pribadi dan cukup besar untuk menjaga harga tetap bersaing.\n\nKendaraan safari kami memuat hingga 7 penumpang, tetapi rata-rata hanya ada 5 orang dalam satu kendaraan, sehingga Anda punya cukup ruang. Atap yang bisa dinaikkan memungkinkan Anda berdiri untuk menikmati pemandangan 360°, dan tidak ada batas jarak tempuh: kami pergi ke tempat satwa berada.\n\nDari kemah di tepi pantai hingga lodge safari, kami telah memilih akomodasi mewah, hotel butik bintang lima, dan tempat menginap lainnya di Tanzania. Jika Anda ingin tahu lebih banyak tentang salah satunya, silakan telepon kami. Anda juga dapat menemukan kami di [SafariBookings](https://www.safaribookings.com/).\n\nSopir-pemandu kami rata-rata berpengalaman 7 tahun. Semuanya warga lokal Tanzania yang fasih berbahasa Inggris, Prancis, dan Spanyol, dan sebagian besar memiliki sertifikat satwa liar tingkat lanjut dari sekolah satwa liar yang diakui. Kami berhati-hati dalam memilih siapa yang kami pekerjakan dan pertahankan, dan pemandu kami menguasai bidangnya serta bekerja keras.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Direktur pelaksana",
+      "bio": "Jackson adalah pemilik Maua Adventures dan berpengalaman lebih dari tujuh tahun di Mount Kilimanjaro, Mount Meru, dan Ol Doinyo Lengai, serta dalam menyelenggarakan safari satwa liar dan liburan pantai. Ia memulai sebagai porter di gunung, lalu menjadi manajer kemah dan kemudian pemandu profesional, dan sejak itu telah membawa banyak pendaki ke puncak."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Sekretaris dan reservasi",
+      "bio": "Lilian cerdas dan cepat belajar. Ia mengurus semua pemesanan penerbangan, hotel, dan lodge, dan selalu menyelesaikan semuanya tepat waktu."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Pemandu safari",
+      "bio": "Tamu mengingat Chrispin karena humornya, kecerdikannya, dan cerita-ceritanya. Ia mencintai alam liar dan memperhatikan tamunya dengan saksama."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Pemandu gunung",
+      "bio": "Justine adalah pemandu senior dengan pengalaman memandu selama 8 tahun dan telah mengikuti beberapa kursus tentang penyakit ketinggian. Ia telah memimpin banyak pendakian yang menantang, dan semuanya berhasil."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Pemandu gunung",
+      "bio": "Fadhir adalah pemandu senior dengan pengalaman memandu selama 12 tahun dan telah mengikuti beberapa kursus tentang penyakit ketinggian. Ia telah memimpin pendakian dalam cuaca yang sangat sulit dan turun ke dalam kawah, dan semuanya berhasil."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Pemandu safari",
+      "bio": ""
+    }
+  ]
+}
