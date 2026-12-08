@@ -1,0 +1,784 @@
+{
+  "_meta": {
+    "scraped_at": "2026-12-08",
+    "coords_note": "lat/lon/alt_m_ref are from OpenStreetMap (Overpass, 2026-12-08), not from Maua; see coords_source."
+  },
+  "treks": [
+    {
+      "slug": "mount-meru",
+      "name": "Mount Meru",
+      "overview_page": "https://mauaadventures.com/mount-meru-routes.php",
+      "overview": "Mount Meru stands at a height of 4,566 m, and mark as the second highest mountain in Tanzania and the fifth highest on the African Continent. Its distinct appearance was formed around 250,000 years ago by a tremendous volcanic eruption that destroyed the entire eastern flank, leaving a horseshoe-shaped crater. Not only does Mount Meru boast impressive views and diverse vegetation, it also gives you the chance to see some wildlife in the form of a walking safari.\n  \nOn your trek you might come across large game such as giraffes, buffaloes, baboons, elephants, antelopes and colobus monkeys. As the vegetation changes from dense mountain rainforest into heather and moorland and finally alpine desert, the frequency of animals you will see becomes scarcer, shifting your focus from animals to landscape. You will be accompanied by an armed park ranger on your tour.",
+      "facts_claimed": {
+        "summit_alt_m": 4566,
+        "rank": "second highest mountain in Tanzania, fifth highest in Africa",
+        "formed": "about 250,000 years ago by a volcanic eruption that destroyed the eastern flank",
+        "armed_ranger": true,
+        "wildlife": "giraffes, buffaloes, baboons, elephants, antelopes, colobus monkeys"
+      },
+      "variants": [
+        {
+          "slug": "three-days-mount-meru",
+          "name": "3 Days Mount Meru Trekking",
+          "source_url": "https://mauaadventures.com/three-days-mount-meru.php",
+          "days": 3,
+          "prices": {
+            "currency": "USD",
+            "basis": "per person",
+            "group_sizes": [
+              "1 person",
+              "2-4 people",
+              "5-7 people",
+              "8-10 people"
+            ],
+            "rows": [
+              {
+                "category": "Mount Meru trek",
+                "prices": [
+                  {
+                    "group_size": "1 person",
+                    "min_pax": 1,
+                    "max_pax": 1,
+                    "price": 1080
+                  },
+                  {
+                    "group_size": "2-4 people",
+                    "min_pax": 2,
+                    "max_pax": 4,
+                    "price": 930
+                  },
+                  {
+                    "group_size": "5-7 people",
+                    "min_pax": 5,
+                    "max_pax": 7,
+                    "price": 830
+                  },
+                  {
+                    "group_size": "8-10 people",
+                    "min_pax": 8,
+                    "max_pax": 10,
+                    "price": 730
+                  }
+                ]
+              }
+            ]
+          },
+          "inclusions": [
+            "Professional English-speaking guide and park ranger",
+            "Mountain crew (cook & porters)",
+            "Meals according to the itinerary",
+            "Drinking water",
+            "Overnight stays in mountain huts",
+            "All national park fees",
+            "All mentioned transfers"
+          ],
+          "exclusions": [
+            "Sleeping bag",
+            "Flights",
+            "Optional activities",
+            "Alcoholic and soft drinks",
+            "Visa fees",
+            "Tips",
+            "Personal spending money for souvenirs etc.",
+            "Travel insurance"
+          ],
+          "itinerary": [
+            {
+              "day_heading_on_site": "Day 1",
+              "description": "After breakfast depart Moshi about 8:30 a.m drive to Momella gate. Make payment and start the climb with picnic lunch to the first hut called Miriakamba hut. Dinner and overnight - Miriakamba hut (3 ½ hrs).",
+              "from": "Moshi (dep. ~08:30) / Momella Gate",
+              "to": "Miriakamba Hut",
+              "walking_time": "3.5 h",
+              "meals": "picnic lunch, dinner"
+            },
+            {
+              "day_heading_on_site": "Day 2",
+              "description": "After breakfast we proceed with a climb to second hut called Saddle. This is too steep part compared to the first part (2 ½). During the afternoon, client can decide to attempt climbing little Meru peak and back. Dinner and overnight - Saddle hut.",
+              "from": "Miriakamba Hut",
+              "to": "Saddle Hut",
+              "walking_time": "2.5 h",
+              "optional": "Little Meru in the afternoon",
+              "meals": "breakfast, dinner"
+            },
+            {
+              "day_heading_on_site": "Day 3",
+              "description": "Wake up at middle-night and have a cup of tea before starting attempt big Meru peak. Proceed to summit crossing rocky path and back to Saddle hut for full breakfast. Then short rest and leave Saddle hut and descend down to Momella gate via first hut (Miriakamba). On the way back you path though Momella Lakes for a game viewing to Moshi.",
+              "from": "Saddle Hut",
+              "via": [
+                "Socialist Peak (summit)",
+                "Saddle Hut (breakfast)",
+                "Miriakamba Hut"
+              ],
+              "to": "Momella Gate -> Moshi",
+              "note": "game viewing at Momella Lakes on the way back"
+            }
+          ],
+          "waypoints_in_order": [
+            {
+              "key": "momella_gate",
+              "name": "Momella Gate",
+              "role": "trailhead",
+              "alt_m_maua": null,
+              "lat": -3.23333,
+              "lon": 36.85009,
+              "alt_m_ref": 1590,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "miriakamba_hut",
+              "name": "Miriakamba Hut",
+              "role": "hut",
+              "alt_m_maua": null,
+              "lat": -3.22925,
+              "lon": 36.7996,
+              "alt_m_ref": 2514,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "saddle_hut",
+              "name": "Saddle Hut",
+              "role": "hut",
+              "alt_m_maua": null,
+              "lat": -3.2181,
+              "lon": 36.77332,
+              "alt_m_ref": 3500,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "rhino_point",
+              "name": "Rhino Point",
+              "role": "summit route (implied)",
+              "alt_m_maua": null,
+              "lat": -3.22369,
+              "lon": 36.7643,
+              "alt_m_ref": 3800,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "socialist_peak",
+              "name": "Socialist Peak (Mount Meru summit)",
+              "role": "summit",
+              "alt_m_maua": null,
+              "lat": -3.24343,
+              "lon": 36.74979,
+              "alt_m_ref": 4562,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "rhino_point",
+              "name": "Rhino Point",
+              "role": "descent",
+              "alt_m_maua": null,
+              "lat": -3.22369,
+              "lon": 36.7643,
+              "alt_m_ref": 3800,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "saddle_hut",
+              "name": "Saddle Hut",
+              "role": "breakfast",
+              "alt_m_maua": null,
+              "lat": -3.2181,
+              "lon": 36.77332,
+              "alt_m_ref": 3500,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "miriakamba_hut",
+              "name": "Miriakamba Hut",
+              "role": "pass-through",
+              "alt_m_maua": null,
+              "lat": -3.22925,
+              "lon": 36.7996,
+              "alt_m_ref": 2514,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "momella_gate",
+              "name": "Momella Gate",
+              "role": "exit",
+              "alt_m_maua": null,
+              "lat": -3.23333,
+              "lon": 36.85009,
+              "alt_m_ref": 1590,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            }
+          ],
+          "issues": [
+            "No altitudes, distances or meal plan beyond a few words; summit called 'big Meru peak'.",
+            "Meta description of the 4-day page is the 3-day page's text."
+          ]
+        },
+        {
+          "slug": "four-days-mount-meru",
+          "name": "4 Days Mount Meru Trekking",
+          "source_url": "https://mauaadventures.com/four-days-mount-meru.php",
+          "days": 4,
+          "prices": {
+            "currency": "USD",
+            "basis": "per person",
+            "group_sizes": [
+              "1 person",
+              "2-4 people",
+              "5-7 people",
+              "8-10 people"
+            ],
+            "rows": [
+              {
+                "category": "Mount Meru trek",
+                "prices": [
+                  {
+                    "group_size": "1 person",
+                    "min_pax": 1,
+                    "max_pax": 1,
+                    "price": 1230
+                  },
+                  {
+                    "group_size": "2-4 people",
+                    "min_pax": 2,
+                    "max_pax": 4,
+                    "price": 1030
+                  },
+                  {
+                    "group_size": "5-7 people",
+                    "min_pax": 5,
+                    "max_pax": 7,
+                    "price": 980
+                  },
+                  {
+                    "group_size": "8-10 people",
+                    "min_pax": 8,
+                    "max_pax": 10,
+                    "price": 880
+                  }
+                ]
+              }
+            ]
+          },
+          "inclusions": [
+            "Professional English-speaking guide and park ranger",
+            "Mountain crew (cook & porters)",
+            "Meals according to the itinerary",
+            "Drinking water",
+            "Overnight stays in mountain huts",
+            "All national park fees",
+            "All mentioned transfers"
+          ],
+          "exclusions": [
+            "Sleeping bag",
+            "Flights",
+            "Optional activities",
+            "Alcoholic and soft drinks",
+            "Visa fees",
+            "Tips",
+            "Personal spending money for souvenirs etc.",
+            "Travel insurance"
+          ],
+          "itinerary": [
+            {
+              "day_heading_on_site": "Day 1 Moshi – Momella Gate – Miriakamba Hut",
+              "description": "In the morning you will be met at your hotel and after a briefing about your upcoming trek start the scenic drive to Arusha National Park. Arriving at the gate, your guide will complete the registration forms and gather the hiking team before you will start your journey up Mount Meru accompanied by an armed park ranger. Walking through the grasslands towards the acacia forest on the southern route, you might spot giraffes and buffaloes lazily grazing on the lush vegetation.\n\nAfter roughly two hours you will reach the Maio Falls, where you can stretch your legs and enjoy a picnic lunch. Thereafter the journey continues through the “fig tree arch”, an unusual tree formation created by the wild fig Ficus Thonningii. Another two hours of hiking takes you to Miriakamba Hut where afternoon tea and snacks await you. The night will be spent at the Miriakamba Hut. Lunch; Dinner",
+              "from": "Moshi / Momella Gate",
+              "via": [
+                "Maio Falls (picnic lunch, ~2 h)",
+                "Fig tree arch"
+              ],
+              "to": "Miriakamba Hut",
+              "walking_time": "~4 h",
+              "meals": "Lunch, Dinner"
+            },
+            {
+              "day_heading_on_site": "Day 2 Miriakamba Hut – Saddle Hut",
+              "description": "After breakfast you will continue on wooden steps along a steep track. The shift in altitude brings about a noticeable drop in temperature and walking may seem easier. The low hanging clouds often shrouds the rainforest in mist, creating a moody atmosphere in the lush vegetation. Your uphill trek will take you to “Mgongo wa Tembo” (elephant back) at a height of 3,200 m after approximately 2 hours, where you can take in the scenery and rest, before heading onward to Saddle Hut (3,550 m).\n\nOn the way you will see the vegetation changing from rainforest to heather and moorland. After reaching Saddle Hut you can opt to hike to Little Meru (3,820 m), a 1 to 1½ hours hike from where you will have a fantastic view over Arusha National Park and Kilimanjaro about 80 km away. A warm meal and an early night awaits you back at Saddle Hut as your wake-up call will be just after midnight. Breakfast; Lunch; Dinner",
+              "from": "Miriakamba Hut",
+              "via": [
+                "Mgongo wa Tembo (3,200 m, ~2 h)"
+              ],
+              "to": "Saddle Hut (3,550 m)",
+              "optional": "Little Meru (3,820 m), 1-1.5 h",
+              "meals": "Breakfast, Lunch, Dinner"
+            },
+            {
+              "day_heading_on_site": "Day 3 Saddle Hut – Socialist Peak – Miriakamba Hut",
+              "description": "You will be awakened with a small snack and warm tea, after which you will start your final ascent. Headlamps light your way as you follow the trail through bush land to Rhino Point (3,821 m). The path becomes more challenging and occasionally climbing will be required. Following the crater rim, you will walk on frozen volcanic ash and rocks, before reaching the summit, Socialist Peak, in about 4 – 5 hours.\n\nStanding at the peak you will enjoy the breath-taking view of the sun rising above Mt Kilimanjaro as well as have a fantastic view of Mt Meru’s crater with its steep sides and the “ash cone” in the middle. After taking a few deep fresh breaths you will start your descent on the same route back to Saddle Hut (3,550 m) where you can recuperate with hot soup and tea. Once rested, you will continue the descent to Miriakamba Hut (2,500 m). Tired and happy you will have your evening meal and doze off with the views of the day filling your thoughts. Breakfast; Lunch; Dinner",
+              "from": "Saddle Hut (3,550 m)",
+              "via": [
+                "Rhino Point (3,821 m)",
+                "Socialist Peak (4-5 h from Saddle Hut)",
+                "Saddle Hut"
+              ],
+              "to": "Miriakamba Hut (2,500 m)",
+              "meals": "Breakfast, Lunch, Dinner"
+            },
+            {
+              "day_heading_on_site": "Day 4 Miriakamba Hut – Momella Gate",
+              "description": "After breakfast you will start your final stretch on the so-called “northern route back to Momella gate. On this 2 to 3 hour trek you will once again have the chance to see giraffes, buffaloes elephants as well as the black and white colobus monkeys. Arriving at the gate you will say farewell to your hiking crew and be taken back to Mosi. Breakfast",
+              "from": "Miriakamba Hut",
+              "to": "Momella Gate -> Moshi",
+              "walking_time": "2-3 h ('northern route')",
+              "meals": "Breakfast"
+            }
+          ],
+          "waypoints_in_order": [
+            {
+              "key": "momella_gate",
+              "name": "Momella Gate",
+              "role": "trailhead",
+              "alt_m_maua": null,
+              "lat": -3.23333,
+              "lon": 36.85009,
+              "alt_m_ref": 1590,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "fig_tree_arch",
+              "name": "Fig Tree Arch",
+              "role": "pass-through",
+              "alt_m_maua": null,
+              "lat": -3.24472,
+              "lon": 36.82856,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate",
+              "note": "Order of Maio Falls and fig tree arch per page: falls first (~2 h), then arch; OSM places the arch closer to the gate - verify."
+            },
+            {
+              "key": "maio_falls",
+              "name": "Maio Falls picnic site",
+              "role": "lunch stop",
+              "alt_m_maua": null,
+              "lat": -3.24848,
+              "lon": 36.81016,
+              "alt_m_ref": 2240,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "miriakamba_hut",
+              "name": "Miriakamba Hut",
+              "role": "hut",
+              "alt_m_maua": 2500,
+              "lat": -3.22925,
+              "lon": 36.7996,
+              "alt_m_ref": 2514,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "saddle_hut",
+              "name": "Saddle Hut",
+              "role": "hut",
+              "alt_m_maua": 3550,
+              "lat": -3.2181,
+              "lon": 36.77332,
+              "alt_m_ref": 3500,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "rhino_point",
+              "name": "Rhino Point",
+              "role": "summit route",
+              "alt_m_maua": 3821,
+              "lat": -3.22369,
+              "lon": 36.7643,
+              "alt_m_ref": 3800,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "socialist_peak",
+              "name": "Socialist Peak (Mount Meru summit)",
+              "role": "summit",
+              "alt_m_maua": 4566,
+              "lat": -3.24343,
+              "lon": 36.74979,
+              "alt_m_ref": 4562,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate",
+              "note": "Site gives 4,566 m on the overview page"
+            },
+            {
+              "key": "rhino_point",
+              "name": "Rhino Point",
+              "role": "descent",
+              "alt_m_maua": 3821,
+              "lat": -3.22369,
+              "lon": 36.7643,
+              "alt_m_ref": 3800,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "saddle_hut",
+              "name": "Saddle Hut",
+              "role": "rest stop",
+              "alt_m_maua": 3550,
+              "lat": -3.2181,
+              "lon": 36.77332,
+              "alt_m_ref": 3500,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "miriakamba_hut",
+              "name": "Miriakamba Hut",
+              "role": "hut",
+              "alt_m_maua": 2500,
+              "lat": -3.22925,
+              "lon": 36.7996,
+              "alt_m_ref": 2514,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "momella_gate",
+              "name": "Momella Gate",
+              "role": "exit",
+              "alt_m_maua": null,
+              "lat": -3.23333,
+              "lon": 36.85009,
+              "alt_m_ref": 1590,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            }
+          ],
+          "side_trips": [
+            {
+              "key": "little_meru",
+              "name": "Little Meru",
+              "role": "optional afternoon hike from Saddle Hut (day 2)",
+              "alt_m_maua": 3820,
+              "lat": -3.21259,
+              "lon": 36.77409,
+              "alt_m_ref": 3820,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            }
+          ],
+          "issues": [
+            "'Mosi' typo for Moshi; no 'p/p' labels; 4-day 1-person price 1230 written without thousands separator unlike others."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ol-doinyo-lengai",
+      "name": "Ol Doinyo Lengai (Oldonyo Lengai)",
+      "overview_page": "https://mauaadventures.com/oldonyo-lengai.php",
+      "overview": "Oldoinyo lengai” means “the mountain of god” in the maasai language. The summit of this strato-volcano is 2962 metres above sea level, and affords direct views into the caldera of tanzania’s only officially-certified active volcano, and the world’s only carbonatite volcano; records of eruptions have been maintained since 1883, the largest of which deposited ash 100 kilometres away in loliondo on the kenyan border to the north west.\n  \nIt is located in northern tanzania lying just south of lake natron in the rift valley, in the heart of maasai country, and locally regarded as a sacred mountain. Looking north from its summit crater, the hot barren salt flats of lake natron stretch into the distance. To the south stretch the crater highlands and the ngorongoro game reserve. The eastern horizons dominated by kilimanjaro and to the west the forested escarpments and hills comprising the western slopes of the rift valley. Every seven years lengai erupts and plumes of smoke billow out of the crater.",
+      "facts_claimed": {
+        "summit_alt_m": 2962,
+        "meaning": "'mountain of god' in Maasai",
+        "notes": "Tanzania's only officially certified active volcano, world's only carbonatite volcano; eruption records since 1883; erupts 'every seven years'"
+      },
+      "variants": [
+        {
+          "slug": "oldonyo-lengai-three-days-trek",
+          "name": "Ol Doinyo Lengai Trek 3 Days",
+          "source_url": "https://mauaadventures.com/oldonyo-lengai-three-days-trek.php",
+          "duplicate_urls": [
+            "https://mauaadventures.com/oldonyo-lengai-three-days-trek.html"
+          ],
+          "days": 3,
+          "start_end": "Moshi/Arusha (or Dar es Salaam on request); private trek, any day",
+          "accommodation": "Full-service camping at Lake Natron (2-person all-season tents, mattress, pillow); upgrade: Moivaro tented camp, Lake Natron",
+          "prices": {
+            "currency": "USD",
+            "basis": "per person",
+            "tiers_by_category": [
+              {
+                "category": "Budget (camping)",
+                "prices": {
+                  "1 person": 1716,
+                  "2-4 people": 1636,
+                  "5-7 people": 1496,
+                  "8-10 people": 1268
+                }
+              },
+              {
+                "category": "Mid-range and luxury (lodge / special tented)",
+                "prices": {
+                  "1 person": 2116,
+                  "2-4 people": 1956,
+                  "5-7 people": 1816,
+                  "8-10 people": 1588
+                }
+              }
+            ]
+          },
+          "inclusions": [
+            "Transfers in both directions between the international airport and Moshi",
+            "One night hotel accommodation in Moshi/Arusha",
+            "Extended 4x4 safari jeep with pop-up roof for game viewing",
+            "Professional safari guide",
+            "Entrance fees to all national parks",
+            "Maasai experience tour if interested",
+            "Ngorongoro Crater fees",
+            "18% VAT on entrance fees",
+            "All meals while on safari and cold water during the safari",
+            "Government taxes, VAT and service charges relating to accommodation and included meals",
+            "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+          ],
+          "exclusions": [
+            "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+            "Personal expenses (e.g. laundry, telephone, beverages)",
+            "Optional tours (balloon rides USD 570 per person)",
+            "Tips and gratuities to your safari guide and cook"
+          ],
+          "itinerary": [
+            {
+              "day_heading_on_site": "Day 1: Lake Natron (l,d)",
+              "description": "Depart Moshi/Arusha in the morning and travel to Lake Natron. Wild and remote, it is situated at the base of Africa’s only active volcano, Oldoinyo Lengai, known as the “Mountain of God” to the local Maasai people. The area surrounding Lake Natron contains some of the most harsh and amazing scenery in Africa and is utterly breathtaking.\nTogether with your Guide, you will be accompanied by a local Maasai Guide and walk up to the Engero Sero Waterfalls. Winding up through the shady gorge you will reach a beautiful natural swimming pool surrounded by steep rock walls showered by cascading spring water where you will have the opportunity to swim.\nOvernight – Full Service Camping, Lake Natron\nUpgrade Your Accommodation – Moivaro Tented Camp, Lake Natron",
+              "overnight": "Full Service Camping, Lake Natron",
+              "meals": "L, D"
+            },
+            {
+              "day_heading_on_site": "Day 2: Lake natron / ol doinyo lengai (b, l, d)",
+              "description": "Lake Natron is one of the most alkaline lakes in the world. Home to millions of tiny crustaceans, the lake is a haven for literally thousands of flamingos and it is one of the most important flamingo breeding grounds on earth. It is the landscape rather than the animals that is the attraction here, the area around the lake is dry, desolate and hauntingly beautiful.\n\nAfter breakfast you will walk out across the baked mud to the shores of the great Soda Lake. From here, you can look back at the memorizing view of Oldoinyo Lengai standing tall amongst the rolling hills and flat plains. Its ash-grey color will remind you that this is still an active volcano.\nYou will return to camp in time for lunch and a leisurely afternoon before enjoying an early dinner and retiring to your tent for some rest.\n\nAt approximately 11pm, you will be woken up with tea or coffee and a light snack before meeting your Mountain Guide and beginning your trek into the night.\nOvernight – Full Service Camping, Lake Natron\nUpgrade Your Accommodation – Moivaro Tented Camp, Lake Natron",
+              "overnight": "Full Service Camping, Lake Natron",
+              "meals": "B, L, D",
+              "note": "wake-up ~23:00 for night ascent"
+            },
+            {
+              "day_heading_on_site": "Day 3: Ol Doinyo Lengai (B, L)",
+              "description": "Your climb will continue into the early hours of the morning before reaching the summit in time to witness the sun rise as it illuminates the Great Rift Valley below. The views are breathtaking. To the north you will see the salt flats of Lake Natron and in the distance, the Kenyan border.\n\nTo the east you will see Mount Kilimanjaro and the Great Rift Valley and to the south stretches the Ngorongoro Highlands and Ngorongoro Crater.\n\nTogether with your Guide, you will explore the peak and enjoy a picnic breakfast before beginning your climb down the mountain where you will be welcomed back with lunch before returning to Moshi/Arusha where you safari ends upon arrival.",
+              "meals": "B, L",
+              "note": "summit at sunrise, picnic breakfast, descent, return to Moshi/Arusha"
+            }
+          ],
+          "waypoints_in_order": [
+            {
+              "key": "engare_sero",
+              "name": "Engare Sero village (Lake Natron)",
+              "role": "camp, Lake Natron",
+              "alt_m_maua": null,
+              "lat": -2.61522,
+              "lon": 35.87936,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "engare_sero_falls",
+              "name": "Engare Sero Waterfalls",
+              "role": "day-1 walk",
+              "alt_m_maua": null,
+              "lat": -2.6412,
+              "lon": 35.86729,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "engare_sero",
+              "name": "Engare Sero village (Lake Natron)",
+              "role": "camp",
+              "alt_m_maua": null,
+              "lat": -2.61522,
+              "lon": 35.87936,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "lengai_trailhead",
+              "name": "Ol Doinyo Lengai trailhead",
+              "role": "night start",
+              "alt_m_maua": null,
+              "lat": -2.73517,
+              "lon": 35.88554,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "lengai_summit",
+              "name": "Ol Doinyo Lengai summit",
+              "role": "summit (sunrise)",
+              "alt_m_maua": 2962,
+              "lat": -2.75955,
+              "lon": 35.91409,
+              "alt_m_ref": 2960,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "lengai_trailhead",
+              "name": "Ol Doinyo Lengai trailhead",
+              "role": "end of descent",
+              "alt_m_maua": null,
+              "lat": -2.73517,
+              "lon": 35.88554,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            }
+          ],
+          "issues": [
+            "Prices identical to the 5-day Lengai + safari package.",
+            "Price block labelled 'mid-range and luxury safari' although this is a camping trek.",
+            "Inclusions are the generic safari list (Ngorongoro Crater fees, pop-up-roof jeep, Maasai experience).",
+            ".php version shows broken characters (”); the .html duplicate is correct."
+          ]
+        },
+        {
+          "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+          "name": "Ol Doinyo Lengai Trek with Wildlife Safari 5 days / 4 nights",
+          "subtitle": "Lake Natron, Manyara, Ngorongoro Crater & Ol Doinyo Lengai",
+          "source_url": "https://mauaadventures.com/ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights.php",
+          "days": 5,
+          "also_listed_in": "safaris.json",
+          "accommodation": "Full-service camping (Lake Natron, Fanaka campsite Mto wa Mbu); upgrades: Moivaro Tented Camp, Fanaka Hotel, Ngorongoro Forest Tented Lodge",
+          "prices": {
+            "currency": "USD",
+            "basis": "per person",
+            "tiers_by_category": [
+              {
+                "category": "Budget (camping)",
+                "prices": {
+                  "1 person": 1716,
+                  "2-4 people": 1636,
+                  "5-7 people": 1496,
+                  "8-10 people": 1268
+                }
+              },
+              {
+                "category": "Mid-range and luxury (lodge / special tented)",
+                "prices": {
+                  "1 person": 2116,
+                  "2-4 people": 1956,
+                  "5-7 people": 1816,
+                  "8-10 people": 1588
+                }
+              }
+            ],
+            "note": "Labelled '5 Days Budget safari prices' and '5 days mid-range safari, lodge and special tented'."
+          },
+          "inclusions": [
+            "Transfers in both directions between the international airport and Moshi",
+            "One night hotel accommodation in Moshi/Arusha",
+            "Extended 4x4 safari jeep with pop-up roof for game viewing",
+            "Professional safari guide",
+            "Entrance fees to all national parks",
+            "Maasai experience tour if interested",
+            "Ngorongoro Crater fees",
+            "18% VAT on entrance fees",
+            "All meals while on safari and cold water during the safari",
+            "Government taxes, VAT and service charges relating to accommodation and included meals",
+            "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+          ],
+          "exclusions": [
+            "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+            "Personal expenses (e.g. laundry, telephone, beverages)",
+            "Optional tours (balloon rides USD 570 per person)",
+            "Tips and gratuities to your safari guide and cook"
+          ],
+          "itinerary": [
+            {
+              "day_heading_on_site": "Day 1: Lake Natron (l,d)",
+              "description": "Depart moshi/arusha in the morning and travel to lake natron. Wild and remote, it is situated at\nThe base of africa’s only active volcano, oldoinyo lengai, known as the “mountain of god” to\nThe local maasai people. The area surrounding lake natron contains some of the most harsh\nAnd amazing scenery in africa and is utterly breathtaking.\n\nTogether with your guide, you will be accompanied by a local maasai guide and walk up to the\nEngero sero waterfalls. Winding up through the shady gorge you will reach a beautiful natural\nSwimming pool surrounded by steep rock walls showered by cascading spring water where you\nWill have the opportunity to swim.\n\nOvernight – full service camping, lake natron\n\nUpgrade your accommodation – Moivaro Tented Camp, Lake Natron",
+              "overnight": "full service camping, lake natron"
+            },
+            {
+              "day_heading_on_site": "Day 2: lake natron / ol doinyo lengai (b, l, d)",
+              "description": "Lake Natron is one of the most alkaline lakes in the world. Home to millions of tiny crustaceans,\nThe lake is a haven for literally thousands of flamingos and it is one of the most important\nFlamingo breeding grounds on earth. It is the landscape rather than the animals that is the\nAttraction here, the area around the lake is dry, desolate and hauntingly beautiful.\n\nAfter breakfast you will walk out across the baked mud to the shores of the great soda lake.\nFrom here, you can look back at the memorising view of oldoinyo lengai standing tall amongst\nThe rolling hills and flat plains. Its ash-grey colour will remind you that this is still an active\nVolcano.\n\nYou will return to camp in time for lunch and a leisurely afternoon before enjoying an early\nDinner and retiring to your tent for some rest.\n\nAt approximately 11pm, you will be woken up with tea or coffee and a light snack before\nMeeting your mountain guide and beginning your trek into the night.\n\nOvernight – full service camping, lake natron\n\nUpgrade your accommodation – Moivaro Tented Camp, Lake Natron.",
+              "overnight": "full service camping, lake natron"
+            },
+            {
+              "day_heading_on_site": "Day 3: Ol Doinyo Lengai (b, l)",
+              "description": "Your climb will continue into the early hours of the morning before reaching the summit in time to witness the sun rise as it illuminates the great rift valley below. The views are breathtaking.\n\nTo the north you will see the salt flats of lake natron and in the distance, the kenyan border. To\nThe east you will see mount kilimanjaro and the great rift valley and to the south stretches the\nNgorongoro highlands and ngorongoro crater.\n\nTogether with your guide, you will explore the peak and enjoy a picnic breakfast before\nBeginning your climb down the mountain where you will be welcomed back with lunch before\nDriving to mto wa mbu.\n\nOvernight – full service camping at fanaka campsite\n\nUpgrade your accommodation – Fanaka Hotel",
+              "overnight": "full service camping at fanaka campsite"
+            },
+            {
+              "day_heading_on_site": "Day 4: Lake Manyara",
+              "description": "After breakfast at 8:00 am from your fanaka depart for lake manyara national park with a\nPicnic lunch for a full day game drive. As you enter the national park, lush forests of acacia and\nMahogany trees begin to set the mood for what is waiting ahead, the game drive will go on till\nEvening with a small break for picnic lunch. During the game drive watch out for buffaloes,\nGiraffes, impalas, baboons and the blue monkeys. Another spectacle of lake manyara national\nPark is the tree climbing lions, however spotting them is a game of luck, in the right season, you\nCan see the shoreline turning pink with millions of flamingos flocking there, post the game drive,\nYou will head back to your camp/lodge where a delicious dinner awaits you.\nOvernight – full service camping at fanaka campsite\nUpgrade your accommodation – ngorongoro forest tented lodge",
+              "overnight": "full service camping at fanaka campsite"
+            },
+            {
+              "day_heading_on_site": "Day 5 – Ngorongoro Crater tour",
+              "description": "After an early breakfast, we start the day with an early morning game drive before heading to\nNgorongoro conservation area. Ngorongoro is a special place in that it is a conservation area,\nNot a national park; this means that the whole area is managed for both the animals and the\nLocal masai people who graze their cattle alongside the indigenous wildlife.\n\nDuring the drive in Ngorongoro we have a chance to glimpse something of the masai way of life. After stopping at The entrance gate, where there is a chance to learn more about this fascinating volcanic Landscape, we will drive around the rim of the crater itself, and from here we can look down and See the herd of wildebeest or buffalos.\n\nFinally we descend into the crater descend to the crater Floor for game drive(3-5 hours), you can expect to see lions, elephants, zebras, hippos, Flamingos, jackals, rhinos antelopes and many birds. The birds seen here include eagle, Vulture, and flamingos in the crater lake, stork, bats, giant vulture, sacred ibis, kori bustard, Blacksmith plover, long necked heron and the cattle eagle.\n\nPost the picnic lunch at the beautiful Hippo pool, you will begin a steep ascend to the top exit of the crater, head towards moshi/Arusha where you will be dropped off to your preferred location by about 6pm in the evening.\n\nWith an incredible experience and loads of memories to cherish, this is the time you bid\nGoodbye to your team.\n\nOvernight – hotel\n\nFull service camping or tented camp",
+              "overnight": "hotel"
+            }
+          ],
+          "waypoints_in_order": [
+            {
+              "key": "engare_sero",
+              "name": "Engare Sero village (Lake Natron)",
+              "role": "camp",
+              "alt_m_maua": null,
+              "lat": -2.61522,
+              "lon": 35.87936,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "engare_sero_falls",
+              "name": "Engare Sero Waterfalls",
+              "role": "day-1 walk",
+              "alt_m_maua": null,
+              "lat": -2.6412,
+              "lon": 35.86729,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "lengai_trailhead",
+              "name": "Ol Doinyo Lengai trailhead",
+              "role": "night start",
+              "alt_m_maua": null,
+              "lat": -2.73517,
+              "lon": 35.88554,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "lengai_summit",
+              "name": "Ol Doinyo Lengai summit",
+              "role": "summit",
+              "alt_m_maua": 2962,
+              "lat": -2.75955,
+              "lon": 35.91409,
+              "alt_m_ref": 2960,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            },
+            {
+              "key": "lengai_trailhead",
+              "name": "Ol Doinyo Lengai trailhead",
+              "role": "end of descent",
+              "alt_m_maua": null,
+              "lat": -2.73517,
+              "lon": 35.88554,
+              "alt_m_ref": null,
+              "coords_source": "OpenStreetMap (Overpass API query 2026-12-08, ODbL); approximate"
+            }
+          ],
+          "issues": [
+            "Day 5 ends with 'Overnight – hotel' although the tour ends that evening.",
+            "Body text has broken line wrapping with capitalised words mid-sentence (pasted from a PDF)."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ngorongoro-conservation-area-trekking",
+      "name": "Ngorongoro Conservation Area trekking",
+      "source_url": "https://mauaadventures.com/ngorongoro-conservation-area-trekking.php",
+      "description": "The Ngorongoro Conservation Area (NCA) in northern Tanzania is home to one of the most spectacular safari experiences on the continent.\n\nPart of the Serengeti ecosystem – definitely one of Tanzania’s must-see places – the landscape of this 829,200-hectare UNESCO World Heritage Site ranges from short-grass plains, grazed by dazzles of zebra and large herds of wildebeest, to placid crater lakes and volcanic peaks wreathed in cloud.\n\nThe famous Ngorongoro Crater — one of the new Seven Natural Wonders of Africa and the feature from which the NCA takes its name — is the world’s largest inactive and empty volcanic caldera, formed 2 to 3 million years ago. Around 25,000 large animals live in the 30,000-hectare crater, including lion, black rhino and elephant.\n\nSpend a day on safari in the crater, pausing for a special lunch in the bush. Visitors can also hike up the Olmoti volcano, trek down to the Empakaai Crater lake (where pink flamingos flock in the shallows) or visit a Ngorongoro village to learn about Maasai culture.",
+      "facts_claimed": {
+        "area_ha": 829200,
+        "crater_area_ha": 30000,
+        "animals_in_crater": 25000,
+        "unesco": true
+      },
+      "activities": [
+        "Day safari in the crater with bush lunch",
+        "Hike up Olmoti volcano",
+        "Trek down to Empakaai Crater lake",
+        "Maasai village visit"
+      ],
+      "prices": null,
+      "inclusions": [
+        "Professional experienced English-speaking driver guide and local guide",
+        "Entrance fee",
+        "Lunch",
+        "Drinking water",
+        "Government taxes",
+        "Transfer and drop-off at hotel in Moshi"
+      ],
+      "exclusions": [
+        "Accommodation",
+        "Tips",
+        "Any private expenses"
+      ],
+      "issues": [
+        "No itinerary, duration or price; inclusion list is the day-trip list.",
+        "Related-card '3 days Mount Meru trekking' uses image mauad11.jpg without link."
+      ]
+    }
+  ]
+}

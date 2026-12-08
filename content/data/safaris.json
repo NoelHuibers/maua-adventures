@@ -1,0 +1,1120 @@
+{
+  "_meta": {
+    "scraped_at": "2026-12-08",
+    "listing_page": "https://mauaadventures.com/wildlife-safari-routes.php",
+    "note": "Every safari page has 'Day 1: arrival, airport pick-up' plus the number of safari days in the name, so a '5 Days Itinerary' has 6 numbered days. Prices are USD per person by group size (1, 2-4, 5-7, 8-10)."
+  },
+  "safari_categories": {
+    "source_url": "https://mauaadventures.com/4-types-of-wildlife-safaris-we-organize.php",
+    "categories": [
+      {
+        "name": "Budget camping",
+        "description": "Bivouac pop-up tents for two with mattresses on sewn-in ground sheet, mesh windows; shared washrooms at public campsites; most authentic experience."
+      },
+      {
+        "name": "Mid-range",
+        "description": "Lodges and sometimes tented camps with private rooms/cottages and bathrooms, restaurants, lounges, some pools; two- to three-star service."
+      },
+      {
+        "name": "Luxury",
+        "description": "Lodges and tented camps, four-star service, above-average deluxe experience."
+      },
+      {
+        "name": "Super luxury",
+        "description": "Five-star service, highest levels of luxury, personalised service."
+      }
+    ],
+    "issue": "Price tables only ever offer budget, mid-range and (sometimes) luxury; 'super luxury' is never priced."
+  },
+  "vehicles_and_guides_claims": {
+    "vehicle": "4x4 Toyota Land Cruisers with open/pop-up roof, full-size seats, up to 7 travellers (average 5), no mileage restrictions",
+    "guides": "Professional driver-guides, average 7 years experience, local Tanzanians fluent in English, French and Spanish, most with advanced wildlife certificates"
+  },
+  "safaris": [
+    {
+      "slug": "two-days-itinerary",
+      "name": "2 Days Itinerary",
+      "parks_subtitle": "Ngorongoro Crater and Tarangire",
+      "source_url": "https://mauaadventures.com/two-days-itinerary.php",
+      "days_in_name": 2,
+      "days_in_itinerary": 3,
+      "parks": [
+        "Tarangire NP",
+        "Ngorongoro Crater"
+      ],
+      "prices": {
+        "currency": "USD",
+        "basis": "per person",
+        "group_sizes": [
+          "1 person",
+          "2-4 people",
+          "5-7 people",
+          "8-10 people"
+        ],
+        "rows": [
+          {
+            "category": "Basic camping safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 850
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 790
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 730
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 690
+              }
+            ]
+          },
+          {
+            "category": "Mid-range lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1000
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 940
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 910
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 870
+              }
+            ]
+          },
+          {
+            "category": "Luxury lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1220
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 1160
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1090
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 950
+              }
+            ]
+          }
+        ]
+      },
+      "inclusions": [
+        "Transfers in both directions between the international airport and Moshi",
+        "One night hotel accommodation in Moshi/Arusha",
+        "Extended 4x4 safari jeep with pop-up roof for game viewing",
+        "Professional safari guide",
+        "Entrance fees to all national parks",
+        "Maasai experience tour if interested",
+        "Ngorongoro Crater fees",
+        "18% VAT on entrance fees",
+        "All meals while on safari and cold water during the safari",
+        "Government taxes, VAT and service charges relating to accommodation and included meals",
+        "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+      ],
+      "exclusions": [
+        "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+        "Personal expenses (e.g. laundry, telephone, beverages)",
+        "Optional tours (balloon rides USD 570 per person)",
+        "Tips and gratuities to your safari guide and cook"
+      ],
+      "itinerary": [
+        {
+          "day_heading_on_site": "DAY 1: ARRIVAL, AIRPORT PICK UP",
+          "description": "Our professional driver will transport you to the lodge, where you will receive all the necessary information about your trip, have dinner and an overnight stay."
+        },
+        {
+          "day_heading_on_site": "DAY 2: ARUSHA/MOSHI – TARANGIRE NATIONAL PARK",
+          "description": "Your day will begin with an early morning meal, followed by a safari from Moshi/Arusha to Tarangire National Park. Tarangire, as you already know, is home to a plethora of migratory wildlife species that may be found in the Tarangire River’s permanent waters. You’ll have a half-day game drive and a picnic lunch in the park. In the late afternoon, you will drive to a camp in Mto wa Mbu or Karatu for dinner and an overnight stay."
+        },
+        {
+          "day_heading_on_site": "DAY 3: NGORONGORO CRATER TO MOSHI",
+          "description": "On this day, you will have an early breakfast before driving from Mto wa Mbu or Karatu to Ngorongoro Crater through the conservation region. You will have a stop at the crater rim to enjoy the scenery as you drive down to the crater floor for the half-day game drive.\n\nWithout a doubt, Ngorongoro is one of the few spots in the world where you can spot rare rhinos, not to mention the pride of lions and the magnificent black-maned lions. Many other animal and bird species, such as leopards, hippos, flamingos, antelopes, and various small mammals, are also likely to be seen. After lunch, you will return to Moshi and stay at the lodge for dinner and an overnight stay."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slug": "three-days-itinerary",
+      "name": "3 Days Itinerary",
+      "parks_subtitle": "Lake Manyara, Ngorongoro Crater and Tarangire",
+      "source_url": "https://mauaadventures.com/three-days-itinerary.php",
+      "days_in_name": 3,
+      "days_in_itinerary": 4,
+      "parks": [
+        "Lake Manyara NP",
+        "Ngorongoro Crater",
+        "Tarangire NP"
+      ],
+      "prices": {
+        "currency": "USD",
+        "basis": "per person",
+        "group_sizes": [
+          "1 person",
+          "2-4 people",
+          "5-7 people",
+          "8-10 people"
+        ],
+        "rows": [
+          {
+            "category": "Basic camping safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1150
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 980
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 880
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 780
+              }
+            ]
+          },
+          {
+            "category": "Basic camping safari (label duplicated; probably mid-range)",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1425
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 1335
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1240
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 1080
+              }
+            ]
+          }
+        ],
+        "note": "Both rows are labelled 'BASIC CAMPING SAFARI' on the site."
+      },
+      "inclusions": [
+        "Transfers in both directions between the international airport and Moshi",
+        "One night hotel accommodation in Moshi/Arusha",
+        "Extended 4x4 safari jeep with pop-up roof for game viewing",
+        "Professional safari guide",
+        "Entrance fees to all national parks",
+        "Maasai experience tour if interested",
+        "Ngorongoro Crater fees",
+        "18% VAT on entrance fees",
+        "All meals while on safari and cold water during the safari",
+        "Government taxes, VAT and service charges relating to accommodation and included meals",
+        "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+      ],
+      "exclusions": [
+        "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+        "Personal expenses (e.g. laundry, telephone, beverages)",
+        "Optional tours (balloon rides USD 570 per person)",
+        "Tips and gratuities to your safari guide and cook"
+      ],
+      "itinerary": [
+        {
+          "day_heading_on_site": "Day 1: Arrival, airport pick up",
+          "description": "Our professional driver will transport you to the lodge, where you will receive all the necessary information about your trip, have dinner and an overnight stay."
+        },
+        {
+          "day_heading_on_site": "Day 2: Moshi or Arusha to Lake Manyara",
+          "description": "Pick up at 8:00 AM from your hotel in Moshi or Arusha and depart for Lake Manyara National Park with a picnic lunch for a full day game drive. As you enter the national park, lush forests of Acacia and Mahogany trees begin to set the mood for what is waiting ahead, the game drive will go on till evening with a small break for picnic lunch. During the game drive watch out for buffaloes, giraffes, impalas, baboons and the blue monkeys.\n\nAnother spectacle of Lake Manyara National park is the tree climbing lions, however spotting them is a game of luck, In the right season, you can see the shoreline turning pink with millions of flamingos flocking there, Post the game drive, you will head back to your camp/lodge where a delicious dinner awaits you."
+        },
+        {
+          "day_heading_on_site": "Day 3: Ngorongoro Crater Tour",
+          "description": "After an early breakfast, descend to the crater floor for game drive(3-5 hours), You can expect to see lions, elephants, Zebras, Hippos, Flamingos, Jackals, Rhinos Antelopes and many birds. The birds seen here include eagle, vulture, and flamingos in the Crater Lake, stork, bats, giant vulture, sacred ibis, kori bustard, blacksmith plover, long necked heron and the cattle eagle.\n\nPost the picnic lunch at the beautiful Hippo pool, you will begin a steep ascend to the top exit of the crater. With a 2hr drive left to your accommodation in Karatu, the day will come to a close. Freshly made delicious dinner is kept ready for you at your chosen accommodation. All these days of the safari, will have you quite tired and a good rest is essential, the next day you will begin the last leg of your safari."
+        },
+        {
+          "day_heading_on_site": "Day 4 – Tarangire to Arusha",
+          "description": "The final day of your safari will begin as usual by 8:00 AM after a luscious breakfast. The destination for today is Arusha to Tarangire National Park where you will have a half day game drive. Tanzania’s third largest National park is known for its majestic baobab trees that dot the landscape, dwarfing the animals that feed beneath them.\n\nThe Tarangire River is the centerpiece of this park which is famous for some of the largest herds of elephants in Africa. Here you may see lion, leopard, cheetah, lesser kudu, buffalo, Oryx, eland, giraffe and zebra. By midafternoon, you will branch out and head towards Arusha where you will be dropped off to your preferred location by about 6PM in the evening. With an incredible experience and loads of memories to cherish, this is the time you bid goodbye to your team."
+        }
+      ],
+      "issues": [
+        "'Stay Locations' lists only Day 1 Karatu and Day 2 Karatu or Tarangire.",
+        "Day 4 says 'Arusha to Tarangire' as destination although coming from Karatu."
+      ]
+    },
+    {
+      "slug": "four-days-itinerary",
+      "name": "4 Days Itinerary",
+      "parks_subtitle": "Ngorongoro Crater, Serengeti, Seronera River and Tarangire",
+      "source_url": "https://mauaadventures.com/four-days-itinerary.php",
+      "days_in_name": 4,
+      "days_in_itinerary": 5,
+      "parks": [
+        "Tarangire NP",
+        "Serengeti NP (Seronera)",
+        "Ngorongoro Crater"
+      ],
+      "prices": {
+        "currency": "USD",
+        "basis": "per person",
+        "group_sizes": [
+          "1 person",
+          "2-4 people",
+          "5-7 people",
+          "8-10 people"
+        ],
+        "rows": [
+          {
+            "category": "Basic camping safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1370
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 1200
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1050
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 1000
+              }
+            ]
+          },
+          {
+            "category": "Mid-range lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1700
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 1580
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1460
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 1380
+              }
+            ]
+          },
+          {
+            "category": "Luxury lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 2040
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 1920
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1780
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 1700
+              }
+            ]
+          }
+        ]
+      },
+      "inclusions": [
+        "Transfers in both directions between the international airport and Moshi",
+        "One night hotel accommodation in Moshi/Arusha",
+        "Extended 4x4 safari jeep with pop-up roof for game viewing",
+        "Professional safari guide",
+        "Entrance fees to all national parks",
+        "Maasai experience tour if interested",
+        "Ngorongoro Crater fees",
+        "18% VAT on entrance fees",
+        "All meals while on safari and cold water during the safari",
+        "Government taxes, VAT and service charges relating to accommodation and included meals",
+        "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+      ],
+      "exclusions": [
+        "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+        "Personal expenses (e.g. laundry, telephone, beverages)",
+        "Optional tours (balloon rides USD 570 per person)",
+        "Tips and gratuities to your safari guide and cook"
+      ],
+      "itinerary": [
+        {
+          "day_heading_on_site": "Day 1: Arrival, airport pick up",
+          "description": "Our professional driver will transport you to the lodge, where you will receive all the necessary information about your trip, have dinner and an overnight stay."
+        },
+        {
+          "day_heading_on_site": "Day 2: Moshi or Arusha – Tarangire National Park – Mto wa Mbu / Karatu",
+          "description": "Distance: 140km\n\nYou will be picked up at your hotel in Moshi/Arusha at 07:00hrs and transferred to the Tarangire National Park to start off your game viewing experience in this magnificent park which is famous for its large collection of baobab trees, spectacular large mammal population and variety of bird species, not to mention one of the largest concentration of elephants in the country.\n\nAfter your tour around the park, you will be transferred to the campsite where you will be spending the night.\n\nOvernight at Campsite/lodge\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 140.0,
+          "overnight": "Campsite/lodge",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "Day 3: Mto wa Mbu / Karatu – Serengeti National Park",
+          "description": "Distance: 205km\n\nAfter breakfast we head towards the Serengeti National Park, via the beautiful high lying farmland of Karatu and the Ngorongoro Conservation Area. Leaving the highlands behind, we descend into the heart of wild Africa – the Serengeti National Park – with its endless plains, rolling into the distance as far as the eye can see.\n\nWe head to the central park area, known as the Seronera area, one of the richest wildlife habitats in the park, featuring the Seronera River, which provides a valuable water source to this area and therefore attracts wildlife well representative of most of the Serengeti’s species. We arrive in time for lunch and enjoy an afternoon game drive in the Serengeti national park.\n\nAfter your tour around the park, you will be transferred to the campsite where you will be spending the night.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 205.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 4: Serengeti National Park - Ngorongoro Conservation Area",
+          "description": "Distance: 145 km\n\nDawn is a good time to watch wildlife and so you will be up early to join an early morning game drive. You will return to the camp for breakfast before heading out for another game drive in the park. Here in the Seronera region you will often see wildebeests and zebras in close proximity of lions and other predators such as leopards and cheetahs. After a picnic lunch you will continue your journey towards the Ngorongoro conservation for overnight.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 145.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 5: Ngorongoro Crater- Moshi/Airport",
+          "description": "Distance: 273 km\n\nAfter an early breakfast you will drive down the steep and narrow road that takes you into the crater. The slopes are forested but soon the landscape changes to savannah. Here the wildlife is just breath-taking and with a little luck you can observe the Big Five – lion, elephant, buffalo, rhino and leopard – in just a few hours. You should also see warthogs, wildebeests, zebras, hippos and some of the more than 500 bird species of the area. After a morning dedicated to game viewing and a picnic lunch, you will leave the crater in the early afternoon to drive back to Moshi or Arusha, where you will arrive in the early evening.\n\nOvernight at Hotel\nMeals: Breakfast & Lunch included",
+          "drive_distance_km": 273.0,
+          "overnight": "Hotel",
+          "meals": "Breakfast & Lunch included"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slug": "five-days-itinerary",
+      "name": "5 Days Itinerary",
+      "parks_subtitle": "Ngorongoro Crater, Serengeti and Tarangire",
+      "source_url": "https://mauaadventures.com/five-days-itinerary.php",
+      "days_in_name": 5,
+      "days_in_itinerary": 6,
+      "parks": [
+        "Tarangire NP",
+        "Serengeti NP",
+        "Ngorongoro Crater"
+      ],
+      "prices": {
+        "currency": "USD",
+        "basis": "per person",
+        "group_sizes": [
+          "1 person",
+          "2-4 people",
+          "5-7 people",
+          "8-10 people"
+        ],
+        "rows": [
+          {
+            "category": "Basic camping safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1790
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 1590
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1490
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 1420
+              }
+            ]
+          },
+          {
+            "category": "Mid-range lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 2230
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 2075
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1925
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 1825
+              }
+            ]
+          },
+          {
+            "category": "Luxury lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 2650
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 2500
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 2325
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 2225
+              }
+            ]
+          }
+        ]
+      },
+      "inclusions": [
+        "Transfers in both directions between the international airport and Moshi",
+        "One night hotel accommodation in Moshi/Arusha",
+        "Extended 4x4 safari jeep with pop-up roof for game viewing",
+        "Professional safari guide",
+        "Entrance fees to all national parks",
+        "Maasai experience tour if interested",
+        "Ngorongoro Crater fees",
+        "18% VAT on entrance fees",
+        "All meals while on safari and cold water during the safari",
+        "Government taxes, VAT and service charges relating to accommodation and included meals",
+        "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+      ],
+      "exclusions": [
+        "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+        "Personal expenses (e.g. laundry, telephone, beverages)",
+        "Optional tours (balloon rides USD 570 per person)",
+        "Tips and gratuities to your safari guide and cook"
+      ],
+      "itinerary": [
+        {
+          "day_heading_on_site": "DAY 1: ARRIVAL, AIRPORT PICK UP",
+          "description": "Our professional driver will transport you to the lodge, where you will receive all the necessary information about your trip, have dinner and an overnight stay."
+        },
+        {
+          "day_heading_on_site": "DAY 2: ARUSHA/MOSHI – TARANGIRE NATIONAL PARK",
+          "description": "Distance: 140 km\n\nYou will be picked up at your hotel in Moshi/Arusha at 07:00hrs and transferred to the Tarangire National Park to start off your game viewing experience in this magnificent park which is famous for its large collection of baobab trees, spectacular large mammal population and variety of bird species, not to mention one of the largest concentration of elephants in the country.\n\nAfter your tour around the park, you will be transferred to the campsite where you will be spending the night.\n\nOvernight at Campsite/lodge\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 140.0,
+          "overnight": "Campsite/lodge",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 3: TARANGIRE – SERENGETI NATIONAL PARK",
+          "description": "Distance: 205km\n\nAfter breakfast we head towards the Serengeti National Park, via the beautiful high lying farmland of Karatu and the Ngorongoro Conservation Area. Leaving the highlands behind, we descend into the heart of wild Africa – the Serengeti National Park – with its endless plains, rolling into the distance as far as the eye can see.\n\nWe head to the central park area, known as the Seronera area, one of the richest wildlife habitats in the park, featuring the Seronera River, which provides a valuable water source to this area and therefore attracts wildlife well representative of most of the Serengeti’s species. We arrive in time for lunch and enjoy an afternoon game drive in the Serengeti national park.\n\nAfter your tour around the park, you will be transferred to the campsite or lodge where you will be spending the night.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "drive_distance_km": 205.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 4: SERENGETI NATIONAL PARK",
+          "description": "Following breakfast, you will spend the whole day on a game drive in the Serengeti National Park and have lunch at a picnic spot en-route. Depending upon the time of year, you might even have the chance to witness the great migration with hundred thousands of wildebeests, zebras and Thompson gazelles.\n\nDuring the small rainy season in October and November, you will typically see these herds moving from the Kenyan Masai Mara through the northwest of the Serengeti to the plains in the south. After the great rainy season in April, May and June, the herds slowly travel back through the western and north-western part of the Serengeti.\n\nWith fluctuations in rainfall, this timetable can of course change, resulting in the animals migrating during different times and routes. Your guide will try his outmost to find the animals and will make sure that you can see them from the best spot in the national park. Naturally, the migration also attracts predators and with luck you might see a kill in action. You will spend your night at the same Campsite/lodge.\n\nMeals: Breakfast, Lunch & Dinner Included",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 5: SERENGETI NATIONAL PARK – NGORONGORO CONSERVATION AREA",
+          "description": "Distance: 145 km\n\nDawn is a good time to watch wildlife and so you will be up early to join an early morning game drive. You will return to the camp for breakfast before heading out for another game drive in the park. Here in the Seronera region you will often see wildebeests and zebras in close proximity of lions and other predators such as leopards and cheetahs. After a picnic lunch you will continue your journey towards the Ngorongoro conservation for overnight.\n\nOvernight at Campsite/logde\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 145.0,
+          "overnight": "Campsite/logde",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 6: NGORONGORO CRATER – MOSHI/AIRPORT",
+          "description": "Distance: 273 km\n\nAfter an early breakfast you will drive down the steep and narrow road that takes you into the crater. The slopes are forested but soon the landscape changes to savannah. Here the wildlife is just breath-taking and with a little luck you can observe the Big Five – lion, elephant, buffalo, rhino and leopard – in just a few hours. You should also see warthogs, wildebeests, zebras, hippos and some of the more than 500 bird species of the area. After a morning dedicated to game viewing and a picnic lunch, you will leave the crater in the early afternoon to drive back to Moshi or Arusha, where you will arrive in the early evening.\n\nOvernight at Hotel\nMeals: Breakfast & Lunch included",
+          "drive_distance_km": 273.0,
+          "overnight": "Hotel",
+          "meals": "Breakfast & Lunch included"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slug": "six-days-serengeti-migration",
+      "name": "6 Days Serengeti Migration",
+      "parks_subtitle": "Serengeti National Park",
+      "source_url": "https://mauaadventures.com/six-days-serengeti-migration.php",
+      "days_in_name": 6,
+      "days_in_itinerary": 6,
+      "parks": [
+        "Tarangire NP",
+        "Lake Manyara NP",
+        "Serengeti NP",
+        "Ngorongoro Crater",
+        "Olduvai Gorge (optional)"
+      ],
+      "prices": {
+        "currency": "USD",
+        "basis": "per person",
+        "group_sizes": [
+          "1 person",
+          "2-4 people",
+          "5-7 people",
+          "8-10 people"
+        ],
+        "rows": [
+          {
+            "category": "Basic camping safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 2110
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 1930
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 1810
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 1665
+              }
+            ]
+          },
+          {
+            "category": "Mid-range lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 2760
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 2570
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 2390
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 2270
+              }
+            ]
+          },
+          {
+            "category": "Luxury lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 1220
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 3080
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 2870
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 2750
+              }
+            ]
+          }
+        ],
+        "note": "Luxury 1-person price 1,220 is obviously wrong (lower than 2-4 people at 3,080)."
+      },
+      "inclusions": [
+        "Transfers in both directions between the international airport and Moshi",
+        "One night hotel accommodation in Moshi/Arusha",
+        "Extended 4x4 safari jeep with pop-up roof for game viewing",
+        "Professional safari guide",
+        "Entrance fees to all national parks",
+        "Maasai experience tour if interested",
+        "Ngorongoro Crater fees",
+        "18% VAT on entrance fees",
+        "All meals while on safari and cold water during the safari",
+        "Government taxes, VAT and service charges relating to accommodation and included meals",
+        "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+      ],
+      "exclusions": [
+        "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+        "Personal expenses (e.g. laundry, telephone, beverages)",
+        "Optional tours (balloon rides USD 570 per person)",
+        "Tips and gratuities to your safari guide and cook"
+      ],
+      "itinerary": [
+        {
+          "day_heading_on_site": "Day 1: Arusha – Tarangire National Park",
+          "description": "Distance: 120 Km\n\nTour starts from the Office in Arusha after pick up from your hotel at agreed time.\n\nDestination: Drive to Tarangire National Park (2,850 sq km) for full day game drive. Herds of up to 300 elephants scratch the dry river bed for underground streams during the dry season, while migratory wildebeest, zebra, buffalo, impala, gazelle, hartebeest and eland crowd the shrinking lagoons. It’s the greatest concentration of wildlife outside the Serengeti ecosystem “a smorgasbord for predators”, and the one place in Tanzania where dry-country antelope such as the stately fringe-eared Oryx and peculiar long-necked Gerenuk are regularly observed. More ardent bird-lovers might keep an eye open for screeching flocks of the dazzlingly colorful yellow-collared lovebirds, and the somewhat drabber Rufus-tailed weaver and ashy starling – all endemic to the dry Savannah of north-central Tanzania. Dinner and overnight at Twiga Campsite.",
+          "drive_distance_km": 120.0
+        },
+        {
+          "day_heading_on_site": "Day 2: Twiga Campsite – Lake Manyara National Park – Twiga Campsite",
+          "description": "Wake up & have breakfast at agreed time. Distance: 5 Km\n\n**Destination:** Drive to Lake Manyara National Park (330 sq km) on the base of the Great Rift Valley, for a full day game drive. Stretching for 50 km along the base of the rusty-gold 600-meter high Rift Valley escarpment, Lake Manyara is a scenic gem, with a setting extolled by Ernest Hemingway as “the loveliest I had seen in Africa”.\n\nFrom the entrance gate, the road winds through an expanse of lush jungle-like groundwater forest where hundred-strong baboon troops lounge nonchalantly along the roadside, blue monkeys scamper nimbly between the ancient mahogany trees, dainty bush buck tread warily through the shadows, and out sized forest horn bills honk cacophonously in the high canopy. Manyara provides the perfect introduction to Tanzania’s bird life. Dinner Overnight at Twiga Campsite.",
+          "drive_distance_km": 5.0,
+          "overnight": "Twiga Campsite."
+        },
+        {
+          "day_heading_on_site": "Day 3: Twiga Campsite – Serengeti National Park – Lobo Campsite",
+          "description": "Wake up & have breakfast at agreed time. Distance: 205 Km\n\n**Destination:** Drive to Serengeti National Park (14,763 sq km) for a game drive via Ngorongoro Crater rim. Tanzania’s oldest and most popular national park, also a world heritage site, the Serengeti is famed for its annual migration, when some six million hooves pound the open plains, as more than 200,000 zebra and 300,000 Thomson’s gazelle join the wildebeest’s trek for fresh grazing.\n\nYet even when the migration is quiet, the Serengeti offers arguably the most scintillating game-viewing in Africa. The spectacle of predator versus prey dominates Tanzania’s greatest park. Golden-manned lion prides feast on the abundance of plain grazers. Solitary leopards haunt the acacia trees lining the Seronera River, while a high density of cheetahs prowls the southeastern plains. Dinner and Overnight at Seronera or Lobo Campsite.",
+          "drive_distance_km": 205.0,
+          "overnight": "Seronera or Lobo Campsite."
+        },
+        {
+          "day_heading_on_site": "Day 4: Full Day Serengeti National Park",
+          "description": "Very early morning game drive. Breakfast at the campsite around 0900am. Continues with both morning and afternoon game drives in Serengeti national Park. As enduring as the game-viewing is the liberating sense of space that characterizes the Serengeti Plains, stretching across sun burnt Savannah to a shimmering golden horizon at the end of the earth.\n\nYet, after the rains, this golden expanse of grass is transformed into an endless green carpet flecked with wildflowers. And there are also wooded hills and towering termite mounds, rivers lined with fig trees and acacia woodland stained orange by dust. Popular the Serengeti might be, but it remains so vast that you may be the only human audience when a pride of lions masterminds a siege, focused unswerving on its next meal. Dinner and Overnight at Lobo Campsite.",
+          "overnight": "Lobo Campsite."
+        },
+        {
+          "day_heading_on_site": "Day 5: Serengeti National Park – Ngorongoro Crater Rim",
+          "description": "Distance: 145 Km\n\nWake up for early morning game drive at agreed time and later drive back to campsite for brunch and continue with game drive en route to Ngorongoro Crater Rim.\n\n**Destination:** Continue with game drives in the Serengeti en route to Ngorongoro Crater Rim where you will spend the night. On the way, (visit optional) you can pass by the Olduvai Gorge where the English pair, Louis and Mary Leaky pioneered excavation work. In the sixties some of the earliest archaeological deposits of human evolution were found and a small museum documents these discoveries. Also you can choose to visit the shifting sands when you have time. Overnight at Simba “A” campsite.",
+          "drive_distance_km": 145.0,
+          "overnight": "Simba “A” campsite."
+        },
+        {
+          "day_heading_on_site": "Day 6: Simba “A” Campsite – Ngorongoro Crater Floor – Arusha",
+          "description": "Wake up & have breakfast at agreed time. Distance: 10 Km\n\n**Destination:** Drive to Ngorongoro Crater (19.2 km of diameter, 610m deep, 304 sq km) where you will descend into the crater floor for a full day game drive. Ngorongoro Crater is often called ‘Africa’s Garden of Eden’ the ‘8th Natural Wonder of the World’. This breathtaking oasis provides a haven for both predator and prey to live among grasslands, fresh springs and the large soda lake.\n\nAll the Big five Rhino, Lion, Leopard, Buffalo and Elephant live in this wonderful caldera, and many more mammals. Birds includes flamingos on the Soda lake, Geese, Storks, Vultures and more. Nowhere else can such a diversity in wildlife be experienced in such a short period of time. After game drive, drive back to Arusha on a tarmac road. Driver to Kilimanjaro Airport for the Drop off before 0500pm for your flight home/Zanzibar.",
+          "drive_distance_km": 10.0
+        }
+      ],
+      "issues": [
+        "Unlike the other safaris there is no arrival day: day 1 starts from 'the Office in Arusha'.",
+        "Names specific campsites (Twiga Campsite, Lobo/Seronera campsite, Simba 'A' campsite) so it is a camping itinerary, yet mid-range/luxury prices are offered.",
+        "Meta description is the generic 'Our professional driver will transport you...' text."
+      ]
+    },
+    {
+      "slug": "seven-days-lake-natron-lake-manyara-itinerary",
+      "name": "7 Days Lake Natron & Lake Manyara Itinerary",
+      "parks_subtitle": "Lake Natron, Manyara, Ngorongoro Crater, Serengeti and Tarangire",
+      "source_url": "https://mauaadventures.com/seven-days-lake-natron-lake-manyara-itinerary.php",
+      "days_in_name": 7,
+      "days_in_itinerary": 8,
+      "parks": [
+        "Tarangire NP",
+        "Lake Natron",
+        "Serengeti NP",
+        "Ngorongoro Crater",
+        "Lake Manyara NP"
+      ],
+      "prices": {
+        "currency": "USD",
+        "basis": "per person",
+        "tiers_by_category": [
+          {
+            "category": "Budget (labelled '5 Days Budget safari prices')",
+            "prices": {
+              "1 person": 2430,
+              "2-4 people": 2220,
+              "5-7 people": 2080,
+              "8-10 people": 1900
+            }
+          },
+          {
+            "category": "Mid-range lodge & special tented (labelled '5 days mid-range safari')",
+            "prices": {
+              "1 person": 3180,
+              "2-4 people": 2965,
+              "5-7 people": 2755,
+              "8-10 people": 2620
+            }
+          }
+        ]
+      },
+      "inclusions": [
+        "Transfers in both directions between the international airport and Moshi",
+        "One night hotel accommodation in Moshi/Arusha",
+        "Extended 4x4 safari jeep with pop-up roof for game viewing",
+        "Professional safari guide",
+        "Entrance fees to all national parks",
+        "Maasai experience tour if interested",
+        "Ngorongoro Crater fees",
+        "18% VAT on entrance fees",
+        "All meals while on safari and cold water during the safari",
+        "Government taxes, VAT and service charges relating to accommodation and included meals",
+        "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+      ],
+      "exclusions": [
+        "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+        "Personal expenses (e.g. laundry, telephone, beverages)",
+        "Optional tours (balloon rides USD 570 per person)",
+        "Tips and gratuities to your safari guide and cook"
+      ],
+      "itinerary": [
+        {
+          "day_heading_on_site": "DAY 1: ARRIVAL, AIRPORT PICK UP",
+          "description": "Our professional driver will transport you to the lodge, where you will receive all the necessary information about your trip, have dinner and an overnight stay."
+        },
+        {
+          "day_heading_on_site": "DAY 2: ARUSHA – TARANGIRE NATIONAL PARK",
+          "description": "Distance: 140 km\n\nYou will be picked up at your hotel in Moshi/Arusha at 07:00hrs and transferred to the Tarangire National Park to start off your game viewing experience in this magnificent park which is famous for its large collection of baobab trees, spectacular large mammal population and variety of bird species, not to mention one of the largest concentration of elephants in the country.\n\nAfter your tour around the park, you will be transferred to the campsite or lodge where you will be spending the night.\n\nOvernight at Campsite/lodge\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 140.0,
+          "overnight": "Campsite/lodge",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 3: TARANGIRE – LAKE NATRON",
+          "description": "Distance: 180km\n\nAfter breakfast you will leave the area around Tarangire National Park and head to the multicultural village of Mto wa Mbu. From here you will travel on a spectacular and very bumpy gravel road along the Rift Valley Escarpment with Ol Doinyo Lengai “the holy mountain” of the Masai in the distance. Today’s destination is the typical Masai village of Ngare Sero in the hot and dusty Rift Valley. From a distance you might be getting to see the pick glow of the flamingoes while breeding and feeding and with the going down of the sun you will join a Masai guide on a walk to a nearby waterfall. After enjoying the beauty of the nature here you would return to the campsite or lodge for the dinner and the overnight stay.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "drive_distance_km": 180.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 4: LAKE NATRON – SERENGETI NATIONAL PARK",
+          "description": "Distance: 160km\n\nAfter an early start, you will travel along adventurous dirt tracks with breath-taking views as your vehicle climbs out of the Rift Valley to reach the grassy plains of the Serengeti by midday. In Massai Serengeti means “endless plains” and truly you would find the grassland savannah stretching here to the horizon with the dotted grazing animals. Serengeti is a must sought park for anyone planning for Tanzania.\n\nBecause , I is the park , where the greatest wonder of the world “ The Annual migration of wild beasts “ is conducted in which millions of the animals march in quest of fresh pasture and water without caring for their life and even the life of their calves. After your game viewing you will overnight at your lodge in the northern of the park.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "drive_distance_km": 160.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 5: SERENGETI NATIONAL PARK",
+          "description": "The entire day is dedicated to game viewing in the Serengeti National Park. The areas that you will visit will depend upon where the migrating herds are to be found. Predators usually follow closely behind the trekking animals. During the short rainy season in November and December the herds move from the hills in the north to the plains in the south.\n\nDuring the longer rainy season from April to June they return up north. As the migration depends upon the yearly rains, the location of the herds might vary from year to year but guide will know where to see them best. After game drive you will be transferred to your lodge or Campsite.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 6: SERENGETI NATIONAL PARK – NGORONGORO CONSERVATION AREA",
+          "description": "Distance: 145 km\n\nDawn is a good time to watch wildlife and so you will be up early to join an early morning game drive. You will return to the camp for breakfast before heading out for another game drive in the park. Here in the Seronera region you will often see wildebeests and zebras in close proximity of lions and other predators such as leopards and cheetahs. After a picnic lunch you will continue your journey towards the Ngorongoro conservation for overnight.\n\nOvernight at Campsite/lodge\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 145.0,
+          "overnight": "Campsite/lodge",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 7: NGORONGORO CRATER – KARATU",
+          "description": "Distance: 25 km\n\nRise and shine! After breakfast at day break you drive down into the crater. Inside the world’s biggest caldera you will see a diversity of wildlife ranging from black rhinos, Grant’s and Thomson’s gazelles, lions and leopards, to elephants and mountain reedbucks in the forests on the slopes. You might also see buffaloes, spotted hyenas and some of the more than 500 bird species of the area. After an extensive game drive and a picnic lunch you will leave the crater in the afternoon to travel the campsite/lodge.\n\nOvernight at Campsite/lodge\nMeals: Breakfast, Lunch included & Dinner Included",
+          "drive_distance_km": 25.0,
+          "overnight": "Campsite/lodge",
+          "meals": "Breakfast, Lunch included & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 8: KARATU – LAKE MANYARA NATIONAL PARK – MOSHI/AIRPORT",
+          "description": "Distance: 175 km\n\nThe small Lake Manyara National Park is home to over 400 bird species, primate-filled forests and grassy plains. A large area of the park is covered by the alkaline Lake Manyara, which is home to colonies of flamingos and other water birds. Apart from giraffes, hippos, wildebeests and impalas on the grassy plains, you might see lions lounging in the trees and elephants feeding on the acacias in the woodlands. While the forest near the lake is filled with noisy troops of blue monkeys, extended baboon families hang around the roads. After the game drive you will return to Arusha/Moshi in the late afternoon.\n\nOvernight at Hotel\nMeals: Breakfast & Lunch included",
+          "drive_distance_km": 175.0,
+          "overnight": "Hotel",
+          "meals": "Breakfast & Lunch included"
+        }
+      ],
+      "issues": [
+        "Price labels say '5 Days' on a 7-day itinerary (copied from the Lengai page).",
+        "Itinerary has 8 numbered days."
+      ]
+    },
+    {
+      "slug": "eight-days-wildebeest-migration",
+      "name": "8 Days Wildebeest Migration",
+      "parks_subtitle": "Ngorongoro Crater, Serengeti, Seronera River and Tarangire",
+      "source_url": "https://mauaadventures.com/eight-days-wildebeest-migration.php",
+      "days_in_name": 8,
+      "days_in_itinerary": 8,
+      "parks": [
+        "Tarangire NP",
+        "Central Serengeti (Seronera)",
+        "North Serengeti (Kogatende, Mara River, Lobo)",
+        "Ngorongoro Crater"
+      ],
+      "prices": {
+        "currency": "USD",
+        "basis": "per person",
+        "group_sizes": [
+          "1 person",
+          "2-4 people",
+          "5-7 people",
+          "8-10 people"
+        ],
+        "rows": [
+          {
+            "category": "Basic camping safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 2864
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 2544
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 2384
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 2272
+              }
+            ]
+          },
+          {
+            "category": "Mid-range lodge & tented safari",
+            "prices": [
+              {
+                "group_size": "1 person",
+                "min_pax": 1,
+                "max_pax": 1,
+                "price": 3664
+              },
+              {
+                "group_size": "2-4 people",
+                "min_pax": 2,
+                "max_pax": 4,
+                "price": 3344
+              },
+              {
+                "group_size": "5-7 people",
+                "min_pax": 5,
+                "max_pax": 7,
+                "price": 3184
+              },
+              {
+                "group_size": "8-10 people",
+                "min_pax": 8,
+                "max_pax": 10,
+                "price": 3072
+              }
+            ]
+          }
+        ]
+      },
+      "inclusions": [
+        "Transfers in both directions between the international airport and Moshi",
+        "One night hotel accommodation in Moshi/Arusha",
+        "Extended 4x4 safari jeep with pop-up roof for game viewing",
+        "Professional safari guide",
+        "Entrance fees to all national parks",
+        "Maasai experience tour if interested",
+        "Ngorongoro Crater fees",
+        "18% VAT on entrance fees",
+        "All meals while on safari and cold water during the safari",
+        "Government taxes, VAT and service charges relating to accommodation and included meals",
+        "All basic camping facilities such as tents, chairs, tables and sleeping mats"
+      ],
+      "exclusions": [
+        "Tanzania visa: USD 50 per person on arrival, USA and Canada passport holders USD 100",
+        "Personal expenses (e.g. laundry, telephone, beverages)",
+        "Optional tours (balloon rides USD 570 per person)",
+        "Tips and gratuities to your safari guide and cook"
+      ],
+      "itinerary": [
+        {
+          "day_heading_on_site": "DAY 1: ARRIVAL, AIRPORT PICK UP",
+          "description": "Our professional driver will transport you to the lodge, where you will receive all the necessary information about your trip, have dinner and an overnight stay."
+        },
+        {
+          "day_heading_on_site": "DAY 2: ARUSHA – TARANGIRE NATIONAL PARK",
+          "description": "Distance: 140 km\n\nYou will be picked up at your hotel in Moshi/Arusha at 07:00hrs and transferred to the Tarangire National Park to start off your game viewing experience in this magnificent park which is famous for its large collection of baobab trees, spectacular large mammal population and variety of bird species, not to mention one of the largest concentration of elephants in the country.\n\nAfter your tour around the park, you will be transferred to the campsite where you will be spending the night.\n\nOvernight at Campsite/lodge\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 140.0,
+          "overnight": "Campsite/lodge",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 3: TARANGIRE – CENTRAL SERENGETI NATIONAL PARK",
+          "description": "Distance: 205km\n\nAfter breakfast we head towards the Serengeti National Park, via the beautiful high lying farmland of Karatu and the Ngorongoro Conservation Area. Leaving the highlands behind, we descend into the heart of wild Africa – the Serengeti National Park – with its endless plains, rolling into the distance as far as the eye can see. We head to the central park area, known as the Seronera area, one of the richest wildlife habitats in the park, featuring the Seronera River, which provides a valuable water source to this area and therefore attracts wildlife well representative of most of the Serengeti’s species. We arrive in time for lunch and enjoy an afternoon game drive in the Serengeti national park.\n\nAfter your tour around the park, you will be transferred to the campsite or lodge where you will be spending the night.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "drive_distance_km": 205.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 4: CENTRAL SERENGETI TO NORTH SERENGETI",
+          "description": "Distance: 150km\n\nStarting by 8AM after a filling breakfast, you will explore the central portion of the Serengeti National Park today and move towards the northern part of the park. The route game drive towards the Kogatende region will offer mild action from resident game. As you approach the northern part of the Serengeti, you will notice the terrain change from the usual plain grassland to a more hilly and broken terrain. The northern region offers a variety of resident game such zebras, topi, gazelle, buffaloes, leopards and lions. A picnic lunch will be done during the day long drive itself. Based on the time of your arrival you will able to spend a few hours by the Mara River. The eventful day comes to an end with a heavy dinner and a good night’s rest in your accommodation.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "drive_distance_km": 150.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 5 & 6: NORTH SERENGETI NATIONAL PARK",
+          "description": "As usual, you will finish a good breakfast and begin your day by 8AM. In the months between mid-junes to September the migration can be found in this region. From mid-June to September, the Mara River in this region offers the most dramatic river crossing of the great migration.\n\nFierce, deep and heavily rain fed the river takes an enormous toll on the migrating wildebeest. Watching the wildebeest surging through the torrential flow, some drowning and a few falling prey to lurking crocodiles is an unforgettable sight. If it’s your lucky day you will be able to witness this natural wonder and watch nature take its course.\n\nTracing the great migration you might even move towards the Lobo valley. The pristine lobo valley is scattered with woodlands, plains, hills and famous granite Kopjes. It offers enormous amount of big cat game with lions, leopards and cheetah in plenty. During the dry season the permanent water sources in the valley attract plenty of resident and migratory animals, resulting in excellent game viewing.\n\nDuring the full day game drive, you will have a stop where you can have your picnic lunch. The day comes to an end with a tasty dinner and a good rest in your choice of accommodation.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 7: NORTH SERENGETI – CENTRAL SERENGETI",
+          "description": "Distance: 150km\n\nStarting your day at the routine time of 8AM after a heavy breakfast, today you will head south towards the central Serengeti. The four hours’ drive to the Centre of Serengeti will offer mild enroute game. The drive south from the Mara river valley takes you through hill country, the Lobo area, woodlands and then back into the Seronera terrain.\n\nThe central portion of the Serengeti – known as Seronera area is one of the richest wildlife habitats in the park. It features the Seronera River, which provides a valuable water source to this area and therefore attracts wildlife well representative of most of the Serengeti’s species. As you make your way into the Seronera region, you will begin to notice the hilly and broken terrain altering into plain grasslands.\n\nIn Seronera one must really look out for the many lion prides that thrive in this region. The interactions and survival of these lion prides provide an excellent game viewing experience all year round. A picnic lunch will be done during the day long drive itself, the day comes to an end with a tasty dinner and a good rest in your choice of accommodation.\n\nOvernight at Campsite/tented Camp\nMeals: Breakfast, Lunch & Dinner Included\nOvernight at Campsite/tented Camp",
+          "drive_distance_km": 150.0,
+          "overnight": "Campsite/tented Camp",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 8: SERENGETI NATIONAL PARK – NGORONGORO CONSERVATION AREA",
+          "description": "Distance: 145 km\n\nDawn is a good time to watch wildlife and so you will be up early to join an early morning game drive. You will return to the camp for breakfast before heading out for another game drive in the park. Here in the Seronera region you will often see wildebeests and zebras in close proximity of lions and other predators such as leopards and cheetahs. After a picnic lunch you will continue your journey towards the Ngorongoro conservation for overnight.\n\nOvernight at Campsite/logde\nMeals: Breakfast, Lunch & Dinner Included",
+          "drive_distance_km": 145.0,
+          "overnight": "Campsite/logde",
+          "meals": "Breakfast, Lunch & Dinner Included"
+        },
+        {
+          "day_heading_on_site": "DAY 9: NGORONGORO CRATER – MOSHI/AIRPORT",
+          "description": "Distance: 273 km\n\nAfter an early breakfast you will drive down the steep and narrow road that takes you into the crater. The slopes are forested but soon the landscape changes to savannah. Here the wildlife is just breath-taking and with a little luck you can observe the Big Five – lion, elephant, buffalo, rhino and leopard – in just a few hours. You should also see warthogs, wildebeests, zebras, hippos and some of the more than 500 bird species of the area. After a morning dedicated to game viewing and a picnic lunch, you will leave the crater in the early afternoon to drive back to Moshi or Arusha, where you will arrive in the early evening.\n\nOvernight at Hotel\nMeals: Breakfast & Lunch included",
+          "drive_distance_km": 273.0,
+          "overnight": "Hotel",
+          "meals": "Breakfast & Lunch included"
+        }
+      ],
+      "issues": [
+        "Day headings 'DAY 5 & 6' combined, so 8 blocks cover 9 days.",
+        "Listing page subtitle 'Ngorongoro Crater, Serengeti, Seronera River and Tarangire' is reused from the 4-day itinerary."
+      ]
+    }
+  ],
+  "trek_plus_safari": [
+    {
+      "slug": "ol-doinyo-lengai-trek-wildlife-safari-five-days-four-nights",
+      "see": "treks.json -> ol-doinyo-lengai variants"
+    }
+  ],
+  "orphan_accommodation_pages": [
+    {
+      "slug": "budget-hotels",
+      "url": "https://mauaadventures.com/budget-hotels.php",
+      "hotel": "Selig Hotel, Moshi",
+      "summary": "On-site restaurant, free parking, air-conditioned rooms with flat-screen TV, free Wi-Fi, 24-hour front desk; 200 m from a mini-supermarket, 300 m from Moshi main market; 30 km from JRO."
+    },
+    {
+      "slug": "mid-range-hotels",
+      "url": "https://mauaadventures.com/mid-range-hotels.php",
+      "hotel": "Park View Inn, Moshi",
+      "summary": "44 rooms (Deluxe Rooms and Junior Suites) near Aga Khan Road / Uhuru Park, mini-fridge, safe, phone, Wi-Fi, cable TV, desk; mosquito nets on request."
+    },
+    {
+      "slug": "luxury-hotels",
+      "url": "https://mauaadventures.com/luxury-hotels.php",
+      "hotel": "Best Western Plus Zanzibar, Stone Town",
+      "summary": "Seafront next to the ferry harbour; airport transfer USD 20 per car one way; rates per night B&B; hotel cancellation: >10 days full refund, 10-1 days 50%, <1 day/no-show 100%; full deposit due 30 days before arrival.",
+      "issue": "Text is written in the hotel's own voice ('We are extremely pleased to present our new product'), copied from the hotel's rate sheet."
+    }
+  ]
+}

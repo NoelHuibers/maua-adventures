@@ -1,0 +1,179 @@
+{
+  "_meta": {
+    "scraped_at": "2026-12-08",
+    "listing_page": "https://mauaadventures.com/day-trips.php",
+    "note": "No day trip shows a price. All share the same inclusion list."
+  },
+  "shared": {
+    "inclusions": [
+      "Professional experienced English-speaking driver guide and local guide",
+      "Entrance fee",
+      "Lunch",
+      "Drinking water",
+      "Government taxes",
+      "Transfer and drop-off at hotel in Moshi"
+    ],
+    "exclusions": [
+      "Accommodation",
+      "Tips",
+      "Any private expenses"
+    ]
+  },
+  "day_trips": [
+    {
+      "slug": "chemka-hot-springs",
+      "name": "Chemka Hot Springs",
+      "source_url": "https://mauaadventures.com/chemka-hot-springs.php",
+      "location": "Lower Kilimanjaro area, Hai district",
+      "lat": null,
+      "lon": null,
+      "coords_source": "not found in OpenStreetMap query; look up Chemka (Kikuletwa) Hot Springs before use",
+      "duration": "day trip (several hours swimming)",
+      "meals": "picnic lunch can be arranged",
+      "prices": null,
+      "description": "###### Chemka Hot Spring In the lower area of Kilimanjaro (Hai district), you will find Chemka Hot springs. Driving through a very dry area scattered with villages, you’ll suddenly find an oasis of green palm trees. From the outside, it just looks like a bunch of palm trees, but if you find the entrance and you’ll get in, you’ll find an amazing clear blue pool of water with a roof of palm trees and fichus trees. Jumping in you’ll find the temperature of the water is pleasantly warm. You can easily spend several hours to enjoy swimming in the water, listen to the abundant sounds of birds and even spot a genet cat at this blue lagoon. We can arrange your day trip including a picnic lunch."
+    },
+    {
+      "slug": "materuni-waterfalls",
+      "name": "Materuni Waterfalls",
+      "source_url": "https://mauaadventures.com/materuni-waterfalls.php",
+      "location": "Chagga villages on the lower slopes of Kilimanjaro above Moshi (Mdawi, Uru, Mbokomu, Kidia)",
+      "lat": -3.25025,
+      "lon": 37.40006,
+      "coords_source": "OpenStreetMap (Materuni Waterfall); not from Maua",
+      "duration": "several hours up to several days",
+      "prices": null,
+      "description": "Materuni Falls The Chagga tribe is the main tribe living on the lower slopes of Kilimanjaro. They mainly live from subsistence farming and grow crops such as bananas, maize and beans. Because there is no good road network in the area, the villages are not visited much. Therefore, they have kept their original atmosphere although they are quite close to Moshi town.\n\nIf you like trekking or hiking, the lower slopes of Mount Kilimanjaro are an excellent place to do that. You will find particular Chagga villages such as Mdawi, Uru, Mbokomu and Kidia which are linked with each other through small paths and at some places, there are wider roads where even cars can pass.\n\nVillages are alternated by forests. The area is very green due to the banana and coffee growing. There are many valleys and hills with stunning views on Mount Kilimanjaro, Moshi town and surroundings plains. When it is clear, you can very well see the characteristic appearance of Mount Meru in the West and the Pare Mountains in South-Eastern direction.\n\nOn your way, you'll come across gorgeous waterfalls and streams and you might even see animals such as vervet monkeys and blue Sykes monkeys. In the villages, you will see today's local Chagga life such as growing of crops, brewing of local beer and playing schoolchildren. Accommodation and food will be provided by local people in the villages. A trekking can take from several hours up to several days depending on your personal needs. Local guides will walk with you and show you the area and Chagga life.",
+      "issues": [
+        "No mention of the coffee tour that is usually combined with Materuni.",
+        "Text describes multi-day village trekking with homestays, which contradicts the 'Accommodation excluded' list."
+      ]
+    },
+    {
+      "slug": "tarangire-day-trip",
+      "name": "Tarangire Day Trip",
+      "source_url": "https://mauaadventures.com/tarangire-day-trip.php",
+      "destination": "Tarangire National Park",
+      "schedule": {
+        "start": "06:00 (pick-up 06:30 in Moshi/Arusha)",
+        "end": "16:00"
+      },
+      "meals": "lunch boxes in picnic area",
+      "prices": null,
+      "description": "OVERVIEW\n\nThese itineraries designed for those who don’t have enough time to do Tanzania safari for multiple days. A day trip safari in Tanzania can be unforgettable and leave you with memories to remember for years. In these itineraries you are able to do a day trip to day trip to Tarangire national park, Ngorongoro crater, Lake manyara national park, Arusha national park. We are happy to arrange this unforgettable Tanzania safari for a solo travel, group or family. These day trip can be done by road trip or fly round trip to the national park. See some of itineraries which we can organize.  \n\n###### About Tarangire\n\nTarangire National Park measures 1,600 squares miles and is Tanzania’s fifth largest park. The park is named after the life-giving Tarangire River that provides the only permanent water for wildlife in the area. The river is a magnet for wildlife during the dry season when massive concentrations of elephant, buffalo, wildebeest and zebra congregate along its banks. The most spectacular feature of Tarangire is that it serves as a place of refuge for the largest elephant population in northern Tanzania.  \n\n###### Trip Details\n\nDuration: one full day  \n· Starting: 0600AM  \n· Ending: 0400PM  \n· Destination: Tarangire National Park  \n· Meals: lunch boxes provided in picnic area   \n   \n**National Park** You will be picked up at your hotel in Moshi/Arusha at 0630hrs and transferred to the Tarangire National Park to start off your game viewing experience in this magnificent park which is famous for its large collection of baobab trees, spectacular large mammal population and variety of bird species, not to mention one of the largest concentration of elephants in the country, After your tour around the park, you will be transferred back to Moshi/Arusha in the late afternoon.",
+      "issues": [
+        "Start time 06:00 vs pick-up 06:30.",
+        "Says 1,600 square miles and 'fifth largest park' (other page: 'third largest')."
+      ]
+    },
+    {
+      "slug": "ngorongoro-crater-day-trip-itinerary",
+      "name": "Ngorongoro Crater Day Trip",
+      "source_url": "https://mauaadventures.com/ngorongoro-crater-day-trip-itinerary.php",
+      "destination": "Ngorongoro Crater",
+      "schedule": {
+        "start": "06:00",
+        "end": "16:00"
+      },
+      "meals": "lunch boxes in picnic area ('around 01AM' typo for 1 PM)",
+      "prices": null,
+      "description": "OVERVIEW\n\nThese itineraries designed for those who don’t have enough time to do Tanzania safari for multiple days. A day trip safari in Tanzania can be unforgettable and leave you with memories to remember for years. In these itineraries you are able to do a day trip to day trip to Tarangire national park, Ngorongoro crater, Lake manyara national park, Arusha national park. We are happy to arrange this unforgettable Tanzania safari for a solo travel, group or family. These day trip can be done by road trip or fly round trip to the national park. See some of itineraries which we can organize.  \n\n###### Ngorongoro Crater\n\nNgorongoro conservation area is an UNESCO heritage site located 180 km from Arusha city. Its self has unbreakable crater with permanent water sources that allow throughout the year availability of wildlife. It’s a best place to spot endangered and rarely animal a black rhino. Crater descend 700 meters,   \n   \nNgorongoro is very known for plenty of wildlife including but not limit to zebra, wildebeest, buffalo, gazelle, lion, leopard and giraffe. Moreover, Ngorongoro is place with variety bird species count more than 500 bird species available. It nominated as UNESCO biosphere reserve due to plenty of plants species found nowhere. Ngorongoro is only place where animals and people living together without harm, therefore a named multiple land use area.   \n   \nDuration: one full day   \nStarting: 0600AM   \nEnding: 0400PM   \nDestination: Ngorongoro crater   \nMeals: lunch boxes provided in picnic area  \n\n###### Itinerary\n\nEarly in the morning our driver guide will pick you from the hotel of stay, after greeting and short brief you will start safari passing mtowambu, karatu to Ngorongoro. Approaching the interest gate, you will be welcoming by baboon and various birds. Takes few minutes for registrations process that long for ten minutes depending to queue   \n   \nFrom the entry get you will enjoy fascinating nature with tropical forest smell, twinkling sound of birds and clouds in dense forest. Descending downward the crater almost 600 more meters you will enjoy wildlife viewing including big five game animals: lion, leopard, buffalo, elephant and rhinoceros.   \n   \nYou will break around 01AM for lunch provided in lunch boxes in picnic area, enjoy your lunch with viewing animals and scenery features of Ngorongoro.   \n   \nThen after lunch will continue with game driver around Ngorongoro crater, explore the animals and nature of Ngorongoro.   \n   \nIn evening, we will leave the fabulous Ngorongoro conservation area heading to Arusha/Moshi city.",
+      "issues": [
+        "A 06:00-16:00 day trip from Moshi to the crater floor and back is not realistic (Moshi-Ngorongoro is ~4.5 h each way).",
+        "Crater depth 700 m and 600 m in the same text."
+      ]
+    }
+  ],
+  "mentioned_without_page": [
+    "Lake Manyara National Park day trip",
+    "Arusha National Park day trip",
+    "Fly-in day trips to national parks"
+  ],
+  "zanzibar_and_beach": [
+    {
+      "slug": "zanzibar-beach-holidays",
+      "name": "Zanzibar Beach Holidays",
+      "source_url": "https://mauaadventures.com/zanzibar-beach-holidays.php",
+      "prices": null,
+      "inclusions": [
+        "All transfers while in Zanzibar",
+        "All entry fees",
+        "All accommodation on bed, dinner & breakfast",
+        "Pick-up from hotel to airport for flight",
+        "All tours & excursions, lunch during tours & excursions"
+      ],
+      "exclusions": [
+        "International airfare & flights",
+        "All items of a personal nature",
+        "Airport departure tax",
+        "Travel insurance",
+        "Visa and passport fees"
+      ],
+      "areas": [
+        "Nungwi",
+        "Matemwe",
+        "Kendwa",
+        "Pongwe",
+        "Stone Town"
+      ],
+      "activities": [
+        "Weddings",
+        "Explore Stone Town (recommends Zanzibar Palace or The Swahili House)",
+        "Jozani Forest (red colobus)",
+        "Palace Museum / National Museum",
+        "Diving Mnemba Atoll",
+        "Spice tour",
+        "Anglican Cathedral & slave chambers",
+        "Swim with wild dolphins (Menai Bay)",
+        "Snorkelling / Safari Blue (from Fumba)",
+        "Prison Island (giant tortoises)"
+      ],
+      "description": "###### Geographical Location\n\nZanzibar and Pemba lie between 40 52′ and 6 0 31′ south of the equator, and about 40 and 50 km respectively from the coast of Tanzania in the Indian Ocean. The Archipelago covers about 2640 sq. km in total, (Zanzibar covers 1660 sq. km and Pemba covers about 980 sq. km). The Archipelago is surrounded by the coral reefs, beautiful sandy beaches, natural and unexploited lagoons and mangrove swamps, which are rich in marine life. The island is accessible by air and water bodies.  \n\n###### Zanzibar Holiday\n\nZanzibar and Pemba are widely flat and low-lying islands. Pemba is which is hillier and more fertile, is situated about 50 km north of the Zanzibar (Unguja) Island, and 50km east of the mainland Tanzania, than Zanzibar.   \n   \nZanzibar is undoubtedly one of the most beautiful islands in the Indian Ocean, if not the world. It is one of the best-kept travel secrets and remains unspoilt by mass tourism. Zanzibar archipelago is approximately 35km off shore from the Tanzania mainland and only six degrees south of the Equator.   \n   \nIt is comprised of two main Islands, Unguja (also called Zanzibar Island), and Pemba, along with many smaller islands and atolls. These provide miles and miles of palm lined beaches and colourful coral reefs perfect for diving or just soaking in the laid back atmosphere. Zanzibar has been popular throughout history with artists, musicians and poets and still captivates people to this day. The very name conjures wondrous images and evokes intrigue.   \n   \nThe Island has some of the best beaches anywhere in Africa and arguably the world, the best of which are to be found along the east coast on the northern part of the island. The beaches in this region are protected by off shore coral reefs and have fine white coral sand.  \n\n###### Nungwi\n\nThis is a large village on the northernmost tip of the island. It is a lively fusion of traditional and modern styles and is a destination in itself. The beach again boasts beautiful white sands and idyllic setting, whilst only a few steps back you will find a host of guesthouses, bars and restaurants. Nungwi definitely has the party atmosphere and is considered by some as the only place to be, however others may choose to give it a wide berth in favour of more tranquil parts of the Island.  \n\n###### Matemwe\n\nThis is a long idyllic stretch of coast, offering fine sand and a great base from which to go snorkelling or diving. Guests to this part of the Zanzibari coast will also witness the traditional ways of the local village. Each morning the women harvest seaweed, whilst the fishermen string up their catch to be dried in the sun.  \n\n###### Kendwa\n\nKendwa is about 3km southwest of Nungwi and has a distinct atmosphere. It’s mostly quiet and laid-back, unless there is a full moon, then the party goes all night. By day this is a long wide stretch of coast offering lots of activities and accommodation choices, slightly more spread out than Nungwi.  \n\n###### Pongwe\n\nPongwe beach is about as close to the quintessential tropical island paradise as you can get. It is set in a small cove along the palm lined coast which protects it from debris and seaweed being washed up on the shore. This is a good spot on the East coast, not too far from any of the islands other attractions although probably best suited for couples and romantics.  \n\n###### Stone Town\n\nStone Town is located along the west coast of Zanzibar Island and is considered to be one of the most traditional of remaining old Swahili trading settlements that would have been prevalent along East Africa. It resembles the labyrinth style medina’s of north Africa and Morocco with all the narrow streets, twists and turns.   \n  \nInfluences have come from the Portuguese who developed Stone Town as a trading port in 1503 and the Omani Arabs who expelled the Portuguese and built a fort, which stands largely unaltered, completed in 1701. The Omani quickly established themselves with the riches brought from the slave trade and soon the mud huts turned into stone.  \n  \nThe first stone buildings were constructed during the reign of the Omani sultan, Seyyid Said, who in 1832 shifted his capital from Muscat to Stone Town. This building boom lasted approximately 60 years and accounts for most of what we see today.   \n   \nWhen the British Protectorate over Zanzibar was enforced in 1890 Stone Town was more or less complete, and remains largely unchanged except for a few buildings along the waterfront which the British bombarded in 1896 during, what’s called the ‘Shortest War in History’. This ‘War’ lasted for around 45 minutes and was undertaken to ensure their choice of Sultan took power.   \n  \nAside from this the British impact to the architecture of the city was nominal. Instead they concentrated their efforts on cleaning up the city which during the 19th century had been synonymous with filth, squalor and slavery.   \n\n###### Zanzibar Activities\n\nGet married   \n\nGetting married on Zanzibar is becoming more and more popular. Maybe it’s because of the warm azure water and the white powder beaches, or maybe it’s because of the guaranteed sunshine and the famous Zanzibari hospitality, or maybe it’s because you can hire your own private island for you and your party or take exclusive use of an entire resort; with so many good reasons to get married on Zanzibar it’s hard to pick one. Whatever you’re looking for talk to us and we can make it happen.   \n   \nExplore Stone Town   \n\nStone Town is a World Heritage site and is the most atmospheric and vibrant of all the remaining traditional Swahili settlements. Architecturally it’s a fusion of African and Arab influences not dissimilar to the medinas of Morocco with its narrow streets, twists and turns. Culturally modern Stone Town is a lively melting pot that embraces visitors and manages to offer a selection of fine dining and curious attractions without compromising its old world charm. Consider one or two nights depending on your preferences. We would recommend the Zanzibar Palace or The Swahili House.   \n   \nJozani Forest   \n\nThe Jozani Forest Reserve is located about 35 kilometers southeast of Stone Town. Like most of western part of Tanzania mainland, Zanzibar is the home of primates no wild cats. With its variety of vegetation the forest accommodates the rare Red colobus monkey, which is endemic to the Island, bush babies, bush pigs and small buck. Majority of these primates are social and can be sight at a close range.   \n   \nThe Palace Museum is a large white building that was formerly the official residence of the Sultan of Zanzibar. The first Sultan to rule the Island was from Oman (Said Sayyed) within the house is old unrefined Sultans’ furniture and other possessions that survived the renovation. The National Museum (Beit el Amani) is a small building with a lovely garden. It includes sections on slavery, palaces, mosques, cloves oil, production, traditional crafts and household items.   \n   \nDive the Mnemba Atoll   \n\nMnemba Island is an atoll set just off the northeast coast near Matemwe. Diving at Mnemba is stunning, on the inside it’s like being in a giant aquarium and the outside offers excellent wall and drift dives. The island itself is a breeding ground for turtles and they are often seen gliding by along with dolphins, huge schools of fish, whale sharks and humpbacks when in season.   \n   \nSpice Tour   \n\nFor those interested in culture and history, no trip to Zanzibar would be complete without a tour of a traditional spice farm. Over the years Zanzibar has been one of the largest exporters of cloves and other spices and has been used as a welcome stop over for the many merchants exploiting the trade winds on route to India.   \n   \nThe Anglican Cathedral   \n\nIt’s the first Cathedral in East Africa been built in 1870s by the Universities Mission to Central Africa. To date the service are still held on each Sunday. Along the same place one can visit the slave chambers where the slaves were kept before shipped to the Arab and Europe.   \n   \nSwim with Wild Dolphins   \n\nZanzibar offers a unique opportunity to track and swim with one of the oceans most captivating creatures. This is a truly magical experience that will stay with you forever. Each morning the local pod of dolphins wake from their overnight spot in Menai Bay and prepare themselves for the day ahead, playing with the tourists is just part of their morning routine.   \n   \nSnorkeling   \n   \nThe safari blue excursion offers full day sailing around mangroves and snorkeling along some of the best coral reefs Zanzibar has to offer followed by the best seafood barbeque you will ever have and an exotic fruit tasting session. This trip can be done from anywhere although it departs from Fumba in the south west. If you would prefer a less structured day then head to Matemwe. The snorkelling around the world famous Mnemba Island is amazing.   \n   \nPrison Island   \n\nIt is wood boat trip to one of Zanzibar shore islet. It’s a most popular Island where visitors often go for relaxing. The island has a large number of giant tortoises and was imported from Seychelles in 19th century. The prison ruins, coral rag forest trail and also beautiful peacocks. It has also beautiful coral reef ideal for snorkelling and lovely white sand for sun bathing.   \n   \n*Best Places To Stay: Visit DELUXE Apartments Jambiani for more information.   \n   \nAnd if you’re looking for kite activities please visit BKite for more information."
+    },
+    {
+      "slug": "bkite-zanzibar",
+      "name": "Bkite Zanzibar (kitesurfing partner)",
+      "source_url": "https://mauaadventures.com/bkite-zanzibar.php",
+      "partner_url": "https://www.bkitezanzibar.com/",
+      "spots": [
+        "Paje (most recommended)",
+        "Jambiani",
+        "Kiwengwa"
+      ],
+      "prices": null,
+      "description": "###### Overview\n\nOne of the newest concept in Zanzibar aiming to “chase the wind”. We are all around the island driven by our old school van which make us easy to explore the island in the unique way.   \n   \nBkite van is mainly based in three most popular spots:  \n\n###### Paje beach – most recommended!!!\n\nOne of the best kitesurfing spots on all over the world, located in South-East coast of the island  \n\n###### Jambiani beach\n\nRight on the corner, becoming a well-known beach to explore kitesurfing activities  \n\n###### Kiwengwa beach\n\nQuick developing spot located in North-East coast of the island, well prepared for kiters   \n   \nOur kite program became a natural extension of our love for exploring, chasing the wind and teaching. The sport fits perfectly with our other activities allowing us to offer you another option when perhaps it is too windy to paddle or too rough to swim. With kiteboarding there is always something to do. Learning to kite or experiencing a session here is a must   \n   \nCome and join us in the water.   \n   \nWe are dignified to provide the best experience you will ever have!   \n   \n[Visit website to learn more.](https://www.bkitezanzibar.com/)",
+      "issues": [
+        "Written in the partner's voice ('our old school van').",
+        "Inclusion list (all transfers, B&B+dinner) does not fit a partner referral page."
+      ]
+    },
+    {
+      "slug": "deluxe-zanzibar-beach-apartments",
+      "name": "Deluxe Zanzibar: Beach Apartments (partner, Jambiani)",
+      "source_url": "https://mauaadventures.com/deluxe-zanzibar-beach-apartments.php",
+      "partner_url": "https://deluxezanzibar.com/rooms/",
+      "units": [
+        {
+          "name": "SHIRA",
+          "type": "Ground floor deluxe apartment"
+        },
+        {
+          "name": "KIBO",
+          "type": "First floor deluxe apartment"
+        },
+        {
+          "name": "UHURU",
+          "type": "2nd floor deluxe apartment (family room)"
+        }
+      ],
+      "prices": {
+        "currency": "USD",
+        "from_per_night": 200
+      },
+      "description": "Deluxe Zanzibar offers 3 types of accomodation right in front of the beach starting from $200 per night:   \n   \nSHIRA – [Ground Floor Deluxe Apartment](https://deluxezanzibar.com/rooms/ground_floor/)   \nKIBO – [First floor Deluxe Apartment](https://deluxezanzibar.com/rooms/first-floor/)   \nUHURU – [2nd Floor Deluxe Apartment](https://deluxezanzibar.com/rooms/family-roomsecond-floor/)   \n[Visit their website](https://deluxezanzibar.com/rooms/) for more information and bookings",
+      "issues": [
+        "The three room links on deluxezanzibar.com return 404 (only /rooms/ works)."
+      ]
+    }
+  ]
+}
