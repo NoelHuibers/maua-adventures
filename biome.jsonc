@@ -118,8 +118,19 @@
     },
     {
       // The only places allowed to read process.env directly.
-      "includes": ["*.config.ts", "test/**", "e2e/**"],
+      "includes": [
+        "*.config.ts",
+        "test/**",
+        "e2e/**",
+        "scripts/terrain/build-heightmap.ts",
+        "scripts/terrain/build-routes.ts"
+      ],
       "linter": { "rules": { "style": { "noProcessEnv": "off" } } }
+    },
+    {
+      // Build scripts report progress on the console (as in rhenania and own-tv).
+      "includes": ["scripts/**"],
+      "linter": { "rules": { "suspicious": { "noConsole": "off" } } }
     },
     {
       // Tooling configs and the server entry must default-export.
