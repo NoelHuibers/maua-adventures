@@ -1,0 +1,45 @@
+{
+  "title": "Mount Meru, 4 dni",
+  "summary": "Czterodniowy trekking na Mount Meru z Momella Gate, ze wschodem słońca na Socialist Peak, opcjonalnym wejściem na Little Meru i dużą szansą na zobaczenie zwierząt z bliska.",
+  "overview": "Na tym trekkingu wchodzimy na Mount Meru z Momella Gate z uzbrojonym strażnikiem parku. Nocujemy w Miriakamba Hut i Saddle Hut, a drugiego popołudnia można wejść na Little Meru (3820 m), skąd rozciąga się widok na Arusha National Park i Kilimanjaro.\n\nAtak szczytowy zaczyna się tuż po północy, więc docieramy na Socialist Peak na czas, by zobaczyć wschód słońca nad Kilimanjaro. Tego samego dnia schodzimy do Miriakamba Hut, a ostatniego ranka idziemy do Momella Gate, z kolejną szansą na zobaczenie żyraf, bawołów, słoni i gerez.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Rano odbieramy Państwa z hotelu. Po odprawie przed trekkingiem jedziemy do Arusha National Park. Przy bramie przewodnik załatwia rejestrację i zbiera ekipę, a my ruszamy na Mount Meru z uzbrojonym strażnikiem parku. Szlak południowy prowadzi przez trawiaste tereny w stronę lasu akacjowego, gdzie można zobaczyć pasące się żyrafy i bawoły.\n\nMniej więcej w połowie drogi docieramy do Maio Falls, dobrego miejsca, by rozprostować nogi i zjeść lunch piknikowy. Ścieżka prowadzi potem przez „łuk figowca”, niezwykłą formację dzikiego figowca Ficus thonningii. W Miriakamba Hut, gdzie nocujemy, czeka popołudniowa herbata i przekąski.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Po śniadaniu wspinamy się po drewnianych stopniach stromą ścieżką. Wraz z wysokością spada temperatura, przez co marsz może wydawać się łatwiejszy. Niskie chmury często spowijają las deszczowy mgłą. Po około 2 godzinach docieramy do Mgongo wa Tembo („grzbiet słonia”) na 3200 m, dobrego miejsca na odpoczynek i podziwianie widoków, a potem idziemy dalej do Saddle Hut (3550 m).\n\nPo drodze las deszczowy ustępuje wrzosowiskom. Z Saddle Hut można wejść na Little Meru (3820 m), oddalone o 1–1½ godziny, z widokiem na Arusha National Park i Kilimanjaro, odległe o około 80 km. Po powrocie do Saddle Hut czeka ciepły posiłek i wczesny sen, bo pobudka jest tuż po północy.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Socialist Peak i zejście do Miriakamba Hut",
+      "text": "Na pobudkę czeka mała przekąska i gorąca herbata, a potem przy świetle czołówek zaczynamy ostatnie podejście. Szlak prowadzi przez zarośla do Rhino Point (3821 m). Dalej ścieżka robi się trudniejsza i miejscami trzeba się wspinać. Idziemy krawędzią krateru po zamarzniętym popiele wulkanicznym i skałach i po około 4–5 godzinach docieramy na szczyt, Socialist Peak.\n\nZ góry oglądamy wschód słońca nad Kilimanjaro i zaglądamy do krateru Mount Meru, ze stromymi ścianami i stożkiem popiołowym pośrodku. Potem schodzimy tą samą drogą do Saddle Hut (3550 m) na gorącą zupę i herbatę. Po odpoczynku schodzimy dalej do Miriakamba Hut (2500 m), gdzie czeka kolacja i zasłużony nocny odpoczynek.",
+      "stay": "Miriakamba Hut"
+    },
+    "4": {
+      "title": "Miriakamba Hut – Momella Gate",
+      "text": "Po śniadaniu pokonujemy ostatni odcinek szlakiem północnym do Momella Gate. Po drodze jest kolejna szansa na zobaczenie żyraf, bawołów, słoni i gerez. Przy bramie żegnamy się z ekipą i wracamy do Moshi."
+    }
+  },
+  "inclusions": [
+    "Profesjonalny anglojęzyczny przewodnik i strażnik parku",
+    "Ekipa górska (kucharz i tragarze)",
+    "Posiłki zgodnie z planem",
+    "Woda pitna",
+    "Noclegi w schroniskach górskich",
+    "Wszystkie opłaty parkowe",
+    "Wszystkie transfery wymienione w planie"
+  ],
+  "exclusions": [
+    "Śpiwór",
+    "Loty",
+    "Aktywności fakultatywne",
+    "Napoje alkoholowe i bezalkoholowe",
+    "Opłaty wizowe",
+    "Napiwki",
+    "Pieniądze na wydatki osobiste, np. na pamiątki",
+    "Ubezpieczenie podróżne"
+  ]
+}

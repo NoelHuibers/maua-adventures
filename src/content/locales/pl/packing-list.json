@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaro leży zaledwie 3 stopnie na południe od równika, ale pogoda bardzo zmienia się z wysokością. W dzień może być słonecznie i parno, a wyżej temperatura może spaść znacznie poniżej zera, jeszcze zanim zajdzie słońce. Pierwszego dnia wystarczą lekkie ubrania, ale w dniu ataku szczytowego wielu wspinaczy zakłada wszystkie warstwy, jakie ma, i nadal marznie.\n\nTa lista sprawdzi się zarówno na Kilimanjaro, jak i na Mount Meru. Większość sprzętu można wypożyczyć w sklepach górskich w Tanzanii, ale dla największej wygody zalecamy własny sprzęt. Lista jest orientacyjna: po potwierdzeniu wejścia wysyłamy pełną listę kontrolną.\n\nTorbę podróżną niosą tragarze. Prosimy, by razem z zawartością ważyła najwyżej 15 kg (32 funty). Dodatkowy bagaż, np. czyste ubrania na czas po wejściu, można zostawić w hotelu w Moshi.",
+  "categories": [
+    {
+      "title": "Odzież techniczna",
+      "items": [
+        {
+          "name": "Kurtka przeciwdeszczowa, oddychająca, z kapturem",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kurtka ocieplana, syntetyczna lub puchowa",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Miękka kurtka, polarowa lub softshell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Koszulka z długim rękawem, lekka, z materiału odprowadzającego wilgoć",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Koszulka z krótkim rękawem, lekka, z materiału odprowadzającego wilgoć",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Spodnie przeciwdeszczowe, oddychające (zalecane boczne zamki)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Spodnie trekkingowe (zalecane z odpinanymi nogawkami)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Spodnie polarowe",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Szorty",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Długa bielizna termiczna (zalecany materiał odprowadzający wilgoć)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bielizna (zalecany materiał odprowadzający wilgoć)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Biustonosz sportowy (dla kobiet)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Akcesoria",
+      "items": [
+        {
+          "name": "Okulary przeciwsłoneczne lub gogle",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pokrowiec przeciwdeszczowy na plecak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Poncho, na porę deszczową",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Butelka na wodę (zalecana Nalgene, 32 oz)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bukłak na wodę typu CamelBak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Ręcznik, lekki, szybkoschnący",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Butelka do sikania, żeby nie wychodzić nocą z namiotu (bardzo zalecana)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Worki kompresyjne lub wodoszczelne w różnych rozmiarach, by sprzęt był suchy i uporządkowany",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Inne",
+      "items": [
+        {
+          "name": "Kosmetyki",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Leki na receptę",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Krem z filtrem",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Pomadka ochronna do ust",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Środek na owady z DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Apteczka",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Żel do dezynfekcji rąk",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Papier toaletowy",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Chusteczki nawilżane (zalecane)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Przekąski, lekkie, wysokokaloryczne i energetyczne",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Mały notes i ołówek, do dziennika podróży",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Aparat fotograficzny z zapasowymi bateriami",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Obuwie",
+      "items": [
+        {
+          "name": "Buty trekkingowe, ciepłe, nieprzemakalne i rozchodzone, z zapasowymi sznurówkami",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Buty sportowe do noszenia w obozie",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Skarpety, grube, wełniane lub syntetyczne",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Skarpety wewnętrzne, cienkie, dopasowane i syntetyczne, zakładane pod skarpety, by zapobiec pęcherzom",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Stuptuty, nieprzemakalne",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Sprzęt",
+      "items": [
+        {
+          "name": "Śpiwór, ciepły, czterosezonowy",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Wkładka do śpiwora, dla dodatkowego ciepła",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Karimata, samopompująca lub piankowa (niepotrzebna na szlaku Marangu)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kijki trekkingowe (bardzo zalecane)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Latarka czołowa z zapasowymi bateriami",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Torba podróżna, w której tragarze niosą sprzęt",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Plecak dzienny na rzeczy osobiste",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Dokumenty",
+      "items": [
+        {
+          "name": "Potwierdzenie zapłaty za wyprawę",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Paszport",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Wiza",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Świadectwa szczepień",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Dokumenty ubezpieczenia",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Nakrycie głowy",
+      "items": [
+        {
+          "name": "Kapelusz z rondem, chroniący przed słońcem",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Czapka z dzianiny, dla ciepła",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kominiarka, osłaniająca twarz",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Rękawice",
+      "items": [
+        {
+          "name": "Rękawice, ciepłe (zalecane nieprzemakalne)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Rękawiczki wewnętrzne, cienkie i syntetyczne, zakładane pod rękawice dla dodatkowego ciepła",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

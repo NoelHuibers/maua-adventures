@@ -81,7 +81,7 @@
   },
   "/treks": {
     "title": "Трекінг на Mount Meru та Ol Doinyo Lengai",
-    "description": "Інші треки з гідами з Moshi: Mount Meru за 3 або 4 дні, вулкан Ol Doinyo Lengai біля Lake Natron і нагір’я Ngorongoro."
+    "description": "Інші трекінги з гідами з Moshi: Mount Meru за 3 або 4 дні, вулкан Ol Doinyo Lengai біля Lake Natron і нагір’я Ngorongoro."
   },
   "/treks/mount-meru-3-days": {
     "title": "Трекінг на Mount Meru за 3 дні",
@@ -129,7 +129,7 @@
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "Сафарі Lake Natron і Lake Manyara за 7 днів",
-    "description": "Сім днів через Tarangire, віддалену Rift Valley біля Lake Natron, Serengeti, кратер Ngorongoro і Lake Manyara National Park."
+    "description": "Сім днів через Tarangire, віддалену Рифтову долину біля Lake Natron, Serengeti, кратер Ngorongoro і Lake Manyara National Park."
   },
   "/safaris/wildebeest-migration-8-days": {
     "title": "Міграція антилоп гну: сафарі на 8 днів",

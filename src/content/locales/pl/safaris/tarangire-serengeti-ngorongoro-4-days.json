@@ -1,0 +1,31 @@
+{
+  "title": "Safari Tarangire, Serengeti i Ngorongoro, 4 dni",
+  "summary": "Czterodniowe safari przez Tarangire National Park, okolice Seronery w środkowym Serengeti i krater Ngorongoro.",
+  "overview": "To safari obejmuje trzy z najbardziej znanych parków północnej Tanzanii. Zaczynamy w Tarangire National Park, słynącym z baobabów i słoni, a potem przez wyżyny Ngorongoro jedziemy do okolic Seronery w środkowym Serengeti, jednego z najbogatszych w zwierzęta obszarów parku.\n\nPo porannym safari w Serengeti jedziemy do Ngorongoro Conservation Area. Ostatniego dnia zjeżdżamy do krateru Ngorongoro, gdzie przy odrobinie szczęścia można w kilka godzin zobaczyć całą Wielką Piątkę.",
+  "days": {
+    "1": {
+      "title": "Przylot i odbiór z lotniska",
+      "text": "Nasz kierowca odbiera Państwa z lotniska i zawozi do lodge’a. Tam przekazujemy wszystkie potrzebne informacje o wyprawie, a potem jest kolacja i nocleg.",
+      "stay": "Moshi lub Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Odbieramy Państwa z hotelu w Moshi lub Arushy o 7:00 i jedziemy do Tarangire National Park na pierwsze safari. Park słynie z baobabów, dużych ssaków i wielu gatunków ptaków, a także z jednego z największych skupisk słoni w kraju. Po safari jedziemy na nocleg na pole namiotowe lub do lodge’a.",
+      "stay": "Mto wa Mbu lub Karatu"
+    },
+    "3": {
+      "title": "Mto wa Mbu lub Karatu – Serengeti",
+      "text": "Po śniadaniu jedziemy w stronę Serengeti National Park, przez zielone farmy na wyżynach wokół Karatu i Ngorongoro Conservation Area. Zostawiając wyżyny za sobą, zjeżdżamy do Serengeti, którego bezkresne równiny ciągną się po horyzont.\n\nKierujemy się w okolice Seronery w środku parku, jednego z najbogatszych siedlisk zwierząt. Rzeka Seronera jest cennym źródłem wody, dlatego przyciąga większość gatunków Serengeti. Docieramy na lunch, po południu ruszamy na safari, a potem jedziemy na nocleg na pole namiotowe lub do lodge’a.",
+      "stay": "Środkowe Serengeti"
+    },
+    "4": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Świt to dobra pora na obserwację zwierząt, więc wstajemy wcześnie na poranne safari. Na śniadanie wracamy do obozu, a potem ruszamy na kolejne safari. W okolicy Seronery gnu i zebry często pasą się blisko lwów i innych drapieżników, takich jak lamparty i gepardy. Po lunchu piknikowym jedziemy dalej na nocleg w Ngorongoro Conservation Area.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "Krater Ngorongoro i powrót do Moshi",
+      "text": "Po wczesnym śniadaniu zjeżdżamy stromą, wąską drogą do krateru. Zbocza są zalesione, ale wkrótce krajobraz otwiera się w sawannę. Przy odrobinie szczęścia w kilka godzin można zobaczyć całą Wielką Piątkę (lwa, słonia, bawoła, nosorożca i lamparta). Powinny się też pokazać guźce, gnu, zebry, hipopotamy i niektóre z ponad 500 gatunków ptaków żyjących w okolicy. Po porannym safari i lunchu piknikowym wcześnie po południu opuszczamy krater i wracamy do Moshi lub Arushy, gdzie docieramy wczesnym wieczorem."
+    }
+  }
+}

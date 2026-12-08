@@ -1,0 +1,45 @@
+{
+  "title": "Safari śladem migracji gnu, 8 dni",
+  "summary": "Ośmiodniowe safari z Tarangire przez środkowe Serengeti nad rzekę Mara na północy, gdzie stada przeprawiają się od połowy czerwca do września, zakończone w kraterze Ngorongoro.",
+  "overview": "To safari podąża za wielką migracją do północnego Serengeti. Po Tarangire National Park i okolicach Seronery w środkowym Serengeti jedziemy na północ w stronę regionu Kogatende i spędzamy dwa pełne dni nad rzeką Mara, przez którą stada przeprawiają się od połowy czerwca do września.\n\nW drodze powrotnej jedziemy przez okolice Lobo do środkowego Serengeti, a potem do Ngorongoro Conservation Area na ostatnie safari w kraterze Ngorongoro i powrót do Moshi lub Arushy.",
+  "days": {
+    "1": {
+      "title": "Przylot i odbiór z lotniska",
+      "text": "Nasz kierowca odbiera Państwa z lotniska i zawozi do lodge’a. Tam przekazujemy wszystkie potrzebne informacje o wyprawie, a potem jest kolacja i nocleg.",
+      "stay": "Moshi lub Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Odbieramy Państwa z hotelu w Moshi lub Arushy o 7:00 i jedziemy do Tarangire National Park na pierwsze safari. Park słynie z baobabów, dużych ssaków i wielu gatunków ptaków, a także z jednego z największych skupisk słoni w kraju. Po safari jedziemy na nocleg na pole namiotowe lub do lodge’a."
+    },
+    "3": {
+      "title": "Tarangire – środkowe Serengeti",
+      "text": "Po śniadaniu jedziemy w stronę Serengeti National Park, przez zielone farmy na wyżynach wokół Karatu i Ngorongoro Conservation Area. Zostawiając wyżyny za sobą, zjeżdżamy do Serengeti, którego bezkresne równiny ciągną się po horyzont.\n\nKierujemy się w okolice Seronery w środku parku, jednego z najbogatszych siedlisk zwierząt. Rzeka Seronera jest cennym źródłem wody, dlatego przyciąga większość gatunków Serengeti. Docieramy na lunch, po południu ruszamy na safari, a potem jedziemy na nocleg na pole namiotowe lub do lodge’a.",
+      "stay": "Środkowe Serengeti"
+    },
+    "4": {
+      "title": "Środkowe – północne Serengeti",
+      "text": "Wyruszamy o 8:00 po solidnym śniadaniu, zwiedzamy środkowe Serengeti, a potem jedziemy na północ. W drodze do regionu Kogatende można zobaczyć część osiadłych zwierząt. Im bliżej północy, tym bardziej otwarte trawiaste równiny ustępują miejsca pagórkowatemu, poszarpanemu terenowi. W północnym Serengeti żyje wiele osiadłych zwierząt, takich jak zebry, topi, gazele, bawoły, lamparty i lwy. Po drodze jemy lunch piknikowy i, zależnie od godziny przyjazdu, spędzamy kilka godzin nad rzeką Mara. Dzień kończy się obfitą kolacją i dobrym odpoczynkiem.",
+      "stay": "Północne Serengeti"
+    },
+    "5": {
+      "title": "Północne Serengeti i rzeka Mara",
+      "text": "Spędzamy dwa pełne dni w północnym Serengeti, codziennie zaczynając o 8:00 po śniadaniu. Od połowy czerwca do września migracja jest w tym regionie, a na rzece Mara odbywają się najbardziej dramatyczne przeprawy w roku. Rzeka jest głęboka, rwąca i zasilana deszczami, a gnu płacą za przeprawę wysoką cenę: część tonie, a inne padają ofiarą czekających krokodyli. Przy odrobinie szczęścia zobaczą Państwo przeprawę.\n\nPodążając za stadami, możemy też pojechać do doliny Lobo z lasami, równinami, wzgórzami i granitowymi kopjes. Dolina słynie z wielkich kotów: jest tu wiele lwów, lampartów i gepardów. W porze suchej stała woda przyciąga wiele osiadłych i wędrujących zwierząt, co daje doskonałe warunki do obserwacji.\n\nPodczas całodniowych safari zatrzymujemy się na lunch piknikowy, a każdy dzień kończy się kolacją i dobrym odpoczynkiem.",
+      "stay": "Północne Serengeti"
+    },
+    "7": {
+      "title": "Północne – środkowe Serengeti",
+      "text": "Zaczynamy o 8:00 po śniadaniu i jedziemy na południe do środkowego Serengeti. Około czterogodzinna jazda prowadzi z doliny rzeki Mara przez pagórkowaty teren, okolice Lobo i lasy z powrotem do okolic Seronery, z obserwacją zwierząt po drodze. Im bliżej celu, tym bardziej pagórkowaty, poszarpany teren ustępuje miejsca otwartym trawiastym równinom.\n\nOkolice Seronery to jedno z najbogatszych siedlisk zwierząt w parku. Rzeka Seronera jest cennym źródłem wody, dlatego przyciąga większość gatunków Serengeti. Warto wypatrywać licznych stad lwów, które tu żyją; ich obserwacja jest ciekawa przez cały rok. Po drodze jemy lunch piknikowy, a dzień kończy się kolacją i dobrym odpoczynkiem.",
+      "stay": "Środkowe Serengeti"
+    },
+    "8": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Świt to dobra pora na obserwację zwierząt, więc wstajemy wcześnie na poranne safari. Na śniadanie wracamy do obozu, a potem ruszamy na kolejne safari. W okolicy Seronery gnu i zebry często pasą się blisko lwów i innych drapieżników, takich jak lamparty i gepardy. Po lunchu piknikowym jedziemy dalej na nocleg w Ngorongoro Conservation Area.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Krater Ngorongoro i powrót do Moshi",
+      "text": "Po wczesnym śniadaniu zjeżdżamy stromą, wąską drogą do krateru. Zbocza są zalesione, ale wkrótce krajobraz otwiera się w sawannę. Przy odrobinie szczęścia w kilka godzin można zobaczyć całą Wielką Piątkę (lwa, słonia, bawoła, nosorożca i lamparta). Powinny się też pokazać guźce, gnu, zebry, hipopotamy i niektóre z ponad 500 gatunków ptaków żyjących w okolicy. Po porannym safari i lunchu piknikowym wcześnie po południu opuszczamy krater i wracamy do Moshi lub Arushy, gdzie docieramy wczesnym wieczorem."
+    }
+  }
+}

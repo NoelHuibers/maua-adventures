@@ -1,0 +1,25 @@
+{
+  "title": "Safari Lake Manyara, Ngorongoro i Tarangire, 3 dni",
+  "summary": "Trzydniowe safari z całym dniem w Lake Manyara National Park, safari na dnie krateru Ngorongoro i pół dnia w Tarangire National Park.",
+  "overview": "Na tym safari odwiedzamy trzy parki w trzy dni. Cały dzień spędzamy w Lake Manyara National Park, znanym z lasów, lwów wspinających się na drzewa i flamingów. Następnego dnia zwiedzamy dno krateru Ngorongoro i nocujemy w Karatu.\n\nOstatniego dnia jedziemy do Tarangire National Park, słynącego z baobabów i wielkich stad słoni, na półdniowe safari, a potem wracamy do Arushy.",
+  "days": {
+    "1": {
+      "title": "Przylot i odbiór z lotniska",
+      "text": "Nasz kierowca odbiera Państwa z lotniska i zawozi do lodge’a. Tam przekazujemy wszystkie potrzebne informacje o wyprawie, a potem jest kolacja i nocleg.",
+      "stay": "Moshi lub Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Odbieramy Państwa z hotelu w Moshi lub Arushy o 8:00 i jedziemy do Lake Manyara National Park na całodniowe safari, z lunchem piknikowym po drodze. Przy wjeździe do parku wita nas bujny las akacji i mahoniowców. Warto wypatrywać bawołów, żyraf, impali, pawianów i koczkodanów diademowych.\n\nPark słynie też z lwów wspinających się na drzewa, ale do ich zobaczenia potrzeba szczęścia. W odpowiedniej porze roku brzeg jeziora różowieje od flamingów. Po safari jedziemy do obozu lub lodge’a, gdzie czeka kolacja."
+    },
+    "3": {
+      "title": "Krater Ngorongoro",
+      "text": "Po wczesnym śniadaniu zjeżdżamy na dno krateru na safari trwające 3–5 godzin. Można spodziewać się lwów, słoni, zebr, hipopotamów, flamingów, szakali, nosorożców, antylop i wielu ptaków, takich jak orły, sępy, bociany, ibisy czczone, dropie olbrzymie, czajki (Vanellus armatus) i czaple.\n\nPo lunchu piknikowym przy Hippo Pool wyjeżdżamy stromą drogą z krateru. Stamtąd jest około dwóch godzin do noclegu w Karatu, gdzie czeka świeżo przygotowana kolacja. Warto dobrze odpocząć: jutro ostatni dzień safari.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "Ostatni dzień zaczyna się o 8:00 po śniadaniu. Jedziemy do Tarangire National Park na półdniowe safari. Park słynie z baobabów, które rozsiane po krajobrazie górują nad żerującymi pod nimi zwierzętami.\n\nPrzez środek parku płynie rzeka Tarangire, a park słynie z jednych z największych stad słoni w Afryce. Można tu też zobaczyć lwy, lamparty, gepardy, kudu małe, bawoły, oryksy, elandy, żyrafy i zebry. W połowie popołudnia ruszamy do Arushy, gdzie około 18:00 odwozimy Państwa we wskazane miejsce i się żegnamy."
+    }
+  }
+}

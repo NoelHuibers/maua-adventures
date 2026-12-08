@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 dni",
+  "summary": "Krótki trekking od schroniska do schroniska na Mount Meru z Momella Gate, z nocnym wejściem na szczyt i obserwacją zwierząt nad jeziorami Momella w drodze powrotnej do Moshi.",
+  "overview": "Ten krótki trekking prowadzi na Mount Meru z Momella Gate, z noclegami w Miriakamba Hut i Saddle Hut. Drugiego popołudnia chętni mogą wejść na Little Meru.\n\nNa szczyt wyruszamy około północy, na śniadanie wracamy do Saddle Hut i jeszcze tego samego dnia schodzimy aż do Momella Gate. W drodze powrotnej do Moshi mijamy jeziora Momella i obserwujemy zwierzęta.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Po śniadaniu około 8:30 wyjeżdżamy z Moshi do Momella Gate. Po rejestracji ruszamy pieszo do pierwszego schroniska, Miriakamba Hut, z lunchem piknikowym po drodze.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Po śniadaniu podchodzimy do drugiego schroniska, Saddle Hut. Ten odcinek jest znacznie bardziej stromy niż pierwszego dnia. Po południu można wejść na Little Meru i wrócić.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Szczyt i zejście do Momella Gate",
+      "text": "Pobudka jest około północy; po filiżance herbaty ruszamy na szczyt Mount Meru, podchodząc po skalistym terenie. Potem wracamy do Saddle Hut na pełne śniadanie i krótki odpoczynek.\n\nNastępnie schodzimy przez Miriakamba Hut do Momella Gate. W drodze powrotnej do Moshi mijamy jeziora Momella i obserwujemy zwierzęta."
+    }
+  },
+  "inclusions": [
+    "Profesjonalny anglojęzyczny przewodnik i strażnik parku",
+    "Ekipa górska (kucharz i tragarze)",
+    "Posiłki zgodnie z planem",
+    "Woda pitna",
+    "Noclegi w schroniskach górskich",
+    "Wszystkie opłaty parkowe",
+    "Wszystkie transfery wymienione w planie"
+  ],
+  "exclusions": [
+    "Śpiwór",
+    "Loty",
+    "Aktywności fakultatywne",
+    "Napoje alkoholowe i bezalkoholowe",
+    "Opłaty wizowe",
+    "Napiwki",
+    "Pieniądze na wydatki osobiste, np. na pamiątki",
+    "Ubezpieczenie podróżne"
+  ]
+}

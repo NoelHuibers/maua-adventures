@@ -1,0 +1,44 @@
+{
+  "intro": "Organizujemy safari w północnej Tanzanii – od dwudniowej wyprawy do Tarangire i krateru Ngorongoro po osiem dni śladem migracji gnu przez Serengeti. Standard noclegów wybiera się samemu, od prostego campingu po pięciogwiazdkowe lodge, a doświadczony lokalny kierowca-przewodnik wozi gości terenowym Land Cruiserem 4x4 z podnoszonym dachem.",
+  "categories": [
+    {
+      "name": "Budżetowy camping",
+      "description": "Budżetowy camping jest dla tych, którzy nie boją się odrobiny niewygód. Śpi się w przestronnych, szybko rozkładanych namiotach dla dwóch osób, z materacami na wszytej podłodze i moskitierami w oknach, i korzysta ze wspólnych, prostych łazienek na publicznych polach namiotowych. Warunki są proste, a dzika przyroda jest tak blisko, jak tylko się da na safari."
+    },
+    {
+      "name": "Średni standard",
+      "description": "Na safari średniego standardu nocuje się w lodge’ach, a czasem w obozach namiotowych, w prywatnych pokojach lub domkach z własną łazienką, z restauracją i salonem; niektóre mają basen. Obsługa jest na poziomie dwóch–trzech gwiazdek: wszystko, co niezbędne, przy dobrym poziomie wygody."
+    },
+    {
+      "name": "Luksus",
+      "description": "Na luksusowym safari nocuje się w lodge’ach i obozach namiotowych z pełną obsługą, prywatnymi łazienkami, restauracjami i salonami, niektóre z basenem. Obsługa jest czterogwiazdkowa, z szerszą ofertą udogodnień, starannym wystrojem i personelem, który dba o wygodny pobyt."
+    },
+    {
+      "name": "Superluksus",
+      "description": "Superluksus to nasz najwyższy poziom, z pięciogwiazdkowymi lodge’ami i obozami. To indywidualna obsługa, szeroki wybór udogodnień i najbardziej wyrafinowane noclegi."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Nasze samochody safari to terenowe Toyota Land Cruiser 4x4 z podnoszonym dachem, dzięki któremu można wstać i mieć widok na 360°. Zamontowaliśmy w nich pełnowymiarowe fotele dla wygody. Mieści się w nich do 7 podróżnych, ale średnio jedzie tylko 5 osób, więc jest sporo miejsca. Nie ma limitów kilometrów: jedziemy tam, gdzie są zwierzęta.",
+    "guides": "Nasi kierowcy-przewodnicy mają średnio 7 lat doświadczenia. Wszyscy są miejscowymi Tanzańczykami, mówią po angielsku, francusku i hiszpańsku, a większość ma zaawansowane certyfikaty przyrodnicze tanzańskich szkół przyrodniczych."
+  },
+  "inclusions": [
+    "Transfery w obie strony między lotniskiem międzynarodowym a Moshi",
+    "Jeden nocleg w hotelu w Moshi lub Arushy",
+    "Przedłużony samochód safari 4x4 z podnoszonym dachem do obserwacji zwierząt",
+    "Profesjonalny przewodnik safari",
+    "Opłaty za wstęp do wszystkich parków narodowych",
+    "Wycieczka kulturowa do Masajów, dla chętnych",
+    "Opłaty za krater Ngorongoro",
+    "18% VAT od opłat za wstęp",
+    "Wszystkie posiłki i zimna woda pitna podczas safari",
+    "Podatki państwowe, VAT i opłaty serwisowe za noclegi i posiłki wliczone w cenę",
+    "Cały podstawowy sprzęt biwakowy, np. namioty, krzesła, stoły i karimaty"
+  ],
+  "exclusions": [
+    "Wiza do Tanzanii: 50 USD od osoby na miejscu, 100 USD dla posiadaczy paszportów USA i Kanady",
+    "Wydatki osobiste (np. pranie, telefon i napoje)",
+    "Wycieczki fakultatywne (np. lot balonem, 570 USD od osoby)",
+    "Napiwki dla przewodnika safari i kucharza"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Safari Lake Natron i Lake Manyara, 7 dni",
+  "summary": "Siedmiodniowe safari przez Tarangire, odludny Wielki Rów Afrykański nad Lake Natron, Serengeti, krater Ngorongoro i Lake Manyara National Park.",
+  "overview": "To safari łączy klasyczne parki z odludnym Wielkim Rowem Afrykańskim wokół Lake Natron. Po Tarangire National Park jedziemy wzdłuż krawędzi rowu do masajskiej wioski Ngare Sero nad Lake Natron, gdzie z masajskim przewodnikiem idziemy do wodospadu.\n\nZnad Lake Natron wyjeżdżamy z rowu do Serengeti i spędzamy cały dzień na szukaniu wędrujących stad. Na koniec czeka safari w kraterze Ngorongoro i ostatnie safari w Lake Manyara National Park w drodze powrotnej do Moshi lub Arushy.",
+  "days": {
+    "1": {
+      "title": "Przylot i odbiór z lotniska",
+      "text": "Nasz kierowca odbiera Państwa z lotniska i zawozi do lodge’a. Tam przekazujemy wszystkie potrzebne informacje o wyprawie, a potem jest kolacja i nocleg.",
+      "stay": "Moshi lub Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Odbieramy Państwa z hotelu w Moshi lub Arushy o 7:00 i jedziemy do Tarangire National Park na pierwsze safari. Park słynie z baobabów, dużych ssaków i wielu gatunków ptaków, a także z jednego z największych skupisk słoni w kraju. Po safari jedziemy na nocleg na pole namiotowe lub do lodge’a."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Po śniadaniu opuszczamy okolice Tarangire i kierujemy się do wielokulturowej miejscowości Mto wa Mbu. Stąd bardzo wyboista szutrowa droga z szerokimi widokami biegnie wzdłuż krawędzi Wielkiego Rowu Afrykańskiego, a w oddali widać Ol Doinyo Lengai, świętą górę Masajów. Celem dnia jest masajska wioska Ngare Sero w gorącym, zakurzonym rowie. Już z daleka można dostrzec różową poświatę flamingów, które żerują i gniazdują na jeziorze. Późnym popołudniem idziemy z masajskim przewodnikiem do pobliskiego wodospadu, a potem wracamy na pole namiotowe lub do lodge’a na kolację.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Wyruszamy wcześnie i wyboistymi drogami gruntowymi z szerokimi widokami wyjeżdżamy z rowu, by w południe dotrzeć na trawiaste równiny Serengeti. W języku Masajów Serengeti znaczy „niekończące się równiny” i rzeczywiście trawy ciągną się po horyzont, usiane pasącymi się zwierzętami.\n\nW Serengeti odbywa się wielka coroczna migracja gnu, gdy ogromne stada wędrują w poszukiwaniu świeżych pastwisk i wody. Po safari nocujemy na północy parku.",
+      "stay": "Północne Serengeti"
+    },
+    "5": {
+      "title": "Cały dzień w Serengeti",
+      "text": "Cały dzień przeznaczony jest na obserwację zwierząt w Serengeti National Park. Trasa zależy od tego, gdzie są wędrujące stada, a tuż za nimi zwykle podążają drapieżniki. W czasie krótkich deszczów w listopadzie i grudniu stada przenoszą się ze wzgórz na północy na równiny na południu. W czasie długich deszczów od kwietnia do czerwca wracają na północ.\n\nPonieważ migracja zależy od deszczów, położenie stad zmienia się z roku na rok, ale przewodnik będzie wiedział, gdzie najlepiej je zobaczyć. Po safari wracamy do lodge’a lub na pole namiotowe.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Świt to dobra pora na obserwację zwierząt, więc wstajemy wcześnie na poranne safari. Na śniadanie wracamy do obozu, a potem ruszamy na kolejne safari. W Serengeti gnu i zebry często pasą się blisko lwów i innych drapieżników, takich jak lamparty i gepardy. Po lunchu piknikowym jedziemy dalej na nocleg w Ngorongoro Conservation Area.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Krater Ngorongoro – Karatu",
+      "text": "Po śniadaniu o świcie zjeżdżamy do krateru. W kalderze można zobaczyć nosorożce czarne, gazele Granta i Thomsona, lwy i lamparty, a w lesie na zboczach słonie i redunki górskie. Można też spotkać bawoły, hieny cętkowane i niektóre z ponad 500 gatunków ptaków żyjących w okolicy. Po długim safari i lunchu piknikowym po południu opuszczamy krater i jedziemy na pole namiotowe lub do lodge’a w Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park i powrót do Moshi",
+      "text": "Lake Manyara National Park jest niewielki, ale żyje w nim ponad 400 gatunków ptaków, są tu lasy pełne naczelnych i trawiaste równiny. Dużą część parku zajmuje zasadowe jezioro Lake Manyara, na którym żyją kolonie flamingów i innych ptaków wodnych. Oprócz żyraf, hipopotamów, gnu i impali na równinach można zobaczyć lwy odpoczywające na drzewach i słonie żerujące na akacjach w lesie. W lesie nad jeziorem hałasują stada koczkodanów diademowych, a przy drogach kręcą się rodziny pawianów. Po safari późnym popołudniem wracamy do Arushy lub Moshi."
+    }
+  }
+}
