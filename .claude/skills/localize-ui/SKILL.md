@@ -35,10 +35,10 @@ Visitors are customers of a tour company. Polite, warm, never stiff.
 | es | usted |
 | pt | você forms, Brazilian spelling (`pt_BR`), wording Portugal also accepts (see `docs/glossary.md`) |
 | nl | je |
-| pl | impersonal or plural forms; avoid "Ty" |
+| pl | impersonal forms, *Państwo* where the reader must be named; never *ty* or *wy* in running text; short buttons may use the plain imperative (*Zarezerwuj*, *Wybierz*) |
 | tr | siz |
 | ru | вы (lower case) |
-| uk | ви (lower case) |
+| uk | ви (lower case); Ukrainian wording, not Russian (*мапа*, *трекінг*, *сходження*) |
 | ar | Modern Standard Arabic, polite plural forms |
 | hi | आप |
 | id | Anda |
