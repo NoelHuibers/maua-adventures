@@ -15,7 +15,9 @@
       // Vendored skills ship their own scripts and formatting.
       "!.claude",
       // Static files and photos.
-      "!public"
+      "!public",
+      // One-off generators of the design work (public/terrain/); run by hand, kept as written.
+      "!scripts/terrain"
     ]
   },
   "formatter": { "enabled": true, "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
