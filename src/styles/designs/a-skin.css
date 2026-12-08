@@ -24,10 +24,14 @@
   pointer-events: none;
 }
 
+/*
+ * The units keep their size and repeat from a fixed end. With `round` they stretched to fit,
+ * so the sides jumped whenever the frame changed height (the still before the 3D scene starts
+ * is taller than the pinned frame).
+ */
 .pindo > span {
   position: absolute;
-  mask-position: center;
-  mask-repeat: round;
+  mask-repeat: repeat;
 }
 
 .pindo[data-edge="top"],
@@ -60,11 +64,13 @@
 
 .pindo:is([data-edge="top"], [data-edge="bottom"]) > span {
   inset: 18% 0;
+  mask-position: center top;
   mask-size: auto 100%;
 }
 
 .pindo:is([data-edge="start"], [data-edge="end"]) > span {
   inset: 0 18%;
+  mask-position: left top;
   mask-size: 100% auto;
 }
 

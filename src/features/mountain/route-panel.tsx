@@ -100,7 +100,7 @@ function RouteList({ selected, onSelect }: Pick<RoutePanelProps, "selected" | "o
   return (
     <ToggleGroup
       aria-label={m.mountain_routes_label()}
-      className="block w-full"
+      className="block w-full shrink-0"
       onValueChange={([family]) => onSelect(family ?? null)}
       value={selected === null ? [] : [selected]}
     >
@@ -124,9 +124,10 @@ function RouteList({ selected, onSelect }: Pick<RoutePanelProps, "selected" | "o
   );
 }
 
-function Attribution() {
+/** The data credits. Phones scrolling the routes show them under the section instead (mountain.css). */
+export function Attribution({ className }: { readonly className: string }) {
   return (
-    <p className="text-mtn-muted-fg text-[11px] leading-snug">
+    <p className={cn("text-[11px] leading-snug", className)}>
       <span className="me-[0.3em]">{m.mountain_attribution_elevation()}</span>
       <span className="me-[0.3em]">{m.mountain_attribution_trails()}</span>
       <a
@@ -145,9 +146,9 @@ export function RoutePanel(props: RoutePanelProps) {
   const family = routeFamilies.find((candidate) => candidate.id === props.focus);
   return (
     <div className={cn("pointer-events-none flex flex-col", props.className)}>
-      <div className="mtn-card bg-mtn-card text-mtn-card-fg mtn-wide:m-4 mtn-wide:h-auto mtn-wide:max-h-[calc(100%-2rem)] mtn-wide:rounded-[3px] mtn-wide:border mtn-wide:border-mtn-border mtn-wide:p-6 pointer-events-auto flex h-full flex-col gap-4 overflow-y-auto px-4 pt-4 pb-3">
+      <div className="mtn-card bg-mtn-card text-mtn-card-fg mtn-wide:m-4 mtn-wide:h-auto mtn-wide:max-h-[calc(100%-2rem)] mtn-wide:gap-4 mtn-wide:overflow-y-auto mtn-wide:rounded-[3px] mtn-wide:border mtn-wide:border-mtn-border mtn-wide:p-6 pointer-events-auto flex h-full flex-col gap-3 overflow-hidden px-4 pt-4 pb-3">
         {props.heading}
-        <div className="min-h-[7.5rem]">
+        <div className="mtn-wide:min-h-[7.5rem] mtn-wide:flex-none mtn-wide:overflow-visible min-h-0 flex-1 overflow-y-auto">
           {family === undefined
             ? (props.overview ?? <Overview live={props.live} />)
             : (props.card?.(family, props.status) ?? (
@@ -155,7 +156,7 @@ export function RoutePanel(props: RoutePanelProps) {
               ))}
         </div>
         <RouteList onSelect={props.onSelect} selected={props.selected} />
-        <Attribution />
+        <Attribution className="mtn-credit-in text-mtn-muted-fg" />
       </div>
     </div>
   );
