@@ -1,0 +1,50 @@
+name: Lighthouse
+
+# Measures mobile performance on a GitHub runner rather than a shared development machine,
+# whose other work inflates Total Blocking Time. Runs on demand, and on pull requests labelled
+# "perf". It is not a required check: scores move between runs, so it informs, it does not gate.
+on:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: Lighthouse runs per page
+        default: "5"
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  mobile:
+    name: Lighthouse mobile
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'perf')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      # The prerendered pages, served as Vercel serves them (clean URLs, brotli).
+      - run: node scripts/lighthouse/serve.ts .output/public 3000 &
+      - run: curl --silent --fail --retry 10 --retry-connrefused --output /dev/null http://127.0.0.1:3000/
+      - run: >-
+          node scripts/lighthouse/ci.ts http://127.0.0.1:3000 "${RUNS}" lighthouse-reports
+          / /ar /de /kilimanjaro /kilimanjaro/lemosho-8-days /safaris
+        env:
+          RUNS: ${{ inputs.runs || '5' }}
+      - run: cat lighthouse-reports/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: lighthouse-reports
+          path: lighthouse-reports
+          retention-days: 14
