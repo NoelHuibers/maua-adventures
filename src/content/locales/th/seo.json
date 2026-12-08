@@ -1,6 +1,6 @@
 {
   "/": {
-    "title": "พิชิต Kilimanjaro และซาฟารีจาก Moshi | Maua Adventures",
+    "title": "ปีน Kilimanjaro และซาฟารีจาก Moshi | Maua Adventures",
     "description": "บริษัทนำเที่ยวท้องถิ่นใน Moshi ประเทศแทนซาเนีย: ปีน Kilimanjaro ได้เจ็ดเส้นทาง เดินป่า Mount Meru และ Ol Doinyo Lengai ซาฟารี และ Zanzibar"
   },
   "/kilimanjaro": {
@@ -53,7 +53,7 @@
   },
   "/kilimanjaro/packing-list": {
     "title": "รายการสิ่งของสำหรับปีน Kilimanjaro",
-    "description": "ควรเตรียมอะไรไปปีน Kilimanjaro: เสื้อผ้าหลายชั้น รองเท้า ถุงนอน และของเล็กๆ น้อยๆ อะไรจำเป็น และอะไรเช่าได้ที่ Moshi"
+    "description": "ควรเตรียมอะไรไปปีน Kilimanjaro: เสื้อผ้าหลายชั้น รองเท้า ถุงนอน และของเล็ก ๆ น้อย ๆ อะไรจำเป็น และอะไรเช่าได้ที่ Moshi"
   },
   "/kilimanjaro/preparation": {
     "title": "เตรียมตัวปีน Kilimanjaro",
@@ -73,7 +73,7 @@
   },
   "/kilimanjaro/preparation/physical-training": {
     "title": "ฝึกร่างกายก่อนปีน Kilimanjaro",
-    "description": "การเดินคือการฝึกที่ดีที่สุดสำหรับ Kilimanjaro เริ่มก่อนอย่างน้อยสองเดือน ค่อยๆ เพิ่มความหนัก และเดินทั้งวันด้วยรองเท้าคู่ที่จะใช้จริง"
+    "description": "การเดินคือการฝึกที่ดีที่สุดสำหรับ Kilimanjaro เริ่มก่อนอย่างน้อยสองเดือน ค่อย ๆ เพิ่มความหนัก และเดินทั้งวันด้วยรองเท้าคู่ที่จะใช้จริง"
   },
   "/kilimanjaro/join-a-group": {
     "title": "ปีน Kilimanjaro แบบร่วมกลุ่ม",
@@ -81,7 +81,7 @@
   },
   "/treks": {
     "title": "เดินป่า Mount Meru และ Ol Doinyo Lengai",
-    "description": "ทริปเดินป่าอื่นๆ กับไกด์จาก Moshi: Mount Meru 3 หรือ 4 วัน ภูเขาไฟ Ol Doinyo Lengai ที่ Lake Natron และที่ราบสูง Ngorongoro"
+    "description": "ทริปเดินป่าอื่น ๆ กับไกด์จาก Moshi: Mount Meru 3 หรือ 4 วัน ภูเขาไฟ Ol Doinyo Lengai ที่ Lake Natron และที่ราบสูง Ngorongoro"
   },
   "/treks/mount-meru-3-days": {
     "title": "เดินป่า Mount Meru 3 วัน",
@@ -109,7 +109,7 @@
   },
   "/safaris/tarangire-ngorongoro-2-days": {
     "title": "ซาฟารี Tarangire และ Ngorongoro 2 วัน",
-    "description": "ซาฟารีสั้นๆ จาก Moshi หรือ Arusha: ครึ่งวันใน Tarangire National Park และครึ่งวันที่ก้นปล่องภูเขาไฟ Ngorongoro"
+    "description": "ซาฟารีสั้น ๆ จาก Moshi หรือ Arusha: ครึ่งวันใน Tarangire National Park และครึ่งวันที่ก้นปล่องภูเขาไฟ Ngorongoro"
   },
   "/safaris/manyara-ngorongoro-tarangire-3-days": {
     "title": "ซาฟารี Lake Manyara, Ngorongoro, Tarangire 3 วัน",
@@ -129,7 +129,7 @@
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "ซาฟารี Lake Natron และ Lake Manyara 7 วัน",
-    "description": "เจ็ดวันผ่าน Tarangire, Rift Valley อันห่างไกลที่ Lake Natron, Serengeti, ปล่องภูเขาไฟ Ngorongoro และ Lake Manyara National Park"
+    "description": "เจ็ดวันผ่าน Tarangire, หุบเขาทรุดอันห่างไกลที่ Lake Natron, Serengeti, ปล่องภูเขาไฟ Ngorongoro และ Lake Manyara National Park"
   },
   "/safaris/wildebeest-migration-8-days": {
     "title": "การอพยพของวิลเดอบีสต์: ซาฟารี 8 วัน",

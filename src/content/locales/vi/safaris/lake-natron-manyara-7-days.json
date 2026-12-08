@@ -1,0 +1,45 @@
+{
+  "title": "Safari Lake Natron và Lake Manyara, 7 ngày",
+  "summary": "Safari bảy ngày qua Tarangire, vùng thung lũng Rift hẻo lánh ở Lake Natron, Serengeti, miệng núi lửa Ngorongoro và Lake Manyara National Park.",
+  "overview": "Chuyến safari này kết hợp các vườn quốc gia kinh điển với vùng thung lũng Rift hẻo lánh quanh Lake Natron. Sau Tarangire National Park, bạn đi xe dọc vách thung lũng Rift đến làng Maasai Ngare Sero bên Lake Natron, nơi bạn đi bộ đến một thác nước cùng hướng dẫn viên người Maasai.\n\nTừ Lake Natron, bạn leo ra khỏi thung lũng Rift lên Serengeti và dành trọn một ngày tìm các đàn thú di cư. Chuyến đi kết thúc với một chuyến đi xe ngắm thú trong miệng núi lửa Ngorongoro và chuyến cuối cùng ở Lake Manyara National Park trên đường về Moshi hoặc Arusha.",
+  "days": {
+    "1": {
+      "title": "Đến nơi và đón tại sân bay",
+      "text": "Tài xế của chúng tôi đón bạn tại sân bay và đưa về lodge. Tại đó bạn nhận mọi thông tin cần thiết về chuyến đi, ăn tối và nghỉ đêm.",
+      "stay": "Moshi hoặc Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Chúng tôi đón bạn tại khách sạn ở Moshi hoặc Arusha lúc 7:00 và đi đến Tarangire National Park cho chuyến đi xe ngắm thú đầu tiên. Công viên nổi tiếng với cây baobab, các loài thú lớn và nhiều loài chim, và là một trong những nơi tập trung nhiều voi nhất cả nước. Sau chuyến ngắm thú, bạn về khu cắm trại hoặc lodge nghỉ đêm."
+    },
+    "3": {
+      "title": "Tarangire – Lake Natron",
+      "text": "Sau bữa sáng, bạn rời vùng Tarangire, hướng đến ngôi làng đa văn hóa Mto wa Mbu. Từ đây, một con đường cấp phối rất xóc với tầm nhìn rộng chạy dọc vách thung lũng Rift, xa xa là Ol Doinyo Lengai, ngọn núi thiêng của người Maasai. Điểm đến hôm nay là làng Maasai Ngare Sero giữa thung lũng Rift nóng và bụi. Từ xa bạn có thể thấy sắc hồng của đàn hồng hạc kiếm ăn và sinh sản trên hồ. Chiều muộn, bạn đi bộ cùng hướng dẫn viên người Maasai đến một thác nước gần đó, rồi về khu cắm trại hoặc lodge ăn tối.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron – Serengeti",
+      "text": "Khởi hành sớm, bạn đi trên những con đường đất gồ ghề với tầm nhìn rộng khi xe leo ra khỏi thung lũng Rift, đến giữa trưa thì tới đồng cỏ Serengeti. Trong tiếng Maasai, Serengeti nghĩa là “đồng bằng bất tận”, và đồng cỏ quả thật trải dài tới chân trời, lác đác bầy thú gặm cỏ.\n\nSerengeti là nơi diễn ra cuộc đại di cư hằng năm của linh dương đầu bò, khi những đàn thú khổng lồ di chuyển tìm cỏ non và nước. Sau chuyến ngắm thú, bạn nghỉ đêm ở phía bắc công viên.",
+      "stay": "Bắc Serengeti"
+    },
+    "5": {
+      "title": "Trọn ngày ở Serengeti",
+      "text": "Cả ngày dành để ngắm thú trong Serengeti National Park. Đi đâu tùy vào vị trí của các đàn thú di cư, và thú săn mồi thường theo sát phía sau. Trong mùa mưa ngắn vào tháng 11 và tháng 12, các đàn thú di chuyển từ vùng đồi phía bắc xuống đồng bằng phía nam. Trong mùa mưa dài từ tháng 4 đến tháng 6, chúng quay lại phía bắc.\n\nVì cuộc di cư phụ thuộc vào mưa nên vị trí đàn thú thay đổi theo từng năm, nhưng hướng dẫn viên sẽ biết chỗ nào ngắm chúng tốt nhất. Sau chuyến ngắm thú, bạn về lodge hoặc khu cắm trại.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Bình minh là thời điểm tốt để ngắm thú, nên bạn dậy sớm cho chuyến đi xe ngắm thú buổi sáng. Bạn về trại ăn sáng rồi lại đi ngắm thú tiếp. Ở Serengeti, bạn thường thấy linh dương đầu bò và ngựa vằn ở gần sư tử và các loài săn mồi khác như báo hoa mai và báo săn. Sau bữa trưa dã ngoại, bạn đi tiếp đến Ngorongoro Conservation Area nghỉ đêm.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Miệng núi lửa Ngorongoro – Karatu",
+      "text": "Ăn sáng lúc tờ mờ sáng xong, bạn đi xe xuống miệng núi lửa. Bên trong hõm chảo, bạn có thể thấy tê giác đen, linh dương Grant và Thomson, sư tử và báo hoa mai, cùng voi và linh dương lau sậy núi trong rừng trên các sườn dốc. Bạn còn có thể thấy trâu rừng, linh cẩu đốm và một số trong hơn 500 loài chim của vùng này. Sau chuyến ngắm thú dài và bữa trưa dã ngoại, buổi chiều bạn rời miệng núi lửa và đi đến khu cắm trại hoặc lodge ở Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park và về Moshi",
+      "text": "Lake Manyara National Park nhỏ nhưng là nơi sinh sống của hơn 400 loài chim, những khu rừng đầy linh trưởng và đồng cỏ. Phần lớn công viên là hồ kiềm Lake Manyara, nơi có những đàn hồng hạc và các loài chim nước khác. Ngoài hươu cao cổ, hà mã, linh dương đầu bò và linh dương impala trên đồng cỏ, bạn có thể thấy sư tử nằm nghỉ trên cây và voi ăn lá keo trong rừng thưa. Những bầy khỉ xanh ồn ào kín khu rừng gần hồ, và các gia đình khỉ đầu chó lảng vảng ven đường. Sau chuyến ngắm thú, chiều muộn bạn về Arusha hoặc Moshi."
+    }
+  }
+}

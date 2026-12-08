@@ -1,0 +1,31 @@
+{
+  "title": "Safari Tarangire, Serengeti và Ngorongoro, 4 ngày",
+  "summary": "Safari bốn ngày qua Tarangire National Park, khu Seronera ở trung tâm Serengeti và miệng núi lửa Ngorongoro.",
+  "overview": "Chuyến safari này đưa bạn đến ba trong những vườn quốc gia nổi tiếng nhất miền bắc Tanzania. Bạn bắt đầu ở Tarangire National Park, nổi tiếng với cây baobab và voi, rồi vượt cao nguyên Ngorongoro đến khu Seronera ở trung tâm Serengeti, một trong những vùng nhiều thú hoang nhất công viên.\n\nSau chuyến ngắm thú buổi sáng ở Serengeti, bạn đi đến Ngorongoro Conservation Area. Ngày cuối, bạn xuống miệng núi lửa Ngorongoro, nơi nếu may mắn có thể thấy đủ Big Five chỉ trong vài giờ.",
+  "days": {
+    "1": {
+      "title": "Đến nơi và đón tại sân bay",
+      "text": "Tài xế của chúng tôi đón bạn tại sân bay và đưa về lodge. Tại đó bạn nhận mọi thông tin cần thiết về chuyến đi, ăn tối và nghỉ đêm.",
+      "stay": "Moshi hoặc Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Chúng tôi đón bạn tại khách sạn ở Moshi hoặc Arusha lúc 7:00 và đi đến Tarangire National Park cho chuyến đi xe ngắm thú đầu tiên. Công viên nổi tiếng với cây baobab, các loài thú lớn và nhiều loài chim, và là một trong những nơi tập trung nhiều voi nhất cả nước. Sau chuyến ngắm thú, bạn về khu cắm trại hoặc lodge nghỉ đêm.",
+      "stay": "Mto wa Mbu hoặc Karatu"
+    },
+    "3": {
+      "title": "Mto wa Mbu hoặc Karatu – Serengeti",
+      "text": "Sau bữa sáng, bạn đi về phía Serengeti National Park, qua những trang trại xanh trên cao nguyên Karatu và Ngorongoro Conservation Area. Rời cao nguyên, bạn đi xuống Serengeti với những đồng bằng bất tận trải đến chân trời.\n\nBạn hướng đến khu Seronera ở trung tâm công viên, một trong những nơi cư trú phong phú nhất của thú hoang. Sông Seronera là nguồn nước quý, nên khu vực này thu hút phần lớn các loài của Serengeti. Bạn đến kịp bữa trưa, đi ngắm thú buổi chiều, rồi về khu cắm trại hoặc lodge nghỉ đêm.",
+      "stay": "Trung tâm Serengeti"
+    },
+    "4": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Bình minh là thời điểm tốt để ngắm thú, nên bạn dậy sớm cho chuyến đi xe ngắm thú buổi sáng. Bạn về trại ăn sáng rồi lại đi ngắm thú tiếp. Ở khu Seronera, bạn thường thấy linh dương đầu bò và ngựa vằn ở gần sư tử và các loài săn mồi khác như báo hoa mai và báo săn. Sau bữa trưa dã ngoại, bạn đi tiếp đến Ngorongoro Conservation Area nghỉ đêm.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "Miệng núi lửa Ngorongoro và về Moshi",
+      "text": "Sau bữa sáng sớm, bạn đi theo con đường dốc và hẹp xuống miệng núi lửa. Sườn núi phủ rừng, nhưng cảnh quan nhanh chóng mở ra thành thảo nguyên. Nếu may mắn, bạn có thể thấy đủ Big Five (sư tử, voi, trâu rừng, tê giác và báo hoa mai) chỉ trong vài giờ. Bạn cũng sẽ thấy lợn bướu, linh dương đầu bò, ngựa vằn, hà mã và một số trong hơn 500 loài chim của vùng này. Sau một buổi sáng ngắm thú và bữa trưa dã ngoại, đầu giờ chiều bạn rời miệng núi lửa và đi xe về Moshi hoặc Arusha, đến nơi vào đầu buổi tối."
+    }
+  }
+}

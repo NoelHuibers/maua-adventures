@@ -1,0 +1,320 @@
+{
+  "intro": "Kilimanjaro chỉ nằm cách xích đạo 3 độ về phía nam, nhưng thời tiết thay đổi nhiều theo độ cao. Ban ngày có thể nắng và oi, trong khi trên cao nhiệt độ có thể xuống dưới mức đóng băng nhiều độ ngay cả trước khi mặt trời lặn. Ngày đầu bạn chỉ cần quần áo mỏng, nhưng vào ngày lên đỉnh, nhiều người mặc hết mọi lớp áo mà vẫn thấy lạnh.\n\nDanh sách này dùng được cho cả Kilimanjaro và Mount Meru. Bạn có thể thuê hầu hết trang bị ở các cửa hàng đồ leo núi tại Tanzania, nhưng để thoải mái nhất, chúng tôi khuyên bạn mang đồ của mình. Danh sách chỉ mang tính hướng dẫn: khi chuyến leo được xác nhận, chúng tôi sẽ gửi bạn danh sách kiểm tra đầy đủ.\n\nNgười khuân vác mang túi duffel của bạn. Vui lòng giữ túi cùng đồ bên trong ở mức 15 kg (32 lb) trở xuống. Bạn có thể để hành lý thừa, như quần áo sạch để mặc sau chuyến leo, ở khách sạn tại Moshi.",
+  "categories": [
+    {
+      "title": "Quần áo kỹ thuật",
+      "items": [
+        {
+          "name": "Áo khoác chống nước, thoáng khí, có mũ trùm",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Áo khoác giữ nhiệt, bông tổng hợp hoặc lông vũ",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Áo khoác mềm, fleece hoặc soft-shell",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Áo dài tay, nhẹ, vải thoát ẩm",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Áo ngắn tay, nhẹ, vải thoát ẩm",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Quần chống nước, thoáng khí (nên có khóa kéo bên hông)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Quần đi bộ đường dài (nên là loại tháo được thành quần short)",
+          "qty": 2,
+          "required": true
+        },
+        {
+          "name": "Quần fleece",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Quần short",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Đồ lót giữ nhiệt dài (nên là vải thoát ẩm)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Đồ lót (nên là vải thoát ẩm)",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Áo ngực thể thao (cho nữ)",
+          "qty": 2,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Phụ kiện",
+      "items": [
+        {
+          "name": "Kính râm hoặc kính bảo hộ",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Áo trùm ba lô, chống nước",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Áo mưa poncho, cho mùa mưa",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bình nước (nên dùng Nalgene, 32 oz)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Túi nước kiểu CamelBak",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Khăn tắm, nhẹ, mau khô",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Bình đi vệ sinh, để không phải ra khỏi lều ban đêm (rất nên mang)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Túi đựng đồ hoặc túi chống nước nhiều cỡ, để giữ đồ khô và gọn",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Khác",
+      "items": [
+        {
+          "name": "Đồ vệ sinh cá nhân",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Thuốc kê đơn",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Kem chống nắng",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Son dưỡng môi",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Thuốc chống côn trùng có DEET",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Bộ sơ cứu",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Nước rửa tay khô",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Giấy vệ sinh",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Khăn ướt (nên mang)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Đồ ăn vặt, nhẹ, nhiều calo và năng lượng",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Sổ tay nhỏ và bút chì, để ghi nhật ký chuyến đi",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Máy ảnh, kèm pin dự phòng",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Giày dép",
+      "items": [
+        {
+          "name": "Giày đi bộ đường dài, ấm, chống nước và đã đi quen chân, kèm dây giày dự phòng",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Giày thể thao, để đi trong trại",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Tất dày, len hoặc sợi tổng hợp",
+          "qty": 3,
+          "required": true
+        },
+        {
+          "name": "Tất lót mỏng, ôm chân, sợi tổng hợp, mang bên trong tất để tránh phồng rộp",
+          "qty": 3,
+          "required": false
+        },
+        {
+          "name": "Gaiter (xà cạp), chống nước",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Trang bị",
+      "items": [
+        {
+          "name": "Túi ngủ, ấm, loại bốn mùa",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Túi lót túi ngủ, để ấm hơn",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Đệm ngủ, loại tự bơm hơi hoặc mút xốp kín (không cần trên cung Marangu)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Gậy trekking (rất nên mang)",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Đèn pin đội đầu, kèm pin dự phòng",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Túi duffel, để người khuân vác mang đồ của bạn",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Ba lô nhỏ, để bạn tự mang đồ cá nhân",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Giấy tờ",
+      "items": [
+        {
+          "name": "Biên nhận chuyến đi",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Hộ chiếu",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Thị thực",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Giấy chứng nhận tiêm chủng",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Giấy tờ bảo hiểm",
+          "qty": 1,
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Đồ đội đầu",
+      "items": [
+        {
+          "name": "Mũ rộng vành, để chống nắng",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Mũ len, để giữ ấm",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Mũ trùm balaclava, để che mặt",
+          "qty": 1,
+          "required": false
+        },
+        {
+          "name": "Khăn bandana",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Đồ cho tay",
+      "items": [
+        {
+          "name": "Găng tay, ấm (nên là loại chống nước)",
+          "qty": 1,
+          "required": true
+        },
+        {
+          "name": "Găng lót mỏng, sợi tổng hợp, đeo bên trong găng tay để ấm hơn",
+          "qty": 1,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

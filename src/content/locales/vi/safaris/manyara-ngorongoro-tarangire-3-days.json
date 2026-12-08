@@ -1,0 +1,25 @@
+{
+  "title": "Safari Lake Manyara, Ngorongoro và Tarangire, 3 ngày",
+  "summary": "Safari ba ngày với trọn một ngày ở Lake Manyara National Park, đi xe ngắm thú dưới đáy miệng núi lửa Ngorongoro và nửa ngày ở Tarangire National Park.",
+  "overview": "Trong chuyến safari này, bạn đến ba vườn quốc gia trong ba ngày. Bạn dành trọn một ngày ở Lake Manyara National Park, nổi tiếng với rừng, sư tử leo cây và hồng hạc. Hôm sau bạn khám phá đáy miệng núi lửa Ngorongoro và nghỉ đêm ở Karatu.\n\nNgày cuối, bạn đi đến Tarangire National Park, nổi tiếng với cây baobab và những đàn voi lớn, đi xe ngắm thú nửa ngày rồi trở về Arusha.",
+  "days": {
+    "1": {
+      "title": "Đến nơi và đón tại sân bay",
+      "text": "Tài xế của chúng tôi đón bạn tại sân bay và đưa về lodge. Tại đó bạn nhận mọi thông tin cần thiết về chuyến đi, ăn tối và nghỉ đêm.",
+      "stay": "Moshi hoặc Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Chúng tôi đón bạn tại khách sạn ở Moshi hoặc Arusha lúc 8:00 và đi đến Lake Manyara National Park để đi xe ngắm thú trọn ngày, ăn trưa dã ngoại trên đường. Vừa vào công viên, khu rừng keo và gụ xanh tốt đã mở ra trước mắt. Hãy để ý trâu rừng, hươu cao cổ, linh dương impala, khỉ đầu chó và khỉ xanh.\n\nCông viên cũng nổi tiếng với sư tử leo cây, nhưng muốn thấy chúng phải có may mắn. Vào đúng mùa, bờ hồ nhuộm hồng bởi hồng hạc. Sau chuyến ngắm thú, bạn về trại hoặc lodge, nơi bữa tối đang chờ."
+    },
+    "3": {
+      "title": "Miệng núi lửa Ngorongoro",
+      "text": "Sau bữa sáng sớm, bạn xuống đáy miệng núi lửa để đi xe ngắm thú trong 3–5 giờ. Bạn có thể gặp sư tử, voi, ngựa vằn, hà mã, hồng hạc, chó rừng, tê giác, linh dương và nhiều loài chim như đại bàng, kền kền, cò, cò quăm thiêng, ô tác kori, choi choi thợ rèn và diệc.\n\nSau bữa trưa dã ngoại ở Hippo Pool, bạn đi theo con đường dốc ra khỏi miệng núi lửa. Từ đó mất khoảng hai giờ đến chỗ nghỉ ở Karatu, nơi bữa tối mới nấu đang chờ. Hãy nghỉ ngơi cho tốt: ngày mai là ngày cuối của chuyến safari.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park – Arusha",
+      "text": "Ngày cuối bắt đầu lúc 8:00 sau bữa sáng. Bạn đi đến Tarangire National Park để ngắm thú nửa ngày. Công viên nổi tiếng với những cây baobab rải rác khắp nơi, khiến các loài thú ăn bên dưới trông nhỏ bé.\n\nSông Tarangire chảy qua giữa công viên, nơi nổi tiếng với một số đàn voi lớn nhất châu Phi. Bạn cũng có thể thấy sư tử, báo hoa mai, báo săn, linh dương kudu nhỏ, trâu rừng, linh dương oryx, linh dương eland, hươu cao cổ và ngựa vằn. Khoảng giữa buổi chiều, bạn lên đường về Arusha, nơi chúng tôi đưa bạn đến địa điểm bạn chọn vào khoảng 18:00 và chia tay."
+    }
+  }
+}

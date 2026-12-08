@@ -1,47 +1,47 @@
 {
   "/": {
     "title": "Moshi से Kilimanjaro चढ़ाई और सफ़ारी | Maua Adventures",
-    "description": "Moshi, तंज़ानिया की स्थानीय टूर कंपनी: सात रास्तों से Kilimanjaro, Mount Meru और Ol Doinyo Lengai ट्रेक, सफ़ारी और Zanzibar।"
+    "description": "Moshi, तंज़ानिया की स्थानीय टूर कंपनी: सात रूटों से Kilimanjaro, Mount Meru और Ol Doinyo Lengai ट्रेक, सफ़ारी और Zanzibar।"
   },
   "/kilimanjaro": {
-    "title": "Kilimanjaro चढ़ाई: सातों रास्तों की तुलना",
+    "title": "Kilimanjaro चढ़ाई: सातों रूटों की तुलना",
     "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe और Northern Circuit की तुलना: दिन, दूरी, कठिनाई और कीमत। हर यात्रा Moshi से शुरू होती है।"
   },
   "/kilimanjaro/lemosho-8-days": {
-    "title": "8 दिन का Lemosho Route: Kilimanjaro चढ़ाई",
-    "description": "8 दिन में Lemosho Route से Kilimanjaro: वर्षावन, Shira पठार, Barranco Wall और Barafu से शिखर। इस रास्ते पर हमारी पहली पसंद।"
+    "title": "8 दिन का Lemosho रूट: Kilimanjaro चढ़ाई",
+    "description": "8 दिन में Lemosho रूट से Kilimanjaro: वर्षावन, Shira पठार, Barranco Wall और Barafu से शिखर। इस रूट पर हमारी पहली पसंद।"
   },
   "/kilimanjaro/lemosho-7-days": {
-    "title": "7 दिन का Lemosho Route: Kilimanjaro चढ़ाई",
-    "description": "7 दिन का Lemosho Route: शांत पश्चिमी ओर से शुरुआत, फिर Shira पठार और Southern Circuit से Uhuru Peak तक। कार्यक्रम और कीमतें।"
+    "title": "7 दिन का Lemosho रूट: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Lemosho रूट: शांत पश्चिमी ओर से शुरुआत, फिर Shira पठार और Southern Circuit से Uhuru Peak तक। कार्यक्रम और कीमतें।"
   },
   "/kilimanjaro/machame-7-days": {
-    "title": "7 दिन का Machame Route: Kilimanjaro चढ़ाई",
-    "description": "7 दिन का Machame Route: वन, Lava Tower, Barranco Wall और शिखर से पहले अनुकूलन के लिए Karanga में एक रात। कार्यक्रम और कीमतें।"
+    "title": "7 दिन का Machame रूट: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Machame रूट: वन, Lava Tower, Barranco Wall और शिखर से पहले अनुकूलन के लिए Karanga में एक रात। कार्यक्रम और कीमतें।"
   },
   "/kilimanjaro/machame-6-days": {
-    "title": "6 दिन का Machame Route: Kilimanjaro चढ़ाई",
-    "description": "6 दिन का Machame Route, Barranco से सीधे Barafu: Kilimanjaro के सबसे लोकप्रिय रास्ते का छोटा रूप। कार्यक्रम और कीमतें।"
+    "title": "6 दिन का Machame रूट: Kilimanjaro चढ़ाई",
+    "description": "6 दिन का Machame रूट, Barranco से सीधे Barafu: Kilimanjaro के सबसे लोकप्रिय रूट का छोटा रूप। कार्यक्रम और कीमतें।"
   },
   "/kilimanjaro/shira-7-days": {
-    "title": "7 दिन का Shira Route: Kilimanjaro चढ़ाई",
-    "description": "7 दिन का Shira Route: लगभग 3,600 मीटर पर Shira पठार से शुरुआत, फिर Lava Tower और Barranco Wall से Uhuru Peak तक। कार्यक्रम और कीमतें।"
+    "title": "7 दिन का Shira रूट: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Shira रूट: लगभग 3,600 मीटर पर Shira पठार से शुरुआत, फिर Lava Tower और Barranco Wall से Uhuru Peak तक। कार्यक्रम और कीमतें।"
   },
   "/kilimanjaro/umbwe-6-days": {
-    "title": "6 दिन का Umbwe Route: Kilimanjaro चढ़ाई",
-    "description": "6 दिन का Umbwe Route, Kilimanjaro का सबसे खड़ा रास्ता, Western Breach से होकर शिखर के क्रेटर में एक रात। फ़िट और अनुभवी लोगों के लिए।"
+    "title": "6 दिन का Umbwe रूट: Kilimanjaro चढ़ाई",
+    "description": "6 दिन का Umbwe रूट, Kilimanjaro का सबसे खड़ा रूट, Western Breach से होकर शिखर के क्रेटर में एक रात। फ़िट और अनुभवी लोगों के लिए।"
   },
   "/kilimanjaro/marangu-5-days": {
-    "title": "5 दिन का Marangu Route: झोपड़ियों वाला Kilimanjaro",
-    "description": "5 दिन का Marangu Route, Kilimanjaro का अकेला रास्ता जहाँ टेंट की जगह झोपड़ियों में रुकते हैं, Marangu Gate से ऊपर और नीचे। कार्यक्रम और कीमतें।"
+    "title": "5 दिन का Marangu रूट: झोपड़ियों वाला Kilimanjaro",
+    "description": "5 दिन का Marangu रूट, Kilimanjaro का अकेला रूट जहाँ टेंट की जगह झोपड़ियों में रुकते हैं, Marangu Gate से ऊपर और नीचे। कार्यक्रम और कीमतें।"
   },
   "/kilimanjaro/rongai-7-days": {
-    "title": "7 दिन का Rongai Route: Kilimanjaro चढ़ाई",
-    "description": "7 दिन का Rongai Route, केन्या सीमा के पास शांत उत्तर-पूर्व से, Mawenzi Tarn पर एक रात और Marangu Route से उतराई।"
+    "title": "7 दिन का Rongai रूट: Kilimanjaro चढ़ाई",
+    "description": "7 दिन का Rongai रूट, केन्या सीमा के पास शांत उत्तर-पूर्व से, Mawenzi Tarn पर एक रात और Marangu रूट से उतराई।"
   },
   "/kilimanjaro/northern-circuit-9-days": {
     "title": "9 दिन का Northern Circuit: Kilimanjaro चढ़ाई",
-    "description": "Kilimanjaro का सबसे लंबा रास्ता: पश्चिम में Lemosho से शुरू होकर उत्तरी ढलानों पर नौ दिन, Moir Camp में एक अतिरिक्त रात के साथ।"
+    "description": "Kilimanjaro का सबसे लंबा रूट: पश्चिम में Lemosho से शुरू होकर उत्तरी ढलानों पर नौ दिन, Moir Camp में एक अतिरिक्त रात के साथ।"
   },
   "/kilimanjaro/northern-circuit-8-days": {
     "title": "8 दिन का Northern Circuit: Kilimanjaro चढ़ाई",
@@ -49,7 +49,7 @@
   },
   "/kilimanjaro/faq": {
     "title": "Kilimanjaro: अक्सर पूछे जाने वाले सवाल",
-    "description": "हमसे सबसे ज़्यादा पूछे जाने वाले सवालों के जवाब: ऊँचाई की बीमारी, सही मौसम और रास्ता, सामान, टिप, गाइड और सफ़ारी।"
+    "description": "हमसे सबसे ज़्यादा पूछे जाने वाले सवालों के जवाब: ऊँचाई की बीमारी, सही मौसम और रूट, सामान, टिप, गाइड और सफ़ारी।"
   },
   "/kilimanjaro/packing-list": {
     "title": "Kilimanjaro के लिए सामान की सूची",
@@ -57,15 +57,15 @@
   },
   "/kilimanjaro/preparation": {
     "title": "Kilimanjaro चढ़ाई की तैयारी",
-    "description": "अपनी चढ़ाई की योजना बनाएँ: सबसे अच्छे महीने, रास्ते का चुनाव, कितने दिन चाहिए और पहले के महीनों में कैसे अभ्यास करें।"
+    "description": "अपनी चढ़ाई की योजना बनाएँ: सबसे अच्छे महीने, रूट का चुनाव, कितने दिन चाहिए और पहले के महीनों में कैसे अभ्यास करें।"
   },
   "/kilimanjaro/preparation/when-to-climb": {
     "title": "Kilimanjaro चढ़ने का सबसे अच्छा समय",
     "description": "Kilimanjaro पर साल भर चढ़ाई होती है, सबसे अच्छा जनवरी से मार्च और जून से अक्टूबर। सूखे और बारिश के मौसम में क्या उम्मीद करें।"
   },
   "/kilimanjaro/preparation/which-route": {
-    "title": "Kilimanjaro का कौन-सा रास्ता चुनें",
-    "description": "Kilimanjaro के रास्ते नज़ारों, भीड़, कठिनाई और अनुकूलन में कैसे अलग हैं, और कौन-सा आपके समय और अनुभव के हिसाब से सही है।"
+    "title": "Kilimanjaro का कौन-सा रूट चुनें",
+    "description": "Kilimanjaro के रूट नज़ारों, भीड़, कठिनाई और अनुकूलन में कैसे अलग हैं, और कौन-सा आपके समय और अनुभव के हिसाब से सही है।"
   },
   "/kilimanjaro/preparation/how-many-days": {
     "title": "Kilimanjaro के लिए कितने दिन चाहिए",
@@ -77,7 +77,7 @@
   },
   "/kilimanjaro/join-a-group": {
     "title": "समूह के साथ Kilimanjaro चढ़ाई",
-    "description": "Moshi से तय तारीखों वाली यात्राएँ, जिनसे जुड़कर आप दूसरे यात्रियों के साथ Kilimanjaro चढ़ सकते हैं: तारीखें, रास्ते और सीट बुकिंग।"
+    "description": "Moshi से तय तारीख़ों वाली यात्राएँ, जिनसे जुड़कर आप दूसरे यात्रियों के साथ Kilimanjaro चढ़ सकते हैं: तारीख़ें, रूट और सीट बुकिंग।"
   },
   "/treks": {
     "title": "Mount Meru और Ol Doinyo Lengai ट्रेक",

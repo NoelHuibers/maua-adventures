@@ -40,10 +40,10 @@ Visitors are customers of a tour company. Polite, warm, never stiff.
 | ru | вы (lower case) |
 | uk | ви (lower case); Ukrainian wording, not Russian (*мапа*, *трекінг*, *сходження*) |
 | ar | Modern Standard Arabic, polite plural forms; buttons and hints use the plural imperative (*احجزوا*) or a verbal noun, never the singular imperative; names in Latin script (Kilimanjaro, Uhuru Peak) |
-| hi | आप |
+| hi | आप; plain modern Hindi with the loanwords Hindi speakers use (*रूट*, *पोर्टर*, *गाइड*); names in Latin script with the postposition after them (*Moshi से*) |
 | id | Anda (capital A); names in Latin script |
-| vi | bạn; quý khách in booking and legal context |
-| th | polite, without gendered particles (ครับ/ค่ะ) in UI labels |
+| vi | bạn; quý khách only in the booking form (`booking_*`) and on legal pages; route is *cung đường*, *cung* before a name |
+| th | polite, without gendered particles (ครับ/ค่ะ); *คุณ* only where needed; a space around Latin names (*ปีน Kilimanjaro และซาฟารี*) |
 | ja | です・ます |
 | ko | 합니다체 for sentences, nouns for labels |
 | zh, zh-Hant | 您 |

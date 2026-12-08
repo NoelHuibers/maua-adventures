@@ -1,0 +1,36 @@
+{
+  "title": "Safari di cư ở Serengeti, 6 ngày",
+  "summary": "Safari cắm trại sáu ngày từ Arusha qua Tarangire, Lake Manyara, Serengeti và miệng núi lửa Ngorongoro, kết thúc tại Kilimanjaro Airport.",
+  "overview": "Chuyến safari này bắt đầu ở Arusha và đi qua bốn vườn quốc gia trong sáu ngày, nghỉ đêm tại các khu cắm trại dọc đường. Bạn bắt đầu với Tarangire National Park và Lake Manyara National Park, cả hai đều đi từ Twiga Campsite.\n\nSau đó bạn vượt qua vành miệng núi lửa Ngorongoro vào Serengeti để đi xe ngắm thú hai ngày, có thể ghé Olduvai Gorge trên đường về. Ngày cuối dành cho đáy miệng núi lửa Ngorongoro trước khi bạn đi xe về Arusha và Kilimanjaro Airport.",
+  "days": {
+    "1": {
+      "title": "Arusha – Tarangire National Park",
+      "text": "Chúng tôi đón bạn tại khách sạn ở Arusha vào giờ đã hẹn và đi đến Tarangire National Park (2.850 km²) để ngắm thú trọn ngày. Vào mùa khô, những đàn voi lên tới 300 con đào lòng sông cạn tìm nước ngầm, trong khi linh dương đầu bò, ngựa vằn, trâu rừng, linh dương impala, linh dương gazelle, linh dương hartebeest và linh dương eland di cư tụ tập quanh những đầm nước đang cạn dần. Đây là nơi tập trung thú hoang lớn nhất bên ngoài hệ sinh thái Serengeti, và là nơi duy nhất ở Tanzania thường xuyên thấy các loài linh dương vùng khô như oryx tai tua và gerenuk cổ dài.\n\nNgười mê ngắm chim có thể để ý những đàn vẹt yến phụng cổ vàng sặc sỡ, ồn ào, cùng chim dệt đuôi hung và sáo xám kém sặc sỡ hơn, tất cả đều là loài đặc hữu của vùng xavan khô ở trung bắc Tanzania.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Sau bữa sáng, bạn đi đến Lake Manyara National Park (330 km²) dưới chân Đại Thung lũng Rift để ngắm thú trọn ngày. Công viên trải dài 50 km dọc chân vách thung lũng Rift màu gỉ sắt, cao 600 m. Ernest Hemingway gọi nơi đây là “nơi đẹp nhất tôi từng thấy ở châu Phi”.\n\nTừ cổng vào, con đường uốn lượn qua khu rừng nước ngầm xanh tốt, nơi những bầy khỉ đầu chó nằm dài ven đường, khỉ xanh chuyền giữa những cây gụ già, linh dương bụi rón rén trong bóng râm và chim mỏ sừng lớn kêu vang trên tán cây. Manyara là nơi tốt để làm quen với các loài chim của Tanzania.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite – Serengeti",
+      "text": "Sau bữa sáng, bạn đi qua vành miệng núi lửa Ngorongoro đến Serengeti National Park (14.763 km²) để ngắm thú. Vườn quốc gia lâu đời và nổi tiếng nhất Tanzania là Di sản Thế giới, nổi tiếng với cuộc di cư hằng năm, khi hơn 200.000 ngựa vằn và 300.000 linh dương Thomson cùng linh dương đầu bò đi tìm cỏ non.\n\nNgay cả khi cuộc di cư lắng xuống, Serengeti vẫn là một trong những nơi ngắm thú tốt nhất châu Phi. Các bầy sư tử săn những đàn thú ăn cỏ đông đúc, báo hoa mai nằm nghỉ trên cây keo dọc sông Seronera, và nhiều báo săn đi săn trên đồng bằng phía đông nam.",
+      "stay": "Seronera hoặc Lobo Campsite"
+    },
+    "4": {
+      "title": "Trọn ngày ở Serengeti",
+      "text": "Bạn bắt đầu bằng chuyến ngắm thú thật sớm và ăn sáng tại khu cắm trại vào khoảng 9:00. Sau đó tiếp tục các chuyến ngắm thú buổi sáng và buổi chiều ở Serengeti. Đáng nhớ không kém thú hoang là cảm giác bao la: đồng bằng trải qua thảo nguyên cháy nắng đến tận chân trời vàng óng.\n\nSau mùa mưa, cỏ thành tấm thảm xanh điểm hoa dại. Còn có những ngọn đồi cây cối, ụ mối cao, những dòng sông viền cây sung và rừng keo. Serengeti rộng đến mức có khi chỉ mình bạn đang xem một bầy sư tử tính toán cuộc săn tiếp theo.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti – vành miệng núi lửa Ngorongoro",
+      "text": "Bạn dậy sớm đi ngắm thú buổi sáng, về khu cắm trại ăn brunch, rồi tiếp tục ngắm thú trên đường đến vành miệng núi lửa Ngorongoro, nơi bạn nghỉ đêm.\n\nDọc đường bạn có thể ghé Olduvai Gorge (tùy chọn), nơi Louis và Mary Leakey dẫn dắt những cuộc khai quật tiên phong. Một số bằng chứng khảo cổ sớm nhất về quá trình tiến hóa của loài người được tìm thấy ở đây vào những năm 1960, và một bảo tàng nhỏ trưng bày các phát hiện. Nếu còn thời gian, bạn cũng có thể ghé Shifting Sands.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Miệng núi lửa Ngorongoro – Arusha",
+      "text": "Sau bữa sáng, bạn đi đến miệng núi lửa Ngorongoro (rộng 19,2 km, sâu 610 m, 304 km²) và xuống đáy để ngắm thú. Miệng núi lửa thường được gọi là “Vườn Địa Đàng của châu Phi”. Đồng cỏ, suối nước ngọt và hồ kiềm lớn nuôi sống cả thú săn mồi lẫn con mồi.\n\nCả Big Five (tê giác, sư tử, báo hoa mai, trâu rừng và voi) đều sống trong miệng núi lửa, cùng nhiều loài thú khác. Chim có hồng hạc trên hồ kiềm, ngỗng, cò và kền kền. Sau chuyến ngắm thú, bạn đi đường nhựa về Arusha, và chúng tôi đưa bạn đến Kilimanjaro Airport trước 17:00 để bay về nước hoặc đi Zanzibar."
+    }
+  }
+}
