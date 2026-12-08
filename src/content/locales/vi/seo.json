@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Leo Kilimanjaro và safari từ Moshi | Maua Adventures",
+    "description": "Công ty du lịch địa phương ở Moshi, Tanzania: leo Kilimanjaro theo bảy cung đường, trekking Mount Meru, Ol Doinyo Lengai, safari và Zanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "Leo Kilimanjaro: so sánh bảy cung đường",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe và Northern Circuit đặt cạnh nhau: số ngày, quãng đường, độ khó và giá. Mọi tour đều khởi hành từ Moshi."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Cung Lemosho 8 ngày: leo Kilimanjaro",
+    "description": "Leo Kilimanjaro theo cung Lemosho trong 8 ngày: rừng mưa, cao nguyên Shira, Barranco Wall và lên đỉnh từ Barafu. Lựa chọn chúng tôi khuyên dùng."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Cung Lemosho 7 ngày: leo Kilimanjaro",
+    "description": "Cung Lemosho 7 ngày: xuất phát từ phía tây yên tĩnh, qua cao nguyên Shira và Southern Circuit đến Uhuru Peak. Lịch trình và giá."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Cung Machame 7 ngày: leo Kilimanjaro",
+    "description": "Cung Machame 7 ngày: rừng, Lava Tower, Barranco Wall và một đêm ở Karanga để thích nghi độ cao trước khi lên đỉnh. Lịch trình và giá."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Cung Machame 6 ngày: leo Kilimanjaro",
+    "description": "Cung Machame 6 ngày, từ Barranco đi thẳng tới Barafu: phiên bản ngắn của cung đường đông người nhất trên Kilimanjaro. Lịch trình và giá."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Cung Shira 7 ngày: leo Kilimanjaro",
+    "description": "Cung Shira 7 ngày: xuất phát trên cao nguyên Shira ở độ cao khoảng 3.600 m, rồi qua Lava Tower và Barranco Wall đến Uhuru Peak. Lịch trình và giá."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Cung Umbwe 6 ngày: leo Kilimanjaro",
+    "description": "Cung Umbwe 6 ngày, đường dốc nhất lên Kilimanjaro, qua Western Breach và ngủ một đêm trong miệng núi lửa trên đỉnh. Dành cho người khỏe, có kinh nghiệm."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Cung Marangu 5 ngày: leo Kilimanjaro ngủ nhà chòi",
+    "description": "Cung Marangu 5 ngày, cung đường duy nhất trên Kilimanjaro ngủ nhà chòi thay vì lều, lên và xuống tại Marangu Gate. Lịch trình và giá."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Cung Rongai 7 ngày: leo Kilimanjaro",
+    "description": "Cung Rongai 7 ngày từ phía đông bắc yên tĩnh gần biên giới Kenya, nghỉ một đêm tại Mawenzi Tarn và xuống núi theo cung Marangu."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit 9 ngày: leo Kilimanjaro",
+    "description": "Cung đường dài nhất trên Kilimanjaro: chín ngày từ điểm xuất phát Lemosho ở phía tây vòng qua sườn bắc, thêm một đêm ở Moir Camp."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit 8 ngày: leo Kilimanjaro",
+    "description": "Tám ngày trên sườn bắc yên tĩnh của Kilimanjaro từ Londorossi Gate, lên đỉnh từ School Hut. Lịch trình và giá."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: câu hỏi thường gặp",
+    "description": "Giải đáp những câu hỏi chúng tôi nhận nhiều nhất: say độ cao, thời điểm và cung đường tốt nhất, trang bị, tiền tip, hướng dẫn viên và safari."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Danh sách hành lý leo Kilimanjaro",
+    "description": "Cần mang gì khi leo Kilimanjaro: quần áo nhiều lớp, giày, túi ngủ và đồ lặt vặt; món nào bắt buộc và món nào có thể thuê ở Moshi."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Chuẩn bị leo Kilimanjaro",
+    "description": "Lên kế hoạch cho chuyến leo: những tháng đẹp nhất, chọn cung đường, cần bao nhiêu ngày và cách tập luyện trong những tháng trước đó."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Thời điểm tốt nhất để leo Kilimanjaro",
+    "description": "Có thể leo Kilimanjaro quanh năm, đẹp nhất từ tháng 1 đến tháng 3 và từ tháng 6 đến tháng 10. Mùa khô và mùa mưa trên núi ra sao."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Nên chọn cung đường nào trên Kilimanjaro",
+    "description": "Các cung đường Kilimanjaro khác nhau ra sao về cảnh quan, lượng người, độ khó và thích nghi, và cung nào hợp với thời gian, kinh nghiệm của quý khách."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Leo Kilimanjaro cần bao nhiêu ngày",
+    "description": "Phần lớn người leo cần bảy đến chín ngày trên Kilimanjaro để thích nghi tốt với độ cao. Vì sao thêm ngày giúp tăng cơ hội lên đỉnh."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Tập luyện để leo Kilimanjaro",
+    "description": "Đi bộ là cách tập tốt nhất cho Kilimanjaro. Hãy bắt đầu ít nhất hai tháng trước, tăng dần cường độ và đi bộ cả ngày bằng chính đôi giày của mình."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "Leo Kilimanjaro theo nhóm",
+    "description": "Các chuyến khởi hành cố định từ Moshi để quý khách cùng leo Kilimanjaro với những du khách khác: ngày đi, cung đường và cách đặt chỗ."
+  },
+  "/treks": {
+    "title": "Trekking Mount Meru và Ol Doinyo Lengai",
+    "description": "Các chuyến trekking khác cùng hướng dẫn viên từ Moshi: Mount Meru 3 hoặc 4 ngày, núi lửa Ol Doinyo Lengai bên Lake Natron và cao nguyên Ngorongoro."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Trekking Mount Meru 3 ngày",
+    "description": "Chuyến leo ngắn Mount Meru, ngủ nhà chòi, xuất phát từ Momella Gate, leo đỉnh vào ban đêm và ngắm thú hoang ở các hồ Momella. Lịch trình và giá."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Trekking Mount Meru 4 ngày",
+    "description": "Bốn ngày trên Mount Meru từ Momella Gate: bình minh trên Socialist Peak, tùy chọn Little Meru và nhiều cơ hội thấy thú hoang khi đi bộ."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Trekking Ol Doinyo Lengai ở Lake Natron, 3 ngày",
+    "description": "Tour riêng ba ngày từ Moshi hoặc Arusha đến Lake Natron: đi bộ tới thác nước, leo đêm lên núi lửa đang hoạt động và ngắm bình minh trên đỉnh."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Trekking Ol Doinyo Lengai và safari, 5 ngày",
+    "description": "Năm ngày: leo đêm lên Ol Doinyo Lengai bên Lake Natron, rồi safari ở Lake Manyara National Park và miệng núi lửa Ngorongoro."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Trekking ở Ngorongoro Conservation Area",
+    "description": "Đi bộ và safari trên cao nguyên Ngorongoro: một ngày trong miệng núi lửa, leo Olmoti, xuống miệng núi lửa Empakaai và thăm một làng Maasai."
+  },
+  "/safaris": {
+    "title": "Safari Tanzania từ Moshi và Arusha",
+    "description": "Safari từ hai đến tám ngày qua Tarangire, Lake Manyara, Serengeti và miệng núi lửa Ngorongoro, hạng tiết kiệm, trung cấp hoặc cao cấp."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Safari Tarangire và Ngorongoro 2 ngày",
+    "description": "Chuyến safari ngắn từ Moshi hoặc Arusha: nửa ngày ở Tarangire National Park và nửa ngày dưới đáy miệng núi lửa Ngorongoro."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Safari Lake Manyara, Ngorongoro, Tarangire 3 ngày",
+    "description": "Ba ngày safari: trọn một ngày ở Lake Manyara National Park, đáy miệng núi lửa Ngorongoro và nửa ngày ở Tarangire. Lịch trình và giá."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Safari Tarangire, Serengeti, Ngorongoro 4 ngày",
+    "description": "Bốn ngày qua Tarangire National Park, khu Seronera ở trung tâm Serengeti và miệng núi lửa Ngorongoro. Lịch trình và giá."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Safari Tarangire, Serengeti, Ngorongoro 5 ngày",
+    "description": "Năm ngày, trong đó có hai ngày trọn ở Serengeti với cơ hội thấy cuộc đại di cư, cùng Tarangire và miệng núi lửa Ngorongoro."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Di cư ở Serengeti: safari cắm trại 6 ngày",
+    "description": "Safari cắm trại sáu ngày từ Arusha qua Tarangire, Lake Manyara, Serengeti và miệng núi lửa Ngorongoro, kết thúc tại Kilimanjaro Airport."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Safari Lake Natron và Lake Manyara 7 ngày",
+    "description": "Bảy ngày qua Tarangire, vùng Rift Valley hẻo lánh ở Lake Natron, Serengeti, miệng núi lửa Ngorongoro và Lake Manyara National Park."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "Cuộc di cư của linh dương đầu bò: safari 8 ngày",
+    "description": "Tám ngày từ Tarangire qua trung tâm Serengeti tới Mara River, nơi các đàn thú vượt sông từ giữa tháng 6 đến tháng 9, sau đó là Ngorongoro."
+  },
+  "/day-trips": {
+    "title": "Tour trong ngày từ Moshi",
+    "description": "Tour trong ngày từ Moshi: thác Materuni và trang trại cà phê, suối Chemka, và safari trọn ngày ở Tarangire và miệng núi lửa Ngorongoro."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Thác Materuni: đi bộ trong ngày từ Moshi",
+    "description": "Đi bộ có hướng dẫn qua làng người Chagga, vườn chuối, vườn cà phê và rừng trên sườn thấp Kilimanjaro tới thác Materuni."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: tour trong ngày từ Moshi",
+    "description": "Một ngày ở Chemka Hot Springs, hồ nước ấm trong vắt dưới tán cọ và cây sung, giữa đồng bằng khô dưới chân Kilimanjaro, kèm dã ngoại."
+  },
+  "/day-trips/tarangire": {
+    "title": "Safari một ngày ở Tarangire National Park",
+    "description": "Safari trọn ngày ở Tarangire National Park, nổi tiếng với cây baobab và những đàn voi lớn, có đón và trả khách tại Moshi hoặc Arusha."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Tour một ngày tới miệng núi lửa Ngorongoro",
+    "description": "Trọn một ngày từ Moshi hoặc Arusha trong miệng núi lửa Ngorongoro, safari dưới đáy và ăn trưa hộp tại khu dã ngoại."
+  },
+  "/zanzibar": {
+    "title": "Nghỉ biển ở Zanzibar",
+    "description": "Thư giãn ở Zanzibar sau chuyến leo núi hoặc safari: bãi cát san hô, rạn san hô để lặn biển và lặn ống thở, cùng phố cổ thương cảng Stone Town."
+  },
+  "/about": {
+    "title": "Về Maua Adventures, công ty du lịch ở Moshi",
+    "description": "Maua Adventures là công ty du lịch địa phương ở Moshi, dưới chân Kilimanjaro. Gặp gỡ các hướng dẫn viên và đội ngũ đứng sau các chuyến đi."
+  },
+  "/community": {
+    "title": "Hỗ trợ cộng đồng ở Moshi",
+    "description": "Chúng tôi hỗ trợ một trung tâm ở Moshi giúp trẻ em mồ côi và có hoàn cảnh khó khăn được đến trường. Cách ghé thăm hoặc giúp đỡ trong chuyến đi."
+  },
+  "/travel-documents": {
+    "title": "Giấy tờ du lịch Tanzania",
+    "description": "Hộ chiếu, thị thực, sốt vàng da, bảo hiểm và tiền: giấy tờ và những điều cần biết khi leo Kilimanjaro hoặc đi safari ở Tanzania."
+  },
+  "/terms": {
+    "title": "Điều khoản và điều kiện",
+    "description": "Cách đặt chỗ, đặt cọc, thanh toán và hủy chuyến tại Maua Adventures, và điều gì áp dụng khi phí vườn quốc gia thay đổi."
+  },
+  "/contact": {
+    "title": "Liên hệ Maua Adventures ở Moshi",
+    "description": "Nhắn Maua Adventures qua WhatsApp hoặc email để lên kế hoạch leo núi, trekking hoặc safari. Văn phòng của chúng tôi ở Shanti Town, Moshi."
+  },
+  "/impressum": {
+    "title": "Thông tin pháp lý",
+    "description": "Ai vận hành trang web Maua Adventures và cách liên hệ, cùng các thông tin pháp luật yêu cầu, bằng tiếng Đức và tiếng Anh."
+  },
+  "/datenschutz": {
+    "title": "Quyền riêng tư",
+    "description": "Trang web Maua Adventures xử lý dữ liệu nào, để làm gì và trong bao lâu, cùng quyền của quý khách theo GDPR, bằng tiếng Đức và tiếng Anh."
+  }
+}

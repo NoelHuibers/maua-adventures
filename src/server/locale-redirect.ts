@@ -1,80 +1,11 @@
-import { localeCookie, unprefixedPagePath } from "#/lib/locale-routing.ts";
-import { isSiteLocale } from "#/lib/locales.ts";
-import { baseLocale, type Locale, locales, localizeHref } from "#/paraglide/runtime.js";
+import { pickedLocale, unprefixedPagePath } from "#/lib/locale-routing.ts";
+import { baseLocale, localizeHref } from "#/paraglide/runtime.js";
 
 const unprefixedPage = new RegExp(unprefixedPagePath, "u");
-const qualityValue = /^(?:0(?:\.\d{0,3})?|1(?:\.0{0,3})?)$/u;
 const trailingSlashes = /\/+$/u;
-const maxHeaderLength = 4096;
 
 /** The request headers the answer to an unprefixed page depends on. */
-const pageVary = "Accept-Language, Cookie, Sec-Fetch-Site, Referer";
-
-/** Region subtags and scripts that mean Traditional Chinese. */
-const traditionalChinese: ReadonlySet<string> = new Set(["hant", "tw", "hk", "mo"]);
-
-type Preference = { readonly locale: Locale; readonly quality: number; readonly order: number };
-
-/** The site locale for one language range: `de-AT` is German, `zh-TW` Traditional Chinese. */
-export function localeOfRange(range: string): Locale | undefined {
-  const lower = range.toLowerCase();
-  const exact = locales.find((locale) => locale.toLowerCase() === lower);
-  if (exact !== undefined) {
-    return exact;
-  }
-  const [primary = "", ...rest] = lower.split("-");
-  if (primary === "zh") {
-    return rest.some((part) => traditionalChinese.has(part)) ? "zh-Hant" : "zh";
-  }
-  return locales.find((locale) => locale === primary);
-}
-
-function preferenceOf(entry: string, order: number): Preference | undefined {
-  const [range = "", ...parameters] = entry.split(";").map((part) => part.trim());
-  const locale = localeOfRange(range);
-  if (locale === undefined) {
-    return undefined;
-  }
-  let quality = 1;
-  for (const parameter of parameters) {
-    const [name = "", value = ""] = parameter.split("=").map((part) => part.trim());
-    if (name.toLowerCase() !== "q" || !qualityValue.test(value)) {
-      return undefined;
-    }
-    quality = Number(value);
-  }
-  return { locale, quality, order };
-}
-
-/**
- * The site language a browser asks for in its `Accept-Language` header: the one it rates highest,
- * the first of those on a tie. Languages the site does not have are skipped; when none is left,
- * or the header is missing, the browser asks for nothing.
- */
-export function browserLocale(header: string | null): Locale | undefined {
-  if (header === null || header.length > maxHeaderLength) {
-    return undefined;
-  }
-  return header
-    .split(",")
-    .flatMap((entry, order) => {
-      const preference = preferenceOf(entry, order);
-      return preference !== undefined && preference.quality > 0 ? [preference] : [];
-    })
-    .toSorted((first, second) => second.quality - first.quality || first.order - second.order)[0]
-    ?.locale;
-}
-
-/** The language kept in the language cookie, if the request has a valid one. */
-export function pickedLocale(cookieHeader: string | null): Locale | undefined {
-  for (const pair of (cookieHeader ?? "").split(";")) {
-    const [name = "", value = ""] = pair.split("=").map((part) => part.trim());
-    if (name === localeCookie && isSiteLocale(value)) {
-      return value;
-    }
-  }
-  return undefined;
-}
+const pageVary = "Cookie, Sec-Fetch-Site, Referer";
 
 /** Whether the visitor came from a page of this site (by `Sec-Fetch-Site`, else `Referer`). */
 function comesFromSite(request: Request, url: URL): boolean {
@@ -100,18 +31,18 @@ function unprefixedVisit(request: Request): URL | undefined {
 
 /**
  * Sends a visitor who arrives from outside the site at an unprefixed (English) page to the same
- * page in their language: the one they picked with the language switch, else the one their
- * browser asks for. Visits from a page of the site stay where they are, so following a link to
- * an English page never bounces. The redirect is temporary and private to the visitor.
+ * page in the language they picked with the language switch, which the language cookie keeps.
+ * Nothing else decides the language: not `Accept-Language`, not the IP address. Crawlers keep
+ * no cookies, so they always reach the page they asked for (Google's advice for multilingual
+ * sites). Visits from a page of the site stay where they are, so following a link to an English
+ * page never bounces. The redirect is temporary and private to the visitor.
  */
 export function languageRedirect(request: Request): Response | undefined {
   const url = unprefixedVisit(request);
   if (url === undefined || comesFromSite(request, url)) {
     return undefined;
   }
-  const locale =
-    pickedLocale(request.headers.get("cookie")) ??
-    browserLocale(request.headers.get("accept-language"));
+  const locale = pickedLocale(request.headers.get("cookie"));
   if (locale === undefined || locale === baseLocale) {
     return undefined;
   }

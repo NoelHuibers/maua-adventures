@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "تسلق Kilimanjaro ورحلات سفاري من Moshi | Maua Adventures",
+    "description": "شركة سياحة محلية في Moshi بتنزانيا: تسلق Kilimanjaro عبر سبعة مسارات، ومشي على Mount Meru وOl Doinyo Lengai، ورحلات سفاري وZanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "تسلق Kilimanjaro: مقارنة بين المسارات السبعة",
+    "description": "Lemosho وMachame وMarangu وRongai وShira وUmbwe وNorthern Circuit جنبًا إلى جنب: الأيام والمسافة والصعوبة والسعر. تبدأ كل رحلة من Moshi."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "مسار Lemosho في 8 أيام: تسلق Kilimanjaro",
+    "description": "تسلق Kilimanjaro عبر مسار Lemosho في 8 أيام: الغابة المطيرة وهضبة Shira وBarranco Wall والقمة انطلاقًا من Barafu. خيارنا المفضل لهذا المسار."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "مسار Lemosho في 7 أيام: تسلق Kilimanjaro",
+    "description": "مسار Lemosho في 7 أيام: انطلاق من الجهة الغربية الهادئة، ثم هضبة Shira وSouthern Circuit حتى Uhuru Peak. البرنامج والأسعار."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "مسار Machame في 7 أيام: تسلق Kilimanjaro",
+    "description": "مسار Machame في 7 أيام: الغابة وLava Tower وBarranco Wall وليلة في Karanga للتأقلم قبل القمة. البرنامج والأسعار."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "مسار Machame في 6 أيام: تسلق Kilimanjaro",
+    "description": "مسار Machame في 6 أيام، من Barranco مباشرة إلى Barafu: النسخة الأقصر من أكثر مسارات Kilimanjaro ازدحامًا. البرنامج والأسعار."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "مسار Shira في 7 أيام: تسلق Kilimanjaro",
+    "description": "مسار Shira في 7 أيام: انطلاق من أعلى هضبة Shira على ارتفاع نحو 3600 م، ثم Lava Tower وBarranco Wall حتى Uhuru Peak. البرنامج والأسعار."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "مسار Umbwe في 6 أيام: تسلق Kilimanjaro",
+    "description": "مسار Umbwe في 6 أيام، أشد طرق Kilimanjaro انحدارًا، عبر Western Breach مع ليلة داخل فوهة القمة. للمتسلقين ذوي اللياقة والخبرة."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "مسار Marangu في 5 أيام: Kilimanjaro مع الأكواخ",
+    "description": "مسار Marangu في 5 أيام، المسار الوحيد على Kilimanjaro بأكواخ بدلًا من الخيام، صعودًا ونزولًا من Marangu Gate. البرنامج والأسعار."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "مسار Rongai في 7 أيام: تسلق Kilimanjaro",
+    "description": "مسار Rongai في 7 أيام من الشمال الشرقي الهادئ قرب الحدود الكينية، مع ليلة عند Mawenzi Tarn ونزول عبر مسار Marangu."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit في 9 أيام: تسلق Kilimanjaro",
+    "description": "أطول مسارات Kilimanjaro: تسعة أيام من بداية Lemosho غربًا حول المنحدرات الشمالية، مع ليلة إضافية في Moir Camp."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit في 8 أيام: تسلق Kilimanjaro",
+    "description": "ثمانية أيام على المنحدرات الشمالية الهادئة لـKilimanjaro من Londorossi Gate، مع الصعود إلى القمة من School Hut. البرنامج والأسعار."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: الأسئلة الشائعة",
+    "description": "إجابات عن أكثر ما يسألنا عنه المتسلقون: داء المرتفعات، وأفضل وقت ومسار، والمعدات، والإكراميات، والمرشدون، ورحلات السفاري."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "قائمة الأمتعة لتسلق Kilimanjaro",
+    "description": "ماذا تحزمون لتسلق Kilimanjaro: ملابس بطبقات، وأحذية، وكيس نوم، وأغراض صغيرة؛ ما هو إلزامي وما يمكن استئجاره في Moshi."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "الاستعداد لتسلق Kilimanjaro",
+    "description": "خططوا لتسلقكم: أفضل الأشهر، واختيار المسار، وعدد الأيام التي تحتاجونها، وكيف تتدربون في الأشهر التي تسبق الرحلة."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "أفضل وقت لتسلق Kilimanjaro",
+    "description": "يمكن تسلق Kilimanjaro طوال العام، وأفضله من يناير إلى مارس ومن يونيو إلى أكتوبر. ما الذي ينتظركم في موسم الجفاف وموسم الأمطار."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "أي مسار على Kilimanjaro يناسبكم؟",
+    "description": "كيف تختلف مسارات Kilimanjaro في المناظر والازدحام والصعوبة والتأقلم، وأيها يناسب وقتكم وخبرتكم."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "كم يومًا تحتاجون لتسلق Kilimanjaro؟",
+    "description": "يحتاج معظم المتسلقين من سبعة إلى تسعة أيام على Kilimanjaro للتأقلم جيدًا. لماذا تزيد الأيام الإضافية فرصكم في بلوغ القمة."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "التدريب لتسلق Kilimanjaro",
+    "description": "المشي هو أفضل تدريب لتسلق Kilimanjaro. ابدؤوا قبل شهرين على الأقل، وزيدوا الجهد تدريجيًا، وامشوا أيامًا طويلة بأحذيتكم."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "تسلق Kilimanjaro ضمن مجموعة",
+    "description": "رحلات بمواعيد ثابتة من Moshi يمكنكم الانضمام إليها لتسلق Kilimanjaro مع مسافرين آخرين: المواعيد والمسارات وحجز مكان."
+  },
+  "/treks": {
+    "title": "المشي على Mount Meru وOl Doinyo Lengai",
+    "description": "رحلات مشي أخرى مع مرشدين من Moshi: Mount Meru في 3 أو 4 أيام، وبركان Ol Doinyo Lengai عند Lake Natron، ومرتفعات Ngorongoro."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "رحلة مشي إلى Mount Meru في 3 أيام",
+    "description": "صعود قصير إلى Mount Meru مع المبيت في أكواخ من Momella Gate، مع صعود ليلي إلى القمة وحيوانات برية عند بحيرات Momella."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "رحلة مشي إلى Mount Meru في 4 أيام",
+    "description": "أربعة أيام على Mount Meru من Momella Gate: شروق الشمس على Socialist Peak، وLittle Meru اختياريًا، وفرصة جيدة لرؤية الحيوانات سيرًا."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Ol Doinyo Lengai عند Lake Natron في 3 أيام",
+    "description": "رحلة خاصة لثلاثة أيام من Moshi أو Arusha إلى Lake Natron: مشي إلى الشلال، وصعود ليلي إلى البركان النشط، وشروق الشمس على القمة."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai مع سفاري في 5 أيام",
+    "description": "خمسة أيام: صعود ليلي إلى Ol Doinyo Lengai عند Lake Natron، ثم رحلات سفاري في Lake Manyara National Park وفوهة Ngorongoro."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "المشي في Ngorongoro Conservation Area",
+    "description": "مشي وسفاري في مرتفعات Ngorongoro: يوم في الفوهة، وصعود Olmoti، ونزول إلى فوهة Empakaai، وزيارة قرية للماساي."
+  },
+  "/safaris": {
+    "title": "رحلات سفاري في تنزانيا من Moshi وArusha",
+    "description": "رحلات سفاري من يومين إلى ثمانية أيام في Tarangire وLake Manyara وSerengeti وفوهة Ngorongoro، بفئة اقتصادية أو متوسطة أو فاخرة."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "سفاري Tarangire وNgorongoro في يومين",
+    "description": "سفاري قصيرة من Moshi أو Arusha: نصف يوم في Tarangire National Park ونصف يوم في قاع فوهة Ngorongoro."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "سفاري Lake Manyara وNgorongoro وTarangire في 3 أيام",
+    "description": "ثلاثة أيام من السفاري: يوم كامل في Lake Manyara National Park، وقاع فوهة Ngorongoro، ونصف يوم في Tarangire."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "سفاري Tarangire وSerengeti وNgorongoro في 4 أيام",
+    "description": "أربعة أيام في Tarangire National Park ومنطقة Seronera وسط Serengeti وفوهة Ngorongoro. البرنامج والأسعار."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "سفاري Tarangire وSerengeti وNgorongoro في 5 أيام",
+    "description": "خمسة أيام منها يومان كاملان في Serengeti مع فرصة لرؤية الهجرة الكبرى، إضافة إلى Tarangire وفوهة Ngorongoro."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "الهجرة في Serengeti: سفاري تخييم في 6 أيام",
+    "description": "سفاري تخييم لستة أيام من Arusha عبر Tarangire وLake Manyara وSerengeti وفوهة Ngorongoro، تنتهي في Kilimanjaro Airport."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "سفاري Lake Natron وLake Manyara في 7 أيام",
+    "description": "سبعة أيام عبر Tarangire، وRift Valley النائي عند Lake Natron، وSerengeti، وفوهة Ngorongoro، وLake Manyara National Park."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "هجرة النو الكبرى: سفاري في 8 أيام",
+    "description": "ثمانية أيام من Tarangire عبر وسط Serengeti إلى Mara River، حيث تعبر القطعان من منتصف يونيو إلى سبتمبر، ثم Ngorongoro."
+  },
+  "/day-trips": {
+    "title": "رحلات ليوم واحد من Moshi",
+    "description": "رحلات ليوم واحد من Moshi: شلالات Materuni ومزارع البن، وينابيع Chemka، ويوم سفاري كامل في Tarangire وفوهة Ngorongoro."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "شلالات Materuni: رحلة مشي من Moshi",
+    "description": "مشي بصحبة مرشد عبر قرى شعب التشاغا ومزارع الموز والبن والغابة على السفوح الدنيا لـKilimanjaro حتى شلالات Materuni."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: رحلة يوم من Moshi",
+    "description": "يوم عند Chemka Hot Springs، بركة دافئة صافية تحت أشجار النخيل والتين في السهل الجاف أسفل Kilimanjaro، مع نزهة وغداء."
+  },
+  "/day-trips/tarangire": {
+    "title": "سفاري ليوم واحد في Tarangire National Park",
+    "description": "يوم سفاري كامل في Tarangire National Park المعروف بأشجار الباوباب وقطعان الفيلة الكبيرة، مع النقل من Moshi أو Arusha والعودة."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "رحلة يوم إلى فوهة Ngorongoro",
+    "description": "يوم كامل من Moshi أو Arusha في فوهة Ngorongoro، مع سفاري في قاع الفوهة وغداء معبأ في منطقة للنزهات."
+  },
+  "/zanzibar": {
+    "title": "عطلة شاطئية في Zanzibar",
+    "description": "استرخوا في Zanzibar بعد التسلق أو السفاري: شواطئ من رمال مرجانية، وشعاب للغوص والغطس السطحي، ومدينة Stone Town التجارية القديمة."
+  },
+  "/about": {
+    "title": "من نحن: Maua Adventures في Moshi",
+    "description": "Maua Adventures شركة سياحة محلية مقرها Moshi عند سفح Kilimanjaro. تعرّفوا على المرشدين والفريق الذي يقف وراء رحلاتنا."
+  },
+  "/community": {
+    "title": "دعم المجتمع في Moshi",
+    "description": "ندعم مركزًا في Moshi يساعد الأطفال الأيتام والأكثر حاجة على الذهاب إلى المدرسة. كيف يمكنكم زيارته أو المساعدة خلال رحلتكم."
+  },
+  "/travel-documents": {
+    "title": "وثائق السفر إلى تنزانيا",
+    "description": "جواز السفر والتأشيرة والحمى الصفراء والتأمين والمال: الوثائق وأهم ما يجب معرفته قبل تسلق Kilimanjaro أو رحلة سفاري في تنزانيا."
+  },
+  "/terms": {
+    "title": "الشروط والأحكام",
+    "description": "كيف تتم الحجوزات والعربون والدفع والإلغاء لدى Maua Adventures، وما الذي يسري إذا تغيرت رسوم المتنزهات."
+  },
+  "/contact": {
+    "title": "تواصلوا مع Maua Adventures في Moshi",
+    "description": "راسلوا Maua Adventures عبر WhatsApp أو البريد الإلكتروني لتخطيط التسلق أو المشي أو السفاري. يقع مكتبنا في Shanti Town في Moshi."
+  },
+  "/impressum": {
+    "title": "بيانات قانونية",
+    "description": "من يدير موقع Maua Adventures وكيف يمكن التواصل معه، مع البيانات التي يفرضها القانون، بالألمانية والإنجليزية."
+  },
+  "/datenschutz": {
+    "title": "الخصوصية",
+    "description": "ما البيانات التي يعالجها موقع Maua Adventures، ولأي غرض، وإلى متى، وحقوقكم بموجب اللائحة العامة لحماية البيانات، بالألمانية والإنجليزية."
+  }
+}

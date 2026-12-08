@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Kilimanjaro en safari’s vanuit Moshi | Maua Adventures",
+    "description": "Lokale reisorganisatie in Moshi, Tanzania: de Kilimanjaro via zeven routes, trektochten op Mount Meru en Ol Doinyo Lengai, safari’s en Zanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "Kilimanjaro beklimmen: de zeven routes vergeleken",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe en Northern Circuit naast elkaar: dagen, afstand, zwaarte en prijs. Elke tocht start in Moshi."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Lemosho Route in 8 dagen: Kilimanjaro beklimmen",
+    "description": "De Kilimanjaro via de Lemosho Route in 8 dagen: regenwoud, Shira-plateau, Barranco Wall en de top vanaf Barafu. Onze favoriet op deze route."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Lemosho Route in 7 dagen: Kilimanjaro beklimmen",
+    "description": "De Lemosho Route in 7 dagen: start aan de rustige westkant, dan over het Shira-plateau en het Southern Circuit naar Uhuru Peak. Programma en prijzen."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Machame Route in 7 dagen: Kilimanjaro beklimmen",
+    "description": "De Machame Route in 7 dagen: regenwoud, Lava Tower, Barranco Wall en een nacht in Karanga om te acclimatiseren voor de top. Programma en prijzen."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Machame Route in 6 dagen: Kilimanjaro beklimmen",
+    "description": "De Machame Route in 6 dagen, van Barranco direct door naar Barafu: de korte versie van de drukste route op de Kilimanjaro. Programma en prijzen."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Shira Route in 7 dagen: Kilimanjaro beklimmen",
+    "description": "De Shira Route in 7 dagen: start hoog op het Shira-plateau, rond 3.600 m, dan via Lava Tower en Barranco Wall naar Uhuru Peak. Programma en prijzen."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Umbwe Route in 6 dagen: Kilimanjaro beklimmen",
+    "description": "De Umbwe Route in 6 dagen, de steilste weg naar boven, via de Western Breach met een nacht in de topkrater. Voor fitte, ervaren wandelaars."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Marangu Route in 5 dagen: Kilimanjaro met hutten",
+    "description": "De Marangu Route in 5 dagen, de enige Kilimanjaro-route met hutten in plaats van tenten, op en neer vanaf de Marangu Gate. Programma en prijzen."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Rongai Route in 7 dagen: Kilimanjaro beklimmen",
+    "description": "De Rongai Route in 7 dagen vanaf het rustige noordoosten bij de grens met Kenia, met een nacht bij Mawenzi Tarn en de afdaling via de Marangu Route."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit in 9 dagen: Kilimanjaro beklimmen",
+    "description": "De langste Kilimanjaro-route: negen dagen vanaf de Lemosho-start in het westen over de noordflanken, met een extra nacht in Moir Camp."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit in 8 dagen: Kilimanjaro beklimmen",
+    "description": "Acht dagen over de rustige noordflanken van de Kilimanjaro vanaf de Londorossi Gate, met de topbeklimming vanaf School Hut. Programma en prijzen."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro: veelgestelde vragen",
+    "description": "Antwoorden op wat klimmers ons het vaakst vragen: hoogteziekte, beste tijd en route, uitrusting, fooien, gidsen en safari’s."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Paklijst voor de Kilimanjaro",
+    "description": "Wat neemt u mee naar de Kilimanjaro: kleding in lagen, schoenen, slaapzak en kleine spullen, wat verplicht is en wat u in Moshi kunt huren."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Voorbereiding op de Kilimanjaro",
+    "description": "Plan uw beklimming: de beste maanden, de keuze van de route, hoeveel dagen u nodig hebt en hoe u in de maanden ervoor traint."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Beste tijd om de Kilimanjaro te beklimmen",
+    "description": "De Kilimanjaro kunt u het hele jaar beklimmen, het best van januari tot maart en van juni tot oktober. Wat u in het droge en natte seizoen verwacht."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Welke Kilimanjaro-route past bij u?",
+    "description": "Hoe de routes verschillen in landschap, drukte, zwaarte en acclimatisatie, en welke past bij uw tijd en ervaring."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Hoeveel dagen voor de Kilimanjaro?",
+    "description": "De meeste klimmers hebben zeven tot negen dagen nodig om goed te acclimatiseren. Waarom extra dagen uw kans op de top vergroten."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Trainen voor de Kilimanjaro",
+    "description": "Wandelen is de beste training voor de Kilimanjaro. Begin minstens twee maanden vooraf, bouw rustig op en loop lange dagen op uw eigen schoenen."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "Kilimanjaro beklimmen in een groep",
+    "description": "Vaste vertrekdata vanuit Moshi om de Kilimanjaro samen met andere reizigers te beklimmen: data, routes en een plek boeken."
+  },
+  "/treks": {
+    "title": "Trektochten op Mount Meru en Ol Doinyo Lengai",
+    "description": "Andere trektochten met gidsen uit Moshi: Mount Meru in 3 of 4 dagen, de vulkaan Ol Doinyo Lengai bij Lake Natron en de hooglanden van Ngorongoro."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Mount Meru trektocht in 3 dagen",
+    "description": "Een korte huttentocht op Mount Meru vanaf de Momella Gate, met een nachtelijke topbeklimming en wild bij de Momella-meren. Programma en prijzen."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Mount Meru trektocht in 4 dagen",
+    "description": "Vier dagen op Mount Meru vanaf de Momella Gate: zonsopgang op Socialist Peak, Little Meru als optie en goede kans op wild te voet."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Ol Doinyo Lengai bij Lake Natron, 3 dagen",
+    "description": "Een privétocht van drie dagen vanuit Moshi of Arusha naar Lake Natron: wandeling naar de waterval, nachtklim op de actieve vulkaan en zonsopgang boven."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai trektocht en safari, 5 dagen",
+    "description": "Vijf dagen: de nachtklim op Ol Doinyo Lengai bij Lake Natron, plus wildritten in Lake Manyara National Park en de Ngorongoro-krater."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Trektocht in de Ngorongoro Conservation Area",
+    "description": "Wandelen en safari in de hooglanden van Ngorongoro: een dag in de krater, de Olmoti, afdalen in de Empakaai-krater en een Masai-dorp."
+  },
+  "/safaris": {
+    "title": "Safari’s in Tanzania vanuit Moshi en Arusha",
+    "description": "Safari’s van twee tot acht dagen door Tarangire, Lake Manyara, de Serengeti en de Ngorongoro-krater, als budget-, middenklasse- of luxereis."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Safari Tarangire en Ngorongoro in 2 dagen",
+    "description": "Een korte safari vanuit Moshi of Arusha: een halve dag in Tarangire National Park en een halve dag op de bodem van de Ngorongoro-krater."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Safari Lake Manyara, Ngorongoro, Tarangire: 3 dagen",
+    "description": "Drie dagen wildritten: een hele dag in Lake Manyara National Park, de bodem van de Ngorongoro-krater en een halve dag in Tarangire."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Safari Tarangire, Serengeti, Ngorongoro: 4 dagen",
+    "description": "Vier dagen door Tarangire National Park, het Seronera-gebied in de centrale Serengeti en de Ngorongoro-krater. Programma en prijzen."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Safari Tarangire, Serengeti, Ngorongoro: 5 dagen",
+    "description": "Vijf dagen met twee hele dagen in de Serengeti en kans op de grote migratie, plus Tarangire en de Ngorongoro-krater."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Serengeti-migratie: kampeersafari in 6 dagen",
+    "description": "Een kampeersafari van zes dagen vanuit Arusha door Tarangire, Lake Manyara, de Serengeti en de Ngorongoro-krater, met eindpunt Kilimanjaro Airport."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Safari Lake Natron en Lake Manyara in 7 dagen",
+    "description": "Zeven dagen door Tarangire, de afgelegen Rift Valley bij Lake Natron, de Serengeti, de Ngorongoro-krater en Lake Manyara National Park."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "Gnoemigratie: safari in 8 dagen",
+    "description": "Acht dagen van Tarangire via de centrale Serengeti naar de Mara River, waar de kuddes van half juni tot september oversteken, en dan Ngorongoro."
+  },
+  "/day-trips": {
+    "title": "Dagtochten vanuit Moshi",
+    "description": "Dagtochten vanuit Moshi: de Materuni-watervallen en koffieboerderijen, de Chemka-bronnen en hele dagen wildrijden in Tarangire en de Ngorongoro-krater."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Materuni-watervallen: dagwandeling vanuit Moshi",
+    "description": "Een wandeling met gids door Chagga-dorpen, bananen- en koffietuinen en bos op de lage hellingen van de Kilimanjaro naar de Materuni-watervallen."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: dagtocht vanuit Moshi",
+    "description": "Een dag bij de Chemka Hot Springs, een helder, warm bad onder palmen en vijgenbomen in het droge laagland onder de Kilimanjaro, met picknick."
+  },
+  "/day-trips/tarangire": {
+    "title": "Dagsafari in Tarangire National Park",
+    "description": "Een hele dag wildrijden in Tarangire National Park, bekend om baobabs en grote kuddes olifanten, met ophalen en terugbrengen in Moshi of Arusha."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Dagtocht naar de Ngorongoro-krater",
+    "description": "Een hele dag vanuit Moshi of Arusha in de Ngorongoro-krater, met wildritten op de kraterbodem en een lunchpakket op een picknickplek."
+  },
+  "/zanzibar": {
+    "title": "Strandvakantie op Zanzibar",
+    "description": "Bijkomen op Zanzibar na uw beklimming of safari: stranden van koraalzand, riffen om te duiken en snorkelen en de oude handelsstad Stone Town."
+  },
+  "/about": {
+    "title": "Over Maua Adventures, reisorganisatie in Moshi",
+    "description": "Maua Adventures is een lokale reisorganisatie in Moshi, aan de voet van de Kilimanjaro. Maak kennis met de gidsen en het team achter onze reizen."
+  },
+  "/community": {
+    "title": "Maatschappelijke steun in Moshi",
+    "description": "We steunen een centrum in Moshi dat kwetsbare en weeskinderen naar school laat gaan. Zo kunt u het bezoeken of helpen tijdens uw reis."
+  },
+  "/travel-documents": {
+    "title": "Reisdocumenten voor Tanzania",
+    "description": "Paspoort, visum, gele koorts, verzekering en geld: de documenten en wat u moet weten voor een Kilimanjaro-beklimming of safari in Tanzania."
+  },
+  "/terms": {
+    "title": "Algemene voorwaarden",
+    "description": "Hoe boeken, aanbetaling, betaling en annulering bij Maua Adventures werken, en wat er geldt als de parktarieven veranderen."
+  },
+  "/contact": {
+    "title": "Contact met Maua Adventures in Moshi",
+    "description": "Stuur Maua Adventures een bericht via WhatsApp of e-mail om uw beklimming, trektocht of safari te plannen. Ons kantoor is in Shanti Town, Moshi."
+  },
+  "/impressum": {
+    "title": "Colofon",
+    "description": "Wie de website van Maua Adventures beheert en hoe u contact opneemt, in het Duits en Engels, met de wettelijk verplichte gegevens."
+  },
+  "/datenschutz": {
+    "title": "Privacy",
+    "description": "Welke gegevens de website van Maua Adventures verwerkt, waarvoor en hoe lang, en uw rechten onder de AVG, in het Duits en Engels."
+  }
+}

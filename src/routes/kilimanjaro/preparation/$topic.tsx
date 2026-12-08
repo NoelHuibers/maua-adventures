@@ -4,7 +4,7 @@ import { PageHeader, PageSection } from "#/components/page-header.tsx";
 import { Prose } from "#/components/prose.tsx";
 import { loadPreparation } from "#/content/load.ts";
 import { preparationTopics } from "#/content/preparation.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
@@ -21,8 +21,7 @@ export const Route = createFileRoute("/kilimanjaro/preparation/$topic")({
       titles: preparationTopics.map((t) => ({ slug: t.slug, title: text.pages[t.slug].title })),
     };
   },
-  head: ({ loaderData }) =>
-    loaderData === undefined ? {} : pageHead(loaderData.page.title, loaderData.page.summary),
+  head: ({ params }) => pageSeo(`/kilimanjaro/preparation/${params.topic}`),
   component: TopicPage,
 });
 

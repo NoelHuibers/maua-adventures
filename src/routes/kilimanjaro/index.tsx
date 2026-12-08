@@ -1,15 +1,29 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, PageSection } from "#/components/page-header.tsx";
+import { climbs } from "#/content/kilimanjaro/climbs.ts";
 import { loadKilimanjaro } from "#/content/load.ts";
+import { climbLabel } from "#/features/kilimanjaro/labels.ts";
 import { MountainSlot } from "#/features/kilimanjaro/mountain-slot.tsx";
 import { RouteComparison } from "#/features/kilimanjaro/route-comparison.tsx";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { listGraph } from "#/lib/trip-graph.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/kilimanjaro/")({
   loader: () => loadKilimanjaro(getLocale()),
-  head: () => pageHead(m.kilimanjaro_title(), m.kilimanjaro_description()),
+  head: () => {
+    const locale = getLocale();
+    return pageSeo(
+      "/kilimanjaro",
+      listGraph(
+        climbs.map((climb) => ({
+          name: climbLabel(locale, climb),
+          path: `/kilimanjaro/${climb.slug}`,
+        })),
+      ),
+    );
+  },
   component: KilimanjaroPage,
 });
 

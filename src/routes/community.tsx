@@ -3,13 +3,12 @@ import { container } from "#/components/layout.ts";
 import { PageHeader } from "#/components/page-header.tsx";
 import { Prose } from "#/components/prose.tsx";
 import { loadCommunity } from "#/content/load.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/community")({
   loader: () => loadCommunity(getLocale()),
-  head: ({ loaderData }) =>
-    loaderData === undefined ? {} : pageHead(loaderData.title, loaderData.summary),
+  head: () => pageSeo("/community"),
   component: CommunityPage,
 });
 

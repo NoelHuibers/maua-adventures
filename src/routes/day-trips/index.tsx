@@ -5,7 +5,8 @@ import { dayTrips } from "#/content/tours.ts";
 import { IncludeLists } from "#/features/trips/include-lists.tsx";
 import { TourCards } from "#/features/trips/tour-cards.tsx";
 import { withTexts } from "#/features/trips/tour-texts.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { listGraph } from "#/lib/trip-graph.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
@@ -18,7 +19,16 @@ export const Route = createFileRoute("/day-trips/")({
     ]);
     return { page, texts };
   },
-  head: () => pageHead(m.day_trips_title(), m.day_trips_description()),
+  head: ({ loaderData }) =>
+    pageSeo(
+      "/day-trips",
+      listGraph(
+        withTexts(dayTrips, loaderData?.texts ?? []).map(({ tour, text }) => ({
+          name: text.title,
+          path: `/day-trips/${tour.slug}`,
+        })),
+      ),
+    ),
   component: DayTripsPage,
 });
 

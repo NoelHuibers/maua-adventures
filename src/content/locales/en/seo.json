@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Kilimanjaro climbs and safaris from Moshi | Maua Adventures",
+    "description": "A locally owned tour operator in Moshi, Tanzania: Kilimanjaro climbs on seven routes, Mount Meru and Ol Doinyo Lengai treks, safaris and Zanzibar."
+  },
+  "/kilimanjaro": {
+    "title": "Climb Kilimanjaro: all seven routes compared",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe and the Northern Circuit side by side: days, distance, difficulty and price. Every climb starts in Moshi."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Lemosho Route 8 days: Kilimanjaro climb",
+    "description": "Climb Kilimanjaro on the Lemosho Route in 8 days: rainforest, the Shira Plateau, the Barranco Wall and the summit from Barafu. Our recommended climb."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Lemosho Route 7 days: Kilimanjaro climb",
+    "description": "The Lemosho Route in 7 days: start in the quiet west, cross the Shira Plateau and follow the southern circuit to Uhuru Peak. Itinerary and prices."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Machame Route 7 days: Kilimanjaro climb",
+    "description": "The Machame Route in 7 days: rainforest, Lava Tower, the Barranco Wall and a night at Karanga to acclimatise before the summit. Itinerary and prices."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Machame Route 6 days: Kilimanjaro climb",
+    "description": "The Machame Route in 6 days, walking from Barranco straight on to Barafu: a shorter climb on the most popular route up Kilimanjaro. Itinerary and prices."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Shira Route 7 days: Kilimanjaro climb",
+    "description": "The Shira Route in 7 days: start high on the Shira Plateau at about 3,600 m, cross Lava Tower and the Barranco Wall to Uhuru Peak. Itinerary and prices."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Umbwe Route 6 days: Kilimanjaro climb",
+    "description": "The Umbwe Route in 6 days, the steepest way up Kilimanjaro, over the Western Breach to a night in the summit crater. For fit hikers with experience."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Marangu Route 5 days: Kilimanjaro hut climb",
+    "description": "The Marangu Route in 5 days, the only Kilimanjaro route where you sleep in huts instead of tents, up and down from Marangu Gate. Itinerary and prices."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Rongai Route 7 days: Kilimanjaro climb",
+    "description": "The Rongai Route in 7 days from the quiet north-east near the Kenyan border, with a night at Mawenzi Tarn and the descent on the Marangu Route."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit 9 days: Kilimanjaro climb",
+    "description": "The longest Kilimanjaro route: nine days from the Lemosho start in the west around the northern slopes, with an extra night at Moir Camp to acclimatise."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit 8 days: Kilimanjaro climb",
+    "description": "Eight days around the quiet northern slopes of Kilimanjaro from Londorossi Gate, with the summit climb from School Hut. Day-by-day itinerary and prices."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro climbing FAQ",
+    "description": "Answers to the questions climbers ask us most: altitude sickness, the best time and route, gear, tipping, guides, and safaris and travel in Tanzania."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Kilimanjaro packing list",
+    "description": "What to pack for a Kilimanjaro climb: clothing layers, boots, sleeping bag and small things, which items you must bring and what you can rent in Moshi."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "How to prepare for climbing Kilimanjaro",
+    "description": "Plan your Kilimanjaro climb: the best months to go, how to choose a route, how many days you need and how to train in the months before."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "When to climb Kilimanjaro: the best months",
+    "description": "You can climb Kilimanjaro all year, but January to March and June to October are the best seasons. What to expect in the dry and the rainy months."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Which Kilimanjaro route should you choose?",
+    "description": "How the Kilimanjaro routes differ in scenery, crowds, difficulty and acclimatisation, and which one suits the time you have and the challenge you want."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "How many days to climb Kilimanjaro",
+    "description": "Most climbers need seven to nine days on Kilimanjaro to acclimatise well. Why more days improve your chance of reaching the summit."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Training for Kilimanjaro: how to get fit",
+    "description": "Hiking is the best training for Kilimanjaro. Start at least two months before your climb, build up slowly and spend long days walking in your boots."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "Join a Kilimanjaro group climb",
+    "description": "Scheduled Kilimanjaro climbs from Moshi that you can join to share the trip with other travellers: dates, routes and how to book a place."
+  },
+  "/treks": {
+    "title": "Mount Meru and Ol Doinyo Lengai treks",
+    "description": "Treks beyond Kilimanjaro with local guides from Moshi: Mount Meru in 3 or 4 days, the Ol Doinyo Lengai volcano at Lake Natron and the Ngorongoro highlands."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Mount Meru trek in 3 days",
+    "description": "A short hut-to-hut trek on Mount Meru from Momella Gate, with a night climb to the summit and game viewing at the Momella Lakes. Itinerary and prices."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Mount Meru trek in 4 days",
+    "description": "Four days on Mount Meru from Momella Gate: sunrise on Socialist Peak, an optional hike to Little Meru and a good chance of seeing wildlife on foot."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Ol Doinyo Lengai trek in 3 days at Lake Natron",
+    "description": "A private three-day trek from Moshi or Arusha to Lake Natron: a waterfall walk, a night climb of the active Ol Doinyo Lengai volcano and sunrise on top."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai trek and safari in 5 days",
+    "description": "Five days that combine a night climb of Ol Doinyo Lengai at Lake Natron with game drives in Lake Manyara National Park and the Ngorongoro Crater."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Ngorongoro Conservation Area trekking",
+    "description": "Hiking and safari in the Ngorongoro highlands: a day in the crater, a climb of Olmoti, a walk down into Empakaai Crater and a visit to a Maasai village."
+  },
+  "/safaris": {
+    "title": "Tanzania safaris from Moshi and Arusha",
+    "description": "Safaris of two to eight days through Tarangire, Lake Manyara, the Serengeti and the Ngorongoro Crater, at budget, mid-range or luxury level."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Tarangire and Ngorongoro safari in 2 days",
+    "description": "A short safari from Moshi or Arusha: a half-day game drive in Tarangire National Park and a half day on the floor of the Ngorongoro Crater."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Lake Manyara, Ngorongoro and Tarangire safari: 3 days",
+    "description": "Three days of game drives: a full day in Lake Manyara National Park, the floor of the Ngorongoro Crater and a half day in Tarangire. Itinerary and prices."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Tarangire, Serengeti and Ngorongoro safari: 4 days",
+    "description": "Four days through Tarangire National Park, the Seronera area of the central Serengeti and the Ngorongoro Crater. Day-by-day itinerary and prices."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Tarangire, Serengeti and Ngorongoro safari: 5 days",
+    "description": "Five days with two full days in the Serengeti and a chance of seeing the great migration, plus Tarangire and the Ngorongoro Crater. Itinerary and prices."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Serengeti migration camping safari in 6 days",
+    "description": "A six-day camping safari from Arusha through Tarangire, Lake Manyara, the Serengeti and the Ngorongoro Crater, ending at Kilimanjaro Airport."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Lake Natron and Lake Manyara safari in 7 days",
+    "description": "Seven days through Tarangire, the remote Rift Valley at Lake Natron, the Serengeti, the Ngorongoro Crater and Lake Manyara National Park."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "Wildebeest migration safari in 8 days",
+    "description": "Eight days from Tarangire through the central Serengeti to the Mara River, where the herds cross from mid-June to September, then the Ngorongoro Crater."
+  },
+  "/day-trips": {
+    "title": "Day trips from Moshi",
+    "description": "Day trips from Moshi: the Materuni waterfalls and coffee farms, the Chemka hot springs, and full-day game drives in Tarangire and the Ngorongoro Crater."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Materuni Waterfalls day hike from Moshi",
+    "description": "A guided walk through Chagga villages, banana and coffee farms and forest on the lower slopes of Kilimanjaro to the Materuni Waterfalls."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs day trip from Moshi",
+    "description": "A day at the Chemka Hot Springs, a clear, warm pool under palm and fig trees in the dry lowlands below Kilimanjaro, with a picnic lunch."
+  },
+  "/day-trips/tarangire": {
+    "title": "Tarangire National Park day trip",
+    "description": "A full-day game drive in Tarangire National Park, known for its baobabs and large elephant herds, with pick-up and drop-off in Moshi or Arusha."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Ngorongoro Crater day trip",
+    "description": "A full day from Moshi or Arusha to the Ngorongoro Crater, with game drives on the crater floor and a packed lunch at a picnic site."
+  },
+  "/zanzibar": {
+    "title": "Zanzibar beach holidays",
+    "description": "A beach holiday on Zanzibar after your climb or safari: coral-sand beaches, reefs for diving and snorkelling, and the old trading town of Stone Town."
+  },
+  "/about": {
+    "title": "About Maua Adventures, a tour operator in Moshi",
+    "description": "Maua Adventures is a locally owned tour operator in Moshi, at the foot of Kilimanjaro. Meet the guides and the team who organise our climbs and safaris."
+  },
+  "/community": {
+    "title": "Community support in Moshi",
+    "description": "We support a centre in Moshi that sends vulnerable and orphaned children to school. How you can visit it or help during your trip."
+  },
+  "/travel-documents": {
+    "title": "Travel documents for Tanzania",
+    "description": "Passport, visa, yellow fever certificate, insurance and money: the documents and essentials to bring for a Kilimanjaro climb or a safari in Tanzania."
+  },
+  "/terms": {
+    "title": "Booking terms and conditions",
+    "description": "How booking, the deposit, payment and cancellation work when you travel with Maua Adventures, and what happens when park fees change."
+  },
+  "/contact": {
+    "title": "Contact Maua Adventures in Moshi",
+    "description": "Write to Maua Adventures on WhatsApp or by email to plan your Kilimanjaro climb, trek or safari. Our office is in Shanti Town, Moshi, Tanzania."
+  },
+  "/impressum": {
+    "title": "Legal notice",
+    "description": "Who runs the Maua Adventures website and how to reach them, in German and English."
+  },
+  "/datenschutz": {
+    "title": "Privacy policy",
+    "description": "What data the Maua Adventures website processes, why and for how long, and your rights under the GDPR, in German and English."
+  }
+}

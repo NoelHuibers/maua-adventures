@@ -3,11 +3,11 @@ import { PageHeader, PageSection } from "#/components/page-header.tsx";
 import { departures, upcomingDepartures } from "#/content/kilimanjaro/departures.ts";
 import { DepartureList } from "#/features/kilimanjaro/departure-list.tsx";
 import { buildDate } from "#/lib/build-date.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { m } from "#/paraglide/messages.js";
 
 export const Route = createFileRoute("/kilimanjaro/join-a-group")({
-  head: () => pageHead(m.join_title(), m.join_teaser()),
+  head: () => pageSeo("/kilimanjaro/join-a-group"),
   component: JoinPage,
 });
 

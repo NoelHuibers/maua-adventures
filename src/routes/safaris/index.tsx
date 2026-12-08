@@ -5,7 +5,8 @@ import { safaris } from "#/content/tours.ts";
 import { IncludeLists } from "#/features/trips/include-lists.tsx";
 import { TourCards } from "#/features/trips/tour-cards.tsx";
 import { withTexts } from "#/features/trips/tour-texts.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { listGraph } from "#/lib/trip-graph.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
@@ -18,7 +19,16 @@ export const Route = createFileRoute("/safaris/")({
     ]);
     return { page, texts };
   },
-  head: () => pageHead(m.safaris_title(), m.safaris_description()),
+  head: ({ loaderData }) =>
+    pageSeo(
+      "/safaris",
+      listGraph(
+        withTexts(safaris, loaderData?.texts ?? []).map(({ tour, text }) => ({
+          name: text.title,
+          path: `/safaris/${tour.slug}`,
+        })),
+      ),
+    ),
   component: SafarisPage,
 });
 

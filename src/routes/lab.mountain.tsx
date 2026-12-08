@@ -7,6 +7,7 @@ import {
   type MountainPreset,
   mountainPresets,
 } from "#/features/mountain/presets.ts";
+import { noindexHead } from "#/lib/seo.ts";
 import { m } from "#/paraglide/messages.js";
 
 type LabSearch = {
@@ -29,13 +30,7 @@ export const Route = createFileRoute("/lab/mountain")({
       : {}),
     ...(search["gl"] === "software" ? { gl: "software" } : {}),
   }),
-  head: () => ({
-    meta: [
-      { title: `${m.mountain_lab_title()} · ${m.site_name()}` },
-      { name: "description", content: m.mountain_lab_description() },
-      { name: "robots", content: "noindex" },
-    ],
-  }),
+  head: () => noindexHead(m.mountain_lab_title(), m.mountain_lab_description()),
   component: MountainLab,
 });
 

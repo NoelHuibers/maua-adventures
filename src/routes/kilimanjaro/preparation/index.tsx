@@ -5,13 +5,25 @@ import { loadPreparation } from "#/content/load.ts";
 import { preparationTopics } from "#/content/preparation.ts";
 import { cardLink } from "#/features/trips/card-link.ts";
 import { CardGrid, TripCard } from "#/features/trips/trip-card.tsx";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { listGraph } from "#/lib/trip-graph.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/kilimanjaro/preparation/")({
   loader: () => loadPreparation(getLocale()),
-  head: () => pageHead(m.preparation_title(), m.preparation_teaser()),
+  head: ({ loaderData }) =>
+    pageSeo(
+      "/kilimanjaro/preparation",
+      listGraph(
+        loaderData === undefined
+          ? []
+          : preparationTopics.map((topic) => ({
+              name: loaderData.pages[topic.slug].title,
+              path: `/kilimanjaro/preparation/${topic.slug}`,
+            })),
+      ),
+    ),
   component: PreparationHub,
 });
 

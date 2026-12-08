@@ -90,3 +90,34 @@ export function prefixLocale(path: string): Locale | undefined {
 export function isSiteLocale(value: string | undefined): value is Locale {
   return locales.some((locale) => locale === value);
 }
+
+/** Region subtags and scripts that mean Traditional Chinese. */
+const traditionalChinese: ReadonlySet<string> = new Set(["hant", "tw", "hk", "mo"]);
+
+/** The site locale for one language tag: `de-AT` is German, `zh-TW` Traditional Chinese. */
+export function localeOfRange(range: string): Locale | undefined {
+  const lower = range.toLowerCase();
+  const exact = locales.find((locale) => locale.toLowerCase() === lower);
+  if (exact !== undefined) {
+    return exact;
+  }
+  const [primary = "", ...rest] = lower.split("-");
+  if (primary === "zh") {
+    return rest.some((part) => traditionalChinese.has(part)) ? "zh-Hant" : "zh";
+  }
+  return locales.find((locale) => locale === primary);
+}
+
+/**
+ * The site language a browser prefers, from `navigator.languages` (most preferred first): the
+ * first one the site has. Undefined when the site has none of them.
+ */
+export function preferredLocale(languages: readonly string[]): Locale | undefined {
+  for (const language of languages) {
+    const locale = localeOfRange(language);
+    if (locale !== undefined) {
+      return locale;
+    }
+  }
+  return undefined;
+}

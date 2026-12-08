@@ -1,0 +1,190 @@
+{
+  "/": {
+    "title": "Moshi에서 떠나는 Kilimanjaro 등반과 사파리 | Maua Adventures",
+    "description": "탄자니아 Moshi의 현지 여행사입니다. 7개 루트의 Kilimanjaro 등반, Mount Meru와 Ol Doinyo Lengai 트레킹, 사파리, Zanzibar 여행을 안내합니다."
+  },
+  "/kilimanjaro": {
+    "title": "Kilimanjaro 등반: 7개 루트 비교",
+    "description": "Lemosho, Machame, Marangu, Rongai, Shira, Umbwe, Northern Circuit를 일수, 거리, 난이도, 가격으로 비교합니다. 모든 투어는 Moshi에서 출발합니다."
+  },
+  "/kilimanjaro/lemosho-8-days": {
+    "title": "Lemosho Route 8일: Kilimanjaro 등반",
+    "description": "Lemosho Route로 오르는 8일 Kilimanjaro 등반. 열대우림, Shira 고원, Barranco Wall을 지나 Barafu에서 정상에 오릅니다. 이 루트에서 가장 추천하는 일정입니다."
+  },
+  "/kilimanjaro/lemosho-7-days": {
+    "title": "Lemosho Route 7일: Kilimanjaro 등반",
+    "description": "Lemosho Route 7일 일정. 조용한 서쪽에서 출발해 Shira 고원과 Southern Circuit를 거쳐 Uhuru Peak에 오릅니다. 일정과 가격을 확인하세요."
+  },
+  "/kilimanjaro/machame-7-days": {
+    "title": "Machame Route 7일: Kilimanjaro 등반",
+    "description": "Machame Route 7일 일정. 숲, Lava Tower, Barranco Wall을 지나 정상 전에 Karanga에서 하룻밤 묵으며 고도에 적응합니다. 일정과 가격 안내."
+  },
+  "/kilimanjaro/machame-6-days": {
+    "title": "Machame Route 6일: Kilimanjaro 등반",
+    "description": "Machame Route 6일 일정. Barranco에서 Barafu로 바로 이어지는, Kilimanjaro에서 가장 인기 있는 루트의 짧은 버전입니다. 일정과 가격 안내."
+  },
+  "/kilimanjaro/shira-7-days": {
+    "title": "Shira Route 7일: Kilimanjaro 등반",
+    "description": "Shira Route 7일 일정. 해발 약 3,600 m의 Shira 고원에서 출발해 Lava Tower와 Barranco Wall을 거쳐 Uhuru Peak에 오릅니다. 일정과 가격 안내."
+  },
+  "/kilimanjaro/umbwe-6-days": {
+    "title": "Umbwe Route 6일: Kilimanjaro 등반",
+    "description": "Kilimanjaro에서 가장 가파른 Umbwe Route 6일 일정. Western Breach로 올라 정상 분화구에서 하룻밤을 보냅니다. 체력과 경험이 있는 분께 맞습니다."
+  },
+  "/kilimanjaro/marangu-5-days": {
+    "title": "Marangu Route 5일: 산장에서 묵는 Kilimanjaro",
+    "description": "Marangu Route 5일 일정. 텐트 대신 산장에서 묵는 Kilimanjaro의 유일한 루트로, Marangu Gate에서 오르고 같은 길로 내려옵니다. 일정과 가격 안내."
+  },
+  "/kilimanjaro/rongai-7-days": {
+    "title": "Rongai Route 7일: Kilimanjaro 등반",
+    "description": "케냐 국경 가까운 조용한 북동쪽에서 오르는 Rongai Route 7일 일정. Mawenzi Tarn에서 하룻밤 묵고 Marangu Route로 하산합니다."
+  },
+  "/kilimanjaro/northern-circuit-9-days": {
+    "title": "Northern Circuit 9일: Kilimanjaro 등반",
+    "description": "Kilimanjaro에서 가장 긴 루트. 서쪽 Lemosho 출발점에서 북쪽 사면을 돌아가는 9일 일정으로, Moir Camp에서 하룻밤 더 묵으며 적응합니다."
+  },
+  "/kilimanjaro/northern-circuit-8-days": {
+    "title": "Northern Circuit 8일: Kilimanjaro 등반",
+    "description": "Londorossi Gate에서 출발해 Kilimanjaro의 조용한 북쪽 사면을 걷는 8일 일정. School Hut에서 정상에 도전합니다. 일정과 가격 안내."
+  },
+  "/kilimanjaro/faq": {
+    "title": "Kilimanjaro 등반 자주 묻는 질문",
+    "description": "등반객이 가장 많이 묻는 질문에 답합니다. 고산병, 가장 좋은 시기와 루트, 장비, 팁, 가이드, 사파리에 관한 내용입니다."
+  },
+  "/kilimanjaro/packing-list": {
+    "title": "Kilimanjaro 등반 준비물 목록",
+    "description": "Kilimanjaro에 가져갈 것: 겹쳐 입는 옷, 등산화, 침낭, 작은 소지품. 꼭 필요한 것과 Moshi에서 빌릴 수 있는 것을 정리했습니다."
+  },
+  "/kilimanjaro/preparation": {
+    "title": "Kilimanjaro 등반 준비",
+    "description": "등반 계획 세우기: 가장 좋은 달, 루트 선택, 필요한 일수, 출발 전 몇 달 동안의 훈련 방법을 알려 드립니다."
+  },
+  "/kilimanjaro/preparation/when-to-climb": {
+    "title": "Kilimanjaro 등반 최적기",
+    "description": "Kilimanjaro는 일 년 내내 오를 수 있지만 1월~3월과 6월~10월이 가장 좋습니다. 건기와 우기에 산에서 무엇을 기대할 수 있는지 설명합니다."
+  },
+  "/kilimanjaro/preparation/which-route": {
+    "title": "Kilimanjaro 루트 고르는 법",
+    "description": "Kilimanjaro 루트마다 풍경, 혼잡도, 난이도, 고소 적응이 어떻게 다른지, 그리고 여러분의 일정과 경험에 맞는 루트는 무엇인지 알려 드립니다."
+  },
+  "/kilimanjaro/preparation/how-many-days": {
+    "title": "Kilimanjaro 등반에 필요한 일수",
+    "description": "대부분은 고도에 잘 적응하려면 Kilimanjaro에서 7일에서 9일이 필요합니다. 하루를 더 쓰면 정상에 오를 가능성이 높아지는 이유를 설명합니다."
+  },
+  "/kilimanjaro/preparation/physical-training": {
+    "title": "Kilimanjaro 등반 체력 훈련",
+    "description": "Kilimanjaro를 위한 최고의 훈련은 걷기입니다. 적어도 두 달 전에 시작해 강도를 천천히 높이고, 실제로 신을 등산화로 오래 걸어 보세요."
+  },
+  "/kilimanjaro/join-a-group": {
+    "title": "그룹으로 Kilimanjaro 오르기",
+    "description": "출발일이 정해진 Moshi 출발 투어에 참여해 다른 여행자와 함께 Kilimanjaro에 오를 수 있습니다. 날짜, 루트, 자리 예약 방법을 안내합니다."
+  },
+  "/treks": {
+    "title": "Mount Meru와 Ol Doinyo Lengai 트레킹",
+    "description": "Moshi 가이드와 함께하는 다른 트레킹: 3일 또는 4일 Mount Meru, Lake Natron의 Ol Doinyo Lengai 화산, Ngorongoro 고원."
+  },
+  "/treks/mount-meru-3-days": {
+    "title": "Mount Meru 트레킹 3일",
+    "description": "Momella Gate에서 출발해 산장에 묵으며 오르는 짧은 Mount Meru 등반. 밤에 정상으로 향하고 Momella 호수에서 야생동물도 만납니다."
+  },
+  "/treks/mount-meru-4-days": {
+    "title": "Mount Meru 트레킹 4일",
+    "description": "Momella Gate에서 출발하는 Mount Meru 4일 일정. Socialist Peak에서 일출을 보고, 원하면 Little Meru에도 오르며 걸으면서 야생동물을 만날 수 있습니다."
+  },
+  "/treks/ol-doinyo-lengai-3-days": {
+    "title": "Lake Natron Ol Doinyo Lengai 트레킹 3일",
+    "description": "Moshi 또는 Arusha에서 Lake Natron으로 가는 3일 프라이빗 투어. 폭포까지 걷고, 활화산을 밤에 올라 정상에서 일출을 봅니다."
+  },
+  "/treks/ol-doinyo-lengai-safari-5-days": {
+    "title": "Ol Doinyo Lengai 트레킹과 사파리 5일",
+    "description": "Lake Natron에서 Ol Doinyo Lengai를 밤에 오른 뒤 Lake Manyara National Park와 Ngorongoro 분화구에서 사파리를 즐기는 5일 일정입니다."
+  },
+  "/treks/ngorongoro-conservation-area": {
+    "title": "Ngorongoro Conservation Area 트레킹",
+    "description": "Ngorongoro 고원에서 걷기와 사파리: 분화구에서 하루, Olmoti 등반, Empakaai 분화구로 내려가기, 마사이 마을 방문."
+  },
+  "/safaris": {
+    "title": "Moshi·Arusha 출발 탄자니아 사파리",
+    "description": "Tarangire, Lake Manyara, Serengeti, Ngorongoro 분화구를 도는 2일에서 8일 사파리. 실속형, 중급, 럭셔리 중에서 고를 수 있습니다."
+  },
+  "/safaris/tarangire-ngorongoro-2-days": {
+    "title": "Tarangire·Ngorongoro 사파리 2일",
+    "description": "Moshi 또는 Arusha에서 출발하는 짧은 사파리. Tarangire National Park에서 반나절, Ngorongoro 분화구 바닥에서 반나절을 보냅니다."
+  },
+  "/safaris/manyara-ngorongoro-tarangire-3-days": {
+    "title": "Lake Manyara·Ngorongoro·Tarangire 사파리 3일",
+    "description": "3일 사파리: Lake Manyara National Park에서 하루 종일, Ngorongoro 분화구 바닥, 그리고 Tarangire에서 반나절. 일정과 가격 안내."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-4-days": {
+    "title": "Tarangire·Serengeti·Ngorongoro 사파리 4일",
+    "description": "Tarangire National Park, Serengeti 중부의 Seronera 지역, Ngorongoro 분화구를 도는 4일 사파리입니다. 일정과 가격 안내."
+  },
+  "/safaris/tarangire-serengeti-ngorongoro-5-days": {
+    "title": "Tarangire·Serengeti·Ngorongoro 사파리 5일",
+    "description": "Serengeti에서 꼬박 이틀을 보내며 대이동을 볼 기회가 있는 5일 일정. Tarangire와 Ngorongoro 분화구도 함께 돕니다."
+  },
+  "/safaris/serengeti-migration-6-days": {
+    "title": "Serengeti 대이동: 캠핑 사파리 6일",
+    "description": "Arusha에서 출발해 Tarangire, Lake Manyara, Serengeti, Ngorongoro 분화구를 도는 6일 캠핑 사파리. Kilimanjaro Airport에서 마칩니다."
+  },
+  "/safaris/lake-natron-manyara-7-days": {
+    "title": "Lake Natron·Lake Manyara 사파리 7일",
+    "description": "Tarangire, Lake Natron 주변의 외딴 Rift Valley, Serengeti, Ngorongoro 분화구, Lake Manyara National Park를 도는 7일 일정입니다."
+  },
+  "/safaris/wildebeest-migration-8-days": {
+    "title": "누 대이동 사파리 8일",
+    "description": "Tarangire에서 Serengeti 중부를 거쳐, 6월 중순부터 9월까지 무리가 강을 건너는 Mara River까지 간 뒤 Ngorongoro로 향하는 8일 일정입니다."
+  },
+  "/day-trips": {
+    "title": "Moshi 출발 당일 여행",
+    "description": "Moshi에서 출발하는 당일 여행: Materuni 폭포와 커피 농장, Chemka 온천, Tarangire와 Ngorongoro 분화구 종일 사파리."
+  },
+  "/day-trips/materuni-waterfalls": {
+    "title": "Materuni 폭포: Moshi 출발 당일 하이킹",
+    "description": "Kilimanjaro 아래 산자락의 차가족 마을, 바나나와 커피 밭, 숲을 지나 Materuni 폭포까지 가이드와 함께 걷는 하이킹입니다."
+  },
+  "/day-trips/chemka-hot-springs": {
+    "title": "Chemka Hot Springs: Moshi 출발 당일 여행",
+    "description": "Kilimanjaro 아래 건조한 평원, 야자수와 무화과나무 그늘의 맑고 따뜻한 샘 Chemka Hot Springs에서 피크닉과 함께 하루를 보냅니다."
+  },
+  "/day-trips/tarangire": {
+    "title": "Tarangire National Park 당일 사파리",
+    "description": "바오밥 나무와 큰 코끼리 무리로 유명한 Tarangire National Park에서 하루 종일 사파리를 즐깁니다. Moshi 또는 Arusha 픽업과 귀환 포함."
+  },
+  "/day-trips/ngorongoro-crater": {
+    "title": "Ngorongoro 분화구 당일 여행",
+    "description": "Moshi 또는 Arusha에서 출발해 Ngorongoro 분화구에서 하루를 보냅니다. 분화구 바닥에서 사파리를 하고 피크닉 장소에서 도시락을 먹습니다."
+  },
+  "/zanzibar": {
+    "title": "Zanzibar 해변 휴가",
+    "description": "등반이나 사파리 뒤에는 Zanzibar에서 쉬어 가세요. 산호 모래 해변, 다이빙과 스노클링을 위한 산호초, 옛 무역 도시 Stone Town이 있습니다."
+  },
+  "/about": {
+    "title": "회사 소개: Moshi의 Maua Adventures",
+    "description": "Maua Adventures는 Kilimanjaro 아래 Moshi에 자리한 현지 여행사입니다. 우리 여행을 만드는 가이드와 팀을 소개합니다."
+  },
+  "/community": {
+    "title": "Moshi 지역 사회 지원",
+    "description": "우리는 Moshi에서 취약 계층 아이들과 고아가 학교에 다닐 수 있도록 돕는 센터를 지원합니다. 여행 중 방문하거나 도울 수 있는 방법을 안내합니다."
+  },
+  "/travel-documents": {
+    "title": "탄자니아 여행 서류",
+    "description": "여권, 비자, 황열병 증명서, 보험, 돈: 탄자니아에서 Kilimanjaro 등반이나 사파리를 하기 전에 필요한 서류와 알아 둘 점입니다."
+  },
+  "/terms": {
+    "title": "이용 약관",
+    "description": "Maua Adventures의 예약, 계약금, 결제, 취소 절차와 국립공원 입장료가 바뀔 때 적용되는 내용을 설명합니다."
+  },
+  "/contact": {
+    "title": "Moshi의 Maua Adventures 연락처",
+    "description": "등반, 트레킹, 사파리 계획은 WhatsApp이나 이메일로 Maua Adventures에 문의하세요. 사무실은 Moshi의 Shanti Town에 있습니다."
+  },
+  "/impressum": {
+    "title": "법적 고지",
+    "description": "Maua Adventures 웹사이트를 누가 운영하는지, 어떻게 연락할 수 있는지, 그리고 법이 요구하는 정보를 독일어와 영어로 안내합니다."
+  },
+  "/datenschutz": {
+    "title": "개인정보 처리방침",
+    "description": "Maua Adventures 웹사이트가 어떤 데이터를 어떤 목적으로 얼마나 오래 처리하는지, GDPR에 따른 여러분의 권리를 독일어와 영어로 설명합니다."
+  }
+}

@@ -5,7 +5,8 @@ import { loadTour, loadTreks } from "#/content/load.ts";
 import { treks } from "#/content/tours.ts";
 import { TourCards } from "#/features/trips/tour-cards.tsx";
 import { withTexts } from "#/features/trips/tour-texts.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
+import { listGraph } from "#/lib/trip-graph.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
@@ -18,7 +19,16 @@ export const Route = createFileRoute("/treks/")({
     ]);
     return { page, texts };
   },
-  head: () => pageHead(m.treks_title(), m.treks_description()),
+  head: ({ loaderData }) =>
+    pageSeo(
+      "/treks",
+      listGraph(
+        withTexts(treks, loaderData?.texts ?? []).map(({ tour, text }) => ({
+          name: text.title,
+          path: `/treks/${tour.slug}`,
+        })),
+      ),
+    ),
   component: TreksPage,
 });
 

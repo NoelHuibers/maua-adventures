@@ -5,12 +5,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { container } from "#/components/layout.ts";
 import { PageHeader } from "#/components/page-header.tsx";
 import { whatsappUrl } from "#/features/booking/message.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { company, socialUrl } from "#/lib/site.ts";
 import { m } from "#/paraglide/messages.js";
 
 export const Route = createFileRoute("/contact")({
-  head: () => pageHead(m.contact_title(), m.contact_intro()),
+  head: () => pageSeo("/contact"),
   component: ContactPage,
 });
 

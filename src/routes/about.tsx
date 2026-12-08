@@ -5,14 +5,13 @@ import { Picture } from "#/components/picture.tsx";
 import { Prose } from "#/components/prose.tsx";
 import { loadAbout } from "#/content/load.ts";
 import type { MediaName } from "#/content/types.ts";
-import { pageHead } from "#/lib/page-head.ts";
+import { pageSeo } from "#/lib/seo.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/about")({
   loader: () => loadAbout(getLocale()),
-  head: ({ loaderData }) =>
-    loaderData === undefined ? {} : pageHead(loaderData.title, loaderData.summary),
+  head: () => pageSeo("/about"),
   component: AboutPage,
 });
 
