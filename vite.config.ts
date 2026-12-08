@@ -10,7 +10,7 @@ import { contentDate, crawlerFiles } from "./scripts/seo/vite-plugin.ts";
 import { vercelOverrides } from "./src/build/static-pages.ts";
 import { headerRoutes, legacyRoutes, localeRoutes } from "./src/build/vercel-routes.ts";
 import { siteOrigin } from "./src/lib/site.ts";
-import { localizedSitePaths, sitePages } from "./src/lib/site-pages.ts";
+import { designSitePaths, localizedSitePaths, sitePages } from "./src/lib/site-pages.ts";
 
 /** Libraries ship "use client" directives for RSC; they are meaningless in these bundles. */
 function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => void): void {
@@ -20,7 +20,7 @@ function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => v
 }
 
 /** Every page the build writes as static HTML. The list is the only source; nothing is crawled. */
-const prerenderedPaths = localizedSitePaths();
+const prerenderedPaths = [...localizedSitePaths(), ...designSitePaths()];
 
 const root = import.meta.dirname;
 const buildDate = new Date().toISOString().slice(0, 10);

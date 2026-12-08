@@ -1,0 +1,104 @@
+/*
+ * Direction A, Kanga (docs/design/direction-a.md): a printed cloth. Turmeric field printed in
+ * indigo, cloth-white strips for reading, one red for the route being shown and the action.
+ * Reading pages sit on the cloth; the turmeric field carries the home page and page headers.
+ */
+[data-design="a"] {
+  color-scheme: light;
+
+  --font-body:
+    var(--font-script, "Onest Variable"), "Onest Variable", ui-sans-serif, system-ui, sans-serif;
+  --heading-family:
+    var(--font-script, "Unbounded Variable"), "Unbounded Variable", ui-sans-serif, system-ui,
+    sans-serif;
+  --heading-weight: 820;
+  --heading-stretch: 100%;
+  --heading-case: uppercase;
+  --heading-tracking: -0.025em;
+  --heading-leading: 0.96;
+  --eyebrow-family: var(--heading-family);
+  --eyebrow-weight: 750;
+  --eyebrow-stretch: 100%;
+  --eyebrow-tracking: 0.12em;
+
+  --radius: 3px;
+  --control-radius: 2px;
+  --frame: 0 0 0 1.5px var(--border);
+  --frame-strong: 0 0 0 1.5px var(--border), 0 0 0 7px var(--card), 0 0 0 8.5px var(--border);
+  --rule: 1.5px;
+  --focus-width: 3px;
+
+  --background: oklch(0.975 0.012 95);
+  --foreground: oklch(0.24 0.06 268);
+  --field: oklch(0.83 0.15 85);
+  --field-foreground: oklch(0.24 0.06 268);
+  --card: oklch(0.995 0.005 95);
+  --card-foreground: oklch(0.24 0.06 268);
+  --popover: oklch(0.975 0.012 95);
+  --popover-foreground: oklch(0.24 0.06 268);
+  --primary: oklch(0.52 0.21 27);
+  --primary-foreground: oklch(0.975 0.012 95);
+  --secondary: oklch(0.93 0.04 90);
+  --secondary-foreground: oklch(0.24 0.06 268);
+  --muted: oklch(0.93 0.04 90);
+  --muted-foreground: oklch(0.38 0.05 268);
+  --accent: oklch(0.93 0.04 90);
+  --accent-foreground: oklch(0.24 0.06 268);
+  --destructive: oklch(0.52 0.21 27);
+  --border: oklch(0.24 0.06 268);
+  --input: oklch(0.24 0.06 268);
+  --ring: oklch(0.24 0.06 268);
+  --route: oklch(0.52 0.21 27);
+  --leaf: oklch(0.55 0.13 145);
+  --band: oklch(0.24 0.06 268);
+  --band-ink: oklch(0.83 0.15 85);
+  --band-light: oklch(0.975 0.012 95);
+
+  --switch-track: oklch(0.24 0.06 268 / 0.12);
+  --switch-thumb: oklch(0.975 0.012 95);
+  --switch-thumb-edge: oklch(0.24 0.06 268);
+  --switch-track-shadow: inset 0 0 0 1.5px oklch(0.24 0.06 268);
+  --switch-thumb-shadow: 0 0 0 1.5px oklch(0.24 0.06 268), 0 2px 4px oklch(0.2 0.05 268 / 0.25);
+  /* The footer: the direction's own colours, the same in both themes where it is dark. */
+  --footer: oklch(0.24 0.06 268);
+  --footer-foreground: oklch(0.975 0.012 95);
+  --footer-muted: oklch(0.84 0.04 90);
+  --footer-accent: oklch(0.83 0.15 85);
+}
+
+[data-design="a"][data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: oklch(0.2 0.055 268);
+  --foreground: oklch(0.975 0.012 95);
+  --field: oklch(0.23 0.062 268);
+  --field-foreground: oklch(0.975 0.012 95);
+  --card: oklch(0.27 0.065 268);
+  --card-foreground: oklch(0.975 0.012 95);
+  --popover: oklch(0.27 0.065 268);
+  --popover-foreground: oklch(0.975 0.012 95);
+  --primary: oklch(0.68 0.2 30);
+  --primary-foreground: oklch(0.2 0.06 268);
+  --secondary: oklch(0.31 0.06 268);
+  --secondary-foreground: oklch(0.975 0.012 95);
+  --muted: oklch(0.31 0.06 268);
+  --muted-foreground: oklch(0.84 0.04 90);
+  --accent: oklch(0.31 0.06 268);
+  --accent-foreground: oklch(0.975 0.012 95);
+  --destructive: oklch(0.7 0.19 30);
+  --border: oklch(0.83 0.15 85);
+  --input: oklch(0.83 0.15 85);
+  --ring: oklch(0.83 0.15 85);
+  --route: oklch(0.68 0.2 30);
+  --leaf: oklch(0.7 0.13 145);
+  --band: oklch(0.16 0.05 268);
+  --band-ink: oklch(0.83 0.15 85);
+  --band-light: oklch(0.975 0.012 95);
+
+  --switch-track: oklch(0.97 0.01 95 / 0.14);
+  --switch-thumb: oklch(0.3 0.065 268);
+  --switch-thumb-edge: oklch(0.83 0.15 85);
+  --switch-track-shadow: inset 0 0 0 1.5px oklch(0.83 0.15 85);
+  --switch-thumb-shadow: 0 0 0 1.5px oklch(0.83 0.15 85), 0 2px 4px oklch(0 0 0 / 0.4);
+  --footer: oklch(0.16 0.05 268);
+}

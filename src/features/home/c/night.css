@@ -1,0 +1,298 @@
+/*
+ * Direction C's home (docs/design/direction-c.md, sections 6 and 8): the stage is the night,
+ * with readouts in its corners and the title low over the mountain; the sections after it are
+ * the days before and the morning after.
+ */
+.night .mtn-stage {
+  inset: 0;
+}
+
+.night .mtn-area {
+  inset: 0 0 38% 0;
+}
+
+.night-hero {
+  position: absolute;
+  display: flex;
+  inset: 0;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.night-title {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 1rem 1.5rem;
+  background: linear-gradient(to bottom, transparent, var(--mtn-bg) 2.5rem);
+  gap: 1rem;
+}
+
+.night-title .heading {
+  max-width: 14ch;
+}
+
+.night-readouts p {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  color: var(--mtn-fg);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.night-readouts span {
+  color: var(--mtn-muted-fg);
+  font-family: var(--eyebrow-family);
+  font-size: 0.6875rem;
+  font-stretch: var(--eyebrow-stretch);
+  letter-spacing: var(--eyebrow-tracking);
+  text-transform: uppercase;
+}
+
+.night-readouts [data-corner="top-start"] {
+  inset-block-start: 1rem;
+  inset-inline-start: 1rem;
+}
+
+.night-readouts [data-corner="top-end"] {
+  align-items: end;
+  inset-block-start: 1rem;
+  inset-inline-end: 1rem;
+  text-align: end;
+}
+
+.night-readouts :is([data-corner="bottom-start"], [data-corner="bottom-end"]) {
+  display: none;
+}
+
+.night .mtn-card {
+  background: var(--mtn-card);
+}
+
+.night .mtn-section[data-mode="still"] .mtn-area {
+  inset-block-end: 38%;
+}
+
+@media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
+  .night .mtn-area {
+    inset: 0 0 0 min(26rem, 38%);
+  }
+
+  .night .mtn-section[data-mode="still"] .mtn-area {
+    inset: 0;
+  }
+
+  .night-hero {
+    align-items: center;
+    justify-content: end;
+    padding-block-end: 4rem;
+  }
+
+  .night-title {
+    max-width: 44rem;
+    align-items: center;
+    padding: 2rem 2.5rem;
+    border: 1px solid var(--mtn-border);
+    border-radius: var(--radius);
+    background: var(--mtn-card);
+    text-align: center;
+  }
+
+  .night-title .heading {
+    max-width: none;
+    font-size: clamp(2.2rem, 1rem + 3vw, 3.75rem);
+  }
+
+  .night .mtn-panel > div {
+    justify-content: end;
+  }
+
+  .night-readouts p {
+    font-size: 0.875rem;
+  }
+
+  .night-readouts [data-corner="top-start"],
+  .night-readouts [data-corner="top-end"] {
+    inset-block-start: 1.5rem;
+  }
+
+  .night-readouts [data-corner="top-start"] {
+    inset-inline-start: calc(min(26rem, 38%) + 1.5rem);
+  }
+
+  .night-readouts [data-corner="top-end"] {
+    inset-inline-end: 1.5rem;
+  }
+
+  .night-readouts :is([data-corner="bottom-start"], [data-corner="bottom-end"]) {
+    display: flex;
+    inset-block-end: 1.5rem;
+  }
+
+  .night-readouts [data-corner="bottom-start"] {
+    inset-inline-start: calc(min(26rem, 38%) + 1.5rem);
+  }
+
+  .night-readouts [data-corner="bottom-end"] {
+    align-items: end;
+    inset-inline-end: 1.5rem;
+    text-align: end;
+  }
+}
+
+/* The sections after the stage. */
+.night-section {
+  border-block-start: 1px solid var(--border);
+}
+
+.night-wrap {
+  display: flex;
+  max-width: 76rem;
+  flex-direction: column;
+  padding: 3.5rem 1rem;
+  margin-inline: auto;
+  gap: 2rem;
+}
+
+@media (min-width: 48rem) {
+  .night-wrap {
+    padding: 6rem 1.5rem;
+    gap: 3rem;
+  }
+
+  .night-wrap.home-enquiry {
+    display: grid;
+  }
+}
+
+.night-ways {
+  display: grid;
+  border-block-start: 1px solid var(--border);
+}
+
+.night-way {
+  display: grid;
+  padding-block: 1.25rem;
+  border-block-end: 1px solid var(--border);
+  gap: 0.5rem;
+}
+
+.night-way:hover .heading {
+  color: var(--route);
+}
+
+.night-way-facts {
+  display: flex;
+  flex-wrap: wrap;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  gap: 0.25rem 1rem;
+}
+
+.night-way-profile {
+  height: 2.5rem;
+  color: var(--route);
+}
+
+@media (min-width: 64rem) {
+  .night-way {
+    align-items: center;
+    gap: 2rem;
+    grid-template-columns: 14rem 1fr 16rem;
+  }
+
+  .night-way > :first-child {
+    order: 0;
+  }
+
+  .night-way-facts {
+    order: 1;
+  }
+
+  .night-way-profile {
+    order: 2;
+  }
+}
+
+.night-frames {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.night-frames figure {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.night-frames img {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+}
+
+.night-frames figcaption {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 48rem) {
+  .night-frames {
+    grid-template-columns: 1.3fr 1fr;
+  }
+
+  .night-frames [data-index="0"] {
+    grid-row: span 2;
+  }
+
+  .night-frames [data-index="0"] img {
+    aspect-ratio: 3 / 4;
+  }
+}
+
+.night .team-photo,
+.night .trip-photo {
+  border-radius: var(--radius);
+}
+
+.night-dawn {
+  background: linear-gradient(to bottom, var(--background), var(--secondary));
+}
+
+.night .plan-link {
+  height: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.night .plan-link:hover {
+  border-color: var(--route);
+}
+
+@media (min-width: 48rem) {
+  .night-trips {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .night-trips .trip-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Without the 3D scene the map fills the frame and the route panel takes its lower edge, so
+   only the top readouts stay, in the frame's corners. */
+@media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
+  .night .mtn-section[data-mode="still"] .night-readouts [data-corner="top-start"] {
+    inset-inline-start: 1.5rem;
+  }
+
+  .night
+    .mtn-section[data-mode="still"]
+    .night-readouts
+    :is([data-corner="bottom-start"], [data-corner="bottom-end"]) {
+    display: none;
+  }
+}

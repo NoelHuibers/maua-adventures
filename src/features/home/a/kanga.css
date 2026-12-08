@@ -1,0 +1,223 @@
+/*
+ * Direction A's home (docs/design/direction-a.md, sections 6 and 8). The first cloth is the
+ * pinned mountain: the border runs round the frame, the jina strip holds the saying, and
+ * --out (0 → 1, set by kangaChoreography) moves the mountain from the upper field to the
+ * ledger's side.
+ */
+.kanga {
+  --kanga-pad: 1.375rem;
+}
+
+@media (min-width: 48rem) {
+  .kanga {
+    --kanga-pad: 2.75rem;
+  }
+}
+
+.kanga .mtn-frame {
+  --pindo-size: var(--kanga-pad);
+}
+
+.kanga .mtn-stage {
+  inset: 0 var(--kanga-pad) 50% var(--kanga-pad);
+}
+
+.kanga .mtn-panel {
+  inset: 50% var(--kanga-pad) var(--kanga-pad);
+}
+
+.kanga .mtn-section[data-mode="still"] .mtn-area {
+  inset-block-end: 50%;
+}
+
+.kanga-jina {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem 1.25rem 1.5rem;
+  gap: 1.25rem;
+  background: var(--field);
+  color: var(--field-foreground);
+  inset: 50% var(--kanga-pad) var(--kanga-pad);
+}
+
+.kanga-saying {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.kanga-saying .heading {
+  font-size: clamp(2.1rem, 1rem + 5.2vw, 5.4rem);
+}
+
+.kanga-gloss {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.25rem);
+  font-weight: 500;
+}
+
+/* The name plate sits in the bottom border, like the plate a kanga's maker prints. */
+.kanga-plate {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  padding: 0.125rem 0.75rem;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: 0 0 0 1.5px var(--band);
+  color: var(--card-foreground);
+  font-size: 0.75rem;
+  font-weight: 600;
+  gap: 0.5rem;
+  inset-block-end: calc(var(--kanga-pad) / 2);
+  inset-inline-start: 50%;
+  transform: translate(-50%, 50%);
+  white-space: nowrap;
+}
+
+[dir="rtl"] .kanga-plate {
+  transform: translate(50%, 50%);
+}
+
+/* The ledger: a cloth-white card with the double rule, its facts in a grid. */
+.kanga .mtn-card {
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--frame-strong);
+  color: var(--card-foreground);
+}
+
+@media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
+  .kanga .mtn-stage {
+    inset: 0 var(--kanga-pad) var(--kanga-pad);
+  }
+
+  .kanga .mtn-area {
+    inset-block: 0 calc((1 - var(--out, 0)) * 38%);
+    inset-inline: 0 calc(var(--out, 0) * min(32rem, 40%));
+  }
+
+  .kanga .mtn-panel {
+    width: min(32rem, 40%);
+    inset-block: var(--kanga-pad);
+    inset-inline: auto var(--kanga-pad);
+  }
+
+  .kanga .mtn-card {
+    margin: 1.25rem;
+  }
+
+  .kanga-jina {
+    flex-direction: row;
+    align-items: end;
+    justify-content: space-between;
+    padding: 1.5rem 2rem 2.5rem;
+    gap: 2rem;
+    inset: auto var(--kanga-pad) var(--kanga-pad);
+    min-height: 38%;
+  }
+}
+
+/* Still mode: the first screen is the jina over the plan, the ledger follows below it. */
+.kanga .mtn-section[data-mode="still"] .mtn-panel {
+  margin: 0 var(--kanga-pad) calc(var(--kanga-pad) + 1.5rem);
+}
+
+.kanga .mtn-section[data-mode="still"] .mtn-card {
+  margin: 0;
+}
+
+/* The cloths after the mountain. */
+.kanga-cloth-head {
+  position: relative;
+  padding-block: 2.5rem calc(var(--kanga-pad) + 2rem);
+  background: var(--field);
+  color: var(--field-foreground);
+}
+
+.kanga-cloth-head .pindo {
+  --pindo-size: var(--kanga-pad);
+}
+
+.kanga-index {
+  border-block-start: 1.5px solid var(--foreground);
+}
+
+.kanga-index-row {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding-block: 0.875rem;
+  border-block-end: 1.5px solid var(--foreground);
+  gap: 1rem;
+}
+
+.kanga-index-row:hover {
+  background: var(--muted);
+}
+
+.kanga-index-number {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--route);
+  color: var(--primary-foreground);
+  font-weight: 700;
+  place-items: center;
+}
+
+.kanga .team-photo,
+.kanga .trip-photo {
+  padding: 0.375rem;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: 0 0 0 1.5px var(--foreground);
+}
+
+.kanga .trip-row {
+  padding-block-end: 1.5rem;
+  border-block-end: 1.5px solid var(--foreground);
+}
+
+.kanga .plan-index {
+  padding: 0.5rem;
+  gap: 1.5rem;
+}
+
+.kanga .plan-link {
+  height: 100%;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--frame-strong);
+}
+
+.kanga .plan-link:hover {
+  background: var(--muted);
+}
+
+.kanga-ask {
+  padding: 3rem 1rem;
+  border-block-start: 1.5px solid var(--foreground);
+  background: var(--card);
+}
+
+@media (min-width: 40rem) {
+  .kanga-ask {
+    padding: 4.5rem 1.5rem;
+  }
+}
+
+/* Prints pinned on the cloth: each a little off square, as if pinned by hand. */
+.kanga .team-member:nth-child(odd) .team-photo {
+  rotate: -1.2deg;
+}
+
+.kanga .team-member:nth-child(even) .team-photo {
+  rotate: 1deg;
+}

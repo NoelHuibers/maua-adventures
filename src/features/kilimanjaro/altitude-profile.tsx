@@ -6,7 +6,7 @@ import { getLocale } from "#/paraglide/runtime.js";
 
 const width = 720;
 const height = 280;
-const pad = { top: 28, end: 16, bottom: 32, start: 52 };
+const pad = { top: 28, end: 16, bottom: 32, start: 68 };
 const floorM = 1000;
 const ceilingM = 6000;
 const gridM = [2000, 3000, 4000, 5000, 6000];

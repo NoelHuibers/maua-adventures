@@ -262,3 +262,46 @@
   opacity: 1;
   stroke-width: 4px;
 }
+
+/*
+ * A section with a hero: the first screen is the page's title over the mountain. In scroll mode
+ * the panel waits hidden until the page's choreography brings it in; in still mode (reduced
+ * motion, no 3D) the frame becomes that screen with the panel below it, so nothing overlaps and
+ * the first screen looks the same either way.
+ */
+.mtn-hero {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+}
+
+.mtn-hero :is(a, button) {
+  pointer-events: auto;
+}
+
+.mtn-section[data-hero][data-mode="scroll"] .mtn-panel {
+  visibility: hidden;
+}
+
+.mtn-section[data-hero][data-mode="still"] .mtn-frame {
+  position: relative;
+  top: auto;
+  display: grid;
+  height: auto;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: var(--mtn-frame) auto;
+}
+
+.mtn-section[data-hero][data-mode="still"] :is(.mtn-stage, .mtn-hero) {
+  position: relative;
+  grid-area: 1 / 1;
+  inset: auto;
+}
+
+.mtn-section[data-hero][data-mode="still"] .mtn-panel {
+  position: relative;
+  grid-area: 2 / 1;
+  width: auto;
+  inset: auto;
+}

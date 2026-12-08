@@ -11,6 +11,8 @@ import {
 } from "#/content/kilimanjaro/climbs.ts";
 import type { ClimbVariant } from "#/content/kilimanjaro/variants.ts";
 import type { ClimbText, KilimanjaroText } from "#/content/text.ts";
+import { MountainCanvas } from "#/features/mountain/mountain-canvas.tsx";
+import { useDesign } from "#/lib/design.ts";
 import { formatDays, formatKm, formatMetres, formatUsd } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
@@ -69,6 +71,7 @@ function Lengths({ climb }: { readonly climb: ClimbVariant }) {
 /** A Kilimanjaro climb: overview, altitude profile, day by day, prices, inclusions, booking. */
 export function ClimbPage({ climb, text, shared, book }: Props) {
   const locale = getLocale();
+  const { design } = useDesign();
   const sheet = useRef<BookingHandle>(null);
   const route = shared.routes[climb.route];
   const options = [climb, ...variantsOf(climb.route).filter((c) => c.slug !== climb.slug)].map(
@@ -112,6 +115,12 @@ export function ClimbPage({ climb, text, shared, book }: Props) {
         )}
       </PageSection>
       <PageSection title={m.profile_heading()}>
+        <MountainCanvas
+          className="frame aspect-[4/3] w-full overflow-hidden rounded-(--radius) sm:aspect-[16/9]"
+          key={design}
+          preset={design}
+          route={climb.slug}
+        />
         <AltitudeProfile points={altitudeProfile(climb)} />
       </PageSection>
       <PageSection title={m.itinerary_heading()}>

@@ -110,12 +110,16 @@ it("the mobile menu opens, navigates and closes", async ({ page }) => {
   await expect(button).toBeFocused();
 });
 
-it("the footer lists every climb", async ({ page }) => {
+it("the footer links the routes, the trips and every way to reach Maua", async ({ page }) => {
   await page.goto("/");
   const footer = page.getByRole("contentinfo");
-  await expect(
-    footer.getByRole("link", { name: /Route, \d+ days|Circuit, \d+ days/u }),
-  ).toHaveCount(10);
+  await expect(footer.getByRole("link", { name: "All routes compared" })).toHaveAttribute(
+    "href",
+    "/kilimanjaro",
+  );
+  await expect(footer.getByRole("link", { name: "Safaris" })).toBeVisible();
+  await expect(footer.getByRole("link", { name: "Instagram" })).toBeVisible();
   await expect(footer).toContainText("info@mauaadventures.com");
+  await expect(footer).toContainText("+255 764 572 961");
   await expect(page.locator("body")).not.toContainText("mboni");
 });

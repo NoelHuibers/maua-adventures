@@ -15,7 +15,9 @@ export type NavPath =
   | "/community"
   | "/travel-documents"
   | "/terms"
-  | "/contact";
+  | "/contact"
+  | "/impressum"
+  | "/datenschutz";
 
 export type NavLink = { readonly to: NavPath; readonly label: () => string };
 

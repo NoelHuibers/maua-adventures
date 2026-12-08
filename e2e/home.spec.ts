@@ -5,7 +5,9 @@ it("the home page introduces Maua Adventures", async ({ page }) => {
   await page.goto("/");
   await expect(page).toHaveTitle(/Maua Adventures/u);
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Maua Adventures home" })).toBeVisible();
+  await expect(
+    page.getByRole("banner").getByRole("link", { name: "Maua Adventures home" }),
+  ).toBeVisible();
   await expectNoA11yViolations(page);
 });
 

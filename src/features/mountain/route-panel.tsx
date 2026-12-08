@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
 import { ToggleGroup, ToggleGroupItem } from "#/components/ui/toggle-group.tsx";
+import { designHref, useDesign } from "#/lib/design.ts";
 import { cn } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
-import { getLocale, localizeHref } from "#/paraglide/runtime.js";
+import { getLocale } from "#/paraglide/runtime.js";
 import { primaryVariant, type RouteFamily, routeFamilies } from "./route-index.ts";
 import { daysText } from "./route-text.ts";
 import type { SceneStatus } from "./scene-types.ts";
@@ -17,6 +18,10 @@ type RoutePanelProps = {
   /** The 3D scene is running; the hint changes with it. */
   readonly live: boolean;
   readonly className?: string;
+  /** Replaces the route card, for a page that shows more about each route. */
+  readonly card?: ((family: RouteFamily, status: SceneStatus) => ReactNode) | undefined;
+  /** Replaces the text shown before a route is in front. */
+  readonly overview?: ReactNode;
 };
 
 const action =
@@ -31,11 +36,10 @@ function RouteCard({
 }) {
   const stop = status.active === family.id ? status.stop : null;
   const altitude = new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 0 });
+  const { prefix } = useDesign();
   return (
     <div className="flex flex-col gap-2">
-      <h3 className="text-[clamp(1.6rem,1.1rem+2.2vw,2.6rem)] leading-none font-extrabold tracking-[-0.02em] text-balance">
-        {family.name}
-      </h3>
+      <h3 className="heading text-[clamp(1.6rem,1.1rem+2.2vw,2.6rem)]">{family.name}</h3>
       <p className="text-mtn-muted-fg text-sm">
         {daysText(family)}
         {stop === null ? null : (
@@ -51,7 +55,7 @@ function RouteCard({
       <div className="flex flex-wrap items-center gap-2 pt-1">
         <a
           className={cn(action, "bg-mtn-route text-mtn-route-fg hover:brightness-110")}
-          href={localizeHref(primaryVariant(family).href)}
+          href={designHref(primaryVariant(family).href, prefix)}
         >
           {m.mountain_open_route()}
         </a>
@@ -63,7 +67,7 @@ function RouteCard({
                   action,
                   "border-mtn-border hover:bg-mtn-fg/8 border px-3 font-medium",
                 )}
-                href={localizeHref(variant.href)}
+                href={designHref(variant.href, prefix)}
                 key={variant.slug}
               >
                 {m.mountain_days({ days: variant.days })}
@@ -78,7 +82,7 @@ function RouteCard({
 function Overview({ live }: { readonly live: boolean }) {
   return (
     <div className="flex flex-col gap-2">
-      <h3 className="text-[clamp(1.4rem,1rem+1.8vw,2.2rem)] leading-none font-extrabold tracking-[-0.02em] text-balance">
+      <h3 className="heading text-[clamp(1.4rem,1rem+1.8vw,2.2rem)]">
         {m.mountain_overview({ count: routeFamilies.length })}
       </h3>
       <p className="text-mtn-muted-fg max-w-[34ch] text-sm text-pretty">
@@ -141,14 +145,14 @@ export function RoutePanel(props: RoutePanelProps) {
   const family = routeFamilies.find((candidate) => candidate.id === props.focus);
   return (
     <div className={cn("pointer-events-none flex flex-col", props.className)}>
-      <div className="bg-mtn-card text-mtn-card-fg mtn-wide:m-4 mtn-wide:h-auto mtn-wide:max-h-[calc(100%-2rem)] mtn-wide:rounded-[3px] mtn-wide:border mtn-wide:border-mtn-border mtn-wide:p-6 pointer-events-auto flex h-full flex-col gap-4 overflow-y-auto px-4 pt-4 pb-3">
+      <div className="mtn-card bg-mtn-card text-mtn-card-fg mtn-wide:m-4 mtn-wide:h-auto mtn-wide:max-h-[calc(100%-2rem)] mtn-wide:rounded-[3px] mtn-wide:border mtn-wide:border-mtn-border mtn-wide:p-6 pointer-events-auto flex h-full flex-col gap-4 overflow-y-auto px-4 pt-4 pb-3">
         {props.heading}
         <div className="min-h-[7.5rem]">
-          {family === undefined ? (
-            <Overview live={props.live} />
-          ) : (
-            <RouteCard family={family} status={props.status} />
-          )}
+          {family === undefined
+            ? (props.overview ?? <Overview live={props.live} />)
+            : (props.card?.(family, props.status) ?? (
+                <RouteCard family={family} status={props.status} />
+              ))}
         </div>
         <RouteList onSelect={props.onSelect} selected={props.selected} />
         <Attribution />

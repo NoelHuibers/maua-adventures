@@ -1,17 +1,18 @@
 import { readFileSync } from "node:fs";
 import { clampChroma, displayable, formatHex, parse, wcagContrast } from "culori";
 import { describe, expect, it } from "vitest";
+import { designs } from "#/lib/design.ts";
 import { themeColors } from "./theme-colors.ts";
 
-const css = readFileSync(new URL("tokens.css", import.meta.url), "utf8");
-
-/** The custom properties declared in the first block whose selector is exactly `selector`. */
-function declarations(selector: string): Map<string, string> {
+/** The custom properties declared in the block whose selector is exactly `selector`. */
+function declarations(css: string, selector: string): Map<string, string> {
   const start = css.indexOf(`${selector} {`);
-  const end = css.indexOf("}", start);
-  const block = css.slice(start, end);
+  if (start === -1) {
+    throw new Error(`No block ${selector}`);
+  }
+  const end = css.indexOf("\n}", start);
   const tokens = new Map<string, string>();
-  for (const match of block.matchAll(/(?<name>--[\w-]+):\s*(?<value>[^;]+);/gu)) {
+  for (const match of css.slice(start, end).matchAll(/(?<name>--[\w-]+):\s*(?<value>[^;]+);/gu)) {
     const { name, value } = match.groups ?? {};
     if (name !== undefined && value !== undefined) {
       tokens.set(name, value.trim());
@@ -20,12 +21,19 @@ function declarations(selector: string): Map<string, string> {
   return tokens;
 }
 
-const light = declarations(":root");
-const themes = {
-  light,
-  // Dark inherits every token it does not set from :root.
-  dark: new Map([...light, ...declarations('[data-theme="dark"]')]),
-} as const;
+/** Every direction in light and dark; dark inherits each token it does not set from light. */
+const combinations = designs.flatMap((design) => {
+  const css = readFileSync(new URL(`designs/${design}.css`, import.meta.url), "utf8");
+  const light = declarations(css, `[data-design="${design}"]`);
+  const dark = new Map([
+    ...light,
+    ...declarations(css, `[data-design="${design}"][data-theme="dark"]`),
+  ]);
+  return [
+    { design, theme: "light", tokens: light },
+    { design, theme: "dark", tokens: dark },
+  ] as const;
+});
 
 function colour(tokens: Map<string, string>, name: string) {
   const value = tokens.get(name);
@@ -40,6 +48,7 @@ function colour(tokens: Map<string, string>, name: string) {
 const textPairs = [
   ["--foreground", "--background"],
   ["--foreground", "--card"],
+  ["--field-foreground", "--field"],
   ["--card-foreground", "--card"],
   ["--primary", "--background"],
   ["--primary-foreground", "--primary"],
@@ -51,18 +60,23 @@ const textPairs = [
   ["--accent-foreground", "--accent"],
   ["--muted-foreground", "--popover"],
   ["--destructive", "--background"],
+  ["--footer-foreground", "--footer"],
+  ["--footer-muted", "--footer"],
+  ["--footer-accent", "--footer"],
 ] as const;
 
-/** Control edges, focus rings and the switch's moving icon: WCAG non-text contrast. */
+/** Control edges, focus rings, route lines and the switch's moving icon: non-text contrast. */
 const edgePairs = [
   ["--input", "--background"],
   ["--input", "--card"],
   ["--ring", "--background"],
   ["--ring", "--card"],
+  ["--route", "--background"],
+  ["--route", "--field"],
   ["--foreground", "--switch-thumb"],
 ] as const;
 
-describe.each(Object.entries(themes))("%s tokens", (theme, tokens) => {
+describe.each(combinations)("design $design, $theme", ({ design, theme, tokens }) => {
   it.each(textPairs)("%s on %s reaches 4.5:1", (text, surface) => {
     expect(wcagContrast(colour(tokens, text), colour(tokens, surface))).toBeGreaterThanOrEqual(4.5);
   });
@@ -79,6 +93,6 @@ describe.each(Object.entries(themes))("%s tokens", (theme, tokens) => {
 
   it("matches the theme-color meta to the background", () => {
     const background = clampChroma(colour(tokens, "--background"), "oklch");
-    expect(formatHex(background)).toBe(themeColors[theme as keyof typeof themeColors]);
+    expect(formatHex(background)).toBe(themeColors[design][theme]);
   });
 });

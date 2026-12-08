@@ -40,7 +40,7 @@ it("every language has its home page with the right lang and dir", async ({ requ
   for (const { locale, path, status, html } of pages) {
     expect(status, path).toBe(200);
     const dir = locale === "ar" ? "rtl" : "ltr";
-    expect(html, path).toContain(`<html dir="${dir}" lang="${locale}">`);
+    expect(html, path).toContain(`dir="${dir}" lang="${locale}">`);
   }
 });
 

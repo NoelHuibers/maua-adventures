@@ -1,0 +1,193 @@
+/*
+ * Direction B's home (docs/design/direction-b.md, sections 6 and 8): one map sheet. The margin
+ * column holds the title beside the map face; below the stage the page climbs through the
+ * climate zones, each section tinted with its own.
+ */
+.survey {
+  --survey-margin: min(26rem, 38%);
+}
+
+/* Phones: the map face above, the margin below it. */
+.survey .mtn-stage {
+  inset: 0 0 58% 0;
+}
+
+.survey .mtn-section[data-mode="still"] .mtn-area {
+  inset-block-end: 58%;
+}
+
+.survey .mtn-panel {
+  inset: 42% 0 0 0;
+}
+
+.survey-margin {
+  position: absolute;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  padding: 1.25rem 1rem 1.5rem;
+  border-block-start: var(--rule) solid var(--ink-rule);
+  background: var(--background);
+  gap: 1rem;
+  inset: 42% 0 0 0;
+}
+
+.survey-legend,
+.survey-notes {
+  display: none;
+}
+
+.survey .mtn-card {
+  border: 0;
+  border-block-start: var(--rule) solid var(--ink-rule);
+  border-radius: 0;
+  background: var(--background);
+}
+
+.survey-neatline {
+  position: absolute;
+  z-index: 1;
+  border: 1px solid var(--ink-rule);
+  inset: 0.75rem 0.75rem calc(58% + 0.75rem);
+  pointer-events: none;
+}
+
+.survey .mtn-section[data-mode="still"] .survey-neatline {
+  height: calc(var(--mtn-frame) * 0.42 - 1.5rem);
+  inset-block-end: auto;
+}
+
+.survey-edge {
+  position: absolute;
+  padding-inline: 0.25rem;
+  background: var(--background);
+  color: var(--foreground);
+  font-size: 0.6875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.survey-edge[data-edge="north"] {
+  top: 0;
+  inset-inline-start: 1rem;
+  transform: translateY(-50%);
+}
+
+.survey-edge[data-edge="south"] {
+  bottom: 0;
+  inset-inline-start: 1rem;
+  transform: translateY(50%);
+}
+
+.survey-edge[data-edge="west"] {
+  top: 1.5rem;
+  left: 0;
+  transform: translateX(-50%) rotate(-90deg);
+}
+
+.survey-edge[data-edge="east"] {
+  top: 1.5rem;
+  right: 0;
+  transform: translateX(50%) rotate(90deg);
+}
+
+.survey-scale {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  padding: 0.125rem 0.375rem;
+  background: var(--background);
+  color: var(--foreground);
+  font-size: 0.6875rem;
+  gap: 0.375rem;
+  inset-block-end: 0.5rem;
+  inset-inline-end: 0.5rem;
+}
+
+.survey-scale-bar {
+  width: 3rem;
+  height: 0.375rem;
+  border: 1px solid var(--ink-rule);
+  background: linear-gradient(to right, var(--ink-rule) 50%, transparent 50%);
+}
+
+@media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
+  .survey .mtn-stage {
+    inset: 0;
+  }
+
+  .survey .mtn-section[data-mode="still"] .mtn-area {
+    inset-block-end: 0;
+  }
+
+  .survey .mtn-panel {
+    width: var(--survey-margin);
+    inset-block: 0;
+    inset-inline: 0 auto;
+  }
+
+  .survey .mtn-card {
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    border: 0;
+    border-inline-end: var(--rule) solid var(--ink-rule);
+  }
+
+  .survey-margin {
+    overflow-y: auto;
+    width: var(--survey-margin);
+    justify-content: center;
+    padding: 2rem 1.75rem;
+    border: 0;
+    border-inline-end: var(--rule) solid var(--ink-rule);
+    gap: 1.5rem;
+    inset-block: 0;
+    inset-inline: 0 auto;
+  }
+
+  .survey-legend,
+  .survey-notes {
+    display: block;
+  }
+
+  .survey-neatline {
+    inset-block: 1.25rem;
+    inset-inline: calc(var(--survey-margin) + 1.25rem) 1.25rem;
+  }
+
+  .survey .mtn-section[data-mode="still"] .survey-neatline {
+    height: calc(var(--mtn-frame) - 2.5rem);
+  }
+}
+
+.survey-legend ul {
+  display: grid;
+  margin-block-start: 0.5rem;
+  border-block-start: 1px solid var(--border);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.survey-legend-link {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-block-end: 1px solid var(--border);
+  font-size: 0.875rem;
+  font-weight: 600;
+  gap: 0.5rem;
+}
+
+.survey-legend-link:hover {
+  color: var(--route);
+}
+
+.survey-legend-line {
+  width: 1.25rem;
+  height: 3px;
+  flex-shrink: 0;
+  background: var(--route);
+}
+
+.survey-notes {
+  color: var(--muted-foreground);
+}

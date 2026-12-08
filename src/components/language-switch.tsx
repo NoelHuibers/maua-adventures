@@ -2,6 +2,7 @@ import { GlobeIcon } from "@phosphor-icons/react/dist/ssr/Globe";
 import { useRouterState } from "@tanstack/react-router";
 import { type MouseEvent, useState } from "react";
 import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "#/components/ui/popover.tsx";
+import { useDesign, withDesign } from "#/lib/design.ts";
 import { rememberLocale } from "#/lib/locale-cookie.ts";
 import { nativeNames, shortLabel } from "#/lib/locales.ts";
 import { cn, isPlainClick } from "#/lib/utils.ts";
@@ -17,10 +18,11 @@ import { getLocale, type Locale, locales, localizeHref } from "#/paraglide/runti
 export function LanguageSwitch() {
   const current = getLocale();
   const location = useRouterState({ select: (state) => state.location });
+  const { prefix } = useDesign();
   const [open, setOpen] = useState(false);
 
   const hrefOf = (locale: Locale) =>
-    localizeHref(`${location.pathname}${location.searchStr}`, { locale });
+    localizeHref(withDesign(`${location.pathname}${location.searchStr}`, prefix), { locale });
 
   const pick = (event: MouseEvent<HTMLAnchorElement>, locale: Locale) => {
     if (!isPlainClick(event)) {
@@ -72,7 +74,12 @@ export function LanguageSwitch() {
                 onClick={(event) => pick(event, locale)}
               >
                 <span className="truncate">{nativeNames[locale]}</span>
-                <span className="shrink-0 text-[11px] uppercase opacity-70">
+                <span
+                  className={cn(
+                    "shrink-0 text-[11px] uppercase",
+                    locale !== current && "opacity-70",
+                  )}
+                >
                   {shortLabel(locale)}
                 </span>
               </a>

@@ -1,5 +1,19 @@
 import { expect, test as it, type Page } from "@playwright/test";
+import { themeColors } from "../src/styles/theme-colors.ts";
 import { expectNoA11yViolations, horizontalOverflow, waitForHydration } from "./helpers.ts";
+
+/** Unprefixed pages show Kanga (DEFAULT_DESIGN in src/lib/design.ts). */
+const shown = themeColors.a;
+
+/** A `#rrggbb` colour as its three channels. */
+function channels(hex: string): number[] {
+  return [1, 3, 5].map((start) => Number.parseInt(hex.slice(start, start + 2), 16));
+}
+
+/** Whether two colours match to within rounding. */
+function near(actual: readonly number[], expected: readonly number[]): boolean {
+  return expected.every((value, index) => Math.abs((actual[index] ?? -99) - value) <= 3);
+}
 
 /** The page background as sRGB channels, read by painting the computed colour on a canvas. */
 function backgroundRgb(page: Page): Promise<number[]> {
@@ -42,8 +56,7 @@ it("paints dark before any app script runs", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("/");
   expect(await theme(page)).toBe("dark");
-  const [red = 255, green = 255, blue = 255] = await backgroundRgb(page);
-  expect(Math.max(red, green, blue)).toBeLessThan(40);
+  expect(near(await backgroundRgb(page), channels(shown.dark))).toBe(true);
 });
 
 it("paints a pinned light mode before any app script runs, against a dark system", async ({
@@ -54,8 +67,7 @@ it("paints a pinned light mode before any app script runs, against a dark system
   await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("/");
   expect(await theme(page)).toBe("light");
-  const [red = 0, green = 0, blue = 0] = await backgroundRgb(page);
-  expect(Math.min(red, green, blue)).toBeGreaterThan(240);
+  expect(near(await backgroundRgb(page), channels(shown.light))).toBe(true);
 });
 
 it("a click pins the mode, and it survives a reload against the system", async ({ page }) => {

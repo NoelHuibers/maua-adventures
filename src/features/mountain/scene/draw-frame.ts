@@ -168,11 +168,15 @@ function nightSky(input: FrameInput, active: RouteLine | undefined, drawn: numbe
 export function drawFrame(input: FrameInput): FrameOutput {
   const { world, timeline, p, single, selected } = input;
   const count = world.lines.length;
-  const draws = world.lines.map((line, i) => {
-    const share = single ? p : drawnShare(p, i, count, timeline);
-    return familyOf(line) === selected ? 1 : share;
-  });
   const active = single ? 0 : activeRoute(p, count, timeline);
+  // Every route is on the mountain from the first screen, muted; the one in the spotlight
+  // draws itself over its own line in the route colour, and the ones after it wait in place.
+  const draws = world.lines.map((line, i) => {
+    if (single) {
+      return p;
+    }
+    return familyOf(line) === selected || i > active ? 1 : drawnShare(p, i, count, timeline);
+  });
   paintLines(input, draws, active);
   applyPose(
     input.camera,
