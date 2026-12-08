@@ -29,14 +29,9 @@ const formFactors = ["mobile", "desktop"] as const;
 const categories = ["performance", "accessibility", "best-practices", "seo"] as const;
 
 type FormFactor = (typeof formFactors)[number];
-type Audit = {
-  title: string;
-  score: number | null;
-  scoreDisplayMode: string;
-  displayValue?: string;
-};
+type Audit = { title: string; score: number | null; displayValue?: string };
 type Report = {
-  categories: Record<string, { score: number | null; auditRefs: { id: string }[] }>;
+  categories: Record<string, { score: number | null; auditRefs: { id: string; weight: number }[] }>;
   audits: Record<string, Audit>;
 };
 type Result = { page: string; formFactor: FormFactor; scores: number[]; misses: string[] };
@@ -60,15 +55,12 @@ async function lighthouse(url: string, formFactor: FormFactor): Promise<Report> 
   return report;
 }
 
-/** The audits that count towards a category and did not pass, with their measured value. */
+/** The audits that count towards a score and did not pass, with their measured value. */
 function misses(report: Report): string[] {
   return categories.flatMap((category) =>
-    (report.categories[category]?.auditRefs ?? []).flatMap(({ id }) => {
+    (report.categories[category]?.auditRefs ?? []).flatMap(({ id, weight }) => {
       const audit = report.audits[id];
-      if (audit === undefined || audit.score === null || audit.score >= 1) {
-        return [];
-      }
-      if (audit.scoreDisplayMode !== "binary" && audit.scoreDisplayMode !== "numeric") {
+      if (weight === 0 || audit === undefined || audit.score === null || audit.score >= 1) {
         return [];
       }
       const value = audit.displayValue === undefined ? "" : ` (${audit.displayValue})`;
