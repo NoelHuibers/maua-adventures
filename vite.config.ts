@@ -6,7 +6,9 @@ import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import viteReact, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
+import messages from "./messages/en.json" with { type: "json" };
 import { contentDate, crawlerFiles } from "./scripts/seo/vite-plugin.ts";
+import { clientMessages } from "./src/build/client-messages.ts";
 import { vercelOverrides } from "./src/build/static-pages.ts";
 import { headerRoutes, legacyRoutes, localeRoutes } from "./src/build/vercel-routes.ts";
 import { siteOrigin } from "./src/lib/site.ts";
@@ -23,6 +25,9 @@ function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => v
 const prerenderedPaths = [...localizedSitePaths(), ...designSitePaths()];
 
 const root = import.meta.dirname;
+
+/** The Kanga border's masks, which stay files (see src/styles/designs/a-skin.css). */
+const pindoMask = /\/src\/styles\/designs\/pindo\/[a-z]+\.svg$/u;
 const buildDate = new Date().toISOString().slice(0, 10);
 
 export default defineConfig({
@@ -31,8 +36,14 @@ export default defineConfig({
   },
   build: {
     rolldownOptions: { onwarn },
+    // Small files become data URLs, except the border masks.
+    assetsInlineLimit: (file) => (pindoMask.test(file) ? false : undefined),
   },
   plugins: [
+    clientMessages(
+      Object.keys(messages).filter((key) => !key.startsWith("$")),
+      `${root}/src/lib/message-catalog.ts`,
+    ),
     // Options live in project.inlang/paraglide.config.ts, shared with `pnpm i18n`.
     paraglideVitePlugin({ project: "./project.inlang", outdir: "./src/paraglide" }),
     devtools(),

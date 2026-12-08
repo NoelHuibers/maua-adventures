@@ -59,7 +59,10 @@ export function PageSection({
 }) {
   const id = useId();
   return (
-    <section aria-labelledby={id} className={`${container} flex flex-col gap-5 py-8 sm:py-10`}>
+    <section
+      aria-labelledby={id}
+      className={`${container} render-near-view flex flex-col gap-5 py-8 sm:py-10`}
+    >
       <h2 className="heading text-[clamp(1.5rem,1.2rem+1.2vw,2.25rem)]" id={id}>
         {title}
       </h2>

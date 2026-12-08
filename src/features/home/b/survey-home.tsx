@@ -40,7 +40,7 @@ function ZoneSection({
 }) {
   const { name, from } = zoneNames[zone];
   return (
-    <section className="survey-zone-section" data-zone={zone}>
+    <section className="survey-zone-section render-near-view" data-zone={zone}>
       <div className="survey-sheet">
         <div className="survey-zone-margin">
           <p className="eyebrow text-xs">
@@ -76,7 +76,7 @@ export function SurveyHome({ text }: { readonly text: HomeText }) {
         overview={<SurveyOverview />}
         preset="b"
       />
-      <section className="survey-cut">
+      <section className="survey-cut render-near-view">
         <div className="survey-sheet">
           <div className="survey-zone-margin">
             <h2 className={headingClass}>{m.survey_section_title()}</h2>
@@ -139,7 +139,7 @@ export function SurveyHome({ text }: { readonly text: HomeText }) {
         <h3 className="heading pt-4 text-xl">{m.home_plan_heading()}</h3>
         <PlanIndex />
       </ZoneSection>
-      <section className="survey-ask">
+      <section className="survey-ask render-near-view">
         <HomeEnquiry
           className="survey-sheet"
           heading={<h2 className={headingClass}>{m.home_ask_heading()}</h2>}
