@@ -1,12 +1,15 @@
 /**
  * Serves the prerendered site in .output/public the way Vercel serves it, so Lighthouse on a
- * CI runner sees what a visitor gets: clean URLs (`/kilimanjaro` is kilimanjaro.html), brotli
- * for text, and a year of caching for the hashed files in /assets.
+ * CI runner sees what a visitor gets: HTTP/2, clean URLs (`/kilimanjaro` is kilimanjaro.html),
+ * brotli for text, and a year of caching for the hashed files in /assets. HTTP/2 matters:
+ * Lighthouse simulates HTTP/1.1 with a connection per request, which makes every extra file on
+ * the way to the first paint cost round trips it does not cost on Vercel. Browsers speak
+ * HTTP/2 only over TLS, so the server takes a (self-signed) key and certificate.
  *
- *   node scripts/lighthouse/serve.ts .output/public 3000
+ *   node scripts/lighthouse/serve.ts .output/public 3000 key.pem cert.pem
  */
-import { existsSync, readFileSync, statSync } from "node:fs";
-import { createServer } from "node:http";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { createSecureServer } from "node:http2";
 import { extname, join, resolve } from "node:path";
 import process from "node:process";
 import { brotliCompressSync, constants } from "node:zlib";
@@ -49,8 +52,24 @@ function compressedFile(file: string): Buffer {
   return cached;
 }
 
-function serve(root: string, port: number): void {
-  createServer((request, response) => {
+type Options = { root: string; port: number; key: Buffer; cert: Buffer };
+
+/**
+ * Compresses the scripts and stylesheets before the server starts: compressing a large script
+ * on its first request would slow the first Lighthouse run, as a CDN serving it does not.
+ */
+function compressAssets(root: string): void {
+  const assets = join(root, "assets");
+  for (const name of readdirSync(assets)) {
+    if (compressible.has(extname(name))) {
+      compressedFile(join(assets, name));
+    }
+  }
+}
+
+function serve({ root, port, key, cert }: Options): void {
+  compressAssets(root);
+  createSecureServer({ key, cert, allowHTTP1: true }, (request, response) => {
     const path = request.url ?? "/";
     const file = fileFor(root, path);
     if (file === undefined) {
@@ -72,11 +91,26 @@ function serve(root: string, port: number): void {
       headers["Vary"] = "Accept-Encoding";
     }
     headers["Content-Length"] = body.length;
-    response.writeHead(200, headers).end(request.method === "HEAD" ? undefined : body);
+    response.writeHead(200, headers);
+    if (request.method === "HEAD") {
+      response.end();
+    } else {
+      response.end(body);
+    }
   }).listen(port, "127.0.0.1", () => {
-    console.log(`Serving ${root} on http://127.0.0.1:${port}`);
+    console.log(`Serving ${root} on https://127.0.0.1:${port}`);
   });
 }
 
-const [publicDir = ".output/public", portArgument = "3000"] = process.argv.slice(2);
-serve(resolve(publicDir), Number(portArgument));
+const [
+  publicDir = ".output/public",
+  portArgument = "3000",
+  keyFile = "key.pem",
+  certFile = "cert.pem",
+] = process.argv.slice(2);
+serve({
+  root: resolve(publicDir),
+  port: Number(portArgument),
+  key: readFileSync(keyFile),
+  cert: readFileSync(certFile),
+});

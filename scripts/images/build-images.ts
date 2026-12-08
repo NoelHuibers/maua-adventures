@@ -3,7 +3,7 @@
 //   pnpm images
 //
 // Output: public/media/<name>-<width>.avif and .webp for every image in src/content/media.ts,
-// at 480, 960 and 1600 px wide (2400 for hero images), never wider than the original, and
+// at 480, 720, 960 and 1600 px wide (2400 for hero images), never wider than the original, and
 // src/content/media-manifest.json with each image's widths and size. Originals not listed in media.ts are skipped. Existing outputs are reused, so
 // delete a file to rebuild it.
 import { access, readFile, writeFile } from "node:fs/promises";
@@ -15,7 +15,9 @@ import { media } from "#/content/media.ts";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const originals = join(root, "public/media/original");
 const out = join(root, "public/media");
-const baseWidths = [480, 960, 1600];
+// 720 fits a full-width photo on a phone at a device pixel ratio of about 1.75 (a 412 px wide
+// Android phone), which would otherwise fetch the 960.
+const baseWidths = [480, 720, 960, 1600];
 const heroWidths = [...baseWidths, 2400];
 
 type Entry = { width: number; height: number; widths: number[] };

@@ -1,5 +1,8 @@
 import arabic from "@fontsource-variable/noto-sans-arabic/files/noto-sans-arabic-arabic-wght-normal.woff2?url";
+import arabicLatin from "@fontsource-variable/noto-sans-arabic/files/noto-sans-arabic-latin-wght-normal.woff2?url";
 import devanagari from "@fontsource-variable/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-wght-normal.woff2?url";
+import devanagariLatin from "@fontsource-variable/noto-sans-devanagari/files/noto-sans-devanagari-latin-wght-normal.woff2?url";
+import thaiLatin from "@fontsource-variable/noto-sans-thai/files/noto-sans-thai-latin-wght-normal.woff2?url";
 import thai from "@fontsource-variable/noto-sans-thai/files/noto-sans-thai-thai-wght-normal.woff2?url";
 import type { Locale } from "#/paraglide/runtime.js";
 import { scriptFonts } from "./locales.ts";
@@ -25,14 +28,21 @@ export function scriptFontStylesheet(locale: Locale): string | undefined {
 }
 
 /**
- * The font file with a script's own letters, which a page in that script needs for its first
- * text. The Chinese, Japanese and Korean fonts come in about a hundred slices by character, of
- * which a page loads the ones it uses; there is no single file to fetch first.
+ * The font files a page in a script needs for its first text: the script's own letters, and the
+ * font's Latin letters, which set the brand, digits and names in it. Without the Latin file in
+ * the preloads it is found only while the page is laid out, and the text set in a fallback font
+ * until then moves when it arrives. The Chinese, Japanese and Korean fonts come in about a
+ * hundred slices by character, of which a page loads the ones it uses; there is no set of files
+ * to fetch first.
  */
-const primaryFiles: Readonly<Record<string, string>> = { arabic, devanagari, thai };
+const firstFiles: Readonly<Record<string, readonly string[]>> = {
+  arabic: [arabic, arabicLatin],
+  devanagari: [devanagari, devanagariLatin],
+  thai: [thai, thaiLatin],
+};
 
-/** The script font file a page in this language should fetch first, if there is one. */
-export function scriptFontFile(locale: Locale): string | undefined {
+/** The script font files a page in this language should fetch first, if it has any. */
+export function scriptFontFiles(locale: Locale): readonly string[] {
   const name = scriptFonts[locale];
-  return name === undefined ? undefined : primaryFiles[name];
+  return name === undefined ? [] : (firstFiles[name] ?? []);
 }
