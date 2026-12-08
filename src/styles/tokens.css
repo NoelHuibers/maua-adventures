@@ -6,7 +6,12 @@
  * styles.css (bg-background, text-foreground, border-border, …), never raw colours.
  */
 :root {
-  --font-body: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  /*
+   * --font-script is set by the stylesheet in styles/script-fonts/ that pages in Arabic, Hindi,
+   * Thai, Japanese, Korean and Chinese link; it puts that script's font first. Keep it first.
+   */
+  --font-body:
+    var(--font-script, "Inter Variable"), "Inter Variable", ui-sans-serif, system-ui, sans-serif;
 
   --radius: 0.625rem;
 

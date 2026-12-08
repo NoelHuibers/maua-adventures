@@ -1,0 +1,5 @@
+@import "@fontsource-variable/noto-sans-devanagari/wght.css";
+
+html[lang="hi"] {
+  --font-script: "Noto Sans Devanagari Variable";
+}

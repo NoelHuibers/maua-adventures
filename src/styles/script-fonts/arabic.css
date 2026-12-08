@@ -1,0 +1,5 @@
+@import "@fontsource-variable/noto-sans-arabic/wght.css";
+
+html[lang="ar"] {
+  --font-script: "Noto Sans Arabic Variable";
+}

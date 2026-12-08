@@ -2,9 +2,17 @@ import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-r
 import { type ReactNode, useId } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
+import { textDirection } from "#/lib/locales.ts";
+import { scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import "#/styles.css";
+
+/** The script font stylesheet of the page's language, for the scripts Inter lacks. */
+function scriptFontLinks() {
+  const href = scriptFontStylesheet(getLocale());
+  return href === undefined ? [] : [{ rel: "stylesheet", href }];
+}
 
 export const Route = createRootRoute({
   head: () => ({
@@ -15,6 +23,7 @@ export const Route = createRootRoute({
     links: [
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/brand/favicon-32.png" },
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
+      ...scriptFontLinks(),
     ],
   }),
   shellComponent: RootDocument,
@@ -22,8 +31,9 @@ export const Route = createRootRoute({
 });
 
 function RootDocument({ children }: { readonly children: ReactNode }) {
+  const locale = getLocale();
   return (
-    <html lang={getLocale()}>
+    <html dir={textDirection(locale)} lang={locale}>
       <head>
         <HeadContent />
       </head>

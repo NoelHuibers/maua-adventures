@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Moshi’den Kilimanjaro tırmanışları ve safariler",
+  "home_intro": "Maua Adventures, Tanzanya’nın Moshi kentinde yerel bir tur operatörüdür. Rehberlerimiz sizi Kilimanjaro ve Mount Meru zirvelerine, kuzeydeki milli parklarda safariye ve Moshi çevresinde günübirlik gezilere götürür.",
+  "home_meta_description": "Moshi’den yerel rehberlerle Kilimanjaro tırmanışları, Mount Meru yürüyüşleri, safariler ve günübirlik geziler.",
+  "nav_label": "Ana menü",
+  "nav_home": "Ana sayfa",
+  "logo_alt": "Maua Adventures ana sayfa",
+  "skip_to_content": "İçeriğe geç",
+  "not_found_title": "Sayfa bulunamadı",
+  "not_found_body": "Bu sayfa mevcut değil. Site yenilenirken taşınmış olabilir.",
+  "not_found_home": "Ana sayfaya git",
+  "error_title": "Bir şeyler ters gitti",
+  "error_body": "Sayfa gösterilemedi. Lütfen tekrar deneyin.",
+  "error_retry": "Tekrar dene",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Dil"
+}

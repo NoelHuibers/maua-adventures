@@ -1,0 +1,5 @@
+@import "@fontsource-variable/noto-sans-jp/wght.css";
+
+html[lang="ja"] {
+  --font-script: "Noto Sans JP Variable";
+}

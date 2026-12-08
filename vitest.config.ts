@@ -18,6 +18,8 @@ export default defineConfig({
         test: {
           name: "unit",
           environment: "node",
+          // Vitest skips CSS by default; the script font stylesheets are looked up by URL.
+          css: { include: [/script-fonts/u] },
           include: [
             "src/lib/**/*.test.ts",
             "src/build/**/*.test.ts",

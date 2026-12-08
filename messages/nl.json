@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Kilimanjaro-beklimmingen en safari’s vanuit Moshi",
+  "home_intro": "Maua Adventures is een lokale reisorganisatie in Moshi, Tanzania. Onze gidsen begeleiden u naar de top van de Kilimanjaro en Mount Meru, op safari door de parken in het noorden en op dagtochten rond Moshi.",
+  "home_meta_description": "Kilimanjaro-beklimmingen, trektochten op Mount Meru, safari’s en dagtochten met lokale gidsen vanuit Moshi, Tanzania.",
+  "nav_label": "Hoofdmenu",
+  "nav_home": "Home",
+  "logo_alt": "Maua Adventures – home",
+  "skip_to_content": "Naar de inhoud",
+  "not_found_title": "Pagina niet gevonden",
+  "not_found_body": "Deze pagina bestaat niet. Misschien is ze verplaatst toen de website werd vernieuwd.",
+  "not_found_home": "Naar de homepage",
+  "error_title": "Er ging iets mis",
+  "error_body": "De pagina kon niet worden weergegeven. Probeer het opnieuw.",
+  "error_retry": "Opnieuw proberen",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Taal"
+}

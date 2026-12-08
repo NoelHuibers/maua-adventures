@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Pendakian Kilimanjaro dan safari dari Moshi",
+  "home_intro": "Maua Adventures adalah operator tur lokal yang berkantor di Moshi, Tanzania. Pemandu kami mengantar Anda ke puncak Kilimanjaro dan Mount Meru, bersafari di taman-taman nasional di utara, dan berwisata sehari di sekitar Moshi.",
+  "home_meta_description": "Pendakian Kilimanjaro, trekking Mount Meru, safari, dan wisata sehari bersama pemandu lokal dari Moshi, Tanzania.",
+  "nav_label": "Menu utama",
+  "nav_home": "Beranda",
+  "logo_alt": "Beranda Maua Adventures",
+  "skip_to_content": "Langsung ke konten",
+  "not_found_title": "Halaman tidak ditemukan",
+  "not_found_body": "Halaman ini tidak ada. Mungkin halaman ini dipindahkan saat situs dibangun ulang.",
+  "not_found_home": "Ke beranda",
+  "error_title": "Terjadi kesalahan",
+  "error_body": "Halaman tidak dapat ditampilkan. Silakan coba lagi.",
+  "error_retry": "Coba lagi",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Bahasa"
+}

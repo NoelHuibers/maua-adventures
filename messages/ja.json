@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Moshi発のKilimanjaro登山とサファリ",
+  "home_intro": "Maua Adventuresは、タンザニアのMoshiにある地元のツアー会社です。私たちのガイドが、KilimanjaroとMount Meruの山頂へ、北部の国立公園を巡るサファリへ、そしてMoshi周辺の日帰りツアーへご案内します。",
+  "home_meta_description": "タンザニア・Moshiから地元ガイドと行くKilimanjaro登山、Mount Meruトレッキング、サファリ、日帰りツアー。",
+  "nav_label": "メインメニュー",
+  "nav_home": "ホーム",
+  "logo_alt": "Maua Adventures ホーム",
+  "skip_to_content": "本文へ移動",
+  "not_found_title": "ページが見つかりません",
+  "not_found_body": "このページは存在しません。サイトのリニューアルで移動した可能性があります。",
+  "not_found_home": "ホームへ戻る",
+  "error_title": "問題が発生しました",
+  "error_body": "ページを表示できませんでした。もう一度お試しください。",
+  "error_retry": "再試行",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "言語"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Scalate del Kilimanjaro e safari da Moshi",
+  "home_intro": "Maua Adventures è un tour operator locale con sede a Moshi, in Tanzania. Le nostre guide accompagnano i viaggiatori in cima al Kilimanjaro e al Mount Meru, in safari nei parchi del nord e in escursioni giornaliere nei dintorni di Moshi.",
+  "home_meta_description": "Scalate del Kilimanjaro, trekking sul Mount Meru, safari ed escursioni giornaliere con guide locali da Moshi, in Tanzania.",
+  "nav_label": "Menu principale",
+  "nav_home": "Home",
+  "logo_alt": "Maua Adventures – home",
+  "skip_to_content": "Vai al contenuto",
+  "not_found_title": "Pagina non trovata",
+  "not_found_body": "Questa pagina non esiste. Potrebbe essere stata spostata durante il rifacimento del sito.",
+  "not_found_home": "Vai alla home",
+  "error_title": "Si è verificato un errore",
+  "error_body": "Non è stato possibile mostrare la pagina. Si prega di riprovare.",
+  "error_retry": "Riprova",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Lingua"
+}

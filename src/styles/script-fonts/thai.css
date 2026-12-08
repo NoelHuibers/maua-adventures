@@ -1,0 +1,5 @@
+@import "@fontsource-variable/noto-sans-thai/wght.css";
+
+html[lang="th"] {
+  --font-script: "Noto Sans Thai Variable";
+}

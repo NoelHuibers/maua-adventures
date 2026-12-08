@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "พิชิต Kilimanjaro และซาฟารีจาก Moshi",
+  "home_intro": "Maua Adventures คือบริษัทนำเที่ยวท้องถิ่นในเมือง Moshi ประเทศแทนซาเนีย ไกด์ของเราจะพาคุณขึ้นสู่ยอด Kilimanjaro และ Mount Meru ออกซาฟารีในอุทยานแห่งชาติทางตอนเหนือ และเที่ยวแบบไปเช้าเย็นกลับรอบเมือง Moshi",
+  "home_meta_description": "ปีน Kilimanjaro เดินป่า Mount Meru ซาฟารี และทริปไปเช้าเย็นกลับ กับไกด์ท้องถิ่นจาก Moshi ประเทศแทนซาเนีย",
+  "nav_label": "เมนูหลัก",
+  "nav_home": "หน้าแรก",
+  "logo_alt": "หน้าแรก Maua Adventures",
+  "skip_to_content": "ข้ามไปยังเนื้อหา",
+  "not_found_title": "ไม่พบหน้านี้",
+  "not_found_body": "ไม่มีหน้านี้อยู่ หน้านี้อาจถูกย้ายไปตอนที่ปรับปรุงเว็บไซต์ใหม่",
+  "not_found_home": "กลับไปหน้าแรก",
+  "error_title": "เกิดข้อผิดพลาด",
+  "error_body": "ไม่สามารถแสดงหน้านี้ได้ โปรดลองอีกครั้ง",
+  "error_retry": "ลองอีกครั้ง",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "ภาษา"
+}

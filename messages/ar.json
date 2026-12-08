@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "تسلق Kilimanjaro ورحلات السفاري انطلاقًا من Moshi",
+  "home_intro": "Maua Adventures شركة سياحة محلية مقرها مدينة Moshi في تنزانيا. يرافقكم مرشدونا إلى قمتي Kilimanjaro وMount Meru، وفي رحلات سفاري عبر المتنزهات الوطنية في الشمال، وفي رحلات ليوم واحد حول Moshi.",
+  "home_meta_description": "تسلق Kilimanjaro والمشي على Mount Meru ورحلات السفاري والرحلات اليومية مع مرشدين محليين من Moshi في تنزانيا.",
+  "nav_label": "القائمة الرئيسية",
+  "nav_home": "الرئيسية",
+  "logo_alt": "Maua Adventures – الصفحة الرئيسية",
+  "skip_to_content": "انتقل إلى المحتوى",
+  "not_found_title": "الصفحة غير موجودة",
+  "not_found_body": "هذه الصفحة غير موجودة. ربما نُقلت عند إعادة بناء الموقع.",
+  "not_found_home": "الذهاب إلى الصفحة الرئيسية",
+  "error_title": "حدث خطأ ما",
+  "error_body": "تعذّر عرض الصفحة. يُرجى المحاولة مرة أخرى.",
+  "error_retry": "إعادة المحاولة",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "اللغة"
+}

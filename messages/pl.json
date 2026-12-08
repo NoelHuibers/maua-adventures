@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Wejścia na Kilimanjaro i safari z Moshi",
+  "home_intro": "Maua Adventures to lokalne biuro podróży z siedzibą w Moshi w Tanzanii. Nasi przewodnicy prowadzą na szczyt Kilimanjaro i Mount Meru, na safari po parkach na północy kraju oraz na jednodniowe wycieczki w okolicach Moshi.",
+  "home_meta_description": "Wejścia na Kilimanjaro, trekking na Mount Meru, safari i jednodniowe wycieczki z lokalnymi przewodnikami z Moshi w Tanzanii.",
+  "nav_label": "Menu główne",
+  "nav_home": "Strona główna",
+  "logo_alt": "Maua Adventures – strona główna",
+  "skip_to_content": "Przejdź do treści",
+  "not_found_title": "Nie znaleziono strony",
+  "not_found_body": "Ta strona nie istnieje. Mogła zostać przeniesiona podczas przebudowy serwisu.",
+  "not_found_home": "Przejdź do strony głównej",
+  "error_title": "Coś poszło nie tak",
+  "error_body": "Nie udało się wyświetlić strony. Prosimy spróbować ponownie.",
+  "error_retry": "Ponów próbę",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "Język"
+}

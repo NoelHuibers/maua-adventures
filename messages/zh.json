@@ -1,0 +1,19 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "从Moshi出发的Kilimanjaro登山与游猎之旅",
+  "home_intro": "Maua Adventures是坦桑尼亚Moshi的一家本地旅行社。我们的向导带您登上Kilimanjaro和Mount Meru的山顶，深入北部国家公园游猎，并在Moshi周边开展一日游。",
+  "home_meta_description": "从坦桑尼亚Moshi出发，由本地向导陪同：Kilimanjaro登山、Mount Meru徒步、游猎和一日游。",
+  "nav_label": "主菜单",
+  "nav_home": "首页",
+  "logo_alt": "Maua Adventures首页",
+  "skip_to_content": "跳到正文",
+  "not_found_title": "找不到页面",
+  "not_found_body": "此页面不存在。网站改版时，它可能已被移到别处。",
+  "not_found_home": "返回首页",
+  "error_title": "出错了",
+  "error_body": "无法显示此页面。请重试。",
+  "error_retry": "重试",
+  "footer_copyright": "© {year} Maua Adventures",
+  "language": "语言"
+}
