@@ -1,0 +1,28 @@
+/*
+ * Design tokens: every colour, radius and font the site uses.
+ *
+ * These are neutral placeholders. A design direction (docs/design/) replaces the values in this
+ * file and nothing else: components only use the Tailwind colours mapped from these tokens in
+ * styles.css (bg-background, text-foreground, border-border, …), never raw colours.
+ */
+:root {
+  --font-body: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --radius: 0.625rem;
+
+  --background: oklch(0.985 0 0);
+  --foreground: oklch(0.21 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0 0);
+  --primary: oklch(0.4 0.06 160);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.94 0 0);
+  --secondary-foreground: oklch(0.21 0 0);
+  --muted: oklch(0.955 0 0);
+  --muted-foreground: oklch(0.46 0 0);
+  --border: oklch(0.88 0 0);
+  --input: oklch(0.8 0 0);
+  --ring: oklch(0.4 0.06 160);
+  /* The logo has black lettering; it sits on this plate where the background is dark. */
+  --logo-plate: transparent;
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "site_name": "Maua Adventures",
+  "home_title": "Kilimanjaro climbs and safaris from Moshi",
+  "home_intro": "Maua Adventures is a locally owned tour operator in Moshi, Tanzania. Our guides take you up Kilimanjaro and Mount Meru, on safari through the northern parks and on day trips around Moshi.",
+  "home_meta_description": "Kilimanjaro climbs, Mount Meru treks, safaris and day trips with local guides from Moshi, Tanzania.",
+  "nav_label": "Main",
+  "nav_home": "Home",
+  "logo_alt": "Maua Adventures home",
+  "skip_to_content": "Skip to content",
+  "not_found_title": "Page not found",
+  "not_found_body": "This page does not exist. It may have moved when the site was rebuilt.",
+  "not_found_home": "Go to the home page",
+  "error_title": "Something went wrong",
+  "error_body": "The page could not be shown. Please try again.",
+  "error_retry": "Try again",
+  "footer_copyright": "© {year} Maua Adventures"
+}

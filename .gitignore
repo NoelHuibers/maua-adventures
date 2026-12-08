@@ -1,0 +1,36 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# build output
+dist
+.output
+.nitro
+.tanstack
+.vercel
+.vinxi
+
+# generated
+src/paraglide
+project.inlang/cache
+
+# testing
+coverage
+playwright-report
+test-results
+blob-report
+
+# env
+.env
+.env*.local
+
+# agents
+.claude/worktrees/
+.claude/settings.local.json
+.claude/skills/impeccable/scripts/bin/
+
+# misc
+.DS_Store
+*.pem
+*.log
+*.tsbuildinfo

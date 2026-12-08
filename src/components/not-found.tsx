@@ -1,0 +1,14 @@
+import { m } from "#/paraglide/messages.js";
+
+/** The page for an address no route knows. */
+export function NotFound() {
+  return (
+    <section className="mx-auto flex max-w-2xl flex-col items-start gap-4 px-4 py-16">
+      <h1 className="text-3xl font-semibold">{m.not_found_title()}</h1>
+      <p className="text-muted-foreground">{m.not_found_body()}</p>
+      <a className="hover:text-primary underline underline-offset-4" href="/">
+        {m.not_found_home()}
+      </a>
+    </section>
+  );
+}
