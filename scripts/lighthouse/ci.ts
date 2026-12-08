@@ -73,10 +73,13 @@ async function main(): Promise<void> {
   const jobs = Array.from({ length: Number(runCount) }, (_, index) =>
     pages.map((page) => ({ page, index })),
   ).flat();
+  const measure = (page: string) =>
+    lighthouse(new URL(page, base).href, "mobile", ["--ignore-certificate-errors"]);
+  // The runner's first Chrome start reads Chrome and its fonts from a cold disk, which slows
+  // that run alone; a run that is thrown away takes that hit.
+  await measure(pages[0] ?? "/");
   const runs = await inSequence(jobs, async ({ page, index }): Promise<Run> => {
-    const report = await lighthouse(new URL(page, base).href, "mobile", [
-      "--ignore-certificate-errors",
-    ]);
+    const report = await measure(page);
     writeFileSync(join(out, fileName(page, index)), JSON.stringify(report));
     console.log(`${page} run ${index + 1}: ${performance(report)}`);
     return { page, index, report };
