@@ -1,0 +1,35 @@
+{
+  "title": "Safari Tarangire, Serengeti i Ngorongoro, 5 dni",
+  "summary": "Pięciodniowe safari przez Tarangire National Park, dwa dni w Serengeti z szansą na zobaczenie wielkiej migracji i krater Ngorongoro.",
+  "overview": "To safari zaczyna się w Tarangire National Park, słynącym z baobabów i słoni. Stamtąd przez wyżyny Ngorongoro jedziemy do okolic Seronery w środkowym Serengeti i spędzamy cały dzień na safari, z szansą na zobaczenie wielkiej migracji, zależnie od pory roku.\n\nPo ostatnim poranku w Serengeti jedziemy do Ngorongoro Conservation Area. Ostatniego dnia zjeżdżamy do krateru Ngorongoro, gdzie przy odrobinie szczęścia można w kilka godzin zobaczyć całą Wielką Piątkę.",
+  "days": {
+    "1": {
+      "title": "Przylot i odbiór z lotniska",
+      "text": "Nasz kierowca odbiera Państwa z lotniska i zawozi do lodge’a. Tam przekazujemy wszystkie potrzebne informacje o wyprawie, a potem jest kolacja i nocleg.",
+      "stay": "Moshi lub Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "Odbieramy Państwa z hotelu w Moshi lub Arushy o 7:00 i jedziemy do Tarangire National Park na pierwsze safari. Park słynie z baobabów, dużych ssaków i wielu gatunków ptaków, a także z jednego z największych skupisk słoni w kraju. Po safari jedziemy na nocleg na pole namiotowe lub do lodge’a."
+    },
+    "3": {
+      "title": "Tarangire – Serengeti",
+      "text": "Po śniadaniu jedziemy w stronę Serengeti National Park, przez zielone farmy na wyżynach wokół Karatu i Ngorongoro Conservation Area. Zostawiając wyżyny za sobą, zjeżdżamy do Serengeti, którego bezkresne równiny ciągną się po horyzont.\n\nKierujemy się w okolice Seronery w środku parku, jednego z najbogatszych siedlisk zwierząt. Rzeka Seronera jest cennym źródłem wody, dlatego przyciąga większość gatunków Serengeti. Docieramy na lunch, po południu ruszamy na safari, a potem jedziemy na nocleg na pole namiotowe lub do lodge’a.",
+      "stay": "Środkowe Serengeti"
+    },
+    "4": {
+      "title": "Cały dzień w Serengeti",
+      "text": "Po śniadaniu spędzamy cały dzień na safari w Serengeti National Park, z lunchem piknikowym po drodze. Zależnie od pory roku można zobaczyć wielką migrację: setki tysięcy gnu, zebr i gazel Thomsona.\n\nW czasie krótkich deszczów w październiku i listopadzie stada zwykle przechodzą z kenijskiego Maasai Mara przez północno-zachodnie Serengeti na równiny na południu. Po długich deszczach w kwietniu, maju i czerwcu powoli wracają przez zachodnie i północno-zachodnie Serengeti. Opady są różne, więc termin i trasa mogą się zmieniać z roku na rok.\n\nPrzewodnik zrobi wszystko, by znaleźć zwierzęta i najlepsze miejsce do ich obserwacji. Migracja przyciąga też drapieżniki, więc przy odrobinie szczęścia można zobaczyć polowanie.",
+      "stay": "Środkowe Serengeti"
+    },
+    "5": {
+      "title": "Serengeti – Ngorongoro",
+      "text": "Świt to dobra pora na obserwację zwierząt, więc wstajemy wcześnie na poranne safari. Na śniadanie wracamy do obozu, a potem ruszamy na kolejne safari. W okolicy Seronery gnu i zebry często pasą się blisko lwów i innych drapieżników, takich jak lamparty i gepardy. Po lunchu piknikowym jedziemy dalej na nocleg w Ngorongoro Conservation Area.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "6": {
+      "title": "Krater Ngorongoro i powrót do Moshi",
+      "text": "Po wczesnym śniadaniu zjeżdżamy stromą, wąską drogą do krateru. Zbocza są zalesione, ale wkrótce krajobraz otwiera się w sawannę. Przy odrobinie szczęścia w kilka godzin można zobaczyć całą Wielką Piątkę (lwa, słonia, bawoła, nosorożca i lamparta). Powinny się też pokazać guźce, gnu, zebry, hipopotamy i niektóre z ponad 500 gatunków ptaków żyjących w okolicy. Po porannym safari i lunchu piknikowym wcześnie po południu opuszczamy krater i wracamy do Moshi lub Arushy, gdzie docieramy wczesnym wieczorem."
+    }
+  }
+}

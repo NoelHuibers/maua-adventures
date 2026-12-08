@@ -1,0 +1,36 @@
+{
+  "title": "Safari śladem migracji w Serengeti, 6 dni",
+  "summary": "Sześciodniowe safari pod namiotami z Arushy przez Tarangire, Lake Manyara, Serengeti i krater Ngorongoro, zakończone na Kilimanjaro Airport.",
+  "overview": "To safari zaczyna się w Arushy i w sześć dni obejmuje cztery parki, z noclegami na polach namiotowych po drodze. Na początek Tarangire National Park i Lake Manyara National Park, do których jedzie się z Twiga Campsite.\n\nPotem przez krawędź krateru Ngorongoro jedziemy do Serengeti na dwa dni safari, z opcjonalnym postojem w Olduvai Gorge w drodze powrotnej. Ostatni dzień spędzamy na dnie krateru Ngorongoro, a potem jedziemy do Arushy i na Kilimanjaro Airport.",
+  "days": {
+    "1": {
+      "title": "Arusha – Tarangire National Park",
+      "text": "Odbieramy Państwa z hotelu w Arushy o umówionej porze i jedziemy do Tarangire National Park (2850 km²) na całodniowe safari. W porze suchej stada liczące do 300 słoni kopią w wyschniętym korycie rzeki w poszukiwaniu wody, a wędrujące gnu, zebry, bawoły, impale, gazele, bawolce i elandy tłoczą się wokół kurczących się rozlewisk. To największe skupisko dzikich zwierząt poza ekosystemem Serengeti i jedyne miejsce w Tanzanii, gdzie regularnie widuje się antylopy suchych terenów, takie jak oryks pędzloucha i długoszyja gerenuk.\n\nZapaleni obserwatorzy ptaków mogą wypatrywać hałaśliwych stad barwnych nierozłączek czarnogłowych, a także skromniej ubarwionych wikłaczy rdzawosternych i szpaków popielatych. Wszystkie te gatunki to endemity suchej sawanny środkowo-północnej Tanzanii.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "Po śniadaniu jedziemy do Lake Manyara National Park (330 km²) u stóp Wielkiego Rowu Afrykańskiego na całodniowe safari. Park ciągnie się przez 50 km u podnóża rdzawej krawędzi rowu, wysokiej na 600 m. Ernest Hemingway pisał o nim: „najpiękniejsze, co widziałem w Afryce”.\n\nOd bramy wjazdowej droga wije się przez bujny las zasilany wodami gruntowymi, gdzie przy drodze wylegują się stada pawianów, koczkodany diademowe skaczą między starymi mahoniowcami, buszboki ostrożnie przemykają w cieniu, a w koronach drzew nawołują się duże dzioborożce. Manyara to dobry wstęp do poznawania ptaków Tanzanii.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite – Serengeti",
+      "text": "Po śniadaniu jedziemy przez krawędź krateru Ngorongoro do Serengeti National Park (14 763 km²) na safari. Najstarszy i najpopularniejszy park narodowy Tanzanii jest na liście światowego dziedzictwa UNESCO i słynie z corocznej migracji, gdy ponad 200 000 zebr i 300 000 gazel Thomsona dołącza do gnu w poszukiwaniu świeżych pastwisk.\n\nNawet gdy migracja jest mniej widoczna, Serengeti daje jedne z najlepszych w Afryce okazji do obserwacji zwierząt. Stada lwów polują na liczne zwierzęta pasące się na równinach, lamparty odpoczywają na akacjach wzdłuż rzeki Seronera, a na południowo-wschodnich równinach poluje wiele gepardów.",
+      "stay": "Seronera lub Lobo Campsite"
+    },
+    "4": {
+      "title": "Cały dzień w Serengeti",
+      "text": "Zaczynamy bardzo wczesnym safari, a śniadanie jemy na polu namiotowym około 9:00. Potem kontynuujemy safari rano i po południu w Serengeti. Równie mocno jak zwierzęta zapada w pamięć poczucie przestrzeni: równiny ciągną się przez spaloną słońcem sawannę aż po złoty horyzont.\n\nPo deszczach trawa zmienia się w zielony dywan usiany dzikimi kwiatami. Są też zalesione wzgórza, wysokie kopce termitów, rzeki obrośnięte figowcami i lasy akacjowe. Serengeti jest tak wielkie, że można być jedynymi obserwatorami, gdy stado lwów planuje kolejne polowanie.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti – krawędź krateru Ngorongoro",
+      "text": "Wstajemy wcześnie na poranne safari, na późne śniadanie wracamy na pole namiotowe, a potem obserwujemy zwierzęta w drodze na krawędź krateru Ngorongoro, gdzie nocujemy.\n\nPo drodze można zatrzymać się w Olduvai Gorge (opcjonalnie), gdzie Louis i Mary Leakey prowadzili pionierskie wykopaliska. W latach 60. XX wieku znaleziono tu jedne z najwcześniejszych archeologicznych śladów ewolucji człowieka, a znaleziska przedstawia niewielkie muzeum. Jeśli starczy czasu, można też zobaczyć Shifting Sands, czyli wędrującą wydmę.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Krater Ngorongoro – Arusha",
+      "text": "Po śniadaniu jedziemy do krateru Ngorongoro (19,2 km średnicy, 610 m głębokości, 304 km²) i zjeżdżamy na jego dno na safari. Krater często nazywa się „afrykańskim ogrodem Eden”. Jego trawiaste równiny, źródła słodkiej wody i duże jezioro sodowe dają życie zarówno drapieżnikom, jak i ich ofiarom.\n\nW kraterze żyje cała Wielka Piątka (nosorożec, lew, lampart, bawół i słoń) oraz wiele innych ssaków. Z ptaków można zobaczyć flamingi na jeziorze sodowym, gęsi, bociany i sępy. Po safari wracamy asfaltową drogą do Arushy i przed 17:00 odwozimy Państwa na Kilimanjaro Airport na lot do domu lub na Zanzibar."
+    }
+  }
+}

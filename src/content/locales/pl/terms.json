@@ -1,0 +1,22 @@
+{
+  "title": "Regulamin",
+  "summary": "Jak działają rezerwacja, płatność i anulowanie podróży z Maua Adventures.",
+  "sections": [
+    {
+      "title": "Rezerwacja i płatność",
+      "text": "Niniejsze warunki obowiązują przy rezerwacji podróży u nas.\n\nPlan podróży ustalamy wspólnie z Państwem. Po uzgodnieniu przesyłamy dane do przelewu (rachunek w dolarach amerykańskich w Exim Bank w Tanzanii). Prosimy o wpłatę 10% kosztów w ciągu dwóch tygodni od rezerwacji. Resztę płaci się na miejscu po przyjeździe."
+    },
+    {
+      "title": "Zasady anulowania",
+      "text": "Plany mogą się zmienić i może zajść potrzeba odwołania podróży. Ponieważ przed rozpoczęciem podróży negocjujemy dobre warunki, obowiązują następujące zasady anulowania:\n\n- Anulowanie w dowolnym momencie po uzgodnieniu, ale ponad sześć tygodni przed datą rozpoczęcia podróży: zwrot 75% całkowitej ceny\n- Anulowanie w ciągu sześciu tygodni, ale ponad tydzień przed datą rozpoczęcia podróży: zwrot 50% całkowitej ceny\n- Anulowanie w ciągu tygodnia, ale ponad dobę (24 godziny) przed datą rozpoczęcia podróży: zwrot 25% całkowitej ceny\n- Anulowanie w ciągu 24 godzin przed zarezerwowaną podróżą: brak zwrotu\n\nZalecamy wykupienie ubezpieczenia podróżnego z dobrą ochroną na wypadek rezygnacji, aby uniknąć wysokich kosztów, jeśli trzeba będzie odwołać podróż."
+    },
+    {
+      "title": "Pogoda",
+      "text": "Nie ponosimy odpowiedzialności za złe warunki pogodowe."
+    },
+    {
+      "title": "Nieprzewidziane zmiany opłat parkowych i podatków państwowych",
+      "text": "Rząd Tanzanii może z różnych powodów zmienić opłaty parkowe lub podatki. Takie zmiany nie są wliczone w cenę safari i nie mamy na nie wpływu. Jeśli do nich dojdzie, musimy obciążyć nimi Państwa, choć wiemy, że to niedogodność."
+    }
+  ]
+}

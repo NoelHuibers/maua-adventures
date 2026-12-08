@@ -1,0 +1,43 @@
+{
+  "title": "O nas",
+  "summary": "Maua Adventures to lokalne biuro podróży z siedzibą w Moshi, u stóp Kilimanjaro. Organizujemy wejścia na szczyty, trekkingi, safari i wypoczynek na plaży.",
+  "text": "Spółka Maua Adventures Limited została zarejestrowana 23 listopada 2016 roku na podstawie CAP 212 Zjednoczonej Republiki Tanzanii pod numerem 131414. Jesteśmy odpowiedzialnym biurem podróży z siedzibą w Moshi, niewielkim mieście na zboczach Kilimanjaro. Jako lokalni przewodnicy organizujemy wejścia na Kilimanjaro, trekkingi na Mount Meru i Ol Doinyo Lengai, safari, wypoczynek na plaży oraz programy turystyki kulturowej w Tanzanii. Maua to w języku suahili „kwiat”.\n\nOsobom, które chcą wesprzeć lokalną społeczność, pomożemy nawiązać kontakt z właściwymi ludźmi. Wystarczy napisać, co Państwa interesuje.\n\nTanzania to dzikie zwierzęta, ptaki i piaszczyste plaże, a także noclegi każdego rodzaju i w każdym stylu. Niektóre obozy i lodge same w sobie są warte podróży i są niemal tak ciekawe jak otaczająca je przyroda.\n\nProgram układamy według Państwa pomysłów i życzeń, dlatego prosimy się nimi z nami podzielić.\n\nNie odwracamy wzroku od problemów, z którymi mierzy się Tanzania. Staramy się być częścią rozwiązania i w codziennej pracy szukamy nowych sposobów, by sobie z nimi radzić.\n\nJesteśmy na tyle mali, by zadbać o każdego osobiście, i na tyle duzi, by utrzymać konkurencyjne ceny.\n\nNasze samochody safari mają do 7 miejsc, ale średnio jedzie w nich tylko 5 osób, więc jest sporo przestrzeni. Podnoszony dach pozwala wstać i rozglądać się na 360°, a limitów kilometrów nie ma: jedziemy tam, gdzie są zwierzęta.\n\nOd obozów na plaży po lodge na safari – wybraliśmy luksusowe noclegi, pięciogwiazdkowe hotele butikowe i inne miejsca pobytu w Tanzanii. Jeśli chcą Państwo dowiedzieć się więcej o którymś z nich, prosimy o telefon. Można nas też znaleźć w serwisie [SafariBookings](https://www.safaribookings.com/).\n\nNasi kierowcy-przewodnicy mają średnio 7 lat doświadczenia. Wszyscy są miejscowymi Tanzańczykami, płynnie mówią po angielsku, francusku i hiszpańsku, a większość ma zaawansowane certyfikaty przyrodnicze uznanych szkół przyrodniczych. Starannie wybieramy, kogo zatrudniamy i z kim zostajemy na dłużej, a nasi przewodnicy znają się na rzeczy i ciężko pracują.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Dyrektor zarządzający",
+      "bio": "Jackson jest właścicielem Maua Adventures. Ma ponad siedem lat doświadczenia na Kilimanjaro, Mount Meru i Ol Doinyo Lengai oraz w organizowaniu safari i wypoczynku na plaży. Zaczynał jako tragarz, potem został kierownikiem obozu, a następnie zawodowym przewodnikiem i od tego czasu poprowadził na szczyt wielu wspinaczy."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Sekretariat i rezerwacje",
+      "bio": "Lilian jest bystra i szybko się uczy. Zajmuje się wszystkimi rezerwacjami lotów, hoteli i lodge’ów i zawsze załatwia sprawy na czas."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Przewodnik safari",
+      "bio": "Chrispin zapada gościom w pamięć dzięki poczuciu humoru, błyskotliwości i opowieściom. Kocha busz i troskliwie opiekuje się swoimi gośćmi."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Przewodnik górski",
+      "bio": "Justine jest starszym przewodnikiem z 8-letnim doświadczeniem i ukończył kilka kursów dotyczących choroby wysokościowej. Poprowadził wiele trudnych wejść, wszystkie zakończone sukcesem."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Przewodnik górski",
+      "bio": "Fadhir jest starszym przewodnikiem z 12-letnim doświadczeniem i ukończył kilka kursów dotyczących choroby wysokościowej. Prowadził wejścia przy bardzo trudnej pogodzie i zejścia do krateru, wszystkie zakończone sukcesem."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Przewodnik safari",
+      "bio": ""
+    }
+  ]
+}

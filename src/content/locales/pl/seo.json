@@ -57,7 +57,7 @@
   },
   "/kilimanjaro/preparation": {
     "title": "Przygotowanie do wejścia na Kilimanjaro",
-    "description": "Zaplanuj wejście: najlepsze miesiące, wybór szlaku, ile dni potrzeba i jak trenować w miesiącach przed wyjazdem."
+    "description": "Planowanie wejścia: najlepsze miesiące, wybór szlaku, ile dni potrzeba i jak trenować w miesiącach przed wyjazdem."
   },
   "/kilimanjaro/preparation/when-to-climb": {
     "title": "Kiedy wejść na Kilimanjaro",
@@ -65,7 +65,7 @@
   },
   "/kilimanjaro/preparation/which-route": {
     "title": "Który szlak na Kilimanjaro wybrać",
-    "description": "Czym różnią się szlaki na Kilimanjaro: krajobraz, tłok, trudność i aklimatyzacja, oraz który pasuje do Twojego czasu i doświadczenia."
+    "description": "Czym różnią się szlaki na Kilimanjaro: krajobraz, tłok, trudność i aklimatyzacja, oraz który pasuje do dostępnego czasu i doświadczenia."
   },
   "/kilimanjaro/preparation/how-many-days": {
     "title": "Ile dni na Kilimanjaro",
@@ -73,7 +73,7 @@
   },
   "/kilimanjaro/preparation/physical-training": {
     "title": "Trening przed Kilimanjaro",
-    "description": "Chodzenie to najlepszy trening przed Kilimanjaro. Zacznij co najmniej dwa miesiące wcześniej, zwiększaj tempo powoli i rób długie trasy w swoich butach."
+    "description": "Chodzenie to najlepszy trening przed Kilimanjaro. Warto zacząć co najmniej dwa miesiące wcześniej i powoli wydłużać marsze we własnych butach."
   },
   "/kilimanjaro/join-a-group": {
     "title": "Wejście na Kilimanjaro w grupie",
@@ -129,7 +129,7 @@
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "Safari Lake Natron i Lake Manyara w 7 dni",
-    "description": "Siedem dni przez Tarangire, odludną Rift Valley nad Lake Natron, Serengeti, krater Ngorongoro i Lake Manyara National Park."
+    "description": "Siedem dni przez Tarangire, odludny Wielki Rów Afrykański nad Lake Natron, Serengeti, krater Ngorongoro i Lake Manyara National Park."
   },
   "/safaris/wildebeest-migration-8-days": {
     "title": "Migracja gnu: safari w 8 dni",
@@ -141,7 +141,7 @@
   },
   "/day-trips/materuni-waterfalls": {
     "title": "Wodospady Materuni: wycieczka z Moshi",
-    "description": "Wędrówka z przewodnikiem przez wioski Czaga, bananowce, kawę i las na niższych zboczach Kilimanjaro aż do wodospadów Materuni."
+    "description": "Wędrówka z przewodnikiem przez wioski ludu Czagga, bananowce, kawę i las na niższych zboczach Kilimanjaro aż do wodospadów Materuni."
   },
   "/day-trips/chemka-hot-springs": {
     "title": "Chemka Hot Springs: wycieczka z Moshi",
@@ -161,7 +161,7 @@
   },
   "/about": {
     "title": "O nas: Maua Adventures, biuro podróży w Moshi",
-    "description": "Maua Adventures to lokalne biuro podróży w Moshi, u stóp Kilimanjaro. Poznaj przewodników i zespół, który stoi za naszymi wyprawami."
+    "description": "Maua Adventures to lokalne biuro podróży w Moshi, u stóp Kilimanjaro. Przewodnicy i zespół, który stoi za naszymi wyprawami."
   },
   "/community": {
     "title": "Pomoc społeczna w Moshi",
@@ -177,7 +177,7 @@
   },
   "/contact": {
     "title": "Kontakt z Maua Adventures w Moshi",
-    "description": "Napisz do Maua Adventures przez WhatsApp lub e-mail, aby zaplanować wejście, trekking lub safari. Nasze biuro jest w Shanti Town w Moshi."
+    "description": "Wystarczy napisać do Maua Adventures przez WhatsApp lub e-mail, aby zaplanować wejście, trekking lub safari. Nasze biuro jest w Shanti Town w Moshi."
   },
   "/impressum": {
     "title": "Nota prawna",
@@ -185,6 +185,6 @@
   },
   "/datenschutz": {
     "title": "Prywatność",
-    "description": "Jakie dane przetwarza strona Maua Adventures, w jakim celu i jak długo, oraz jakie masz prawa według RODO, po niemiecku i angielsku."
+    "description": "Jakie dane przetwarza strona Maua Adventures, w jakim celu i jak długo, oraz jakie prawa przysługują według RODO, po niemiecku i angielsku."
   }
 }

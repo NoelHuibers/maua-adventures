@@ -1,0 +1,21 @@
+{
+  "title": "Safari Tarangire i Ngorongoro, 2 dni",
+  "summary": "Krótkie safari z Moshi lub Arushy z półdniowym safari w Tarangire National Park i pół dnia na dnie krateru Ngorongoro.",
+  "overview": "To krótkie safari mieści dwa parki w dwóch dniach. Po nocy przylotu jedziemy do Tarangire National Park na półdniowe safari i nocujemy w Mto wa Mbu lub Karatu.\n\nNastępnego ranka zatrzymujemy się na krawędzi krateru Ngorongoro, a potem zjeżdżamy na dno krateru na półdniowe safari, z dużą szansą na zobaczenie nosorożców i lwów, i wracamy do Moshi.",
+  "days": {
+    "1": {
+      "title": "Przylot i odbiór z lotniska",
+      "text": "Nasz kierowca odbiera Państwa z lotniska i zawozi do lodge’a. Tam przekazujemy wszystkie potrzebne informacje o wyprawie, a potem jest kolacja i nocleg.",
+      "stay": "Moshi lub Arusha"
+    },
+    "2": {
+      "title": "Moshi lub Arusha – Tarangire National Park",
+      "text": "Po wczesnym śniadaniu jedziemy z Moshi lub Arushy do Tarangire National Park. Wiele zwierząt gromadzi się przy stałej wodzie rzeki Tarangire. W parku czeka półdniowe safari i lunch piknikowy, a późnym popołudniem jedziemy dalej do obozu w Mto wa Mbu lub Karatu na kolację i nocleg.",
+      "stay": "Mto wa Mbu lub Karatu"
+    },
+    "3": {
+      "title": "Krater Ngorongoro i powrót do Moshi",
+      "text": "Po wczesnym śniadaniu jedziemy z Mto wa Mbu lub Karatu przez Ngorongoro Conservation Area. Zatrzymujemy się na krawędzi krateru, by podziwiać widok, a potem zjeżdżamy na dno krateru na półdniowe safari.\n\nNgorongoro to jedno z niewielu miejsc na świecie, gdzie można zobaczyć rzadkie nosorożce, a także stada lwów, w tym lwy z czarną grzywą. Prawdopodobnie zobaczą Państwo też wiele innych zwierząt i ptaków, takich jak lamparty, hipopotamy, flamingi, antylopy i małe ssaki. Po lunchu wracamy do Moshi."
+    }
+  }
+}

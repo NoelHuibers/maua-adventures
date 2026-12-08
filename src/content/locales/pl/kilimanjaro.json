@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaro to najwyższa góra Afryki, mierząca 5895 m. Na szczyt prowadzi kilka szlaków, a każdy ma własny start, krajobrazy i liczbę dni. Każde wejście zaczyna się i kończy w Moshi, z noclegiem w hotelu przed wyjściem w góry i po powrocie. Poniżej można porównać szlaki, a potem otworzyć wybrany, by zobaczyć pełny program dzień po dniu.",
+  "arrival": "Ktoś z Maua Adventures odbiera Państwa z Kilimanjaro International Airport (JRO) i zawozi do hotelu w Moshi. Przewodnik omawia wejście i sprawdza sprzęt, by mieć pewność, że jest wszystko, czego trzeba na górze. Tego dnia można wypożyczyć to, czego brakuje.",
+  "departure": "Ten dzień jest wolny – na odpoczynek po wejściu przed lotem do domu. Zależnie od godziny lotu można przed wyjazdem na lotnisko pozwiedzać Moshi i kupić pamiątki.\n\nKto chce zobaczyć więcej Tanzanii, może dodać safari lub pobyt na Zanzibarze.",
+  "inclusions": [
+    "Prywatne transfery między Kilimanjaro International Airport a miejscem noclegu w Moshi",
+    "2 noclegi w Moshi",
+    "Transport do bramy parku i z powrotem",
+    "Opłaty za wstęp do parku",
+    "Opłaty campingowe",
+    "Opłaty ratownicze Team Kilimanjaro",
+    "18% VAT od opłat i usług turystycznych",
+    "Czterosezonowe namioty górskie",
+    "Dwuwarstwowe karimaty",
+    "3 ciepłe posiłki dziennie na górze",
+    "Wystarczająca ilość uzdatnionej i przefiltrowanej wody pitnej na całe wejście",
+    "Ciepła woda do mycia",
+    "Uczciwe wynagrodzenie dla ekipy górskiej, zgodnie ze stawkami zatwierdzonymi przez Kilimanjaro National Park Authority (KINAPA) i Kilimanjaro Association of Tour Operators (KIATO)",
+    "Podatki państwowe",
+    "Przenośne butle z tlenem i pulsoksymetr",
+    "Apteczka pierwszej pomocy"
+  ],
+  "exclusions": [
+    "Lunche, kolacje i napoje w hotelu przed wejściem i po nim",
+    "Ubezpieczenie podróżne",
+    "Przenośna toaleta ze spłuczką i namiotem toaletowym (dodatkowo 70 USD za cały trekking)",
+    "Loty",
+    "Pranie (możliwe w hotelu)",
+    "Rzeczy osobiste i kosmetyki",
+    "Napiwki dla przewodników, tragarzy i kucharza"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Od zachodu, przez Londorossi Gate",
+      "difficulty": "Spokojny i malowniczy, ze stopniową aklimatyzacją",
+      "success": "Wysoka skuteczność wejść na szczyt; 8 dni jest lepsze dla aklimatyzacji"
+    },
+    "machame": {
+      "approach": "Od południowego zachodu, przez Machame Gate",
+      "difficulty": "Trudniejszy niż Marangu: bardziej strome ścieżki i dłuższe dni",
+      "success": "Jedna z najwyższych skuteczności dzięki profilowi „wchodź wysoko, śpij nisko”"
+    },
+    "marangu": {
+      "approach": "Od południowego wschodu, przez Marangu Gate",
+      "difficulty": "Nie tak łatwy, jak głosi opinia; jedyny szlak ze schroniskami",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Od zachodu, ze startem wysoko na płaskowyżu Shira, na około 3600 m",
+      "difficulty": "Niezalecany bez doświadczenia wysokogórskiego, bo zaczyna się wysoko",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Od północnego wschodu, blisko granicy z Kenią",
+      "difficulty": "Najłatwiejsze podejście na Uhuru Peak z noclegami w namiotach",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Od południa, przez Umbwe Gate",
+      "difficulty": "Najbardziej stromy i wymagający szlak; tylko dla wytrzymałych piechurów",
+      "success": "Niższa skuteczność, bo szybkie podejście zostawia mało czasu na aklimatyzację"
+    },
+    "northern-circuit": {
+      "approach": "Od zachodu, przez Londorossi Gate, a potem dookoła północnych zboczy",
+      "difficulty": "Średni; długi, ale z największą ilością czasu na aklimatyzację",
+      "success": "Najlepsza aklimatyzacja i najwyższa skuteczność wejść na szczyt"
+    }
+  },
+  "hotelNote": "Mniejszy budżet? Można poprosić o tańsze noclegi albo o pakiet bez noclegów.",
+  "tipping": "Kilimanjaro Porters Assistance Project publikuje zalecenia dotyczące napiwków dla przewodników, tragarzy i kucharzy.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

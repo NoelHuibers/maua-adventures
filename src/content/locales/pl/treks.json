@@ -1,0 +1,15 @@
+{
+  "intro": "Kilimanjaro to nie jedyna góra, na którą można z nami wejść. Można zdobyć Mount Meru, drugą najwyższą górę Tanzanii, wspiąć się na czynny wulkan Ol Doinyo Lengai nad Lake Natron albo wybrać się na piesze wędrówki po Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru ma 4566 m wysokości i jest drugą najwyższą górą Tanzanii oraz piątą w Afryce. Około 250 000 lat temu potężna erupcja wulkaniczna zmiotła jej wschodnie zbocze i zostawiła widoczny dziś krater w kształcie podkowy. Oprócz widoków i zmieniającej się roślinności trekking jest też pieszym safari.\n\nPo drodze można zobaczyć żyrafy, bawoły, pawiany, słonie, antylopy i gerezy. Gdy gęsty las deszczowy ustępuje wrzosowiskom, a w końcu pustyni wysokogórskiej, zwierząt jest coraz mniej, a na pierwszy plan wysuwa się krajobraz. Przez cały trekking idzie z Państwem uzbrojony strażnik parku."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai znaczy w języku Masajów „Góra Boga”. Szczyt tego stratowulkanu leży 2962 m n.p.m. i zagląda prosto do krateru jedynego oficjalnie uznanego czynnego wulkanu Tanzanii, a zarazem jedynego wulkanu karbonatytowego na świecie. Erupcje odnotowuje się od 1883 roku. Największa z nich zostawiła popiół w odległości 100 km, w Loliondo przy granicy z Kenią na północnym zachodzie.\n\nGóra leży w północnej Tanzanii, tuż na południe od Lake Natron w Wielkim Rowie Afrykańskim. To serce ziemi Masajów, którzy uważają górę za świętą. Ze szczytu widać na północy gorące, nagie solniska Lake Natron. Na południu leżą Crater Highlands i Ngorongoro Conservation Area, na wschodzie Kilimanjaro, a na zachodzie zalesiona krawędź Wielkiego Rowu Afrykańskiego."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "Ngorongoro Conservation Area w północnej Tanzanii jest na liście światowego dziedzictwa UNESCO i należy do ekosystemu Serengeti; są tu trawiaste równiny, jeziora kraterowe i wulkaniczne szczyty. Oprócz dnia na safari w kraterze Ngorongoro można wejść na wulkan Olmoti, zejść do jeziora w kraterze Empakaai, gdzie gromadzą się flamingi, lub odwiedzić wioskę i poznać kulturę Masajów."
+  }
+}
