@@ -266,5 +266,6 @@
   "footer_registration": "Empresa registrada na Tanzânia, nº {number}",
   "footer_phone": "Telefone",
   "footer_links": "Explorar",
-  "footer_follow": "Siga-nos"
+  "footer_follow": "Siga-nos",
+  "climb_route_name": "Rota {name}"
 }

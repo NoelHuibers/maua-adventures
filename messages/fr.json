@@ -266,5 +266,6 @@
   "footer_registration": "Société immatriculée en Tanzanie, n° {number}",
   "footer_phone": "Téléphone",
   "footer_links": "Découvrir",
-  "footer_follow": "Suivez-nous"
+  "footer_follow": "Suivez-nous",
+  "climb_route_name": "Voie {name}"
 }

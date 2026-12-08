@@ -266,5 +266,6 @@
   "footer_registration": "Empresa registrada en Tanzania, n.º {number}",
   "footer_phone": "Teléfono",
   "footer_links": "Explorar",
-  "footer_follow": "Síganos"
+  "footer_follow": "Síganos",
+  "climb_route_name": "Ruta {name}"
 }

@@ -266,5 +266,6 @@
   "footer_registration": "坦尚尼亞登記編號：{number}",
   "footer_phone": "電話",
   "footer_links": "探索",
-  "footer_follow": "追蹤我們"
+  "footer_follow": "追蹤我們",
+  "climb_route_name": "{name}路線"
 }

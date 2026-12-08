@@ -266,5 +266,6 @@
   "footer_registration": "タンザニア登録番号：{number}",
   "footer_phone": "電話",
   "footer_links": "コンテンツ",
-  "footer_follow": "SNSでフォロー"
+  "footer_follow": "SNSでフォロー",
+  "climb_route_name": "{name}ルート"
 }

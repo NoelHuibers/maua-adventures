@@ -266,5 +266,6 @@
   "footer_registration": "तंज़ानिया में पंजीकृत, संख्या {number}",
   "footer_phone": "फ़ोन",
   "footer_links": "एक्सप्लोर करें",
-  "footer_follow": "हमें फ़ॉलो करें"
+  "footer_follow": "हमें फ़ॉलो करें",
+  "climb_route_name": "{name} रूट"
 }

@@ -266,5 +266,6 @@
   "footer_registration": "Terdaftar di Tanzania, No. {number}",
   "footer_phone": "Telepon",
   "footer_links": "Jelajahi",
-  "footer_follow": "Ikuti kami"
+  "footer_follow": "Ikuti kami",
+  "climb_route_name": "Rute {name}"
 }

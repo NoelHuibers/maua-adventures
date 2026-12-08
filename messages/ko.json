@@ -266,5 +266,6 @@
   "footer_registration": "탄자니아 등록 번호 {number}",
   "footer_phone": "전화",
   "footer_links": "둘러보기",
-  "footer_follow": "SNS 팔로우"
+  "footer_follow": "SNS 팔로우",
+  "climb_route_name": "{name} 루트"
 }

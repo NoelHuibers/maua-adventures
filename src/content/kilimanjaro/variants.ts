@@ -10,15 +10,20 @@ import {
   viaSummit,
 } from "./days.ts";
 
-/** The seven Kilimanjaro routes Maua sells, by the `routeSlug` of `public/terrain/routes.json`. */
+/**
+ * The seven Kilimanjaro routes Maua sells, by the `routeSlug` of `public/terrain/routes.json`.
+ * `name` is the English name (social images, enquiries); pages show `routeName`, which puts
+ * `short` into the word for "route" of the page's language.
+ */
 export const climbRoutes = {
-  lemosho: { name: "Lemosho Route", sleep: "tent" },
-  machame: { name: "Machame Route", sleep: "tent" },
-  marangu: { name: "Marangu Route", sleep: "hut" },
-  shira: { name: "Shira Route", sleep: "tent" },
-  rongai: { name: "Rongai Route", sleep: "tent" },
-  umbwe: { name: "Umbwe Route", sleep: "tent" },
-  "northern-circuit": { name: "Northern Circuit", sleep: "tent" },
+  lemosho: { name: "Lemosho Route", short: "Lemosho", sleep: "tent" },
+  machame: { name: "Machame Route", short: "Machame", sleep: "tent" },
+  marangu: { name: "Marangu Route", short: "Marangu", sleep: "hut" },
+  shira: { name: "Shira Route", short: "Shira", sleep: "tent" },
+  rongai: { name: "Rongai Route", short: "Rongai", sleep: "tent" },
+  umbwe: { name: "Umbwe Route", short: "Umbwe", sleep: "tent" },
+  /** A name on its own, the same in every language (docs/glossary.md). */
+  "northern-circuit": { name: "Northern Circuit", short: null, sleep: "tent" },
 } as const;
 
 export type ClimbRouteId = keyof typeof climbRoutes;

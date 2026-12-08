@@ -266,5 +266,6 @@
   "footer_registration": "شركة مسجلة في تنزانيا، رقم {number}",
   "footer_phone": "الهاتف",
   "footer_links": "استكشفوا",
-  "footer_follow": "تابعونا"
+  "footer_follow": "تابعونا",
+  "climb_route_name": "مسار {name}"
 }

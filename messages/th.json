@@ -266,5 +266,6 @@
   "footer_registration": "จดทะเบียนในประเทศแทนซาเนีย เลขที่ {number}",
   "footer_phone": "โทรศัพท์",
   "footer_links": "สำรวจ",
-  "footer_follow": "ติดตามเรา"
+  "footer_follow": "ติดตามเรา",
+  "climb_route_name": "เส้นทาง {name}"
 }
