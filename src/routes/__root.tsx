@@ -4,8 +4,10 @@ import { type ReactNode, useId } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
 import { LanguageSuggestionSlot } from "#/features/language-suggestion/suggestion-slot.tsx";
+import { mergesScript } from "#/lib/class-merge.ts";
 import { type Design, designStateOf, useDesign } from "#/lib/design.ts";
 import { designFonts } from "#/lib/design-fonts.ts";
+import { intlWarmUpScript } from "#/lib/format.ts";
 import { textDirection } from "#/lib/locales.ts";
 import { catalogScript } from "#/lib/message-catalog.ts";
 import { pindoMasks } from "#/lib/pindo-masks.ts";
@@ -80,7 +82,7 @@ export const Route = createRootRoute({
       ...scriptFontLinks(),
     ],
     // Set data-theme before the first paint, so a dark page never flashes light.
-    scripts: [{ children: themeBootScript }],
+    scripts: [{ children: themeBootScript }, { children: intlWarmUpScript }],
   }),
   shellComponent: RootDocument,
   component: RootLayout,
@@ -112,10 +114,19 @@ function RootDocument({ children }: { readonly children: ReactNode }) {
       </head>
       <body>
         {children}
+        <ClassMerges />
         <Scripts />
       </body>
     </html>
   );
+}
+
+/**
+ * The page's class merges (see lib/class-merge.ts). A component of its own, after the content:
+ * it renders once the content has, so the merges are all made by then.
+ */
+function ClassMerges() {
+  return <ScriptOnce>{mergesScript()}</ScriptOnce>;
 }
 
 function RootLayout() {

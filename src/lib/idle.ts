@@ -29,7 +29,8 @@ export function afterLoadWhenIdle(task: () => void): () => void {
 /**
  * Imports a module once the page has loaded and the browser is idle, or right away after
  * `request()`. For controls whose full version can wait: the page renders a plain stand-in and
- * swaps in the module's component when it is there, so its code stays out of the first load.
+ * swaps in the module's component when the control is first used, so its code stays out of the
+ * first load.
  * `load` must be stable, e.g. defined at module level.
  */
 export function useIdleImport<T>(load: () => Promise<T>): readonly [T | undefined, () => void] {

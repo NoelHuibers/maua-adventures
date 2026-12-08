@@ -8,12 +8,13 @@ const loadSheet = () => import("./menu-sheet.tsx");
 
 /**
  * The menu at every width: a button at the header's end that opens a sheet with every page
- * (`menu-sheet.tsx`). The page first renders a stand-in button; the sheet's code loads once the
- * page is idle, or at the first press, which then opens it. The menu closes on navigation.
+ * (`menu-sheet.tsx`). The page renders a stand-in button until the first press, which opens the
+ * sheet; its code loads once the page is idle, or at that press. The menu closes on navigation.
  */
 export function MobileMenu() {
   const [open, setOpen] = useState(false);
   const [focused, setFocused] = useState(false);
+  const [pressed, setPressed] = useState(false);
   const [sheet, request] = useIdleImport(loadSheet);
   const path = useRouterState({ select: (state) => state.location.pathname });
   const search = useRouterState({ select: (state) => state.location.searchStr });
@@ -23,7 +24,7 @@ export function MobileMenu() {
     setShownPath(path);
     setOpen(false);
   }
-  if (sheet !== undefined) {
+  if (sheet !== undefined && pressed) {
     return (
       <sheet.MenuSheet
         focusTrigger={focused}
@@ -38,6 +39,7 @@ export function MobileMenu() {
       className={menuButtonClass(false)}
       onFocusChange={setFocused}
       onPress={() => {
+        setPressed(true);
         setOpen(true);
         request();
       }}
