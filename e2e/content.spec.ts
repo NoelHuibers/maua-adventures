@@ -52,7 +52,7 @@ it("a route page shows the facts, the altitude profile, every day and the prices
   page,
 }) => {
   await page.goto("/kilimanjaro/lemosho-8-days");
-  await expect(page).toHaveTitle("Lemosho Route, 8 days · Maua Adventures");
+  await expect(page).toHaveTitle("Lemosho Route 8 days: Kilimanjaro climb · Maua Adventures");
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(breadcrumbs.getByRole("link", { name: "Kilimanjaro" })).toHaveAttribute(
     "href",

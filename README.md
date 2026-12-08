@@ -16,6 +16,8 @@ prerendered in 20 languages and served from Vercel.
 - **No tracking**: no analytics, no cookies before a visitor picks a language, nothing loaded
   from other servers.
 - **Accessible**: every page is checked with axe (WCAG 2.1 AA) in the end-to-end tests.
+- **Findable**: titles, descriptions, hreflang, JSON-LD, a social image per page, robots.txt
+  and sitemap.xml, all written at build time ([docs/seo.md](docs/seo.md)).
 
 ## Stack
 
@@ -48,6 +50,7 @@ pnpm dev          # http://127.0.0.1:3230
 | `pnpm test` / `pnpm test:coverage` | Vitest (unit and UI projects)                                                           |
 | `pnpm test:e2e`                    | Playwright against a production build, desktop and phone                                |
 | `pnpm i18n`                        | Compile the Paraglide messages into `src/paraglide`                                     |
+| `pnpm lighthouse [url]`            | Lighthouse on eight pages, mobile and desktop, report in `docs/lighthouse/`             |
 
 ## Project structure
 
@@ -80,6 +83,11 @@ for coding agents are in [AGENTS.md](AGENTS.md).
    everything else.
 
 Any other Node host works too: `pnpm build && pnpm start`.
+
+The site lives at https://maua-adventures.vercel.app until mauaadventures.com points at Vercel
+(#14). Every absolute URL (canonicals, hreflang, sitemap, social images, JSON-LD) comes from
+`siteOrigin` in `src/lib/site.ts`; change it to `https://mauaadventures.com` in the same step.
+The rest of the switch is in [docs/seo.md](docs/seo.md).
 
 ## License
 

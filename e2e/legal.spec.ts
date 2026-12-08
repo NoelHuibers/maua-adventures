@@ -1,7 +1,9 @@
 import { expect, test as it } from "@playwright/test";
 import { expectNoA11yViolations, horizontalOverflow, waitForHydration } from "./helpers.ts";
 
-it("the footer links to both legal pages in the page's language", async ({ page }) => {
+it("the footer links to both legal pages in the page's language", async ({ page, context }) => {
+  // A German reader, so the language suggestion does not cover the footer on a phone.
+  await context.addCookies([{ name: "maua-locale", value: "de", url: "http://127.0.0.1" }]);
   await page.goto("/de");
   await waitForHydration(page);
   const footer = page.getByRole("contentinfo");

@@ -52,6 +52,12 @@ describe("titles and descriptions", () => {
     expect(descriptions.filter((d, index) => descriptions.indexOf(d) !== index)).toEqual([]);
   });
 
+  it("no title or description appears twice anywhere on the site", () => {
+    const all = locales.flatMap((locale) => Object.values(seoText(locale) ?? {}));
+    const texts = all.flatMap((meta) => [meta.title, meta.description]);
+    expect(texts.filter((text, index) => texts.indexOf(text) !== index)).toEqual([]);
+  });
+
   it("translates every page: no language copies the English text", () => {
     const english = seoText("en") ?? {};
     for (const locale of locales.filter((l) => l !== "en")) {

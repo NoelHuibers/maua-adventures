@@ -492,7 +492,8 @@ uppercase, 70 % opacity). Current language: `bg-primary text-primary-foreground`
 its locale, so screen readers pronounce the name in its own language.
 
 **No** flags (languages are not countries), **no** search field, **no** arrow-key navigation
-inside the list (Tab moves through the links), **no** "we detected your language" banner.
+inside the list (Tab moves through the links). The only hint about the browser's language is
+the small suggestion note described below; it never moves the visitor by itself.
 
 **Behaviour.**
 
@@ -505,18 +506,26 @@ inside the list (Tab moves through the links), **no** "we detected your language
 - The URL is the source of truth for the page's language: English has no prefix (`/`,
   `/kilimanjaro`), every other language has its code (`/de`, `/de/kilimanjaro`,
   `/zh-Hant/kilimanjaro`). `/en/...` redirects 301 to the unprefixed path.
-- Remembering the choice and first visits. Hashi: cookie `i18n_pref_locale` (session cookie,
-  "bis du den Browser schließt"); an unprefixed URL redirects to the remembered language; on a
-  first visit the server reads `Accept-Language`. Entwirren: Paraglide strategy
-  `["url", "baseLocale"]` for rendering, plus a server step (`languageStep` in
-  `src/server/auth/browser-language.ts`) that redirects only document requests to an
-  unprefixed page that come from outside the site (by `Sec-Fetch-Site`/`Referer`), to the
-  language in the cookie or else `Accept-Language`; the cookie (`entwirren-locale`, one year)
-  is set only when the visitor uses the switch; redirects are `private, no-store` with
-  `Vary: Accept-Language, Cookie, Sec-Fetch-Site, Referer`. Use Entwirren's approach with
-  cookie `maua-locale`; cookie lifetime (session as Hashi, one year as Entwirren) is a decision,
-  and the Datenschutz must name it either way. Crawlers send no `Accept-Language` and get
-  English.
+- Remembering the choice and first visits (decided in #11, following Google's
+  [guidance on locale-adaptive pages](https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages)
+  and [managing multi-regional sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)):
+  - **No redirect by `Accept-Language` or IP.** Googlebot crawls without `Accept-Language`
+    and mostly from the US; redirecting by the browser's language hides pages from it and
+    from anyone who opened a link on purpose. Every URL answers with its own language.
+  - **The cookie still redirects.** `maua-locale` (one year) is set only when the visitor
+    picks a language: in the switch, or in the suggestion note below. A document request to
+    an unprefixed page that comes from outside the site goes to that language
+    (`src/server/locale-redirect.ts`, and the cookie route in `src/build/vercel-routes.ts`),
+    `private, no-store`, `Vary: Cookie, Sec-Fetch-Site, Referer`. Crawlers send no cookie.
+  - **Suggestion note.** `src/features/language-suggestion/`. When no language has been
+    picked (no cookie) and the first of `navigator.languages` that we have differs from the
+    page's language, a note at the bottom of the screen offers the same page in that
+    language, written in it ("Diese Seite gibt es auch auf Deutsch. Auf Deutsch wechseln").
+    It is decided after the `load` event and an idle callback and its code is a separate
+    chunk, so it never competes with the LCP; it is `position: fixed`, so nothing moves. The
+    link sets the cookie and goes; the close button sets the cookie to the page's language,
+    so the note does not come back. It is an `<aside>` labelled by its text, with a 44 px
+    close button, and takes no focus.
 - RTL: Arabic is the only RTL locale. `<html lang={locale} dir={locale === "ar" ? "rtl" :
   "ltr"}>` in `__root.tsx` (Hashi sets `<html lang dir>` for every page). Use logical
   utilities only (`ms-`/`me-`, `ps-`/`pe-`, `start-`/`end-`, `text-start`); mirror directional
@@ -615,28 +624,41 @@ From Hashi (`src/seo.rs`, `docs/seo.md`) and Entwirren (`src/site/page-head.ts`,
 - **One URL per page and language.** English unprefixed, others `/<code>/…`. No trailing
   slash (`/de/` and `/kilimanjaro/` redirect 301 to `/de`, `/kilimanjaro`), `/en/…` redirects
   301 to the unprefixed URL (Hashi's audit fixed both).
-- **Head per page** through one helper, `pageHead({ path, title, description,
-  structuredData })` in `src/lib/seo.ts`, used in every route's `head()` (Entwirren
-  `publicPageHead`): title, description, canonical (self, absolute), `alternate` for all 20
-  locales plus `x-default` (the English URL), `og:type`, `og:site_name`, `og:title`,
-  `og:description`, `og:url`, `og:locale` and an `og:locale:alternate` for each other locale
-  (table above), `og:image` 1200×630 with type, size and alt, `twitter:card
-  summary_large_image`. All absolute URLs from one `site.origin` constant.
-- **Titles and descriptions** per page and language, unique within a language, at most 60 and
-  160 characters, checked by a test.
-- **Structured data** as one JSON-LD `@graph` per page, `<` escaped as `<` (Entwirren
-  `scriptJson`). Hashi used `WebSite`, `VideoGame`/`WebApplication` and `FAQPage`; for Maua:
-  `WebSite`, `TravelAgency` (address in Moshi, contact), `TouristTrip` per tour with `offers`,
-  `FAQPage` where there are FAQs, `BreadcrumbList`.
-- **robots.txt and sitemap.xml** generated in `src/server.ts` before the app handler
-  (Entwirren `crawlerResponse`): `robots.txt` allows everything and names the sitemap; one
-  `sitemap.xml` (sitemaps.org with `xmlns:xhtml`), every indexable page in every language, each
-  `<url>` with `xhtml:link` alternates for all languages and `x-default`. `lastmod` only where it
-  is always right (Hashi). Built from the same route list as the pages, so they cannot drift.
+- **Head per page** through `pageSeo(path, graph?, overrides?)` in `src/lib/seo.ts`, used in
+  every route's `head()`: title, description, canonical (self, absolute), `alternate` for all
+  20 locales plus `x-default` (the English URL), `og:type`, `og:site_name`, `og:title`,
+  `og:description`, `og:url`, `og:locale`, `og:image` 1200×630 with type, size and alt,
+  `twitter:card summary_large_image`. All absolute URLs from `siteOrigin` in
+  `src/lib/site.ts`. No `og:locale:alternate`: the router keeps one meta per property, and the
+  hreflang links already carry the same information.
+- **Titles and descriptions** live in the content layer, `src/content/locales/<locale>/seo.json`,
+  keyed by the English path, not in Paraglide: a Paraglide message carries all 20 languages
+  into every chunk that uses it, which would add 20 to 30 KB to every page. Each locale's file
+  is its own chunk. At most 60 characters for the title (with " · Maua Adventures" added only
+  where it fits) and 50 to 155 for the description, unique within the site, checked by
+  `src/lib/seo.test.ts` and `e2e/seo.spec.ts`.
+- **Structured data** as one JSON-LD `@graph` per page in a `<script type="application/ld+json">`,
+  `<` escaped (`scriptJson`): `TravelAgency` and `WebSite` on every page (only facts from
+  `content/data/company.json`), `BreadcrumbList` below the first level, `TouristTrip` with an
+  `AggregateOffer` and the day-by-day itinerary on every route and tour, `FAQPage` on the FAQ,
+  `ItemList` on the overviews (`src/lib/structured-data.ts`, `src/lib/trip-graph.ts`).
+- **robots.txt, sitemap.xml and social images** are files written at build time by the Vite
+  plugin in `scripts/seo/vite-plugin.ts` from the same page list as the prerender, so they
+  cannot drift and cost nothing at runtime. `robots.txt` allows everything and names the
+  sitemap; the sitemap has every listed page in every language with `xhtml:link` alternates
+  and `lastmod` (the date of the last commit that touched `src/content` or `messages`).
+  Impressum and Datenschutz are not listed (they stay indexable).
+- **Social images** are one 1200×630 JPEG per page (`/og/<path>.jpg`, 40 to 75 KB): the page's
+  own photo with the route or tour name and its days, rendered with satori and sharp. The text
+  is English in every language, so there is one image per page, not 20.
+- **Design previews** (`/kanga/…`, `/survey/…`, `/summit-night/…`, with or without a locale)
+  are noindex with the canonical and alternates of the plain page, are not in the sitemap and
+  are not blocked in robots.txt (noindex only works on pages crawlers may fetch).
+  `designPrefixes` and `stripDesignPrefix()` in `src/lib/design-prefixes.ts`. `/designs/*` and
+  `/lab/*` are noindex too, by meta and by an `X-Robots-Tag` header on Vercel.
 - **noindex** on the 404 page (and any thank-you page); they have no canonical (Hashi).
 - **Moved pages.** The site replaces mauaadventures.com: list every old URL with its new one
   and answer 301 with the query kept, in one table (Hashi `seo::MOVED_PAGES`), with a test.
-- **Social images** per language when the image carries text (Hashi `/og/<lang>.png`).
 - **Owner checklist** in `docs/seo.md` like Hashi's: Search Console domain property, submit the
   sitemap, request indexing for the home page in a few languages, Bing via "Import from Google
   Search Console", optional IndexNow (Hashi `scripts/indexnow.ts` + workflow), and the dated

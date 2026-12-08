@@ -19,6 +19,7 @@
     "preview": "vite preview",
     "i18n": "paraglide-js compile --project ./project.inlang --silent",
     "images": "node scripts/images/build-images.ts",
+    "lighthouse": "node scripts/lighthouse/run.ts",
     "typecheck": "pnpm i18n && tsc --noEmit",
     "lint": "pnpm i18n && biome check --error-on-warnings .",
     "lint:fix": "biome check --write .",

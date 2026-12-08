@@ -76,12 +76,12 @@ const shade = Buffer.from(
   </svg>`,
 );
 
-/** The JPEG of one card, about 60–120 KB. */
+/** The JPEG of one card, about 50–110 KB. */
 export async function renderCard(root: string, card: OgCard, fonts: Font[]): Promise<Buffer> {
   const svg = await satori(caption(card), { width, height, fonts });
   return sharp(await photoFile(root, card.image))
     .resize(width, height, { fit: "cover", position: "attention" })
     .composite([{ input: shade }, { input: Buffer.from(svg) }])
-    .jpeg({ quality: 78, mozjpeg: true, progressive: true })
+    .jpeg({ quality: 70, mozjpeg: true, progressive: true })
     .toBuffer();
 }
