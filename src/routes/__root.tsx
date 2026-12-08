@@ -8,6 +8,7 @@ import { type Design, designStateOf, useDesign } from "#/lib/design.ts";
 import { designFonts } from "#/lib/design-fonts.ts";
 import { textDirection } from "#/lib/locales.ts";
 import { catalogScript } from "#/lib/message-catalog.ts";
+import { pindoMasks } from "#/lib/pindo-masks.ts";
 import { scriptFontFile, scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { themeBootScript } from "#/lib/theme.ts";
 import { m } from "#/paraglide/messages.js";
@@ -45,6 +46,22 @@ function fontPreloads(design: Design) {
   return file === undefined ? [] : [fontPreload(file)];
 }
 
+/**
+ * Preloads of the Kanga border's masks, so they arrive with the stylesheet and the border is
+ * there on the first paint. Masks are fetched in CORS mode, so the preloads are too.
+ */
+function maskPreloads(design: Design) {
+  return design === "a"
+    ? pindoMasks.map((href) => ({
+        rel: "preload",
+        as: "image",
+        type: "image/svg+xml",
+        href,
+        crossOrigin: "anonymous" as const,
+      }))
+    : [];
+}
+
 export const Route = createRootRoute({
   beforeLoad: ({ location }) => designStateOf(location.publicHref),
   head: ({ match }) => ({
@@ -59,6 +76,7 @@ export const Route = createRootRoute({
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/brand/favicon-32.png" },
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
       ...fontPreloads(match.context.design),
+      ...maskPreloads(match.context.design),
       ...scriptFontLinks(),
     ],
     // Set data-theme before the first paint, so a dark page never flashes light.

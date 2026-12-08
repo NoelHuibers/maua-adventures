@@ -25,6 +25,9 @@ function onwarn<T extends { code?: string }>(warning: T, warn: (warning: T) => v
 const prerenderedPaths = [...localizedSitePaths(), ...designSitePaths()];
 
 const root = import.meta.dirname;
+
+/** The Kanga border's masks, which stay files (see src/styles/designs/a-skin.css). */
+const pindoMask = /\/src\/styles\/designs\/pindo\/[a-z]+\.svg$/u;
 const buildDate = new Date().toISOString().slice(0, 10);
 
 export default defineConfig({
@@ -33,6 +36,8 @@ export default defineConfig({
   },
   build: {
     rolldownOptions: { onwarn },
+    // Small files become data URLs, except the border masks.
+    assetsInlineLimit: (file) => (pindoMask.test(file) ? false : undefined),
   },
   plugins: [
     clientMessages(
