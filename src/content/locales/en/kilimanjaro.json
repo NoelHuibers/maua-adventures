@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaro is the highest mountain in Africa, at 5,895 m. You can reach the summit on several routes, each with its own start, scenery and number of days. Every climb starts and ends in Moshi, with a night in a hotel before and after the mountain. Compare the routes below, then open one for the full day-by-day plan.",
+  "arrival": "You will be picked up at the Kilimanjaro International Airport (JRO) by a Maua Adventures representative and transferred to your hotel in Moshi town. Your guide will brief you on your upcoming trek and do an equipment check to make sure you have all the necessary mountain gear. Gear which is missing can be rented on this day.",
+  "departure": "The day is left free to wind down after the trek before your flight home. Depending on flight times you could go and explore Moshi town and grab some souvenirs before heading to the airport.\n\nSafari and Zanzibar add-ons are available if you wish to continue exploring Tanzania.",
+  "inclusions": [
+    "Private transport to and from Kilimanjaro International Airport to your accommodation in Moshi",
+    "2 nights of accommodation in Moshi",
+    "Transportation to and from the Kilimanjaro gate",
+    "Park entry fees",
+    "Camping fees",
+    "Team Kilimanjaro rescue fees",
+    "18% VAT on tour fees and services",
+    "4-season mountain tents",
+    "Double-layered sleeping mats",
+    "3 hot meals daily while on the mountain",
+    "Enough treated and filtered drinking water throughout the trek",
+    "Hot water for washing",
+    "Fair wages for the mountain crew, as approved by the Kilimanjaro National Park Authority (KINAPA) and the Kilimanjaro Association of Tour Operators (KIATO)",
+    "Government taxes",
+    "Portable oxygen tanks and oximeter",
+    "Emergency first-aid kit"
+  ],
+  "exclusions": [
+    "Lunches, dinners and drinks at your hotel before and after the climb",
+    "Travel insurance",
+    "Portable flush toilet with toilet tent (available for an extra USD 70 for the entire trek)",
+    "Flights",
+    "Laundry (available at hotel)",
+    "Personal items and toiletries",
+    "Tips for guides, porters and cook"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "From the west, via Londorossi Gate",
+      "difficulty": "Quiet and scenic, with gradual acclimatisation",
+      "success": "High summit success rate; 8 days is better for acclimatisation"
+    },
+    "machame": {
+      "approach": "From the south-west, via Machame Gate",
+      "difficulty": "Tougher than Marangu: steeper trails and longer days",
+      "success": "Among the highest success rates, thanks to its climb-high, sleep-low profile"
+    },
+    "marangu": {
+      "approach": "From the south-east, via Marangu Gate",
+      "difficulty": "Not as easy as its reputation; the only route with huts",
+      "success": ""
+    },
+    "shira": {
+      "approach": "From the west, starting high on the Shira Plateau at about 3,600 m",
+      "difficulty": "Not ideal without high-altitude experience, because it starts high",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "From the north-east, near the Kenyan border",
+      "difficulty": "The easiest camping approach to Uhuru Peak",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "From the south, via Umbwe Gate",
+      "difficulty": "The steepest and most challenging route; only for strong hikers",
+      "success": "Lower success rate, because the fast ascent leaves little time to acclimatise"
+    },
+    "northern-circuit": {
+      "approach": "From the west, via Londorossi Gate, then around the northern slopes",
+      "difficulty": "Medium; long but with the most time to acclimatise",
+      "success": "The best acclimatisation and the highest summit success rate"
+    }
+  },
+  "hotelNote": "On a lower budget? You can ask for cheaper accommodation, or for no accommodation in the package.",
+  "tipping": "The Kilimanjaro Porters Assistance Project publishes tipping recommendations for guides, porters and cooks.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}

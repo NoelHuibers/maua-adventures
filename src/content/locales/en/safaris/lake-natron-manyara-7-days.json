@@ -1,0 +1,45 @@
+{
+  "title": "Lake Natron and Lake Manyara safari, 7 days",
+  "summary": "A seven-day safari through Tarangire, the remote Rift Valley at Lake Natron, the Serengeti, the Ngorongoro Crater and Lake Manyara National Park.",
+  "overview": "This safari combines the classic parks with the remote Rift Valley around Lake Natron. After Tarangire National Park you drive along the Rift Valley escarpment to the Maasai village of Ngare Sero at Lake Natron, where you walk to a waterfall with a Maasai guide.\n\nFrom Lake Natron you climb out of the Rift Valley to the Serengeti and spend a full day looking for the migrating herds. You end with a game drive in the Ngorongoro Crater and a last game drive in Lake Manyara National Park on your way back to Moshi or Arusha.",
+  "days": {
+    "1": {
+      "title": "Arrival and airport pick-up",
+      "text": "Our driver picks you up at the airport and takes you to your lodge. There you get all the information you need about your trip, have dinner and spend the night.",
+      "stay": "Moshi or Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We pick you up at your hotel in Moshi or Arusha at 7:00 and drive to Tarangire National Park for your first game drive. The park is famous for its baobab trees, its large mammals and its many bird species, and it has one of the largest concentrations of elephants in the country. After the game drive you go to your campsite or lodge for the night."
+    },
+    "3": {
+      "title": "Tarangire to Lake Natron",
+      "text": "After breakfast you leave the Tarangire area and head for the multicultural village of Mto wa Mbu. From here a spectacular and very bumpy gravel road runs along the Rift Valley escarpment, with Ol Doinyo Lengai, the holy mountain of the Maasai, in the distance. Today’s destination is the Maasai village of Ngare Sero in the hot, dusty Rift Valley. From afar you may see the pink glow of flamingos feeding and breeding on the lake. Late in the afternoon you join a Maasai guide on a walk to a nearby waterfall, then return to your campsite or lodge for dinner.",
+      "stay": "Lake Natron"
+    },
+    "4": {
+      "title": "Lake Natron to the Serengeti",
+      "text": "After an early start you follow rough dirt tracks with wide views as your vehicle climbs out of the Rift Valley, reaching the grassy plains of the Serengeti by midday. In the Maasai language Serengeti means “endless plains”, and the grassland really does stretch to the horizon, dotted with grazing animals.\n\nThe Serengeti is where the great annual migration of wildebeest takes place, when huge herds move in search of fresh grazing and water. After your game drive you spend the night in the north of the park.",
+      "stay": "Northern Serengeti"
+    },
+    "5": {
+      "title": "Full day in the Serengeti",
+      "text": "The whole day is for game viewing in Serengeti National Park. Where you go depends on where the migrating herds are, and predators usually follow close behind. During the short rains in November and December the herds move from the hills in the north to the plains in the south. During the long rains from April to June they return north.\n\nAs the migration depends on the rains, the herds’ location varies from year to year, but your guide will know where to see them best. After the game drive you return to your lodge or campsite.",
+      "stay": "Serengeti National Park"
+    },
+    "6": {
+      "title": "Serengeti to Ngorongoro",
+      "text": "Dawn is a good time to watch wildlife, so you get up early for a morning game drive. You return to camp for breakfast and then head out for another game drive. In the Serengeti you often see wildebeest and zebras close to lions and other predators such as leopards and cheetahs. After a picnic lunch you drive on to the Ngorongoro Conservation Area for the night.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "7": {
+      "title": "Ngorongoro Crater to Karatu",
+      "text": "After breakfast at daybreak you drive down into the crater. Inside the caldera you can see black rhinos, Grant’s and Thomson’s gazelles, lions and leopards, and elephants and mountain reedbucks in the forest on the slopes. You might also see buffaloes, spotted hyenas and some of the more than 500 bird species in the area. After a long game drive and a picnic lunch you leave the crater in the afternoon and drive to your campsite or lodge in Karatu.",
+      "stay": "Karatu"
+    },
+    "8": {
+      "title": "Lake Manyara National Park and back to Moshi",
+      "text": "Lake Manyara National Park is small but home to more than 400 bird species, forests full of primates and grassy plains. Much of the park is covered by the alkaline Lake Manyara, home to colonies of flamingos and other water birds. Besides giraffes, hippos, wildebeest and impalas on the plains, you might see lions resting in the trees and elephants feeding on acacias in the woodland. Noisy troops of blue monkeys fill the forest near the lake, and baboon families hang around the roads. After the game drive you return to Arusha or Moshi in the late afternoon."
+    }
+  }
+}

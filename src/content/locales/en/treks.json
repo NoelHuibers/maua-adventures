@@ -1,0 +1,15 @@
+{
+  "intro": "Kilimanjaro is not the only mountain you can climb with us. You can trek up Mount Meru, Tanzania’s second highest mountain, climb the active volcano Ol Doinyo Lengai above Lake Natron, or go hiking in the Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru is 4,566 m high, the second highest mountain in Tanzania and the fifth highest in Africa. About 250,000 years ago a huge volcanic eruption blew away its eastern flank and left the horseshoe-shaped crater you see today. Besides the views and the changing vegetation, the trek is also a walking safari.\n\nOn the way you might see giraffes, buffaloes, baboons, elephants, antelopes and colobus monkeys. As the dense rainforest gives way to heather, moorland and finally alpine desert, you see fewer animals and the landscape takes over. An armed park ranger walks with you throughout the trek."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Ol Doinyo Lengai means “Mountain of God” in the Maasai language. The summit of this stratovolcano is 2,962 m above sea level and looks straight into the crater of Tanzania’s only officially recognised active volcano, the only carbonatite volcano in the world. Eruptions have been recorded since 1883. The largest one left ash 100 km away in Loliondo, near the Kenyan border to the north-west.\n\nThe mountain lies in northern Tanzania, just south of Lake Natron in the Rift Valley. This is the heart of Maasai country, and the Maasai regard the mountain as sacred. From the summit you look north over the hot, bare salt flats of Lake Natron. To the south lie the Crater Highlands and the Ngorongoro Conservation Area, to the east Kilimanjaro, and to the west the forested escarpment of the Rift Valley."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "The Ngorongoro Conservation Area in northern Tanzania is a UNESCO World Heritage Site and part of the Serengeti ecosystem, with grass plains, crater lakes and volcanic peaks. Besides a day on safari in the Ngorongoro Crater, you can hike up the Olmoti volcano, walk down to the lake in Empakaai Crater, where flamingos gather, or visit a village to learn about Maasai culture."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Tarangire, Serengeti and Ngorongoro safari, 4 days",
+  "summary": "A four-day safari through Tarangire National Park, the Seronera area of the central Serengeti and the Ngorongoro Crater.",
+  "overview": "This safari takes you to three of northern Tanzania’s best-known parks. You start in Tarangire National Park, famous for its baobab trees and elephants, then cross the Ngorongoro highlands to the Seronera area in the central Serengeti, one of the richest wildlife areas in the park.\n\nAfter a morning game drive in the Serengeti you drive to the Ngorongoro Conservation Area. On the last day you descend into the Ngorongoro Crater, where with luck you can see the Big Five in a few hours.",
+  "days": {
+    "1": {
+      "title": "Arrival and airport pick-up",
+      "text": "Our driver picks you up at the airport and takes you to your lodge. There you get all the information you need about your trip, have dinner and spend the night.",
+      "stay": "Moshi or Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We pick you up at your hotel in Moshi or Arusha at 7:00 and drive to Tarangire National Park for your first game drive. The park is famous for its baobab trees, its large mammals and its many bird species, and it has one of the largest concentrations of elephants in the country. After the game drive you go to your campsite or lodge for the night.",
+      "stay": "Mto wa Mbu or Karatu"
+    },
+    "3": {
+      "title": "Mto wa Mbu or Karatu to the Serengeti",
+      "text": "After breakfast you drive towards Serengeti National Park, through the green highland farms of Karatu and the Ngorongoro Conservation Area. Leaving the highlands behind, you descend into the Serengeti, with its endless plains stretching to the horizon.\n\nYou head for the Seronera area in the centre of the park, one of its richest wildlife habitats. The Seronera River is a valuable source of water, so the area attracts most of the Serengeti’s species. You arrive in time for lunch, go on an afternoon game drive and then go to your campsite or lodge for the night.",
+      "stay": "Central Serengeti"
+    },
+    "4": {
+      "title": "Serengeti to Ngorongoro",
+      "text": "Dawn is a good time to watch wildlife, so you get up early for a morning game drive. You return to camp for breakfast and then head out for another game drive. In the Seronera area you often see wildebeest and zebras close to lions and other predators such as leopards and cheetahs. After a picnic lunch you drive on to the Ngorongoro Conservation Area for the night.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "5": {
+      "title": "Ngorongoro Crater and back to Moshi",
+      "text": "After an early breakfast you drive down the steep, narrow road into the crater. The slopes are forested, but the landscape soon opens up into savannah. With a little luck you can see the Big Five (lion, elephant, buffalo, rhino and leopard) in just a few hours. You should also see warthogs, wildebeest, zebras, hippos and some of the more than 500 bird species in the area. After a morning of game viewing and a picnic lunch, you leave the crater in the early afternoon and drive back to Moshi or Arusha, arriving in the early evening."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Tarangire and Ngorongoro safari, 2 days",
+  "summary": "A short safari from Moshi or Arusha with a half-day game drive in Tarangire National Park and a half day on the floor of the Ngorongoro Crater.",
+  "overview": "This short safari fits two parks into two days. After your arrival night you drive to Tarangire National Park for a half-day game drive and spend the night in Mto wa Mbu or Karatu.\n\nThe next morning you stop at the rim of the Ngorongoro Crater, then drive down to the crater floor for a half-day game drive, with a good chance of seeing rhinos and lions, before returning to Moshi.",
+  "days": {
+    "1": {
+      "title": "Arrival and airport pick-up",
+      "text": "Our driver picks you up at the airport and takes you to your lodge. There you get all the information you need about your trip, have dinner and spend the night.",
+      "stay": "Moshi or Arusha"
+    },
+    "2": {
+      "title": "Moshi or Arusha to Tarangire National Park",
+      "text": "After an early breakfast you drive from Moshi or Arusha to Tarangire National Park. Many animals gather around the permanent water of the Tarangire River. You have a half-day game drive and a picnic lunch in the park, and in the late afternoon you drive on to a camp in Mto wa Mbu or Karatu for dinner and the night.",
+      "stay": "Mto wa Mbu or Karatu"
+    },
+    "3": {
+      "title": "Ngorongoro Crater and back to Moshi",
+      "text": "After an early breakfast you drive from Mto wa Mbu or Karatu through the Ngorongoro Conservation Area. You stop at the crater rim to enjoy the view, then drive down to the crater floor for a half-day game drive.\n\nNgorongoro is one of the few places in the world where you can see rare rhinos, as well as lion prides, including black-maned lions. You are also likely to see many other animals and birds, such as leopards, hippos, flamingos, antelopes and small mammals. After lunch you drive back to Moshi."
+    }
+  }
+}

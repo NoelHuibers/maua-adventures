@@ -1,0 +1,45 @@
+{
+  "title": "Wildebeest migration safari, 8 days",
+  "summary": "An eight-day safari from Tarangire through the central Serengeti to the Mara River in the north, where the herds cross from mid-June to September, ending in the Ngorongoro Crater.",
+  "overview": "This safari follows the great migration into the northern Serengeti. After Tarangire National Park and the Seronera area in the central Serengeti, you drive north towards the Kogatende region and spend two full days around the Mara River, where the herds make their dramatic river crossings from mid-June to September.\n\nOn the way back you drive through the Lobo area to the central Serengeti, then cross to the Ngorongoro Conservation Area for a final game drive in the Ngorongoro Crater before returning to Moshi or Arusha.",
+  "days": {
+    "1": {
+      "title": "Arrival and airport pick-up",
+      "text": "Our driver picks you up at the airport and takes you to your lodge. There you get all the information you need about your trip, have dinner and spend the night.",
+      "stay": "Moshi or Arusha"
+    },
+    "2": {
+      "title": "Tarangire National Park",
+      "text": "We pick you up at your hotel in Moshi or Arusha at 7:00 and drive to Tarangire National Park for your first game drive. The park is famous for its baobab trees, its large mammals and its many bird species, and it has one of the largest concentrations of elephants in the country. After the game drive you go to your campsite or lodge for the night."
+    },
+    "3": {
+      "title": "Tarangire to the central Serengeti",
+      "text": "After breakfast you drive towards Serengeti National Park, through the green highland farms of Karatu and the Ngorongoro Conservation Area. Leaving the highlands behind, you descend into the Serengeti, with its endless plains stretching to the horizon.\n\nYou head for the Seronera area in the centre of the park, one of its richest wildlife habitats. The Seronera River is a valuable source of water, so the area attracts most of the Serengeti’s species. You arrive in time for lunch, go on an afternoon game drive and then go to your campsite or lodge for the night.",
+      "stay": "Central Serengeti"
+    },
+    "4": {
+      "title": "Central to northern Serengeti",
+      "text": "You set off at 8:00 after a good breakfast, explore the central Serengeti and then move north. On the way to the Kogatende region you see some of the resident wildlife. As you approach the north, the open grassland gives way to hillier, broken country. The northern Serengeti has plenty of resident game, such as zebras, topi, gazelles, buffaloes, leopards and lions. You have a picnic lunch on the way and, depending on when you arrive, a few hours by the Mara River. The day ends with a hearty dinner and a good night’s rest.",
+      "stay": "Northern Serengeti"
+    },
+    "5": {
+      "title": "Northern Serengeti and the Mara River",
+      "text": "You spend two full days in the northern Serengeti, starting each day at 8:00 after breakfast. From mid-June to September the migration is in this region, and the Mara River sees the most dramatic river crossings of the year. The river is deep, fast and fed by the rains, and it takes a heavy toll on the wildebeest: some drown and others fall prey to waiting crocodiles. With luck you will see a crossing.\n\nFollowing the herds, you may also head to the Lobo valley, with its woodland, plains, hills and granite kopjes. It is known for big cats, with plenty of lions, leopards and cheetahs. In the dry season its permanent water attracts many resident and migrating animals, which makes for excellent game viewing.\n\nYou stop for a picnic lunch during the full-day game drives, and each day ends with dinner and a good rest.",
+      "stay": "Northern Serengeti"
+    },
+    "7": {
+      "title": "Northern to central Serengeti",
+      "text": "You start at 8:00 after breakfast and head south to the central Serengeti. The drive of about four hours takes you from the Mara River valley through hill country, the Lobo area and woodland back to the Seronera area, with some game viewing on the way. As you get closer, the hilly, broken country gives way to open grassland again.\n\nThe Seronera area is one of the richest wildlife habitats in the park. The Seronera River is a valuable source of water, so the area attracts most of the Serengeti’s species. Look out for the many lion prides that live here; watching them is rewarding all year round. You have a picnic lunch on the way, and the day ends with dinner and a good rest.",
+      "stay": "Central Serengeti"
+    },
+    "8": {
+      "title": "Serengeti to Ngorongoro",
+      "text": "Dawn is a good time to watch wildlife, so you get up early for a morning game drive. You return to camp for breakfast and then head out for another game drive. In the Seronera area you often see wildebeest and zebras close to lions and other predators such as leopards and cheetahs. After a picnic lunch you drive on to the Ngorongoro Conservation Area for the night.",
+      "stay": "Ngorongoro Conservation Area"
+    },
+    "9": {
+      "title": "Ngorongoro Crater and back to Moshi",
+      "text": "After an early breakfast you drive down the steep, narrow road into the crater. The slopes are forested, but the landscape soon opens up into savannah. With a little luck you can see the Big Five (lion, elephant, buffalo, rhino and leopard) in just a few hours. You should also see warthogs, wildebeest, zebras, hippos and some of the more than 500 bird species in the area. After a morning of game viewing and a picnic lunch, you leave the crater in the early afternoon and drive back to Moshi or Arusha, arriving in the early evening."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Lake Manyara, Ngorongoro and Tarangire safari, 3 days",
+  "summary": "A three-day safari with a full day in Lake Manyara National Park, a game drive on the Ngorongoro Crater floor and a half day in Tarangire National Park.",
+  "overview": "On this safari you visit three parks in three days. You spend a full day in Lake Manyara National Park, known for its forests, tree-climbing lions and flamingos. The next day you explore the floor of the Ngorongoro Crater and spend the night in Karatu.\n\nOn the last day you drive to Tarangire National Park, famous for its baobab trees and large elephant herds, for a half-day game drive before returning to Arusha.",
+  "days": {
+    "1": {
+      "title": "Arrival and airport pick-up",
+      "text": "Our driver picks you up at the airport and takes you to your lodge. There you get all the information you need about your trip, have dinner and spend the night.",
+      "stay": "Moshi or Arusha"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "We pick you up from your hotel in Moshi or Arusha at 8:00 and drive to Lake Manyara National Park for a full-day game drive, with a picnic lunch on the way. As you enter the park, lush forest of acacia and mahogany sets the scene. Look out for buffaloes, giraffes, impalas, baboons and blue monkeys.\n\nThe park is also known for its tree-climbing lions, but seeing them takes luck. In the right season the shoreline turns pink with flamingos. After the game drive you go to your camp or lodge, where dinner is waiting."
+    },
+    "3": {
+      "title": "Ngorongoro Crater",
+      "text": "After an early breakfast you descend to the crater floor for a game drive of 3–5 hours. You can expect lions, elephants, zebras, hippos, flamingos, jackals, rhinos, antelopes and many birds, such as eagles, vultures, storks, sacred ibis, kori bustards, blacksmith plovers and herons.\n\nAfter a picnic lunch at the Hippo Pool you drive up the steep road out of the crater. From there it is about two hours to your accommodation in Karatu, where a freshly cooked dinner is waiting. Get a good rest: tomorrow is the last day of your safari.",
+      "stay": "Karatu"
+    },
+    "4": {
+      "title": "Tarangire National Park to Arusha",
+      "text": "The last day starts at 8:00 after breakfast. You drive to Tarangire National Park for a half-day game drive. The park is known for the baobab trees that dot the landscape and dwarf the animals feeding beneath them.\n\nThe Tarangire River runs through the heart of the park, which is famous for some of the largest elephant herds in Africa. You may also see lions, leopards, cheetahs, lesser kudus, buffaloes, oryx, elands, giraffes and zebras. By mid-afternoon you head for Arusha, where we drop you off at your chosen place at about 18:00 and say goodbye."
+    }
+  }
+}

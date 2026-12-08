@@ -1,0 +1,50 @@
+{
+  "title": "Ol Doinyo Lengai trek and safari, 5 days",
+  "summary": "A private five-day trip that combines a night climb of Ol Doinyo Lengai at Lake Natron with game drives in Lake Manyara National Park and the Ngorongoro Crater.",
+  "overview": "This private trek starts and ends in Moshi or Arusha and can depart on any day. If you prefer, it can also start and end in Dar es Salaam, and we can book extra accommodation and domestic flights for you. We are happy to adjust the trip to suit you.\n\nYou start with two nights in a full-service camp at Lake Natron, so the crew sets everything up for you: all-season two-person tents with a mattress and pillow. After a night climb and sunrise on the summit of Ol Doinyo Lengai, you drive to Mto wa Mbu, spend a full day on safari in Lake Manyara National Park and visit the Ngorongoro Crater on your way back. You can upgrade to Moivaro Tented Camp at Lake Natron and the Fanaka Hotel in Mto wa Mbu.",
+  "days": {
+    "1": {
+      "title": "Moshi or Arusha to Lake Natron",
+      "text": "You leave Moshi or Arusha in the morning and drive to Lake Natron. Wild and remote, the lake lies at the foot of Ol Doinyo Lengai, the “Mountain of God” of the local Maasai. The country around Lake Natron is some of the harshest and most striking in Africa.\n\nWith your guide and a local Maasai guide you walk up to the Engero Sero waterfalls. The path winds up a shady gorge to a natural pool between steep rock walls, fed by spring water cascading down the rock. Here you can go for a swim.\n\nIf you like, you can upgrade to Moivaro Tented Camp at Lake Natron.",
+      "stay": "Full-service camp, Lake Natron"
+    },
+    "2": {
+      "title": "Lake Natron and the night climb",
+      "text": "Lake Natron is one of the most alkaline lakes in the world. It is home to millions of tiny crustaceans, which attract thousands of flamingos, and it is one of the most important flamingo breeding grounds on earth. The draw here is the landscape more than the animals: the land around the lake is dry, empty and hauntingly beautiful.\n\nAfter breakfast you walk out over the baked mud to the shore of the soda lake. From there you look back at Ol Doinyo Lengai rising above the hills and plains. Its ash-grey colour reminds you that it is still an active volcano. You are back in camp for lunch and a quiet afternoon, then have an early dinner and go to your tent to rest.\n\nAt around 23:00 you are woken with tea or coffee and a light snack. You meet your mountain guide and start the climb in the dark.\n\nIf you like, you can upgrade to Moivaro Tented Camp at Lake Natron.",
+      "stay": "Full-service camp, Lake Natron"
+    },
+    "3": {
+      "title": "Summit of Ol Doinyo Lengai, then Mto wa Mbu",
+      "text": "You climb through the early hours and reach the summit in time to watch the sun rise over the Great Rift Valley. To the north you see the salt flats of Lake Natron and, in the distance, the Kenyan border. To the east lie Kilimanjaro and the Rift Valley, and to the south the Ngorongoro Highlands and the Ngorongoro Crater.\n\nWith your guide you explore the summit and have a picnic breakfast before you climb down. Lunch is waiting for you at the bottom, and then you drive to Mto wa Mbu.\n\nIf you like, you can upgrade to the Fanaka Hotel.",
+      "stay": "Fanaka Campsite, Mto wa Mbu"
+    },
+    "4": {
+      "title": "Lake Manyara National Park",
+      "text": "At 8:00, after breakfast, you leave Fanaka for a full day of game driving in Lake Manyara National Park, with a picnic lunch on the way. As you enter the park, lush forest of acacia and mahogany sets the scene. Look out for buffaloes, giraffes, impalas, baboons and blue monkeys.\n\nThe park is also known for its tree-climbing lions, but seeing them takes luck. In the right season the shoreline turns pink with flamingos. After the game drive you return to camp, where dinner is waiting.",
+      "stay": "Fanaka Campsite, Mto wa Mbu"
+    },
+    "5": {
+      "title": "Ngorongoro Crater and back to Moshi",
+      "text": "After an early breakfast you drive to the Ngorongoro Conservation Area. Ngorongoro is a conservation area, not a national park: the land is managed for both the wildlife and the Maasai, who graze their cattle alongside the wild animals, so on the way you get a glimpse of Maasai life. After a stop at the entrance gate, where you can learn more about this volcanic landscape, you drive along the crater rim and look down on the herds of wildebeest and buffalo below.\n\nThen you descend to the crater floor for a game drive of 3–5 hours. You can expect lions, elephants, zebras, hippos, jackals, rhinos, antelopes and many birds, such as eagles, vultures, storks, sacred ibis, kori bustards, blacksmith plovers, herons and flamingos on the crater lake.\n\nAfter a picnic lunch at the Hippo Pool you drive up the steep road out of the crater and on to Moshi or Arusha. We drop you off at your chosen place at about 18:00 and say goodbye."
+    }
+  },
+  "inclusions": [
+    "Transfers in both directions between the international airport and Moshi",
+    "One night’s hotel accommodation in Moshi or Arusha",
+    "Extended 4x4 safari vehicle with a pop-up roof for game viewing",
+    "Professional safari guide",
+    "Entrance fees to all national parks",
+    "Maasai cultural tour, if you are interested",
+    "Ngorongoro Crater fees",
+    "18% VAT on entrance fees",
+    "All meals and cold drinking water during the safari",
+    "Government taxes, VAT and service charges for accommodation and included meals",
+    "All basic camping equipment, such as tents, chairs, tables and sleeping mats"
+  ],
+  "exclusions": [
+    "Tanzania visa: USD 50 per person on arrival, USD 100 for US and Canadian passport holders",
+    "Personal expenses (for example laundry, telephone and drinks)",
+    "Optional tours (for example a balloon ride, USD 570 per person)",
+    "Tips for your safari guide and cook"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 days",
+  "summary": "A short hut-to-hut trek up Mount Meru from Momella Gate, with a night climb to the summit and game viewing at the Momella Lakes on the way back to Moshi.",
+  "overview": "This short trek takes you up Mount Meru from Momella Gate, with nights at Miriakamba Hut and Saddle Hut. On the second afternoon you can climb Little Meru if you feel like it.\n\nYou set off for the summit around midnight, come back to Saddle Hut for breakfast and walk all the way down to Momella Gate the same day. On the drive back to Moshi you pass the Momella Lakes for some game viewing.",
+  "days": {
+    "1": {
+      "title": "Moshi to Miriakamba Hut",
+      "text": "After breakfast you leave Moshi at about 8:30 and drive to Momella Gate. Once the registration is done, you start walking to the first hut, Miriakamba Hut, with a picnic lunch on the way.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut to Saddle Hut",
+      "text": "After breakfast you climb on to the second hut, Saddle Hut. This part is much steeper than the first day. In the afternoon you can choose to climb Little Meru and come back.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Summit and down to Momella Gate",
+      "text": "You wake up around midnight and have a cup of tea before you set off for the summit of Mount Meru, crossing rocky ground on the way up. Afterwards you return to Saddle Hut for a full breakfast and a short rest.\n\nThen you descend via Miriakamba Hut to Momella Gate. On the drive back to Moshi you pass the Momella Lakes for some game viewing."
+    }
+  },
+  "inclusions": [
+    "Professional English-speaking guide and park ranger",
+    "Mountain crew (cook and porters)",
+    "Meals as listed in the itinerary",
+    "Drinking water",
+    "Overnight stays in mountain huts",
+    "All national park fees",
+    "All transfers mentioned in the itinerary"
+  ],
+  "exclusions": [
+    "Sleeping bag",
+    "Flights",
+    "Optional activities",
+    "Alcoholic and soft drinks",
+    "Visa fees",
+    "Tips",
+    "Personal spending money, for example for souvenirs",
+    "Travel insurance"
+  ]
+}

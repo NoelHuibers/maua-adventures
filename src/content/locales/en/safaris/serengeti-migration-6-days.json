@@ -1,0 +1,36 @@
+{
+  "title": "Serengeti migration safari, 6 days",
+  "summary": "A six-day camping safari from Arusha through Tarangire, Lake Manyara, the Serengeti and the Ngorongoro Crater, ending at Kilimanjaro Airport.",
+  "overview": "This safari starts in Arusha and visits four parks in six days, with nights at campsites along the way. You begin with Tarangire National Park and Lake Manyara National Park, both reached from Twiga Campsite.\n\nYou then cross the Ngorongoro Crater rim into the Serengeti for two days of game drives, with an optional stop at Olduvai Gorge on the way back. The last day is spent on the floor of the Ngorongoro Crater before you drive to Arusha and Kilimanjaro Airport.",
+  "days": {
+    "1": {
+      "title": "Arusha to Tarangire National Park",
+      "text": "We pick you up from your hotel in Arusha at the agreed time and drive to Tarangire National Park (2,850 km²) for a full-day game drive. In the dry season, herds of up to 300 elephants dig in the dry riverbed for underground water, while migrating wildebeest, zebras, buffaloes, impalas, gazelles, hartebeest and elands crowd around the shrinking lagoons. It is the largest concentration of wildlife outside the Serengeti ecosystem, and the one place in Tanzania where dry-country antelopes such as the fringe-eared oryx and the long-necked gerenuk are seen regularly.\n\nKeen birdwatchers can look out for noisy flocks of brightly coloured yellow-collared lovebirds, and the plainer rufous-tailed weaver and ashy starling, all endemic to the dry savannah of north-central Tanzania.",
+      "stay": "Twiga Campsite"
+    },
+    "2": {
+      "title": "Lake Manyara National Park",
+      "text": "After breakfast you drive to Lake Manyara National Park (330 km²) at the foot of the Great Rift Valley for a full-day game drive. The park stretches for 50 km along the base of the rust-coloured, 600 m high Rift Valley escarpment. Ernest Hemingway called it “the loveliest I had seen in Africa”.\n\nFrom the entrance gate the road winds through lush groundwater forest, where troops of baboons lounge by the roadside, blue monkeys jump between old mahogany trees, bushbucks move carefully through the shadows and large hornbills call from the canopy. Manyara is a perfect introduction to Tanzania’s birdlife.",
+      "stay": "Twiga Campsite"
+    },
+    "3": {
+      "title": "Twiga Campsite to the Serengeti",
+      "text": "After breakfast you drive via the Ngorongoro Crater rim to Serengeti National Park (14,763 km²) for a game drive. Tanzania’s oldest and most popular national park is a World Heritage Site, famous for its annual migration, when more than 200,000 zebras and 300,000 Thomson’s gazelles join the wildebeest in search of fresh grazing.\n\nEven when the migration is quiet, the Serengeti offers some of the best game viewing in Africa. Lion prides feed on the many grazing animals, leopards rest in the acacia trees along the Seronera River, and many cheetahs hunt on the south-eastern plains.",
+      "stay": "Seronera or Lobo Campsite"
+    },
+    "4": {
+      "title": "Full day in the Serengeti",
+      "text": "You start with a very early game drive and have breakfast at the campsite at around 9:00. Then you continue with morning and afternoon game drives in the Serengeti. Just as memorable as the wildlife is the sense of space: the plains stretch across sunburnt savannah to a golden horizon.\n\nAfter the rains the grass turns into a green carpet dotted with wildflowers. There are also wooded hills, tall termite mounds, rivers lined with fig trees and acacia woodland. The Serengeti is so big that you may be the only people watching when a pride of lions plans its next hunt.",
+      "stay": "Lobo Campsite"
+    },
+    "5": {
+      "title": "Serengeti to the Ngorongoro Crater rim",
+      "text": "You get up early for a morning game drive, return to the campsite for brunch and then continue game viewing on your way to the Ngorongoro Crater rim, where you spend the night.\n\nOn the way you can stop at Olduvai Gorge (optional), where Louis and Mary Leakey led pioneering excavations. Some of the earliest archaeological evidence of human evolution was found here in the 1960s, and a small museum documents the finds. If there is time, you can also visit the Shifting Sands.",
+      "stay": "Simba A Campsite"
+    },
+    "6": {
+      "title": "Ngorongoro Crater to Arusha",
+      "text": "After breakfast you drive to the Ngorongoro Crater (19.2 km across, 610 m deep, 304 km²) and descend to the crater floor for a game drive. The crater is often called “Africa’s Garden of Eden”. Its grassland, freshwater springs and large soda lake support both predators and prey.\n\nAll of the Big Five (rhino, lion, leopard, buffalo and elephant) live in the crater, along with many other mammals. Birds include flamingos on the soda lake, geese, storks and vultures. After the game drive you drive back to Arusha on a tarmac road, and we drop you off at Kilimanjaro Airport before 17:00 for your flight home or to Zanzibar."
+    }
+  }
+}

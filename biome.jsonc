@@ -109,6 +109,8 @@
       "includes": [
         "src/server/**",
         "src/styles/**/*.test.ts",
+        "src/content/**/*.test.ts",
+        "src/server/**/*.test.ts",
         "scripts/**",
         "test/**",
         "e2e/**",
