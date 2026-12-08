@@ -1,0 +1,56 @@
+{
+	"name": "Kilimanjaro heightmap",
+	"generated": "2026-12-08",
+	"generator": "scripts/terrain/build-heightmap.ts",
+	"source": {
+		"dataset": "Terrain Tiles on AWS Open Data (Mapzen/Tilezen terrarium encoding)",
+		"url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+		"zoom": 12,
+		"attribution": "public/terrain/ATTRIBUTION.md"
+	},
+	"projection": "Local equirectangular around the centre with square pixels in metres. North is up (row 0), west is left (column 0).",
+	"centre": {
+		"lat": -3.1,
+		"lon": 37.325
+	},
+	"bbox": {
+		"west": 37.085483,
+		"east": 37.564517,
+		"north": -2.919415,
+		"south": -3.280585
+	},
+	"sizeMetres": {
+		"width": 53248,
+		"height": 39936
+	},
+	"encoding": {
+		"format": "PNG, 8-bit RGB; elevation split over R (high byte) and G (low byte), B unused",
+		"decode": "elevation_m = (R * 256 + G) / scale, with scale per file below",
+		"browser": "createImageBitmap(blob, { colorSpaceConversion: \"none\", premultiplyAlpha: \"none\" }) and read the pixels on the CPU. Do not sample the PNG with GPU filtering: interpolating split bytes gives garbage."
+	},
+	"elevation": {
+		"minM": 1011.2,
+		"maxM": 5886.3,
+		"highestPixel": {
+			"lat": -3.07578,
+			"lon": 37.3519
+		},
+		"note": "Uhuru Peak is 5,895 m; the DEM is smoothed at this resolution, so the highest pixel is a little lower."
+	},
+	"files": [
+		{
+			"file": "kilimanjaro-1024.png",
+			"width": 1024,
+			"height": 768,
+			"metresPerPixel": 52,
+			"scale": 1
+		},
+		{
+			"file": "kilimanjaro-512.png",
+			"width": 512,
+			"height": 384,
+			"metresPerPixel": 104,
+			"scale": 2
+		}
+	]
+}
