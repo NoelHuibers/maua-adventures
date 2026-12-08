@@ -32,8 +32,8 @@
     "description": "Cung Umbwe 6 ngày, đường dốc nhất lên Kilimanjaro, qua Western Breach và ngủ một đêm trong miệng núi lửa trên đỉnh. Dành cho người khỏe, có kinh nghiệm."
   },
   "/kilimanjaro/marangu-5-days": {
-    "title": "Cung Marangu 5 ngày: leo Kilimanjaro ngủ nhà chòi",
-    "description": "Cung Marangu 5 ngày, cung đường duy nhất trên Kilimanjaro ngủ nhà chòi thay vì lều, lên và xuống tại Marangu Gate. Lịch trình và giá."
+    "title": "Cung Marangu 5 ngày: leo Kilimanjaro ngủ nhà nghỉ trên núi",
+    "description": "Cung Marangu 5 ngày, cung đường duy nhất trên Kilimanjaro ngủ nhà nghỉ trên núi thay vì lều, lên và xuống tại Marangu Gate. Lịch trình và giá."
   },
   "/kilimanjaro/rongai-7-days": {
     "title": "Cung Rongai 7 ngày: leo Kilimanjaro",
@@ -65,7 +65,7 @@
   },
   "/kilimanjaro/preparation/which-route": {
     "title": "Nên chọn cung đường nào trên Kilimanjaro",
-    "description": "Các cung đường Kilimanjaro khác nhau ra sao về cảnh quan, lượng người, độ khó và thích nghi, và cung nào hợp với thời gian, kinh nghiệm của quý khách."
+    "description": "Các cung đường Kilimanjaro khác nhau ra sao về cảnh quan, lượng người, độ khó và thích nghi, và cung nào hợp với thời gian, kinh nghiệm của bạn."
   },
   "/kilimanjaro/preparation/how-many-days": {
     "title": "Leo Kilimanjaro cần bao nhiêu ngày",
@@ -77,7 +77,7 @@
   },
   "/kilimanjaro/join-a-group": {
     "title": "Leo Kilimanjaro theo nhóm",
-    "description": "Các chuyến khởi hành cố định từ Moshi để quý khách cùng leo Kilimanjaro với những du khách khác: ngày đi, cung đường và cách đặt chỗ."
+    "description": "Các chuyến khởi hành cố định từ Moshi để bạn cùng leo Kilimanjaro với những du khách khác: ngày đi, cung đường và cách đặt chỗ."
   },
   "/treks": {
     "title": "Trekking Mount Meru và Ol Doinyo Lengai",
@@ -85,7 +85,7 @@
   },
   "/treks/mount-meru-3-days": {
     "title": "Trekking Mount Meru 3 ngày",
-    "description": "Chuyến leo ngắn Mount Meru, ngủ nhà chòi, xuất phát từ Momella Gate, leo đỉnh vào ban đêm và ngắm thú hoang ở các hồ Momella. Lịch trình và giá."
+    "description": "Chuyến leo ngắn Mount Meru, ngủ nhà nghỉ trên núi, xuất phát từ Momella Gate, leo đỉnh vào ban đêm và ngắm thú hoang ở các hồ Momella. Lịch trình và giá."
   },
   "/treks/mount-meru-4-days": {
     "title": "Trekking Mount Meru 4 ngày",
@@ -105,7 +105,7 @@
   },
   "/safaris": {
     "title": "Safari Tanzania từ Moshi và Arusha",
-    "description": "Safari từ hai đến tám ngày qua Tarangire, Lake Manyara, Serengeti và miệng núi lửa Ngorongoro, hạng tiết kiệm, trung cấp hoặc cao cấp."
+    "description": "Safari từ hai đến tám ngày qua Tarangire, Lake Manyara, Serengeti và miệng núi lửa Ngorongoro, hạng tiết kiệm, tầm trung hoặc cao cấp."
   },
   "/safaris/tarangire-ngorongoro-2-days": {
     "title": "Safari Tarangire và Ngorongoro 2 ngày",
@@ -129,7 +129,7 @@
   },
   "/safaris/lake-natron-manyara-7-days": {
     "title": "Safari Lake Natron và Lake Manyara 7 ngày",
-    "description": "Bảy ngày qua Tarangire, vùng Rift Valley hẻo lánh ở Lake Natron, Serengeti, miệng núi lửa Ngorongoro và Lake Manyara National Park."
+    "description": "Bảy ngày qua Tarangire, thung lũng Rift hẻo lánh ở Lake Natron, Serengeti, miệng núi lửa Ngorongoro và Lake Manyara National Park."
   },
   "/safaris/wildebeest-migration-8-days": {
     "title": "Cuộc di cư của linh dương đầu bò: safari 8 ngày",

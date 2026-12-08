@@ -1,0 +1,15 @@
+{
+  "intro": "Kilimanjaro không phải ngọn núi duy nhất bạn có thể leo cùng chúng tôi. Bạn có thể trek lên Mount Meru, ngọn núi cao thứ hai Tanzania, leo núi lửa đang hoạt động Ol Doinyo Lengai phía trên Lake Natron, hoặc đi bộ đường dài trong Ngorongoro Conservation Area.",
+  "meru": {
+    "title": "Mount Meru",
+    "text": "Mount Meru cao 4.566 m, là ngọn núi cao thứ hai ở Tanzania và thứ năm ở châu Phi. Khoảng 250.000 năm trước, một vụ phun trào núi lửa khổng lồ đã thổi bay sườn đông của núi, để lại miệng núi lửa hình móng ngựa mà bạn thấy ngày nay. Ngoài cảnh đẹp và thảm thực vật thay đổi, chuyến trek còn là một chuyến safari đi bộ.\n\nDọc đường bạn có thể gặp hươu cao cổ, trâu rừng, khỉ đầu chó, voi, linh dương và khỉ colobus. Khi rừng mưa rậm rạp nhường chỗ cho thạch nam, đồng hoang và cuối cùng là sa mạc núi cao, bạn thấy ít thú hơn và cảnh quan trở thành nhân vật chính. Một kiểm lâm có vũ trang đi cùng bạn suốt chuyến trek."
+  },
+  "lengai": {
+    "title": "Ol Doinyo Lengai",
+    "text": "Trong tiếng Maasai, Ol Doinyo Lengai có nghĩa là “Núi của Thần linh”. Đỉnh của ngọn núi lửa dạng tầng này cao 2.962 m so với mực nước biển và nhìn thẳng xuống miệng núi lửa đang hoạt động duy nhất được chính thức công nhận ở Tanzania, cũng là núi lửa carbonatit duy nhất trên thế giới. Các vụ phun trào được ghi nhận từ năm 1883. Vụ lớn nhất để lại tro bụi cách đó 100 km ở Loliondo, gần biên giới Kenya về phía tây bắc.\n\nNgọn núi nằm ở miền bắc Tanzania, ngay phía nam Lake Natron trong thung lũng Rift. Đây là trung tâm vùng đất của người Maasai, và họ coi ngọn núi là linh thiêng. Từ đỉnh, bạn nhìn về phía bắc qua những bãi muối nóng, trơ trụi của Lake Natron. Phía nam là Crater Highlands và Ngorongoro Conservation Area, phía đông là Kilimanjaro, và phía tây là vách thung lũng Rift phủ rừng."
+  },
+  "ngorongoro": {
+    "title": "Ngorongoro Conservation Area",
+    "text": "Ngorongoro Conservation Area ở miền bắc Tanzania là Di sản Thế giới UNESCO và là một phần của hệ sinh thái Serengeti, với đồng cỏ, hồ miệng núi lửa và các đỉnh núi lửa. Ngoài một ngày safari trong miệng núi lửa Ngorongoro, bạn có thể leo núi lửa Olmoti, đi bộ xuống hồ trong miệng núi lửa Empakaai, nơi hồng hạc tụ tập, hoặc thăm một ngôi làng để tìm hiểu văn hóa Maasai."
+  }
+}

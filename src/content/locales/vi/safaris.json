@@ -1,0 +1,44 @@
+{
+  "intro": "Chúng tôi tổ chức safari ngắm thú hoang dã ở miền bắc Tanzania, từ chuyến hai ngày đến Tarangire và miệng núi lửa Ngorongoro đến tám ngày theo cuộc di cư của linh dương đầu bò qua Serengeti. Bạn chọn cách lưu trú, từ cắm trại đơn giản đến lodge năm sao, và một tài xế kiêm hướng dẫn viên địa phương giàu kinh nghiệm đưa bạn đi bằng Land Cruiser 4x4 có mui bật.",
+  "categories": [
+    {
+      "name": "Cắm trại tiết kiệm",
+      "description": "Cắm trại tiết kiệm dành cho những ai không ngại sống đơn sơ một chút. Bạn ngủ trong lều bung rộng rãi cho hai người, có nệm trên tấm lót sàn may liền và lưới chống côn trùng ở cửa sổ, và dùng chung nhà tắm cơ bản tại các khu cắm trại công cộng. Tiện nghi đơn giản, và đây là cách gần với thiên nhiên hoang dã nhất của một chuyến safari."
+    },
+    {
+      "name": "Tầm trung",
+      "description": "Với safari tầm trung, bạn ở lodge và đôi khi ở trại lều, có phòng hoặc nhà gỗ riêng, phòng tắm riêng, nhà hàng và phòng khách chung; một số nơi có hồ bơi. Dịch vụ ở mức hai đến ba sao: đủ những gì cần thiết với mức tiện nghi tốt."
+    },
+    {
+      "name": "Cao cấp",
+      "description": "Với safari cao cấp, bạn ở lodge và trại lều phục vụ trọn gói, có phòng tắm riêng, nhà hàng và phòng khách chung, một số có hồ bơi. Dịch vụ ở mức bốn sao, với nhiều tiện ích hơn, thiết kế chất lượng cao và nhân viên tận tâm giúp kỳ lưu trú của bạn thoải mái."
+    },
+    {
+      "name": "Siêu cao cấp",
+      "description": "Siêu cao cấp là hạng cao nhất của chúng tôi, với lodge và trại năm sao. Bạn được phục vụ riêng, có nhiều tiện ích và chỗ ở tinh tế nhất."
+    }
+  ],
+  "vehicles": {
+    "vehicle": "Xe safari của chúng tôi là Toyota Land Cruiser 4x4 có mui bật, để bạn đứng lên ngắm toàn cảnh 360°. Chúng tôi đã lắp ghế cỡ lớn cho thoải mái. Xe chở được tối đa 7 khách, nhưng trung bình mỗi xe chỉ có 5 người, nên bạn có chỗ ngồi thoải mái. Không giới hạn số kilômét: thú ở đâu, bạn đến đó.",
+    "guides": "Các tài xế kiêm hướng dẫn viên của chúng tôi có trung bình 7 năm kinh nghiệm. Tất cả đều là người Tanzania địa phương, nói tiếng Anh, tiếng Pháp và tiếng Tây Ban Nha, và phần lớn có chứng chỉ nâng cao về động vật hoang dã từ các trường đào tạo của Tanzania."
+  },
+  "inclusions": [
+    "Đưa đón hai chiều giữa sân bay quốc tế và Moshi",
+    "Một đêm khách sạn tại Moshi hoặc Arusha",
+    "Xe safari 4x4 thân dài có mui bật để ngắm thú",
+    "Hướng dẫn viên safari chuyên nghiệp",
+    "Phí vào cổng tất cả các vườn quốc gia",
+    "Tham quan văn hóa Maasai, nếu bạn quan tâm",
+    "Phí miệng núi lửa Ngorongoro",
+    "18% VAT trên phí vào cổng",
+    "Tất cả bữa ăn và nước uống lạnh trong chuyến safari",
+    "Thuế nhà nước, VAT và phí dịch vụ cho chỗ ở và các bữa ăn đã bao gồm",
+    "Toàn bộ trang bị cắm trại cơ bản, như lều, ghế, bàn và đệm ngủ"
+  ],
+  "exclusions": [
+    "Thị thực Tanzania: 50 USD mỗi người khi nhập cảnh, 100 USD với người mang hộ chiếu Mỹ và Canada",
+    "Chi phí cá nhân (ví dụ giặt là, điện thoại và đồ uống)",
+    "Tour tùy chọn (ví dụ bay khinh khí cầu, 570 USD mỗi người)",
+    "Tiền tip cho hướng dẫn viên safari và đầu bếp"
+  ]
+}

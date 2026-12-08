@@ -1,0 +1,40 @@
+{
+  "title": "Mount Meru, 3 ngày",
+  "summary": "Chuyến trek ngắn nghỉ nhà trên núi lên Mount Meru từ Momella Gate, leo đêm lên đỉnh và ngắm thú ở các hồ Momella trên đường về Moshi.",
+  "overview": "Chuyến trek ngắn này đưa bạn lên Mount Meru từ Momella Gate, nghỉ đêm ở Miriakamba Hut và Saddle Hut. Chiều ngày thứ hai, bạn có thể leo Little Meru nếu muốn.\n\nBạn xuất phát lên đỉnh vào khoảng nửa đêm, về Saddle Hut ăn sáng rồi đi bộ một mạch xuống Momella Gate ngay trong ngày. Trên đường về Moshi, bạn đi ngang các hồ Momella để ngắm thú.",
+  "days": {
+    "1": {
+      "title": "Moshi – Miriakamba Hut",
+      "text": "Sau bữa sáng, bạn rời Moshi lúc khoảng 8:30 và đi xe đến Momella Gate. Làm thủ tục đăng ký xong, bạn bắt đầu đi bộ đến nhà nghỉ đầu tiên, Miriakamba Hut, có bữa trưa dã ngoại trên đường.",
+      "stay": "Miriakamba Hut"
+    },
+    "2": {
+      "title": "Miriakamba Hut – Saddle Hut",
+      "text": "Sau bữa sáng, bạn leo tiếp lên nhà nghỉ thứ hai, Saddle Hut. Đoạn này dốc hơn hẳn ngày đầu. Buổi chiều bạn có thể chọn leo Little Meru rồi quay lại.",
+      "stay": "Saddle Hut"
+    },
+    "3": {
+      "title": "Lên đỉnh và xuống Momella Gate",
+      "text": "Bạn thức dậy khoảng nửa đêm và uống một tách trà trước khi xuất phát lên đỉnh Mount Meru, băng qua địa hình nhiều đá trên đường lên. Sau đó bạn quay về Saddle Hut ăn sáng đầy đủ và nghỉ ngơi một chút.\n\nRồi bạn xuống qua Miriakamba Hut đến Momella Gate. Trên đường về Moshi, bạn đi ngang các hồ Momella để ngắm thú."
+    }
+  },
+  "inclusions": [
+    "Hướng dẫn viên chuyên nghiệp nói tiếng Anh và kiểm lâm",
+    "Đội ngũ trên núi (đầu bếp và người khuân vác)",
+    "Các bữa ăn như trong lịch trình",
+    "Nước uống",
+    "Nghỉ đêm tại nhà nghỉ trên núi",
+    "Toàn bộ phí vườn quốc gia",
+    "Mọi chặng đưa đón nêu trong lịch trình"
+  ],
+  "exclusions": [
+    "Túi ngủ",
+    "Vé máy bay",
+    "Hoạt động tùy chọn",
+    "Đồ uống có cồn và nước ngọt",
+    "Phí thị thực",
+    "Tiền tip",
+    "Chi tiêu cá nhân, ví dụ mua quà lưu niệm",
+    "Bảo hiểm du lịch"
+  ]
+}

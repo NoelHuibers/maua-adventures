@@ -1,0 +1,21 @@
+{
+  "title": "Safari Tarangire và Ngorongoro, 2 ngày",
+  "summary": "Chuyến safari ngắn từ Moshi hoặc Arusha với nửa ngày đi xe ngắm thú ở Tarangire National Park và nửa ngày dưới đáy miệng núi lửa Ngorongoro.",
+  "overview": "Chuyến safari ngắn này gói hai vườn quốc gia trong hai ngày. Sau đêm đến nơi, bạn đi đến Tarangire National Park ngắm thú nửa ngày và nghỉ đêm ở Mto wa Mbu hoặc Karatu.\n\nSáng hôm sau, bạn dừng ở vành miệng núi lửa Ngorongoro, rồi đi xuống đáy để ngắm thú nửa ngày, với nhiều cơ hội thấy tê giác và sư tử, trước khi về Moshi.",
+  "days": {
+    "1": {
+      "title": "Đến nơi và đón tại sân bay",
+      "text": "Tài xế của chúng tôi đón bạn tại sân bay và đưa về lodge. Tại đó bạn nhận mọi thông tin cần thiết về chuyến đi, ăn tối và nghỉ đêm.",
+      "stay": "Moshi hoặc Arusha"
+    },
+    "2": {
+      "title": "Moshi hoặc Arusha – Tarangire National Park",
+      "text": "Sau bữa sáng sớm, bạn đi từ Moshi hoặc Arusha đến Tarangire National Park. Nhiều loài thú tụ tập quanh nguồn nước quanh năm của sông Tarangire. Bạn đi xe ngắm thú nửa ngày và ăn trưa dã ngoại trong công viên, và chiều muộn đi tiếp đến một trại ở Mto wa Mbu hoặc Karatu để ăn tối và nghỉ đêm.",
+      "stay": "Mto wa Mbu hoặc Karatu"
+    },
+    "3": {
+      "title": "Miệng núi lửa Ngorongoro và về Moshi",
+      "text": "Sau bữa sáng sớm, bạn đi từ Mto wa Mbu hoặc Karatu qua Ngorongoro Conservation Area. Bạn dừng ở vành miệng núi lửa ngắm cảnh, rồi đi xuống đáy để ngắm thú nửa ngày.\n\nNgorongoro là một trong số ít nơi trên thế giới có thể thấy tê giác quý hiếm, cùng những bầy sư tử, trong đó có sư tử bờm đen. Bạn cũng có nhiều khả năng thấy nhiều loài thú và chim khác, như báo hoa mai, hà mã, hồng hạc, linh dương và thú nhỏ. Sau bữa trưa, bạn đi xe về Moshi."
+    }
+  }
+}

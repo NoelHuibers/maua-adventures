@@ -1,0 +1,43 @@
+{
+  "title": "Về chúng tôi",
+  "summary": "Maua Adventures là công ty lữ hành địa phương ở Moshi, dưới chân Kilimanjaro, tổ chức các chuyến leo núi, trekking, safari và nghỉ biển.",
+  "text": "Maua Adventures Limited được đăng ký theo CAP 212 của nước Cộng hòa Thống nhất Tanzania ngày 23 tháng 11 năm 2016, số đăng ký 131414. Chúng tôi là công ty lữ hành có trách nhiệm, đặt trụ sở tại Moshi, một thị trấn nhỏ trên sườn Kilimanjaro. Là những hướng dẫn viên người địa phương, chúng tôi tổ chức các chuyến leo Kilimanjaro, trekking Mount Meru và Ol Doinyo Lengai, safari ngắm thú hoang dã, kỳ nghỉ biển và các chương trình du lịch văn hóa Tanzania. Trong tiếng Swahili, maua nghĩa là hoa.\n\nNếu bạn muốn hỗ trợ cộng đồng địa phương, chúng tôi có thể giới thiệu bạn với đúng người. Hãy cho chúng tôi biết bạn quan tâm đến điều gì.\n\nTanzania có thú hoang dã, chim chóc và những bãi cát, cùng chỗ ở đủ mọi loại hình và phong cách. Một số khu trại và lodge đáng để đến chỉ vì chính chúng, thú vị gần như không kém thế giới động vật xung quanh.\n\nChúng tôi lên lịch trình theo ý tưởng và mong muốn của riêng bạn, vì vậy hãy cho chúng tôi biết đó là gì.\n\nChúng tôi không ngoảnh mặt trước những vấn đề mà Tanzania đang gặp phải. Chúng tôi cố gắng trở thành một phần của giải pháp và tìm cách mới để giải quyết chúng trong mọi phần công việc hằng ngày.\n\nChúng tôi đủ nhỏ để chăm sóc từng khách một cách riêng và đủ lớn để giữ giá cạnh tranh.\n\nXe safari của chúng tôi chở tối đa 7 khách, nhưng trung bình mỗi xe chỉ có 5 người, nên bạn có chỗ ngồi thoải mái. Mui xe bật lên cho phép bạn đứng ngắm toàn cảnh 360°, và không giới hạn số kilômét: thú ở đâu, chúng tôi đến đó.\n\nTừ trại bên bãi biển đến lodge safari, chúng tôi đã chọn những chỗ ở cao cấp, khách sạn boutique năm sao và nhiều nơi lưu trú khác ở Tanzania. Nếu bạn muốn biết thêm về bất kỳ nơi nào, hãy gọi cho chúng tôi. Bạn cũng có thể tìm thấy chúng tôi trên [SafariBookings](https://www.safaribookings.com/).\n\nCác tài xế kiêm hướng dẫn viên của chúng tôi có trung bình 7 năm kinh nghiệm. Tất cả đều là người Tanzania địa phương, nói thông thạo tiếng Anh, tiếng Pháp và tiếng Tây Ban Nha, và phần lớn có chứng chỉ nâng cao về động vật hoang dã từ các trường đào tạo được công nhận. Chúng tôi cân nhắc kỹ khi tuyển và giữ người, và các hướng dẫn viên của chúng tôi am hiểu chuyên môn, làm việc chăm chỉ.",
+  "team": [
+    {
+      "id": "jackson",
+      "name": "Jackson Charles",
+      "role": "Giám đốc điều hành",
+      "bio": "Jackson là chủ của Maua Adventures, có hơn bảy năm kinh nghiệm trên Mount Kilimanjaro, Mount Meru và Ol Doinyo Lengai, cũng như trong việc tổ chức safari và kỳ nghỉ biển. Anh khởi đầu là người khuân vác trên núi, rồi trở thành quản lý trại, sau đó là hướng dẫn viên chuyên nghiệp, và từ đó đã dẫn nhiều người leo lên tới đỉnh."
+    },
+    {
+      "id": "lilian",
+      "name": "Lilian Kilenga",
+      "role": "Thư ký và đặt chỗ",
+      "bio": "Lilian thông minh và học hỏi nhanh. Chị lo mọi việc đặt vé máy bay, khách sạn và lodge, và luôn hoàn thành công việc đúng hạn."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin Augustino",
+      "role": "Hướng dẫn viên safari",
+      "bio": "Khách nhớ đến Chrispin vì tính hài hước, sự nhanh trí và những câu chuyện của anh. Anh yêu thiên nhiên hoang dã và chăm sóc khách rất chu đáo."
+    },
+    {
+      "id": "justine",
+      "name": "Justine Valentino",
+      "role": "Hướng dẫn viên leo núi",
+      "bio": "Justine là hướng dẫn viên lâu năm với 8 năm kinh nghiệm dẫn đoàn và đã tham gia nhiều khóa học về say độ cao. Anh đã dẫn nhiều chuyến leo khó, và tất cả đều thành công."
+    },
+    {
+      "id": "fadhir",
+      "name": "Fadhir Hamza",
+      "role": "Hướng dẫn viên leo núi",
+      "bio": "Fadhir là hướng dẫn viên lâu năm với 12 năm kinh nghiệm dẫn đoàn và đã tham gia nhiều khóa học về say độ cao. Anh đã dẫn các chuyến leo trong thời tiết rất khắc nghiệt và các chuyến xuống miệng núi lửa, và tất cả đều thành công."
+    },
+    {
+      "id": "emmanuel",
+      "name": "Emmanuel Magoma",
+      "role": "Hướng dẫn viên safari",
+      "bio": ""
+    }
+  ]
+}

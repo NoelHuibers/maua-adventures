@@ -1,0 +1,72 @@
+{
+  "intro": "Kilimanjaro là ngọn núi cao nhất châu Phi, cao 5.895 m. Có nhiều cung đường lên đỉnh, mỗi cung có điểm xuất phát, cảnh quan và số ngày riêng. Mọi chuyến leo đều bắt đầu và kết thúc ở Moshi, với một đêm khách sạn trước và sau khi lên núi. Hãy so sánh các cung đường bên dưới, rồi mở một cung để xem lịch trình đầy đủ từng ngày.",
+  "arrival": "Nhân viên của Maua Adventures đón bạn tại Kilimanjaro International Airport (JRO) và đưa bạn về khách sạn ở Moshi. Hướng dẫn viên giới thiệu về chuyến leo và kiểm tra trang bị để chắc chắn bạn có đủ mọi thứ cần trên núi. Bạn có thể thuê những món còn thiếu ngay trong ngày này.",
+  "departure": "Ngày này để bạn nghỉ ngơi sau chuyến leo, trước chuyến bay về. Tùy giờ bay, bạn có thể dạo quanh Moshi và mua quà lưu niệm trước khi ra sân bay.\n\nNếu muốn khám phá thêm Tanzania, bạn có thể đi thêm một chuyến safari hoặc nghỉ lại Zanzibar.",
+  "inclusions": [
+    "Đưa đón riêng giữa Kilimanjaro International Airport và nơi ở của bạn tại Moshi",
+    "2 đêm lưu trú tại Moshi",
+    "Xe đưa đón đến và về từ cổng vườn quốc gia",
+    "Phí vào vườn quốc gia",
+    "Phí cắm trại",
+    "Phí cứu hộ Team Kilimanjaro",
+    "18% VAT trên phí tour và dịch vụ",
+    "Lều leo núi 4 mùa",
+    "Đệm ngủ hai lớp",
+    "3 bữa ăn nóng mỗi ngày khi ở trên núi",
+    "Đủ nước uống đã xử lý và lọc cho cả chuyến leo",
+    "Nước nóng để rửa ráy",
+    "Tiền công xứng đáng cho đội leo núi, theo mức được Kilimanjaro National Park Authority (KINAPA) và Kilimanjaro Association of Tour Operators (KIATO) phê duyệt",
+    "Thuế của nhà nước",
+    "Bình oxy di động và máy đo nồng độ oxy",
+    "Bộ sơ cứu khẩn cấp"
+  ],
+  "exclusions": [
+    "Bữa trưa, bữa tối và đồ uống tại khách sạn trước và sau chuyến leo",
+    "Bảo hiểm du lịch",
+    "Nhà vệ sinh xả nước di động kèm lều vệ sinh (phụ thu 70 USD cho cả chuyến trekking)",
+    "Vé máy bay",
+    "Giặt là (có tại khách sạn)",
+    "Đồ dùng cá nhân và đồ vệ sinh cá nhân",
+    "Tiền tip cho hướng dẫn viên, người khuân vác và đầu bếp"
+  ],
+  "routes": {
+    "lemosho": {
+      "approach": "Từ phía tây, qua Londorossi Gate",
+      "difficulty": "Yên tĩnh, cảnh đẹp, thích nghi độ cao từ từ",
+      "success": "Tỷ lệ lên đỉnh cao; 8 ngày tốt hơn cho việc thích nghi"
+    },
+    "machame": {
+      "approach": "Từ phía tây nam, qua Machame Gate",
+      "difficulty": "Khó hơn Marangu: đường dốc hơn và ngày đi dài hơn",
+      "success": "Thuộc nhóm có tỷ lệ thành công cao nhất, nhờ kiểu “đi cao, ngủ thấp”"
+    },
+    "marangu": {
+      "approach": "Từ phía đông nam, qua Marangu Gate",
+      "difficulty": "Không dễ như tiếng đồn; cung đường duy nhất ngủ nhà nghỉ trên núi",
+      "success": ""
+    },
+    "shira": {
+      "approach": "Từ phía tây, xuất phát trên cao nguyên Shira ở độ cao khoảng 3.600 m",
+      "difficulty": "Không lý tưởng nếu chưa có kinh nghiệm leo cao, vì điểm xuất phát đã cao",
+      "success": ""
+    },
+    "rongai": {
+      "approach": "Từ phía đông bắc, gần biên giới Kenya",
+      "difficulty": "Cung đường cắm trại dễ nhất lên Uhuru Peak",
+      "success": ""
+    },
+    "umbwe": {
+      "approach": "Từ phía nam, qua Umbwe Gate",
+      "difficulty": "Cung đường dốc và khó nhất; chỉ dành cho người đi bộ khỏe",
+      "success": "Tỷ lệ thành công thấp hơn, vì lên cao nhanh nên ít thời gian thích nghi"
+    },
+    "northern-circuit": {
+      "approach": "Từ phía tây, qua Londorossi Gate, rồi vòng quanh sườn bắc",
+      "difficulty": "Trung bình; dài nhưng có nhiều thời gian thích nghi nhất",
+      "success": "Thích nghi độ cao tốt nhất và tỷ lệ lên đỉnh cao nhất"
+    }
+  },
+  "hotelNote": "Ngân sách hạn hẹp hơn? Bạn có thể yêu cầu chỗ ở rẻ hơn, hoặc gói tour không kèm chỗ ở.",
+  "tipping": "Kilimanjaro Porters Assistance Project công bố mức tip gợi ý cho hướng dẫn viên, người khuân vác và đầu bếp.",
+  "tippingUrl": "https://kiliporters.org/get-involved/tipping-recommendations/"
+}
