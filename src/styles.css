@@ -2,6 +2,7 @@
 @import "tw-animate-css";
 @import "@fontsource-variable/inter/wght.css";
 @import "./styles/tokens.css";
+@import "./features/mountain/mountain.css";
 
 /* Dark mode follows data-theme on <html>, set before the first paint by the head script. */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));

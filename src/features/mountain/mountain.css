@@ -1,0 +1,264 @@
+/*
+ * The mountain's tokens, one set per preset (docs/design/direction-a.md, -b.md, -c.md, section
+ * 5), for light and dark. Components use them through the `mtn-*` Tailwind colours below; the
+ * 3D scene reads the same custom properties from the section, so the theme switch repaints it.
+ */
+/* The wide layout: the panel beside the mountain. Phones in landscape get it too. */
+@custom-variant mtn-wide {
+  @media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
+    @slot;
+  }
+}
+
+@theme inline {
+  --color-mtn-bg: var(--mtn-ground, var(--mtn-bg));
+  --color-mtn-fg: var(--mtn-fg);
+  --color-mtn-muted-fg: var(--mtn-muted-fg);
+  --color-mtn-card: var(--mtn-card);
+  --color-mtn-card-fg: var(--mtn-card-fg);
+  --color-mtn-border: var(--mtn-border);
+  --color-mtn-route: var(--mtn-route);
+  --color-mtn-route-fg: var(--mtn-route-fg);
+  --color-mtn-label: var(--mtn-label);
+  --color-mtn-label-fg: var(--mtn-label-fg);
+}
+
+/* Kanga: turmeric cloth printed in indigo; red only for the route being shown. */
+[data-mountain="a"] {
+  --mtn-screens-wide: 7.5;
+  --mtn-screens-narrow: 6;
+  --mtn-bg: oklch(0.83 0.15 85);
+  --mtn-fg: oklch(0.24 0.06 268);
+  --mtn-muted-fg: oklch(0.36 0.05 268);
+  --mtn-card: oklch(0.975 0.012 95);
+  --mtn-card-fg: oklch(0.24 0.06 268);
+  --mtn-border: oklch(0.24 0.06 268);
+  --mtn-route: oklch(0.52 0.21 27);
+  --mtn-route-muted: oklch(0.975 0.012 95 / 0.9);
+  --mtn-route-fg: oklch(0.975 0.012 95);
+  --mtn-label: oklch(0.975 0.012 95);
+  --mtn-label-fg: oklch(0.24 0.06 268);
+  --mtn-contour: oklch(0.24 0.06 268 / 0.28);
+  --mtn-contour-index: oklch(0.24 0.06 268 / 0.5);
+  --mtn-ink: oklch(0.24 0.06 268);
+  --mtn-snow: oklch(0.975 0.012 95);
+  --mtn-shade: oklch(0.24 0.06 268);
+}
+
+[data-theme="dark"] [data-mountain="a"] {
+  --mtn-bg: oklch(0.22 0.06 268);
+  --mtn-fg: oklch(0.975 0.012 95);
+  --mtn-muted-fg: oklch(0.84 0.04 90);
+  --mtn-card: oklch(0.27 0.065 268);
+  --mtn-card-fg: oklch(0.975 0.012 95);
+  --mtn-border: oklch(0.83 0.15 85);
+  --mtn-route: oklch(0.68 0.2 30);
+  --mtn-route-muted: oklch(0.83 0.15 85 / 0.55);
+  --mtn-route-fg: oklch(0.2 0.06 268);
+  --mtn-label: oklch(0.27 0.065 268);
+  --mtn-label-fg: oklch(0.975 0.012 95);
+  --mtn-contour: oklch(0.83 0.15 85 / 0.28);
+  --mtn-contour-index: oklch(0.83 0.15 85 / 0.5);
+  --mtn-ink: oklch(0.83 0.15 85);
+  --mtn-snow: oklch(0.975 0.012 95);
+  --mtn-shade: oklch(0.17 0.05 268);
+}
+
+/* Survey sheet: map paper, brown contours, hypsometric tints, red trails. */
+[data-mountain="b"] {
+  --mtn-screens-wide: 7;
+  --mtn-screens-narrow: 5.5;
+  --mtn-bg: oklch(0.985 0.004 100);
+  --mtn-fg: oklch(0.2 0.01 250);
+  --mtn-muted-fg: oklch(0.42 0.012 250);
+  --mtn-card: oklch(0.985 0.004 100);
+  --mtn-card-fg: oklch(0.2 0.01 250);
+  --mtn-border: oklch(0.2 0.01 250 / 0.85);
+  --mtn-route: oklch(0.56 0.22 27);
+  --mtn-route-muted: oklch(0.56 0.22 27 / 0.38);
+  --mtn-route-fg: oklch(0.99 0.005 27);
+  --mtn-label: oklch(0.985 0.004 100);
+  --mtn-label-fg: oklch(0.2 0.01 250);
+  --mtn-contour: oklch(0.52 0.08 55 / 0.55);
+  --mtn-contour-index: oklch(0.45 0.085 55 / 0.85);
+  --mtn-tint-farm: oklch(0.922 0.025 120);
+  --mtn-tint-forest: oklch(0.883 0.042 134);
+  --mtn-tint-moor: oklch(0.914 0.047 91);
+  --mtn-tint-desert: oklch(0.899 0.013 82);
+  --mtn-tint-ice: oklch(1 0 0);
+  --mtn-relief-contour: oklch(0.52 0.08 55);
+  --mtn-side: oklch(0.9 0.008 90);
+  --mtn-base: oklch(0.82 0.01 90);
+}
+
+[data-theme="dark"] [data-mountain="b"] {
+  --mtn-bg: oklch(0.19 0.015 160);
+  --mtn-fg: oklch(0.93 0.01 90);
+  --mtn-muted-fg: oklch(0.76 0.012 90);
+  --mtn-card: oklch(0.19 0.015 160);
+  --mtn-card-fg: oklch(0.93 0.01 90);
+  --mtn-border: oklch(0.93 0.01 90 / 0.7);
+  --mtn-route: oklch(0.68 0.19 28);
+  --mtn-route-muted: oklch(0.68 0.19 28 / 0.32);
+  --mtn-route-fg: oklch(0.16 0.02 28);
+  --mtn-label: oklch(0.19 0.015 160);
+  --mtn-label-fg: oklch(0.93 0.01 90);
+  --mtn-contour: oklch(0.6 0.06 60 / 0.45);
+  --mtn-contour-index: oklch(0.7 0.065 60 / 0.75);
+  /* The light ramp at 42 %, mixed three to one over near-black (direction B, section 7). */
+  --mtn-tint-farm: oklch(0.423 0.01 129);
+  --mtn-tint-forest: oklch(0.407 0.017 139);
+  --mtn-tint-moor: oklch(0.419 0.018 99);
+  --mtn-tint-desert: oklch(0.413 0.005 92);
+  --mtn-tint-ice: oklch(0.452 0.001 197);
+  --mtn-relief-contour: oklch(0.7 0.065 60);
+  --mtn-side: oklch(0.27 0.014 160);
+  --mtn-base: oklch(0.15 0.012 160);
+}
+
+/* Summit night: the ground is the sky; it turns from night to dawn as the routes are walked. */
+[data-mountain="c"] {
+  --mtn-screens-wide: 8.5;
+  --mtn-screens-narrow: 7;
+  --mtn-night: oklch(0.965 0.012 240);
+  --mtn-violet: oklch(0.965 0.012 240);
+  --mtn-rose: oklch(0.955 0.02 60);
+  --mtn-apricot: oklch(0.95 0.03 75);
+  --mtn-bg: oklch(0.965 0.012 240);
+  --mtn-fg: oklch(0.2 0.04 275);
+  --mtn-muted-fg: oklch(0.42 0.04 275);
+  --mtn-card: oklch(0.99 0.005 240 / 0.92);
+  --mtn-card-fg: oklch(0.2 0.04 275);
+  --mtn-border: oklch(0.2 0.04 275 / 0.16);
+  --mtn-route: oklch(0.55 0.22 27);
+  --mtn-route-muted: oklch(0.55 0.22 27 / 0.45);
+  --mtn-route-fg: oklch(0.985 0.01 85);
+  --mtn-label: oklch(0.99 0.005 240 / 0.92);
+  --mtn-label-fg: oklch(0.2 0.04 275);
+  --mtn-contour: oklch(0.42 0.04 275 / 0.22);
+  --mtn-contour-index: oklch(0.42 0.04 275 / 0.4);
+  --mtn-headlamp: oklch(0.55 0.22 27);
+  --mtn-star: oklch(0.93 0.02 240 / 0);
+}
+
+[data-theme="dark"] [data-mountain="c"] {
+  --mtn-night: oklch(0.16 0.035 275);
+  --mtn-violet: oklch(0.24 0.06 290);
+  --mtn-rose: oklch(0.44 0.12 15);
+  --mtn-apricot: oklch(0.79 0.12 62);
+  --mtn-bg: oklch(0.16 0.035 275);
+  --mtn-fg: oklch(0.95 0.02 85);
+  --mtn-muted-fg: oklch(0.8 0.03 280);
+  --mtn-card: oklch(0.21 0.045 282 / 0.9);
+  --mtn-card-fg: oklch(0.95 0.02 85);
+  --mtn-border: oklch(0.95 0.02 85 / 0.18);
+  --mtn-route: oklch(0.64 0.22 27);
+  --mtn-route-muted: oklch(0.64 0.22 27 / 0.5);
+  --mtn-route-fg: oklch(0.16 0.035 275);
+  --mtn-label: oklch(0.21 0.045 282 / 0.9);
+  --mtn-label-fg: oklch(0.95 0.02 85);
+  --mtn-contour: oklch(0.78 0.03 280 / 0.25);
+  --mtn-contour-index: oklch(0.78 0.03 280 / 0.45);
+  --mtn-headlamp: oklch(0.96 0.03 85);
+  --mtn-star: oklch(0.93 0.02 240);
+}
+
+/*
+ * Layout. The frame is one screen under the sticky header and holds the scene and the panel.
+ * --mtn-screens-* (per preset above) is how many frames tall the section is while it scrolls.
+ * It is the same with the still and with the 3D scene, so the canvas never moves the page; in
+ * scroll mode the section grows below it and the frame sticks while the routes draw.
+ */
+.mtn-section {
+  --mtn-top: calc(4.25rem + 1px + var(--safe-top));
+  --mtn-frame: max(34rem, calc(100svh - var(--mtn-top)));
+  position: relative;
+}
+
+.mtn-section[data-mode="scroll"] {
+  height: calc(var(--mtn-frame) * var(--mtn-screens-narrow));
+}
+
+.mtn-frame {
+  position: sticky;
+  top: var(--mtn-top);
+  height: var(--mtn-frame);
+  overflow: hidden;
+}
+
+/*
+ * Narrow screens: the mountain in the upper part, the panel below it. The canvas stops where
+ * the panel starts, so no pixels are drawn under it.
+ */
+.mtn-stage {
+  position: absolute;
+  inset: 0 0 44% 0;
+}
+
+.mtn-area {
+  position: absolute;
+  inset: 0;
+}
+
+.mtn-panel {
+  position: absolute;
+  inset: 56% 0 0 0;
+}
+
+@media (min-width: 64rem), (min-width: 40rem) and (min-aspect-ratio: 4 / 3) {
+  .mtn-section[data-mode="scroll"] {
+    height: calc(var(--mtn-frame) * var(--mtn-screens-wide));
+  }
+
+  /* Wide screens: the terrain runs on behind the floating panel. */
+  .mtn-stage {
+    inset: 0;
+  }
+
+  .mtn-area {
+    inset-block: 0;
+    inset-inline: min(26rem, 38%) 0;
+  }
+
+  .mtn-panel {
+    inset-block: 0;
+    inset-inline: 0 auto;
+    width: min(26rem, 38%);
+  }
+}
+
+.mtn-contours {
+  position: absolute;
+  inset: 0;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.mtn-contours.minor {
+  background-color: var(--mtn-contour);
+  mask-image: url("/mountain/contours-minor.svg");
+}
+
+.mtn-contours.index {
+  background-color: var(--mtn-contour-index);
+  mask-image: url("/mountain/contours-index.svg");
+}
+
+.mtn-poster .route {
+  stroke: var(--mtn-route);
+  stroke-width: 2.6px;
+  vector-effect: non-scaling-stroke;
+  transition:
+    opacity 200ms ease-out,
+    stroke-width 200ms ease-out;
+}
+
+.mtn-poster[data-focus] .route {
+  opacity: 0.28;
+}
+
+.mtn-poster[data-focus] .route[data-focus] {
+  opacity: 1;
+  stroke-width: 4px;
+}
