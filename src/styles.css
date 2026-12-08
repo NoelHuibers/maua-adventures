@@ -105,6 +105,18 @@
   outline-offset: var(--focus-offset);
 }
 
+/*
+ * A section below the first screen: the browser styles, lays out and paints it only as it comes
+ * near, not all on the first paint. Its height is a guess until it has been shown once, and from
+ * then on its own, so scrolling back up never jumps.
+ */
+@utility render-near-view {
+  @supports (content-visibility: auto) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 50rem;
+  }
+}
+
 @layer base {
   :root {
     /* The notch on phones: the sticky header and the language panel start below it. */

@@ -79,29 +79,51 @@ type NavigatorHints = Navigator & {
   readonly deviceMemory?: number;
 };
 
-/** The WebGL 2 renderer name, from a throwaway context that is released right away. */
-function webglRenderer(): string | undefined {
+/** The WebGL 2 renderer name from a throwaway context on the page, released right away. */
+function webglRendererHere(): string | undefined {
   const canvas = document.createElement("canvas");
   const gl = canvas.getContext("webgl2", { failIfMajorPerformanceCaveat: false });
   if (gl === null) {
     return;
   }
   const info = gl.getExtension("WEBGL_debug_renderer_info");
-  const name =
+  const name: unknown =
     info === null ? gl.getParameter(gl.RENDERER) : gl.getParameter(info.UNMASKED_RENDERER_WEBGL);
   gl.getExtension("WEBGL_lose_context")?.loseContext();
   return typeof name === "string" ? name : "";
 }
 
+/**
+ * The WebGL 2 renderer name, read in a worker where the browser can draw offscreen: creating a
+ * context starts the GPU or software renderer, which can block the page for hundreds of
+ * milliseconds. Browsers without OffscreenCanvas read it on the page.
+ */
+function webglRenderer(): Promise<string | undefined> {
+  if (typeof OffscreenCanvas === "undefined") {
+    return Promise.resolve(webglRendererHere());
+  }
+  return new Promise((resolve) => {
+    const worker = new Worker(new URL("./webgl-probe.ts", import.meta.url), { type: "module" });
+    const done = (name: string | undefined) => {
+      worker.terminate();
+      resolve(name);
+    };
+    worker.addEventListener("message", ({ data }: MessageEvent<unknown>) =>
+      done(typeof data === "string" ? data : undefined),
+    );
+    worker.addEventListener("error", () => done(webglRendererHere()));
+  });
+}
+
 /** Reads the environment in the browser. Creates a WebGL context, so call it once, when idle. */
-export function readStageEnvironment(): StageEnvironment {
+export async function readStageEnvironment(): Promise<StageEnvironment> {
   const hints: NavigatorHints = navigator;
   return {
     reducedMotion: matchMedia("(prefers-reduced-motion: reduce)").matches,
     saveData: hints.connection?.saveData === true,
     connection: hints.connection?.effectiveType,
     deviceMemory: hints.deviceMemory,
-    renderer: webglRenderer(),
+    renderer: await webglRenderer(),
     viewportWidth: innerWidth,
   };
 }

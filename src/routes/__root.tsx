@@ -1,13 +1,17 @@
 import { DirectionProvider } from "@base-ui/react/direction-provider";
-import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
-import { type ReactNode, useId } from "react";
+import { createRootRoute, HeadContent, Outlet, ScriptOnce, Scripts } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
 import { LanguageSuggestionSlot } from "#/features/language-suggestion/suggestion-slot.tsx";
+import { mergesScript } from "#/lib/class-merge.ts";
 import { type Design, designStateOf, useDesign } from "#/lib/design.ts";
 import { designFonts } from "#/lib/design-fonts.ts";
+import { intlWarmUpScript } from "#/lib/format.ts";
 import { textDirection } from "#/lib/locales.ts";
-import { scriptFontStylesheet } from "#/lib/script-fonts.ts";
+import { catalogScript } from "#/lib/message-catalog.ts";
+import { pindoMasks } from "#/lib/pindo-masks.ts";
+import { scriptFontFile, scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { themeBootScript } from "#/lib/theme.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
@@ -20,16 +24,48 @@ function scriptFontLinks() {
   return href === undefined ? [] : [{ rel: "stylesheet", href }];
 }
 
-/** Preloads of the direction's Latin fonts, which every page's first text needs. */
-function designFontLinks(design: Design) {
-  return designFonts[design].map((href) => ({
+function fontPreload(href: string) {
+  return {
     rel: "preload",
     as: "font",
     type: "font/woff2",
     href,
     crossOrigin: "anonymous" as const,
-  }));
+  };
 }
+
+/**
+ * Preloads of the fonts every page's first text needs: the direction's Latin fonts, or on a page
+ * in a script of its own the script font, which then sets all its text (Latin too), so the
+ * Latin fonts are not fetched at all.
+ */
+function fontPreloads(design: Design) {
+  const locale = getLocale();
+  if (scriptFontStylesheet(locale) === undefined) {
+    return designFonts[design].map(fontPreload);
+  }
+  const file = scriptFontFile(locale);
+  return file === undefined ? [] : [fontPreload(file)];
+}
+
+/**
+ * Preloads of the Kanga border's masks, so they arrive with the stylesheet and the border is
+ * there on the first paint. Masks are fetched in CORS mode, so the preloads are too.
+ */
+function maskPreloads(design: Design) {
+  return design === "a"
+    ? pindoMasks.map((href) => ({
+        rel: "preload",
+        as: "image",
+        type: "image/svg+xml",
+        href,
+        crossOrigin: "anonymous" as const,
+      }))
+    : [];
+}
+
+/** The page's main content: the skip link's target, and what the first paint waits for. */
+const mainId = "main";
 
 export const Route = createRootRoute({
   beforeLoad: ({ location }) => designStateOf(location.publicHref),
@@ -44,11 +80,15 @@ export const Route = createRootRoute({
     links: [
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/brand/favicon-32.png" },
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
-      ...designFontLinks(match.context.design),
+      ...fontPreloads(match.context.design),
+      ...maskPreloads(match.context.design),
+      // No paint before the main content is parsed: a first frame of the header alone would
+      // put the page's largest text, and its styling and layout, into a later frame.
+      { rel: "expect", href: `#${mainId}`, blocking: "render" },
       ...scriptFontLinks(),
     ],
     // Set data-theme before the first paint, so a dark page never flashes light.
-    scripts: [{ children: themeBootScript }],
+    scripts: [{ children: themeBootScript }, { children: intlWarmUpScript }],
   }),
   shellComponent: RootDocument,
   component: RootLayout,
@@ -76,17 +116,26 @@ function RootDocument({ children }: { readonly children: ReactNode }) {
             name="theme-color"
           />
         ))}
+        <ScriptOnce>{catalogScript(locale)}</ScriptOnce>
       </head>
       <body>
         {children}
+        <ClassMerges />
         <Scripts />
       </body>
     </html>
   );
 }
 
+/**
+ * The page's class merges (see lib/class-merge.ts). A component of its own, after the content:
+ * it renders once the content has, so the merges are all made by then.
+ */
+function ClassMerges() {
+  return <ScriptOnce>{mergesScript()}</ScriptOnce>;
+}
+
 function RootLayout() {
-  const mainId = useId();
   return (
     // Base UI places pop-ups by the text direction, e.g. `align="end"` on the left in Arabic.
     <DirectionProvider direction={textDirection(getLocale())}>

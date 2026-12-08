@@ -78,7 +78,7 @@ export function NightHome({ text }: { readonly text: HomeText }) {
         overview={<NightOverview />}
         preset="c"
       />
-      <section className="night-section" id={waysId}>
+      <section className="night-section render-near-view" id={waysId}>
         <div className="night-wrap">
           <div className="flex max-w-[60ch] flex-col gap-4">
             <h2 className={headingClass}>{m.night_ways_title()}</h2>
@@ -87,7 +87,7 @@ export function NightHome({ text }: { readonly text: HomeText }) {
           <WaysUp />
         </div>
       </section>
-      <section className="night-section">
+      <section className="night-section render-near-view">
         <div className="night-wrap">
           <div className="flex max-w-[60ch] flex-col gap-4">
             <p className="eyebrow text-xs">{m.night_days_title()}</p>
@@ -115,7 +115,7 @@ export function NightHome({ text }: { readonly text: HomeText }) {
           </div>
         </div>
       </section>
-      <section className="night-section">
+      <section className="night-section render-near-view">
         <div className="night-wrap">
           <TeamSection
             heading={
@@ -127,7 +127,7 @@ export function NightHome({ text }: { readonly text: HomeText }) {
           />
         </div>
       </section>
-      <section className="night-section night-dawn">
+      <section className="night-section night-dawn render-near-view">
         <div className="night-wrap">
           <h2 className={headingClass}>{m.home_trips_heading()}</h2>
           <TripRows className="night-trips" sizes="(min-width: 48rem) 22rem, 6.5rem" />
@@ -135,7 +135,7 @@ export function NightHome({ text }: { readonly text: HomeText }) {
           <PlanIndex />
         </div>
       </section>
-      <section className="night-section">
+      <section className="night-section render-near-view">
         <HomeEnquiry
           className="night-wrap"
           heading={<h2 className={headingClass}>{m.home_ask_heading()}</h2>}
