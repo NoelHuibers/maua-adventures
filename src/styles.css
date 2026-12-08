@@ -1,14 +1,36 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource-variable/unbounded/wght.css";
+@import "@fontsource-variable/onest/wght.css";
+@import "@fontsource-variable/geologica/wght.css";
+@import "@fontsource-variable/anybody/standard.css";
+@import "@fontsource-variable/commissioner/wght.css";
 @import "./styles/tokens.css";
+@import "./styles/designs/a.css";
+@import "./styles/designs/b.css";
+@import "./styles/designs/c.css";
+@import "./styles/designs/a-skin.css";
+@import "./styles/designs/b-skin.css";
+@import "./styles/designs/c-skin.css";
+@import "./styles/footer.css";
 @import "./features/mountain/mountain.css";
+@import "./features/home/home.css";
+@import "./features/home/a/kanga.css";
+@import "./features/home/b/survey.css";
+@import "./features/home/b/survey-sections.css";
+@import "./features/home/c/night.css";
 
 /* Dark mode follows data-theme on <html>, set before the first paint by the head script. */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
+/* The design direction on <html>: `design-a:…`, `design-b:…`, `design-c:…`. */
+@custom-variant design-a (&:where([data-design="a"] *));
+@custom-variant design-b (&:where([data-design="b"] *));
+@custom-variant design-c (&:where([data-design="c"] *));
+
 @theme inline {
   --font-sans: var(--font-body);
+  --font-heading: var(--heading-family);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -28,13 +50,51 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-logo-plate: var(--logo-plate);
+  --color-field: var(--field);
+  --color-field-foreground: var(--field-foreground);
+  --color-route: var(--route);
+  --color-band: var(--band);
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
   --radius-control: var(--control-radius);
+}
+
+/* A title in the direction's display type: family, weight, width, case and tracking. */
+@utility heading {
+  font-family: var(--heading-family);
+  font-weight: var(--heading-weight);
+  font-stretch: var(--heading-stretch);
+  text-transform: var(--heading-case);
+  letter-spacing: var(--heading-tracking);
+  --tw-leading: var(--heading-leading);
+  line-height: var(--heading-leading);
+}
+
+/* A small label over a title or a figure, in the direction's label type. */
+@utility eyebrow {
+  font-family: var(--eyebrow-family);
+  font-weight: var(--eyebrow-weight);
+  font-stretch: var(--eyebrow-stretch);
+  letter-spacing: var(--eyebrow-tracking);
+  text-transform: var(--heading-case);
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+/* The direction's rule around a reading surface: a printed double rule in Kanga. */
+@utility frame {
+  box-shadow: var(--frame);
+}
+
+/* The design switcher's pressed look follows <html> before hydration too. */
+[data-design="a"] [data-design-option="a"],
+[data-design="b"] [data-design-option="b"],
+[data-design="c"] [data-design-option="c"] {
+  background: var(--background);
+  color: var(--foreground);
 }
 
 @utility focus-ring {
@@ -68,4 +128,15 @@
     }
   }
   /* biome-ignore-end lint/complexity/noImportantStyles: reduced motion must beat utility classes */
+}
+
+/* The prerendered home page holds every direction; only the one on <html> shows. */
+.home-variant {
+  display: none;
+}
+
+[data-design="a"] [data-home="a"],
+[data-design="b"] [data-home="b"],
+[data-design="c"] [data-home="c"] {
+  display: block;
 }

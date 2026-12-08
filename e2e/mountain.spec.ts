@@ -79,7 +79,8 @@ it("the Kilimanjaro page carries the mountain, and its route links open the clim
   await page.goto("/kilimanjaro");
   await waitForHydration(page);
   const mountain = page.locator(`[data-slot="mountain-3d"] ${section}`);
-  await expect(mountain).toHaveAttribute("data-mountain", "b");
+  // Unprefixed pages are in Kanga, so the mountain is too.
+  await expect(mountain).toHaveAttribute("data-mountain", "a");
   await mountain.getByRole("button", { name: "Lemosho" }).click();
   await mountain.getByRole("link", { name: "Open route" }).click();
   await expect(page).toHaveURL(/\/kilimanjaro\/lemosho-8-days$/u);

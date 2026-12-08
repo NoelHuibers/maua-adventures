@@ -1,0 +1,28 @@
+/*
+ * Survey sheet's component looks (docs/design/direction-b.md, sections 5 and 8): the sheet's
+ * margins are 1.5 px ink rules, the current page is underlined in trail red, photos carry a
+ * thin rule like the figures in a guidebook.
+ */
+[data-design="b"] .site-header {
+  border-bottom: 1.5px solid var(--ink-rule);
+  background: var(--background);
+}
+
+[data-design="b"] .header-plate:is(nav) a[aria-current="page"] {
+  text-decoration: underline 2px var(--route);
+  text-underline-offset: 0.45em;
+}
+
+[data-design="b"] .page-header {
+  border-bottom: 1.5px solid var(--ink-rule);
+}
+
+[data-design="b"] .print {
+  border-radius: var(--radius);
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+/* Map lettering and every measured number: tabular lining figures. */
+[data-design="b"] .figures {
+  font-variant-numeric: tabular-nums lining-nums;
+}

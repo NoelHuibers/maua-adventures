@@ -1,11 +1,12 @@
 import { XIcon } from "@phosphor-icons/react/dist/ssr/X";
 import { useRouterState } from "@tanstack/react-router";
 import { type MouseEvent, useId, useState } from "react";
+import { designHref, useDesign } from "#/lib/design.ts";
 import { rememberLocale } from "#/lib/locale-cookie.ts";
 import { textDirection } from "#/lib/locales.ts";
 import { isPlainClick } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
-import { getLocale, type Locale, localizeHref } from "#/paraglide/runtime.js";
+import { getLocale, type Locale } from "#/paraglide/runtime.js";
 
 /**
  * A small note at the bottom of the screen, written in the visitor's own language, that offers
@@ -16,11 +17,12 @@ export function LanguageSuggestion({ target }: { readonly target: Locale }) {
   const textId = useId();
   const [open, setOpen] = useState(true);
   const location = useRouterState({ select: (state) => state.location });
+  const { prefix } = useDesign();
   if (!open) {
     return null;
   }
   const options = { locale: target };
-  const href = localizeHref(`${location.pathname}${location.searchStr}`, options);
+  const href = designHref(`${location.pathname}${location.searchStr}`, prefix, options);
 
   const follow = (event: MouseEvent<HTMLAnchorElement>) => {
     if (!isPlainClick(event)) {

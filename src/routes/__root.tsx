@@ -4,6 +4,8 @@ import { type ReactNode, useId } from "react";
 import { SiteFooter } from "#/components/site-footer.tsx";
 import { SiteHeader } from "#/components/site-header.tsx";
 import { LanguageSuggestionSlot } from "#/features/language-suggestion/suggestion-slot.tsx";
+import { type Design, designStateOf, useDesign } from "#/lib/design.ts";
+import { designFonts } from "#/lib/design-fonts.ts";
 import { textDirection } from "#/lib/locales.ts";
 import { scriptFontStylesheet } from "#/lib/script-fonts.ts";
 import { themeBootScript } from "#/lib/theme.ts";
@@ -12,25 +14,40 @@ import { getLocale } from "#/paraglide/runtime.js";
 import { themeColors } from "#/styles/theme-colors.ts";
 import "#/styles.css";
 
-/** The script font stylesheet of the page's language, for the scripts Inter lacks. */
+/** The script font stylesheet of the page's language, for the scripts the Latin fonts lack. */
 function scriptFontLinks() {
   const href = scriptFontStylesheet(getLocale());
   return href === undefined ? [] : [{ rel: "stylesheet", href }];
 }
 
+/** Preloads of the direction's Latin fonts, which every page's first text needs. */
+function designFontLinks(design: Design) {
+  return designFonts[design].map((href) => ({
+    rel: "preload",
+    as: "font",
+    type: "font/woff2",
+    href,
+    crossOrigin: "anonymous" as const,
+  }));
+}
+
 export const Route = createRootRoute({
-  head: () => ({
+  beforeLoad: ({ location }) => designStateOf(location.publicHref),
+  head: ({ match }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
       { name: "color-scheme", content: "light dark" },
+      // The design sites are previews of the same pages; only the unprefixed pages are indexed.
+      ...(match.context.prefix === undefined ? [] : [{ name: "robots", content: "noindex" }]),
     ],
     links: [
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/brand/favicon-32.png" },
       { rel: "apple-touch-icon", href: "/brand/apple-touch-icon.png" },
+      ...designFontLinks(match.context.design),
       ...scriptFontLinks(),
     ],
-    // Sets data-theme before the first paint, so a dark page never flashes light.
+    // Set data-theme before the first paint, so a dark page never flashes light.
     scripts: [{ children: themeBootScript }],
   }),
   shellComponent: RootDocument,
@@ -39,13 +56,19 @@ export const Route = createRootRoute({
 
 function RootDocument({ children }: { readonly children: ReactNode }) {
   const locale = getLocale();
+  const { design } = useDesign();
   return (
     // The head script sets data-theme before React hydrates.
-    <html dir={textDirection(locale)} lang={locale} suppressHydrationWarning={true}>
+    <html
+      data-design={design}
+      dir={textDirection(locale)}
+      lang={locale}
+      suppressHydrationWarning={true}
+    >
       <head>
         <HeadContent />
         {/* Written here because head() keeps only one meta per name. */}
-        {Object.entries(themeColors).map(([scheme, color]) => (
+        {Object.entries(themeColors[design]).map(([scheme, color]) => (
           <meta
             content={color}
             key={scheme}
@@ -69,7 +92,7 @@ function RootLayout() {
     <DirectionProvider direction={textDirection(getLocale())}>
       <div className="flex min-h-dvh flex-col">
         <a
-          className="focus:bg-card sr-only focus:not-sr-only focus:fixed focus:start-3 focus:top-3 focus:z-50 focus:rounded-lg focus:px-4 focus:py-2"
+          className="focus:bg-card focus:text-card-foreground sr-only focus:not-sr-only focus:fixed focus:start-3 focus:top-3 focus:z-50 focus:rounded-lg focus:px-4 focus:py-2"
           href={`#${mainId}`}
         >
           {m.skip_to_content()}

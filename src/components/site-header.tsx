@@ -3,39 +3,36 @@ import { m } from "#/paraglide/messages.js";
 import { LanguageSwitch } from "./language-switch.tsx";
 import { MobileMenu } from "./mobile-menu.tsx";
 import { primaryLinks } from "./nav-links.ts";
+import { Pindo } from "./pindo.tsx";
 import { ThemeSwitch } from "./theme-switch.tsx";
+import { Wordmark, WordmarkPlace } from "./wordmark.tsx";
 
 /**
- * The sticky header on every page: logo, navigation, then the language and theme switches, in
- * that order at every width. From `xl` the main sections are inline links; below, the menu
- * button takes their place.
+ * The sticky header on every page: wordmark, navigation, then the language and theme switches and
+ * the menu button last, in that order at every width (mirrored in Arabic). From `xl` the main
+ * sections are also inline links; the menu holds every page and the design directions. In Kanga the header is the cloth's printed top border and its parts
+ * sit on cloth-white plates (`header-plate`).
  */
 export function SiteHeader() {
   return (
-    <header className="bg-background/95 supports-[backdrop-filter]:bg-background/80 sticky top-0 z-40 border-b pt-(--safe-top) backdrop-blur">
-      <div className="mx-auto flex h-17 max-w-6xl items-center gap-2 px-3 sm:gap-4 sm:px-4">
+    <header className="site-header bg-background/95 sticky top-0 z-40 border-b pt-(--safe-top)">
+      <Pindo edge="top" />
+      <div className="relative mx-auto flex h-17 max-w-6xl items-center gap-1 px-2 sm:gap-3 sm:px-4">
         <Link
           aria-label={m.logo_alt()}
-          className="bg-logo-plate flex shrink-0 items-center rounded-md px-1 py-0.5"
+          className="header-plate focus-visible:focus-ring design-a:ps-1.5 design-a:pe-3 flex h-11 shrink-0 items-center px-2"
           to="/"
         >
-          <img
-            alt=""
-            className="h-10 w-auto sm:h-11"
-            decoding="async"
-            height={112}
-            src="/brand/maua-logo.webp"
-            width={275}
-          />
+          <Wordmark />
         </Link>
-        <div className="flex min-w-0 flex-1 justify-end xl:justify-start">
-          <MobileMenu />
-          <nav aria-label={m.nav_label()} className="hidden xl:block">
-            <ul className="flex items-center gap-1">
+        <WordmarkPlace />
+        <div className="flex min-w-0 flex-1 justify-end xl:justify-center">
+          <nav aria-label={m.nav_label()} className="header-plate hidden xl:block">
+            <ul className="flex items-center">
               {primaryLinks.map((link) => (
                 <li key={link.to}>
                   <Link
-                    className="hover:bg-secondary flex min-h-11 items-center rounded-lg px-3 text-sm whitespace-nowrap aria-[current=page]:font-semibold"
+                    className="hover:bg-muted flex min-h-11 items-center rounded-lg px-3 text-sm whitespace-nowrap aria-[current=page]:font-semibold"
                     to={link.to}
                   >
                     {link.label()}
@@ -45,8 +42,11 @@ export function SiteHeader() {
             </ul>
           </nav>
         </div>
-        <LanguageSwitch />
-        <ThemeSwitch />
+        <div className="header-plate design-a:ps-1 flex shrink-0 items-center gap-1">
+          <LanguageSwitch />
+          <ThemeSwitch />
+          <MobileMenu />
+        </div>
       </div>
     </header>
   );

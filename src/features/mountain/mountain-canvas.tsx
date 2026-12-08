@@ -1,8 +1,8 @@
 import { CatchBoundary, useRouter } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { designHref, useDesign } from "#/lib/design.ts";
 import { cn } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
-import { localizeHref } from "#/paraglide/runtime.js";
 import { MountainPoster } from "./mountain-poster.tsx";
 import type { MountainPreset } from "./presets.ts";
 import type { ProgressStore } from "./progress-store.ts";
@@ -79,12 +79,13 @@ export function MountainCanvas(props: MountainCanvasProps) {
   const [selected, select] = useSelection(props);
   const [announcement, setAnnouncement] = useState("");
   const router = useRouter();
+  const { prefix } = useDesign();
 
   const open = (family: string) => {
     const href = hrefOf(family, route);
     if (href !== undefined) {
       setAnnouncement(m.mountain_opening({ route: nameOf(family) }));
-      void router.navigate({ href: localizeHref(href) });
+      void router.navigate({ href: designHref(href, prefix) });
     }
   };
   const pick = (family: string | null, again: boolean) => {

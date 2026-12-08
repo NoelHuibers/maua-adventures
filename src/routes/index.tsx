@@ -1,17 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { loadAbout, loadKilimanjaro } from "#/content/load.ts";
+import { HomePage } from "#/features/home/home-page.tsx";
 import { pageSeo } from "#/lib/seo.ts";
-import { m } from "#/paraglide/messages.js";
+import { getLocale } from "#/paraglide/runtime.js";
 
 export const Route = createFileRoute("/")({
+  loader: async () => {
+    const locale = getLocale();
+    const [kilimanjaro, about] = await Promise.all([loadKilimanjaro(locale), loadAbout(locale)]);
+    return { kilimanjaro, about };
+  },
   head: () => pageSeo("/"),
   component: Home,
 });
 
 function Home() {
-  return (
-    <section className="mx-auto flex max-w-3xl flex-col gap-4 px-4 py-16 sm:py-24">
-      <h1 className="text-3xl font-semibold text-balance sm:text-5xl">{m.home_title()}</h1>
-      <p className="text-muted-foreground text-lg text-pretty">{m.home_intro()}</p>
-    </section>
-  );
+  return <HomePage text={Route.useLoaderData()} />;
 }

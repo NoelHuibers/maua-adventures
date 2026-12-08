@@ -1,0 +1,102 @@
+/*
+ * Direction C, Summit night (docs/design/direction-c.md): the last night on Kilimanjaro. Dark
+ * is the night and the signature; light is "the morning after". Anybody ultra-expanded light
+ * caps for titles, Commissioner for reading, one red for routes and the primary action.
+ */
+[data-design="c"] {
+  color-scheme: light;
+
+  --font-body:
+    var(--font-script, "Commissioner Variable"), "Commissioner Variable", ui-sans-serif, system-ui,
+    sans-serif;
+  --heading-family:
+    var(--font-script, "Anybody Variable"), "Anybody Variable", "Commissioner Variable",
+    ui-sans-serif, system-ui, sans-serif;
+  --heading-weight: 300;
+  --heading-stretch: 140%;
+  --heading-case: uppercase;
+  --heading-tracking: 0.03em;
+  --heading-leading: 1;
+  --eyebrow-family: var(--heading-family);
+  --eyebrow-weight: 560;
+  --eyebrow-stretch: 72%;
+  --eyebrow-tracking: 0.08em;
+
+  --radius: 4px;
+  --control-radius: 4px;
+  --frame: 0 0 0 1px var(--border);
+  --frame-strong: 0 0 0 1px var(--border);
+  --rule: 1px;
+
+  --background: oklch(0.965 0.012 240);
+  --foreground: oklch(0.2 0.04 275);
+  --field: oklch(0.965 0.012 240);
+  --field-foreground: oklch(0.2 0.04 275);
+  --card: oklch(0.99 0.005 240);
+  --card-foreground: oklch(0.2 0.04 275);
+  --popover: oklch(0.99 0.005 240);
+  --popover-foreground: oklch(0.2 0.04 275);
+  --primary: oklch(0.52 0.2 27);
+  --primary-foreground: oklch(0.985 0.01 85);
+  --secondary: oklch(0.92 0.015 240);
+  --secondary-foreground: oklch(0.2 0.04 275);
+  --muted: oklch(0.92 0.015 240);
+  --muted-foreground: oklch(0.42 0.04 275);
+  --accent: oklch(0.92 0.015 240);
+  --accent-foreground: oklch(0.2 0.04 275);
+  --destructive: oklch(0.52 0.2 27);
+  --border: oklch(0.84 0.016 255);
+  --input: oklch(0.56 0.03 275);
+  --ring: oklch(0.52 0.2 27);
+  --route: oklch(0.55 0.22 27);
+  --apricot: oklch(0.72 0.13 60);
+  --night: oklch(0.16 0.035 275);
+  --headlamp: oklch(0.96 0.03 85);
+  --band: oklch(0.965 0.012 240);
+
+  --switch-track: oklch(0.9 0.02 240);
+  --switch-thumb: oklch(0.99 0.005 85);
+  --switch-thumb-edge: oklch(0.2 0.04 275 / 0.22);
+  --switch-track-shadow: inset 0 1px 2px oklch(0 0 0 / 0.25);
+  --switch-thumb-shadow: 0 1px 3px oklch(0.2 0.04 275 / 0.25);
+  /* The footer: the direction's own colours, the same in both themes where it is dark. */
+  --footer: oklch(0.2 0.045 280);
+  --footer-foreground: oklch(0.95 0.02 85);
+  --footer-muted: oklch(0.8 0.03 280);
+  --footer-accent: oklch(0.79 0.12 62);
+}
+
+[data-design="c"][data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: oklch(0.16 0.035 275);
+  --foreground: oklch(0.95 0.02 85);
+  --field: oklch(0.16 0.035 275);
+  --field-foreground: oklch(0.95 0.02 85);
+  --card: oklch(0.21 0.045 282);
+  --card-foreground: oklch(0.95 0.02 85);
+  --popover: oklch(0.21 0.045 282);
+  --popover-foreground: oklch(0.95 0.02 85);
+  --primary: oklch(0.64 0.21 27);
+  --primary-foreground: oklch(0.16 0.035 275);
+  --secondary: oklch(0.25 0.05 285);
+  --secondary-foreground: oklch(0.95 0.02 85);
+  --muted: oklch(0.25 0.05 285);
+  --muted-foreground: oklch(0.8 0.03 280);
+  --accent: oklch(0.25 0.05 285);
+  --accent-foreground: oklch(0.95 0.02 85);
+  --destructive: oklch(0.68 0.2 27);
+  --border: oklch(0.34 0.04 280);
+  --input: oklch(0.6 0.03 280);
+  --ring: oklch(0.85 0.1 70);
+  --route: oklch(0.64 0.22 27);
+  --apricot: oklch(0.79 0.12 62);
+  --band: oklch(0.16 0.035 275);
+
+  --switch-track: oklch(0.26 0.05 285);
+  --switch-thumb: oklch(0.36 0.05 285);
+  --switch-thumb-edge: oklch(0.95 0.02 85 / 0.3);
+  --switch-track-shadow: inset 0 1px 2px oklch(0 0 0 / 0.25);
+  --switch-thumb-shadow: 0 1px 3px oklch(0 0 0 / 0.35);
+  --footer: oklch(0.13 0.03 275);
+}

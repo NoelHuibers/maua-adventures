@@ -30,6 +30,9 @@ const hiddenPage = /\/(?:designs|lab|impressum|datenschutz)/u;
 const sitemapAlternate = /<xhtml:link /gu;
 const sitemapLastmod = /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/gu;
 const htmlSuffix = /\.html$/u;
+const designPage =
+  /^(?<locale>\/(?:zh-Hant|[a-z]{2}))?\/(?:kanga|survey|summit-night)(?<rest>\/.*)?$/u;
+const htmlStart = /^<!DOCTYPE html><html data-design="[abc]" /u;
 
 /** Every match of the group named `v`, with HTML entities decoded. */
 function captures(pattern: RegExp, text: string): string[] {
@@ -79,9 +82,12 @@ function readHead(file: string): Head {
   };
 }
 
-const pages = htmlFiles(publicDir)
+const prerendered = htmlFiles(publicDir)
   .filter((file) => !relative(publicDir, file).startsWith("designs"))
   .map(readHead);
+/** The pages of the design sites (`/kanga/…`, `/de/survey/…`), previews of the listed pages. */
+const designPages = prerendered.filter((page) => designPage.test(page.path));
+const pages = prerendered.filter((page) => !designPage.test(page.path));
 const { origin } = new URL(pages.find((page) => page.path === "/")?.canonical ?? "");
 
 function headProblems(page: Head): string[] {
@@ -119,7 +125,20 @@ it("every prerendered page names its language and direction", () => {
   const wrong = pages.filter(({ path, html }) => {
     const lang = captures(localePrefix, path)[0] ?? "en";
     const dir = lang === "ar" ? "rtl" : "ltr";
-    return !html.startsWith(`<!DOCTYPE html><html dir="${dir}" lang="${lang}">`);
+    return !(htmlStart.test(html) && html.includes(` dir="${dir}" lang="${lang}">`));
+  });
+  expect(wrong.map((page) => page.path)).toEqual([]);
+});
+
+it("every design site page is noindex and points its canonical at the unprefixed page", () => {
+  expect(designPages.length).toBeGreaterThan(0);
+  const wrong = designPages.filter(({ path, html, canonical }) => {
+    const { locale = "", rest = "" } = designPage.exec(path)?.groups ?? {};
+    const unprefixed = `${locale}${rest}` || "/";
+    return !(
+      html.includes('<meta name="robots" content="noindex"/>') &&
+      canonical === `${origin}${unprefixed}`
+    );
   });
   expect(wrong.map((page) => page.path)).toEqual([]);
 });

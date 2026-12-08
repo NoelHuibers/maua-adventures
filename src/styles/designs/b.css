@@ -1,0 +1,117 @@
+/*
+ * Direction B, Survey sheet (docs/design/direction-b.md): the topographic map a climber buys
+ * in Moshi. Map-white paper, brown contours, glacier blue, one red trail overprint; zone tints
+ * as section grounds. One family, Geologica.
+ */
+[data-design="b"] {
+  color-scheme: light;
+
+  --font-body:
+    var(--font-script, "Geologica Variable"), "Geologica Variable", ui-sans-serif, system-ui,
+    sans-serif;
+  --heading-family: var(--font-body);
+  --heading-weight: 820;
+  --heading-stretch: 100%;
+  --heading-case: none;
+  --heading-tracking: -0.03em;
+  --heading-leading: 1;
+  --eyebrow-family: var(--font-body);
+  --eyebrow-weight: 650;
+  --eyebrow-stretch: 100%;
+  --eyebrow-tracking: 0.02em;
+
+  --radius: 4px;
+  --control-radius: 6px;
+  --frame: 0 0 0 1px var(--border);
+  --frame-strong: 0 0 0 1.5px var(--ink-rule);
+  --rule: 1.5px;
+
+  --background: oklch(0.985 0.004 100);
+  --foreground: oklch(0.2 0.01 250);
+  --field: oklch(0.985 0.004 100);
+  --field-foreground: oklch(0.2 0.01 250);
+  --card: oklch(0.995 0.002 100);
+  --card-foreground: oklch(0.2 0.01 250);
+  --popover: oklch(0.995 0.002 100);
+  --popover-foreground: oklch(0.2 0.01 250);
+  --primary: oklch(0.56 0.22 27);
+  --primary-foreground: oklch(0.99 0.003 27);
+  --secondary: oklch(0.95 0.006 100);
+  --secondary-foreground: oklch(0.2 0.01 250);
+  --muted: oklch(0.95 0.006 100);
+  --muted-foreground: oklch(0.42 0.012 250);
+  --accent: oklch(0.95 0.006 100);
+  --accent-foreground: oklch(0.2 0.01 250);
+  --destructive: oklch(0.56 0.22 27);
+  --border: oklch(0.82 0.008 250);
+  --input: oklch(0.56 0.01 250);
+  --ring: oklch(0.55 0.11 235);
+  --route: oklch(0.56 0.22 27);
+  --ink-rule: oklch(0.2 0.01 250);
+  --glacier: oklch(0.55 0.11 235);
+  --contour: oklch(0.52 0.08 55);
+  --contour-index: oklch(0.45 0.085 55);
+  --zone-cultivation: oklch(0.95 0.03 125);
+  --zone-forest: oklch(0.93 0.045 140);
+  --zone-moorland: oklch(0.93 0.05 85);
+  --zone-desert: oklch(0.92 0.01 60);
+  --zone-ice: oklch(0.95 0.025 230);
+  --band: oklch(0.985 0.004 100);
+
+  --switch-track: oklch(0.93 0.008 100);
+  --switch-thumb: oklch(0.995 0.003 100);
+  --switch-thumb-edge: oklch(0.2 0.01 250 / 0.25);
+  --switch-track-shadow: inset 0 1px 2px oklch(0 0 0 / 0.12);
+  --switch-thumb-shadow: 0 1px 2px oklch(0 0 0 / 0.25);
+  /* The footer: the direction's own colours, the same in both themes where it is dark. */
+  --footer: oklch(0.955 0.012 95);
+  --footer-foreground: oklch(0.2 0.01 250);
+  --footer-muted: oklch(0.4 0.012 250);
+  --footer-accent: oklch(0.5 0.2 27);
+}
+
+[data-design="b"][data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: oklch(0.19 0.015 160);
+  --foreground: oklch(0.93 0.01 90);
+  --field: oklch(0.19 0.015 160);
+  --field-foreground: oklch(0.93 0.01 90);
+  --card: oklch(0.22 0.016 160);
+  --card-foreground: oklch(0.93 0.01 90);
+  --popover: oklch(0.22 0.016 160);
+  --popover-foreground: oklch(0.93 0.01 90);
+  --primary: oklch(0.68 0.19 28);
+  --primary-foreground: oklch(0.16 0.02 28);
+  --secondary: oklch(0.25 0.015 160);
+  --secondary-foreground: oklch(0.93 0.01 90);
+  --muted: oklch(0.25 0.015 160);
+  --muted-foreground: oklch(0.76 0.012 90);
+  --accent: oklch(0.25 0.015 160);
+  --accent-foreground: oklch(0.93 0.01 90);
+  --destructive: oklch(0.7 0.18 28);
+  --border: oklch(0.36 0.012 160);
+  --input: oklch(0.62 0.01 90);
+  --ring: oklch(0.74 0.09 230);
+  --route: oklch(0.68 0.19 28);
+  --ink-rule: oklch(0.93 0.01 90 / 0.7);
+  --glacier: oklch(0.74 0.09 230);
+  --contour: oklch(0.6 0.06 60);
+  --contour-index: oklch(0.7 0.065 60);
+  --zone-cultivation: oklch(0.21 0.022 130);
+  --zone-forest: oklch(0.22 0.03 150);
+  --zone-moorland: oklch(0.23 0.03 80);
+  --zone-desert: oklch(0.22 0.008 60);
+  --zone-ice: oklch(0.24 0.025 235);
+  --band: oklch(0.19 0.015 160);
+
+  --switch-track: oklch(0.25 0.015 160);
+  --switch-thumb: oklch(0.36 0.015 160);
+  --switch-thumb-edge: oklch(0.93 0.01 90 / 0.25);
+  --switch-track-shadow: inset 0 1px 2px oklch(0 0 0 / 0.4);
+  --switch-thumb-shadow: 0 1px 2px oklch(0 0 0 / 0.5);
+  --footer: oklch(0.17 0.014 160);
+  --footer-foreground: oklch(0.93 0.01 90);
+  --footer-muted: oklch(0.76 0.012 90);
+  --footer-accent: oklch(0.72 0.16 30);
+}

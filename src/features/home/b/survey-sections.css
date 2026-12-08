@@ -1,0 +1,220 @@
+/*
+ * Direction B's home below the stage: the sheet climbing through the climate zones, the
+ * cross-section and its key, the booking steps (see survey.css for the stage).
+ */
+/* The sheet below the stage. */
+.survey-sheet {
+  display: grid;
+  max-width: 72rem;
+  padding: 3rem 1rem;
+  margin-inline: auto;
+  gap: 2rem;
+}
+
+.survey-zone-margin {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.survey-cut,
+.survey-zone-section,
+.survey-ask {
+  border-block-start: var(--rule) solid var(--ink-rule);
+}
+
+.survey-zone-section[data-zone="forest"] {
+  background: var(--zone-forest);
+}
+
+.survey-zone-section[data-zone="moorland"] {
+  background: var(--zone-moorland);
+}
+
+.survey-zone-section[data-zone="desert"] {
+  background: var(--zone-desert);
+}
+
+.survey-zone-section[data-zone="ice"] {
+  background: var(--zone-ice);
+}
+
+@media (min-width: 48rem) {
+  .survey-sheet {
+    padding: 4.5rem 1.5rem;
+    gap: 3rem;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 2fr);
+  }
+
+  .survey-ask .survey-sheet {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+.survey-saying {
+  display: flex;
+  flex-direction: column;
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--route);
+  gap: 0.25rem;
+}
+
+/* The cross-section. */
+.survey-section {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.survey-section-plot {
+  position: relative;
+  height: 15rem;
+  border-block: 1px solid var(--ink-rule);
+}
+
+@media (min-width: 48rem) {
+  .survey-section-plot {
+    height: 21rem;
+  }
+}
+
+.survey-zone[data-zone="cultivation"],
+.survey-swatch[data-zone="cultivation"] {
+  fill: color-mix(in oklch, var(--zone-cultivation), var(--foreground) 10%);
+  background: color-mix(in oklch, var(--zone-cultivation), var(--foreground) 10%);
+}
+
+.survey-zone[data-zone="forest"],
+.survey-swatch[data-zone="forest"] {
+  fill: color-mix(in oklch, var(--zone-forest), var(--foreground) 12%);
+  background: color-mix(in oklch, var(--zone-forest), var(--foreground) 12%);
+}
+
+.survey-zone[data-zone="moorland"],
+.survey-swatch[data-zone="moorland"] {
+  fill: color-mix(in oklch, var(--zone-moorland), var(--foreground) 12%);
+  background: color-mix(in oklch, var(--zone-moorland), var(--foreground) 12%);
+}
+
+.survey-zone[data-zone="desert"],
+.survey-swatch[data-zone="desert"] {
+  fill: color-mix(in oklch, var(--zone-desert), var(--foreground) 14%);
+  background: color-mix(in oklch, var(--zone-desert), var(--foreground) 14%);
+}
+
+.survey-zone[data-zone="ice"],
+.survey-swatch[data-zone="ice"] {
+  fill: var(--background);
+  background: var(--background);
+}
+
+.survey-grid {
+  stroke: var(--border);
+  stroke-dasharray: 4 4;
+  vector-effect: non-scaling-stroke;
+}
+
+.survey-outline {
+  stroke: var(--ink-rule);
+  stroke-width: 1.5px;
+  vector-effect: non-scaling-stroke;
+}
+
+.survey-ticks [data-tick="2000"] {
+  inset-block-start: 80.77%;
+}
+
+.survey-ticks [data-tick="3000"] {
+  inset-block-start: 61.54%;
+}
+
+.survey-ticks [data-tick="4000"] {
+  inset-block-start: 42.31%;
+}
+
+.survey-ticks [data-tick="5000"] {
+  inset-block-start: 23.08%;
+}
+
+.survey-ticks li {
+  position: absolute;
+  color: var(--muted-foreground);
+  font-size: 0.6875rem;
+  font-variant-numeric: tabular-nums;
+  inset-inline-start: 0.25rem;
+  transform: translateY(-120%);
+}
+
+.survey-key {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.8125rem;
+  gap: 0.5rem 1.25rem;
+}
+
+.survey-key li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.survey-swatch {
+  width: 1rem;
+  height: 0.75rem;
+  border: 1px solid var(--ink-rule);
+}
+
+/* How booking works: the numbers carry the order. */
+.survey-steps {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.survey-steps li {
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+}
+
+.survey-step-number {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border: 2px solid var(--route);
+  border-radius: 50%;
+  background: var(--background);
+  font-weight: 750;
+  place-items: center;
+}
+
+@media (min-width: 64rem) {
+  .survey-steps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .survey-steps li {
+    flex-direction: column;
+  }
+}
+
+.survey .team-photo,
+.survey .trip-photo {
+  box-shadow: 0 0 0 1px var(--ink-rule);
+}
+
+.survey .trip-row {
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--ink-rule);
+}
+
+.survey .plan-link {
+  height: 100%;
+  background: var(--background);
+  box-shadow: 0 0 0 1px var(--ink-rule);
+}
+
+.survey .plan-link:hover {
+  box-shadow: 0 0 0 2px var(--route);
+}

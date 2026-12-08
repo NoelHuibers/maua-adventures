@@ -1,0 +1,21 @@
+/*
+ * Summit night's component looks (docs/design/direction-c.md, sections 5 and 8): hairlines,
+ * no shadows, a header that takes the ground's colour, photos as film frames.
+ */
+[data-design="c"] .site-header {
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in oklch, var(--background) 94%, transparent);
+}
+
+[data-design="c"] .header-plate:is(nav) a[aria-current="page"] {
+  text-decoration: underline 1px;
+  text-underline-offset: 0.45em;
+}
+
+[data-design="c"] .print {
+  border-radius: 2px;
+}
+
+[data-design="c"] .figures {
+  font-variant-numeric: tabular-nums;
+}
