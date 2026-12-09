@@ -1,0 +1,44 @@
+# graphify scope (on top of .gitignore): keep code, tests, scripts and docs
+# that describe how the site works; drop generated output, data dumps,
+# images and translated copies that mirror English.
+
+# generated
+src/paraglide/
+src/routeTree.gen.ts
+src/content/media-manifest.json
+project.inlang/cache/
+
+# static assets and images
+public/
+docs/design/shots/
+docs/design/comps/shots/
+docs/design/comps/terrain-data.js
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+*.gif
+*.svg
+*.ico
+*.woff
+*.woff2
+
+# scraped old-site dump
+/content/
+
+# verbatim reference copies and lighthouse reports
+docs/reference/
+docs/lighthouse/
+
+# third-party skill copy
+.claude/skills/impeccable/
+
+# translated locales (English stays)
+src/content/locales/*/
+!src/content/locales/en/
+messages/*.json
+!messages/en.json
+
+# lockfiles
+pnpm-lock.yaml
