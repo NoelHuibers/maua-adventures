@@ -62,7 +62,7 @@ function RouteIndex() {
               <span aria-hidden="true" className="kanga-index-number">
                 {index + 1}
               </span>
-              <span className="flex min-w-0 flex-col">
+              <span className="flex flex-col">
                 <span className="heading text-[clamp(1.3rem,1.1rem+0.8vw,1.9rem)]">
                   {summary.family.name}
                 </span>

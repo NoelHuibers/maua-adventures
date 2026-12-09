@@ -171,6 +171,17 @@
   gap: 1rem;
 }
 
+/* At 320 px (a phone zoomed to 200 %) the arrow gives its room to the route's name and price. */
+@media (width < 22.5rem) {
+  .kanga-index-row {
+    gap: 0.75rem;
+  }
+
+  .kanga-index-row > svg {
+    display: none;
+  }
+}
+
 .kanga-index-row:hover {
   background: var(--muted);
 }
