@@ -14,28 +14,28 @@ stands for, from farmland green to glacier blue.
 ## 2. Why it fits Maua
 
 - The headline idea of the new site (routes drawing themselves in red on the mountain) is a
-  map idea. This direction makes the whole site a map, so the 3D scene is the climax of the
-  world, not a gadget inside a travel template.
+  map idea. This direction makes the whole site a map, and the 3D scene becomes its high
+  point.
 - PRODUCT.md: visitors compare operators and need to "pick a route they can finish". A map
   sheet is how climbers already make that decision; the contour lines, spot heights and gate
-  names are facts, and facts are what earns trust for a small company that cannot yet show
-  review counts or licence numbers.
+  names are facts, and facts earn trust for a small company that cannot yet show review
+  counts or licence numbers.
 - The terrain data we built (`public/terrain/`) is real: SRTM elevation, OpenStreetMap trails,
-  contours every 100 m. The still in the first viewport is that data, not an illustration. No
-  competitor's page can copy it without doing the same work.
+  contours every 100 m. The still in the first viewport is drawn from that data. A competitor
+  would have to do the same work to copy it.
 - The photos we have are documentary and uneven (PRODUCT.md, Evidence on Hand). There is no
   clean hero photo of Kibo. This direction does not need one: the map leads, and the good
   documentary pictures (`4e0a6315.jpg` rainforest trail, `4e0a7253.jpg` journal by the tent,
   `omari.jpg` guide pointing at Kibo, `mauar2.jpg` Karanga Camp sign) sit in the zone sections
   they were taken in, captioned with place and altitude like the photos in a guidebook.
 - The red of the trail overprint is the only strong colour, and it is also the colour of every
-  action. One colour means "route" and "do this".
+  action.
 
 ## 3. Direction contract
 
 - **THESIS:** Kilimanjaro is chosen on a map, so the site is the map sheet: the legend is the
-  route picker and the page climbs through the climate zones. It refuses the category default
-  of a full-bleed summit photo, a slogan and three route cards.
+  route picker and the page climbs through the climate zones. It avoids the usual full-bleed
+  summit photo, slogan and three route cards.
 - **OWN-WORLD:** Map-white paper, contour brown, glacier blue, red trail overprint, black
   neatline with 1 km ticks and a 5 km grid; zone tints (farm green, forest green, moorland
   ochre, alpine grey, ice blue) as section grounds. One family, Geologica: heavy tight sheet
@@ -50,13 +50,13 @@ stands for, from farmland green to glacier blue.
   names) fills the other 70 %. Phone: title (44 px), lede, the map full-bleed at 290 px tall,
   the legend below, a docked WhatsApp bar at the bottom of the screen.
 - **FORM:** Impeccable's pick, candidate 1 of 7, seed:9f6ba49c35b73a61.
-- **FINISH:** unreviewed and undocumented is unfinished; this build ends with the finish
-  review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+- **FINISH:** the build is done after the finish review, its verdict, DESIGN.md, and a
+  provenance note for every shipped raster image.
 
 ## 4. Raises and challenger verdicts
 
-The roll dealt six catalog challengers. None beat the map on audience recognition or on
-product clarity; three gave a discipline this direction now carries.
+Impeccable's draw offered six other worlds from its catalogue. None beat the map on audience
+recognition or on product clarity; three gave a rule this direction now follows.
 
 | Challenger | Verdict | What this direction took from it |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ the stack with `html[lang]`):
   switcher. Nothing rounder.
 - Rules: 1.5 px ink for structure (header base, neatline, sheet margin), 1 px muted for rows.
 - Grain: none on the UI. The texture of this world is the contour line; adding paper noise would
-  be the "cream paper" costume this direction avoids.
+  be the "cream paper" look this direction avoids.
 - Shadows: none, except the theme switch's own tokens.
 - Focus ring: 2 px `--ring` outline, 3 px offset, 2 px radius; on the map, a focused route's
   line thickens to 3.6 px like hover.
@@ -165,12 +165,12 @@ the stack with `html[lang]`):
 
 Principles:
 
-1. **Motion is drawing.** The only big motion is a line being drawn: routes on the map, routes on
-   the model, the profile's skyline. Nothing slides in from the side, nothing bounces.
-2. **Content is there at load.** Text and the map are visible in the first frame; motion only
-   adds the line work on top. With reduced motion everything is simply drawn.
-3. **Scroll is altitude.** Scroll position maps to a place on a route and to an altitude; the
-   section tint follows the altitude of the line being drawn.
+1. The only big motion is a line being drawn: routes on the map, routes on the model, the
+   profile's skyline. Nothing slides in from the side, nothing bounces.
+2. Text and the map are visible in the first frame; motion only adds the line work on top.
+   With reduced motion everything is simply drawn.
+3. Scroll position maps to a place on a route and to an altitude; the section tint follows
+   the altitude of the line being drawn.
 4. Easing: `expo.out` (≈ `cubic-bezier(0.16, 1, 0.3, 1)`) for UI changes, 300–450 ms; scrubbed
    timelines are linear with `scrub: 0.6`.
 
@@ -368,7 +368,7 @@ From `pick-ui-library` and `docs/conventions.md`:
 | "Message copied" feedback | Sonner | The list's pick for toasts; **ask before adding** (not in `docs/conventions.md`) |
 | Icons | Phosphor (in the stack): Globe, Sun, Moon, WhatsappLogo, List | Bold in buttons, regular in lists |
 
-## 15. Honest risks and what Noel must decide
+## 15. Risks and what Noel must decide
 
 Risks:
 
