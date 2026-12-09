@@ -157,7 +157,9 @@ export function HomeEnquiry({
       </div>
       <div className="flex flex-col gap-3">
         <div className="flex flex-wrap gap-2.5">
-          <WhatsappLink className={whatsappClass}>{m.home_plan_whatsapp()}</WhatsappLink>
+          <WhatsappLink className={whatsappClass} namesWhatsapp={true}>
+            {m.home_plan_whatsapp()}
+          </WhatsappLink>
           <HomeBooking />
         </div>
         <a

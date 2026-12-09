@@ -26,7 +26,9 @@ export function KangaJina({ routesId }: { readonly routesId: string }) {
           {m.kanga_offer()}
         </p>
         <div className="flex flex-wrap gap-2.5">
-          <WhatsappLink className="home-button home-primary">{m.home_plan_whatsapp()}</WhatsappLink>
+          <WhatsappLink className="home-button home-primary" namesWhatsapp={true}>
+            {m.home_plan_whatsapp()}
+          </WhatsappLink>
           <a className="home-button" href={`#${routesId}`}>
             <ArrowDownIcon aria-hidden="true" className="size-5" weight="bold" />
             {m.home_choose_route()}

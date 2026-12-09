@@ -10,18 +10,26 @@ import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import { climbOptions, homeWhatsappUrl, type RouteSummary } from "./home-data.ts";
 
-/** The home page's first action: a WhatsApp chat with a greeting already typed. */
+/**
+ * The home page's first action: a WhatsApp chat with a greeting already typed. When the text
+ * does not name WhatsApp, the link's accessible name adds it, so screen readers know where it goes.
+ */
 export function WhatsappLink({
   className,
   children,
+  namesWhatsapp = false,
 }: {
   readonly className?: string;
   readonly children: ReactNode;
+  /** The visible text already says WhatsApp. */
+  readonly namesWhatsapp?: boolean;
 }) {
+  const named = ` (${m.contact_whatsapp()})`;
   return (
     <a className={className} href={homeWhatsappUrl()} rel="noopener" target="_blank">
       <WhatsappLogoIcon aria-hidden="true" className="size-5 shrink-0" weight="bold" />
       {children}
+      {namesWhatsapp ? null : <span className="sr-only">{named}</span>}
     </a>
   );
 }
