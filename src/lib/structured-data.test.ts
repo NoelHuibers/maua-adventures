@@ -131,10 +131,16 @@ describe("touristTrip", () => {
       offerCount: prices.length,
       url: `${siteOrigin}/de/kilimanjaro/lemosho-8-days`,
     });
-    const places = climbPlaces(climb);
+    const places = climbPlaces(climb, "de");
     expect(places[0]).toBe("Lemosho Glades");
     expect(places).toContain("Uhuru Peak");
     expect(places.filter((place, index) => places[index - 1] === place)).toEqual([]);
+  });
+
+  it("names the places of a climb in Cyrillic on Russian and Ukrainian pages", () => {
+    const climb = climbBySlug("lemosho-8-days")!;
+    expect(climbPlaces(climb, "ru")).toContain("Пик Ухуру");
+    expect(climbPlaces(climb, "uk")[0]).toBe("Галявина Лемошо");
   });
 
   it("describes a safari by its day titles", () => {

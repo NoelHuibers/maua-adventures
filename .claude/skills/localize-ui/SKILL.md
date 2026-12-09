@@ -12,10 +12,14 @@ does the build.
 ## What stays untranslated
 
 Brand, place and route names are proper nouns. Keep them exactly as in English, in Latin
-script, in every locale, including Arabic, Thai, CJK and Hindi:
+script, in every locale, including Arabic, Thai, CJK and Hindi. The exception is ru and uk:
+they write place, route and people names in Cyrillic and decline them, following the table in
+`docs/glossary.md` ("Russian and Ukrainian"); the brand, company names, e-mail addresses and
+URLs stay Latin there too. Names built in code come from
+`src/content/kilimanjaro/place-names.ts`.
 
 - Maua Adventures, Moshi, Arusha, Zanzibar, Kilimanjaro, Mount Meru. Write them as in English
-  even where the language has its own name for the place (Kilimandscharo, Килиманджаро,
+  even where the language has its own name for the place (Kilimandscharo, Kilimandjaro,
   キリマンジャロ); phrase the sentence so the name needs no inflection
 - Countries are translated: Tansania, Tanzanie, Танзания, تنزانيا, タンザニア, 坦桑尼亚, 坦尚尼亞
 - Route names: Machame, Marangu, Lemosho, Rongai, Shira, Umbwe, Northern Circuit

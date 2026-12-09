@@ -1,7 +1,7 @@
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import poster from "./poster-data.json" with { type: "json" };
-import { familyOfVariant, primaryVariant, routeFamilies } from "./route-index.ts";
+import { familyName, familyOfVariant, primaryVariant, routeFamilies } from "./route-index.ts";
 
 type MountainPosterProps = {
   /** Only this variant's line, for a route page. */
@@ -26,10 +26,9 @@ function posterRoutes(route: string | undefined) {
  */
 export function MountainPoster({ route, focus, className }: MountainPosterProps) {
   const lines = posterRoutes(route);
+  const shown = route === undefined ? routeFamilies : [familyOfVariant(route)];
   const names = new Intl.ListFormat(getLocale(), { type: "conjunction" }).format(
-    route === undefined
-      ? routeFamilies.map((family) => family.name)
-      : [familyOfVariant(route)?.name ?? route],
+    shown.map((family) => (family === undefined ? (route ?? "") : familyName(family))),
   );
   return (
     <div

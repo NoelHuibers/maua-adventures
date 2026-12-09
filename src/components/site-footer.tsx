@@ -140,7 +140,7 @@ export function SiteFooter() {
               {company.email}
             </Contact>
             <Contact icon={<MapPinIcon aria-hidden="true" className={iconClass} weight="bold" />}>
-              {company.address}
+              {m.company_address()}
             </Contact>
           </ul>
         </div>

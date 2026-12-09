@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { type ReactNode, useId } from "react";
 import { Pindo } from "#/components/pindo.tsx";
 import { MountainSection } from "#/features/mountain/mountain-section.tsx";
+import { familyName } from "#/features/mountain/route-index.ts";
 import { m } from "#/paraglide/messages.js";
 import { HomeEnquiry, PlanIndex, TeamSection, TripRows } from "../home-blocks.tsx";
 import { routeSummaries } from "../home-data.ts";
@@ -64,7 +65,7 @@ function RouteIndex() {
               </span>
               <span className="flex min-w-0 flex-col">
                 <span className="heading text-[clamp(1.3rem,1.1rem+0.8vw,1.9rem)]">
-                  {summary.family.name}
+                  {familyName(summary.family)}
                 </span>
                 <span className="text-sm font-medium opacity-85">
                   {summaryDays(summary)}

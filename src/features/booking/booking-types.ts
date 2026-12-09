@@ -4,6 +4,8 @@ import type { PriceTier } from "#/content/types.ts";
 export type BookingOption = {
   readonly id: string;
   readonly label: string;
+  /** The trip as the message to Maua names it, where that differs from the label. */
+  readonly trip?: string;
   readonly tiers: readonly PriceTier[] | null;
 };
 

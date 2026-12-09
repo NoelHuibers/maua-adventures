@@ -1,6 +1,6 @@
 import { type RefObject, useEffect, useMemo, useRef } from "react";
 import { type Camera, Raycaster, Vector2 } from "three";
-import { familyOfVariant } from "../route-index.ts";
+import { familyName, familyOfVariant } from "../route-index.ts";
 import { daysText } from "../route-text.ts";
 import type { SceneProps } from "../scene-types.ts";
 import { familyOf } from "./build-world.ts";
@@ -19,7 +19,7 @@ type PointerInput = {
 
 function routeTitle(line: RouteLine): string {
   const family = familyOfVariant(line.route.slug);
-  return family === undefined ? line.route.name : `${family.name} · ${daysText(family)}`;
+  return family === undefined ? line.route.name : `${familyName(family)} · ${daysText(family)}`;
 }
 
 /**

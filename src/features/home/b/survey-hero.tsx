@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { primaryVariant, routeFamilies } from "#/features/mountain/route-index.ts";
+import { familyName, primaryVariant, routeFamilies } from "#/features/mountain/route-index.ts";
 import type { SceneStatus } from "#/features/mountain/scene-types.ts";
 import { formatKm } from "#/lib/format.ts";
 import { company } from "#/lib/site.ts";
@@ -23,7 +23,7 @@ function Legend() {
                 to="/kilimanjaro/$slug"
               >
                 <span aria-hidden="true" className="survey-legend-line" />
-                {family.name}
+                {familyName(family)}
               </Link>
             </li>
           );

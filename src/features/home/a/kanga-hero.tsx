@@ -1,6 +1,6 @@
 import { ArrowDownIcon } from "@phosphor-icons/react/dist/ssr/ArrowDown";
 import { Pindo } from "#/components/pindo.tsx";
-import { routeFamilies } from "#/features/mountain/route-index.ts";
+import { familyName, routeFamilies } from "#/features/mountain/route-index.ts";
 import type { SceneStatus } from "#/features/mountain/scene-types.ts";
 import { formatMetres } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
@@ -51,7 +51,7 @@ export function KangaDecor({ status }: { readonly status: SceneStatus }) {
         <span className="bg-route size-2.5 rounded-full" />
         {family === undefined
           ? `${m.nav_kilimanjaro()} · ${formatMetres(locale, summitM)}`
-          : `${family.name} · ${index + 1}/${routeFamilies.length}`}
+          : `${familyName(family)} · ${index + 1}/${routeFamilies.length}`}
       </p>
     </>
   );

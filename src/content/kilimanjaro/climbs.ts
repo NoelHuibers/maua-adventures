@@ -1,4 +1,4 @@
-import { camps } from "./camps.ts";
+import { type CampId, camps } from "./camps.ts";
 import type { ClimbDay } from "./days.ts";
 import { type ClimbRouteId, type ClimbVariant, westAndSouth } from "./variants.ts";
 import { northAndEast } from "./variants-north.ts";
@@ -26,13 +26,13 @@ export type ProfilePoint = {
   /** Position on the day axis: the end of day 2 is 2, a summit halfway through day 8 is 7.5. */
   readonly x: number;
   readonly altM: number;
-  readonly name: string;
+  readonly id: CampId;
   readonly day: number;
 };
 
-function namedPoint(id: keyof typeof camps, x: number, day: number): ProfilePoint[] {
-  const { name, altM } = camps[id];
-  return altM === null ? [] : [{ x, altM, name, day }];
+function namedPoint(id: CampId, x: number, day: number): ProfilePoint[] {
+  const { altM } = camps[id];
+  return altM === null ? [] : [{ x, altM, id, day }];
 }
 
 function dayPoints(day: ClimbDay, start: number): ProfilePoint[] {

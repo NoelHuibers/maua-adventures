@@ -1,5 +1,5 @@
 import { ArrowDownIcon } from "@phosphor-icons/react/dist/ssr/ArrowDown";
-import { routeFamilies } from "#/features/mountain/route-index.ts";
+import { familyName, routeFamilies } from "#/features/mountain/route-index.ts";
 import type { SceneStatus } from "#/features/mountain/scene-types.ts";
 import { formatMetres } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
@@ -46,7 +46,7 @@ export function NightDecor({ status }: { readonly status: SceneStatus }) {
       </p>
       <p data-corner="top-end">
         <span>{m.night_readout_route()}</span>
-        {family?.name ?? "Barafu · Uhuru"}
+        {family === undefined ? m.night_readout_summit_night() : familyName(family)}
       </p>
       <p data-corner="bottom-start">
         <span>{m.night_readout_altitude()}</span>

@@ -1,5 +1,6 @@
-import { camps } from "#/content/kilimanjaro/camps.ts";
+import { type CampId, camps } from "#/content/kilimanjaro/camps.ts";
 import type { ClimbDay } from "#/content/kilimanjaro/days.ts";
+import { campName } from "#/content/kilimanjaro/place-names.ts";
 import type { ClimbText, KilimanjaroText } from "#/content/text.ts";
 import { formatHours, formatKm, formatMetres } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
@@ -7,12 +8,13 @@ import { getLocale } from "#/paraglide/runtime.js";
 import { mealsText, sleepText } from "../trips/day-facts.ts";
 import { ItineraryDays } from "../trips/itinerary-days.tsx";
 
-function campLabel(locale: string, id: keyof typeof camps): string {
-  const { name, altM } = camps[id];
+function campLabel(locale: string, id: CampId): string {
+  const { altM } = camps[id];
+  const name = campName(locale, id);
   return altM === null ? name : `${name} (${formatMetres(locale, altM)})`;
 }
 
-function dayTitle(day: ClimbDay): string {
+function dayTitle(locale: string, day: ClimbDay): string {
   if (day.kind === "arrival") {
     return m.day_arrival();
   }
@@ -20,12 +22,12 @@ function dayTitle(day: ClimbDay): string {
     return m.day_departure();
   }
   if (day.kind === "rest" && day.to !== undefined) {
-    return m.day_rest({ place: camps[day.to].name });
+    return m.day_rest({ place: campName(locale, day.to) });
   }
   if (day.from === undefined || day.to === undefined) {
     return "";
   }
-  return m.day_route({ from: camps[day.from].name, to: camps[day.to].name });
+  return m.day_route({ from: campName(locale, day.from), to: campName(locale, day.to) });
 }
 
 /** The facts of a day as label–value pairs; only those Maua gives. */
@@ -76,7 +78,7 @@ export function ClimbItinerary({ days, text, shared }: Props) {
       days={days.map((day) => ({
         key: day.day,
         label: m.day_number({ day: String(day.day) }),
-        title: dayTitle(day),
+        title: dayTitle(locale, day),
         facts: dayFacts(locale, day),
         text: dayText(day, text, shared),
       }))}
