@@ -1,4 +1,5 @@
 import { type ComponentType, useEffect, useState } from "react";
+import { afterLoadWhenIdle } from "#/lib/idle.ts";
 import type { HeightmapSize } from "./heightmap.ts";
 import type { SceneProps } from "./scene-types.ts";
 import { chooseStage, readStageEnvironment, type StillReason } from "./stage-choice.ts";
@@ -18,28 +19,8 @@ export type Stage =
       readonly Scene: SceneComponent | null;
     };
 
-/** Runs `task` once the page has loaded and the browser is idle, so it never delays first paint. */
-function whenIdle(task: () => void): () => void {
-  let cancelTask: () => void = () => undefined;
-  const schedule = () => {
-    if (typeof requestIdleCallback === "function") {
-      const id = requestIdleCallback(task, { timeout: 1200 });
-      cancelTask = () => cancelIdleCallback(id);
-    } else {
-      const id = setTimeout(task, 300);
-      cancelTask = () => clearTimeout(id);
-    }
-  };
-  if (document.readyState === "complete") {
-    schedule();
-  } else {
-    addEventListener("load", schedule, { once: true });
-  }
-  return () => {
-    removeEventListener("load", schedule);
-    cancelTask();
-  };
-}
+/** The stage waits less than the default, so the decision comes soon after the load. */
+const stageTiming = { timeout: 1200, fallback: 300 };
 
 /**
  * Decides between the still and the 3D scene once the page is idle and the element comes near
@@ -71,7 +52,7 @@ export function useStage(target: HTMLElement | null, allowSoftware: boolean) {
         })
         .catch(() => current && setStage({ kind: "still", reason: "failed" }));
     };
-    const cancel = whenIdle(() => {
+    const cancel = afterLoadWhenIdle(() => {
       observer = new IntersectionObserver(
         (entries) => {
           if (entries.some((entry) => entry.isIntersecting)) {
@@ -82,7 +63,7 @@ export function useStage(target: HTMLElement | null, allowSoftware: boolean) {
         { rootMargin: "50% 0px" },
       );
       observer.observe(target);
-    });
+    }, stageTiming);
     return () => {
       current = false;
       cancel();

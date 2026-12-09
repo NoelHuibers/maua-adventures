@@ -23,7 +23,7 @@ import { IncludeLists } from "../trips/include-lists.tsx";
 import { PriceTable } from "../trips/price-table.tsx";
 import { AltitudeProfile } from "./altitude-profile.tsx";
 import { ClimbItinerary } from "./climb-itinerary.tsx";
-import { climbLabel, climbTrip } from "./labels.ts";
+import { climbLabel, climbOption } from "./labels.ts";
 
 type Props = {
   readonly climb: ClimbVariant;
@@ -75,12 +75,7 @@ export function ClimbPage({ climb, text, shared, book }: Props) {
   const sheet = useRef<BookingHandle>(null);
   const route = shared.routes[climb.route];
   const options = [climb, ...variantsOf(climb.route).filter((c) => c.slug !== climb.slug)].map(
-    (c) => ({
-      id: c.slug,
-      label: climbLabel(locale, c),
-      trip: climbTrip(locale, c),
-      tiers: c.prices,
-    }),
+    (c) => climbOption(locale, c),
   );
   return (
     <>

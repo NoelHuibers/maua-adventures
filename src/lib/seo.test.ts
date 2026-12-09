@@ -1,14 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { SeoText } from "#/content/text.ts";
 import { locales } from "#/paraglide/runtime.js";
-import {
-  breadcrumbTrail,
-  descriptionLimit,
-  documentTitle,
-  scriptJson,
-  seoHead,
-  titleLimit,
-} from "./seo.ts";
+import { scriptJson } from "./script-json.ts";
+import { breadcrumbTrail, descriptionLimit, documentTitle, seoHead, titleLimit } from "./seo.ts";
 import { siteOrigin } from "./site.ts";
 import { sitePages } from "./site-pages.ts";
 

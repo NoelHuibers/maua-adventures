@@ -1,4 +1,4 @@
-import { designPathPattern } from "#/lib/design-prefixes.ts";
+import { designPathPattern } from "#/lib/design.ts";
 import { joinDatePage, legacyPages } from "#/lib/legacy-redirects.ts";
 import { localeCookie, unprefixedPagePath } from "#/lib/locale-routing.ts";
 import { locales } from "#/paraglide/runtime.js";

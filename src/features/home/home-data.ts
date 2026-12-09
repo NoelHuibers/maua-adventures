@@ -1,15 +1,15 @@
 import { type CampId, camps } from "#/content/kilimanjaro/camps.ts";
-import { climbs, priceFrom } from "#/content/kilimanjaro/climbs.ts";
+import { climbs, priceFrom, variantsOf } from "#/content/kilimanjaro/climbs.ts";
 import {
   type ClimbRouteId,
   type ClimbVariant,
   climbRoutes,
 } from "#/content/kilimanjaro/variants.ts";
 import { dayTrips, safaris, type Tour, tourPriceFrom, treks } from "#/content/tours.ts";
-import type { MediaName } from "#/content/types.ts";
+import { lowestPrice, type MediaName } from "#/content/types.ts";
 import type { BookingOption } from "#/features/booking/booking-types.ts";
 import { whatsappUrl } from "#/features/booking/message.ts";
-import { climbLabel, climbTrip } from "#/features/kilimanjaro/labels.ts";
+import { climbOption } from "#/features/kilimanjaro/labels.ts";
 import { type RouteFamily, routeFamilies } from "#/features/mountain/route-index.ts";
 import { company } from "#/lib/site.ts";
 import { m } from "#/paraglide/messages.js";
@@ -49,12 +49,11 @@ function summarise(family: RouteFamily): RouteSummary[] {
   if (!isRoute(id)) {
     return [];
   }
-  const own = climbs.filter((climb) => climb.route === id).toSorted((a, b) => a.days - b.days);
+  const own = variantsOf(id);
   const longest = own.at(-1);
   if (longest === undefined) {
     return [];
   }
-  const prices = own.flatMap((climb) => priceFrom(climb) ?? []);
   const firstWalk = longest.itinerary.find((day) => day.from !== undefined);
   const summitDay = longest.itinerary.find((day) => day.kind === "summit");
   return [
@@ -62,7 +61,7 @@ function summarise(family: RouteFamily): RouteSummary[] {
       family,
       id,
       climbs: own,
-      from: prices.length === 0 ? undefined : Math.min(...prices),
+      from: lowestPrice(own.flatMap((climb) => priceFrom(climb) ?? [])),
       gate: firstWalk?.from,
       summitBase: summitDay?.from,
       walkedKm: longest.walkedKm,
@@ -82,12 +81,7 @@ export function summaryOf(family: RouteFamily): RouteSummary | undefined {
 
 /** Every Kilimanjaro climb for the home page's booking sheet. */
 export function climbOptions(locale: string): readonly BookingOption[] {
-  return climbs.map((climb) => ({
-    id: climb.slug,
-    label: climbLabel(locale, climb),
-    trip: climbTrip(locale, climb),
-    tiers: climb.prices,
-  }));
+  return climbs.map((climb) => climbOption(locale, climb));
 }
 
 /** The WhatsApp link of the home page's first button: a greeting to start from. */
@@ -113,8 +107,7 @@ function range(tours: readonly Tour[]): readonly [number, number] | undefined {
 }
 
 function cheapest(tours: readonly Tour[]): number | undefined {
-  const prices = tours.flatMap((tour) => tourPriceFrom(tour) ?? []);
-  return prices.length === 0 ? undefined : Math.min(...prices);
+  return lowestPrice(tours.flatMap((tour) => tourPriceFrom(tour) ?? []));
 }
 
 /** Safaris, other treks and day trips, with the numbers the data holds. */

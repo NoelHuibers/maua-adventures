@@ -2,13 +2,10 @@ import { altitudeProfile } from "#/content/kilimanjaro/climbs.ts";
 import { campName } from "#/content/kilimanjaro/place-names.ts";
 import type { ClimbVariant } from "#/content/kilimanjaro/variants.ts";
 import type { PageMeta, TourText } from "#/content/text.ts";
-import type { Tour } from "#/content/tours.ts";
+import { type Tour, tourPrices } from "#/content/tours.ts";
+import { knownPrices } from "#/content/types.ts";
 import { itemList, type JsonLd, type Linked, touristTrip } from "#/lib/structured-data.ts";
 import type { Locale } from "#/paraglide/runtime.js";
-
-function knownPrices(tiers: readonly { readonly usd: number | null }[]): number[] {
-  return tiers.flatMap((tier) => (tier.usd === null ? [] : [tier.usd]));
-}
 
 /** The places a climb passes in walking order, each once in a row (a camp ends one day and starts the next). */
 export function climbPlaces(climb: ClimbVariant, locale: string): string[] {
@@ -41,7 +38,7 @@ export function tourGraph(path: string, tour: Tour, text: TourText) {
         path,
         name: text.title,
         description: meta.description,
-        prices: (tour.prices ?? []).flatMap((row) => knownPrices(row.tiers)),
+        prices: tourPrices(tour),
         itinerary: Object.values(text.days ?? {}).map((day) => day.title),
       },
       locale,

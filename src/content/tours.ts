@@ -1,4 +1,8 @@
 import {
+  allMeals,
+  breakfastLunch,
+  knownPrices,
+  lowestPrice,
   type Meal,
   type MediaName,
   type PriceRow,
@@ -39,14 +43,11 @@ export type Tour = {
   readonly review?: readonly ReviewId[];
 };
 
-const all: readonly Meal[] = ["breakfast", "lunch", "dinner"];
-const breakfastLunch: readonly Meal[] = ["breakfast", "lunch"];
-
 /** Day 1 of most safaris: airport pick-up and a night in Moshi or Arusha. */
 const arrivalDay: TourDay = { day: 1 };
 
 /** Safari days that only carry a driving distance and full board. */
-function drive(day: number, driveKm?: number, meals: readonly Meal[] = all): TourDay {
+function drive(day: number, driveKm?: number, meals: readonly Meal[] = allMeals): TourDay {
   return driveKm === undefined ? { day, meals } : { day, driveKm, meals };
 }
 
@@ -79,8 +80,8 @@ export const treks: readonly Tour[] = [
     prices: [{ comfort: "standard", tiers: tiers(tourGroups, [1230, 1030, 980, 880]) }],
     itinerary: [
       { day: 1, hours: [4, 4], meals: ["lunch", "dinner"] },
-      { day: 2, meals: all },
-      { day: 3, meals: all },
+      { day: 2, meals: allMeals },
+      { day: 3, meals: allMeals },
       { day: 4, hours: [2, 3], meals: ["breakfast"] },
     ],
     image: "meru-summit-sign",
@@ -94,7 +95,7 @@ export const treks: readonly Tour[] = [
     prices: lengaiPrices,
     itinerary: [
       { day: 1, meals: ["lunch", "dinner"] },
-      { day: 2, meals: all },
+      { day: 2, meals: allMeals },
       { day: 3, meals: breakfastLunch },
     ],
     image: "lengai-volcano",
@@ -109,9 +110,9 @@ export const treks: readonly Tour[] = [
     prices: lengaiPrices,
     itinerary: [
       { day: 1, meals: ["lunch", "dinner"] },
-      { day: 2, meals: all },
-      { day: 3, meals: all },
-      { day: 4, meals: all },
+      { day: 2, meals: allMeals },
+      { day: 3, meals: allMeals },
+      { day: 4, meals: allMeals },
       { day: 5, meals: breakfastLunch, review: "Q40" },
     ],
     image: "lengai-trek-rocks",
@@ -253,7 +254,7 @@ export const safaris: readonly Tour[] = [
       drive(2, 140),
       drive(3, 205),
       drive(4, 150),
-      { day: 5, toDay: 6, meals: all, review: "Q45" },
+      { day: 5, toDay: 6, meals: allMeals, review: "Q45" },
       drive(7, 150),
       drive(8, 145),
       drive(9, 273, breakfastLunch),
@@ -312,8 +313,10 @@ export function tourBySlug(list: readonly Tour[], slug: string): Tour | undefine
 
 /** The lowest per-person price of a tour, the "from" price. */
 export function tourPriceFrom(tour: Tour): number | undefined {
-  const prices = (tour.prices ?? []).flatMap((row) =>
-    row.tiers.flatMap((tier) => (tier.usd === null ? [] : [tier.usd])),
-  );
-  return prices.length === 0 ? undefined : Math.min(...prices);
+  return lowestPrice(tourPrices(tour));
+}
+
+/** Every per-person price a tour lists, across comfort levels and group sizes. */
+export function tourPrices(tour: Tour): number[] {
+  return (tour.prices ?? []).flatMap((row) => knownPrices(row.tiers));
 }

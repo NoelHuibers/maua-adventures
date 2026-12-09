@@ -1,4 +1,5 @@
 import type { HeightmapSize } from "./heightmap.ts";
+import { rendererName } from "./webgl-renderer.ts";
 
 /** What the browser tells us about the visitor's preferences and device. */
 export type StageEnvironment = {
@@ -83,14 +84,7 @@ type NavigatorHints = Navigator & {
 function webglRendererHere(): string | undefined {
   const canvas = document.createElement("canvas");
   const gl = canvas.getContext("webgl2", { failIfMajorPerformanceCaveat: false });
-  if (gl === null) {
-    return;
-  }
-  const info = gl.getExtension("WEBGL_debug_renderer_info");
-  const name: unknown =
-    info === null ? gl.getParameter(gl.RENDERER) : gl.getParameter(info.UNMASKED_RENDERER_WEBGL);
-  gl.getExtension("WEBGL_lose_context")?.loseContext();
-  return typeof name === "string" ? name : "";
+  return gl === null ? undefined : rendererName(gl);
 }
 
 /**

@@ -2,6 +2,7 @@ import { loadSeo } from "#/content/load.ts";
 import type { PageMeta, SeoText } from "#/content/text.ts";
 import { ogLocales } from "#/lib/locales.ts";
 import { ogImagePath, ogImageSize, pageUrl } from "#/lib/page-urls.ts";
+import { scriptJson } from "#/lib/script-json.ts";
 import { company, siteOrigin } from "#/lib/site.ts";
 import { breadcrumbList, type JsonLd, type Linked, siteGraph } from "#/lib/structured-data.ts";
 import { m } from "#/paraglide/messages.js";
@@ -94,11 +95,6 @@ function socialMeta(page: SeoPage, locale: Locale) {
     { name: "twitter:image", content: image },
     { name: "twitter:image:alt", content: title },
   ];
-}
-
-/** JSON for a script element: `<` is escaped, so no text can close the element. */
-export function scriptJson(value: unknown): string {
-  return JSON.stringify(value).replaceAll("<", "\\u003c");
 }
 
 /**

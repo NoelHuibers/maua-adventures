@@ -1,3 +1,4 @@
+import { knownPrices, lowestPrice } from "../types.ts";
 import { type CampId, camps } from "./camps.ts";
 import type { ClimbDay } from "./days.ts";
 import { type ClimbRouteId, type ClimbVariant, westAndSouth } from "./variants.ts";
@@ -60,8 +61,7 @@ export function altitudeProfile(climb: ClimbVariant): readonly ProfilePoint[] {
 
 /** The lowest per-person price of a climb, the "from" price. */
 export function priceFrom(climb: ClimbVariant): number | undefined {
-  const prices = climb.prices.flatMap((tier) => (tier.usd === null ? [] : [tier.usd]));
-  return prices.length === 0 ? undefined : Math.min(...prices);
+  return lowestPrice(knownPrices(climb.prices));
 }
 
 /** The highest point a climb sleeps at. */
