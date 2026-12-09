@@ -83,8 +83,9 @@ export function BookingFields({ options, state, setState }: Props) {
           <div className="flex gap-2">
             <Button
               aria-label={m.booking_group_less()}
-              className="size-12 shrink-0"
+              className="size-12 shrink-0 data-disabled:opacity-50"
               disabled={state.group <= 1}
+              focusableWhenDisabled={true}
               onClick={() => group(state.group - 1)}
               variant="outline"
             >
@@ -102,8 +103,9 @@ export function BookingFields({ options, state, setState }: Props) {
             />
             <Button
               aria-label={m.booking_group_more()}
-              className="size-12 shrink-0"
+              className="size-12 shrink-0 data-disabled:opacity-50"
               disabled={state.group >= maxGroup}
+              focusableWhenDisabled={true}
               onClick={() => group(state.group + 1)}
               variant="outline"
             >

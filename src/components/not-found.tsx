@@ -14,7 +14,10 @@ export function NotFound() {
       <meta content="noindex" name="robots" />
       <h1 className="text-3xl font-semibold">{m.not_found_title()}</h1>
       <p className="text-muted-foreground">{m.not_found_body()}</p>
-      <a className="hover:text-primary underline underline-offset-4" href={designHref("/", prefix)}>
+      <a
+        className="hover:text-primary focus-visible:focus-ring inline-flex min-h-11 items-center underline underline-offset-4"
+        href={designHref("/", prefix)}
+      >
         {m.not_found_home()}
       </a>
     </section>

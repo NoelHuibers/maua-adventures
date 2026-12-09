@@ -20,6 +20,7 @@ const linkClass =
 
 /** How to reach Maua: WhatsApp, e-mail and the office in Moshi. Nothing goes through our server. */
 function ContactPage() {
+  const whatsapp = `${m.contact_whatsapp()} `;
   return (
     <>
       <PageHeader lead={m.contact_intro()} title={m.contact_title()} />
@@ -34,6 +35,7 @@ function ContactPage() {
             rel="noopener"
             target="_blank"
           >
+            <span className="sr-only">{whatsapp}</span>
             <span dir="ltr">{company.whatsappDisplay}</span>
           </a>
         </section>

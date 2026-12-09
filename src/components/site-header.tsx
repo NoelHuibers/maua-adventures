@@ -27,12 +27,12 @@ export function SiteHeader() {
         </Link>
         <WordmarkPlace />
         <div className="flex min-w-0 flex-1 justify-end xl:justify-center">
-          <nav aria-label={m.nav_label()} className="header-plate hidden xl:block">
+          <nav aria-label={m.nav_label()} className="header-plate hidden min-w-0 xl:block">
             <ul className="flex items-center">
               {primaryLinks.map((link) => (
                 <li key={link.to}>
                   <Link
-                    className="hover:bg-muted flex min-h-11 items-center rounded-lg px-3 text-sm whitespace-nowrap aria-[current=page]:font-semibold"
+                    className="hover:bg-muted flex min-h-11 items-center rounded-lg px-3 text-center text-sm leading-tight text-balance aria-[current=page]:font-semibold"
                     to={link.to}
                   >
                     {link.label()}

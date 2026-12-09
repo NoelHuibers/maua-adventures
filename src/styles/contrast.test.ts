@@ -96,3 +96,38 @@ describe.each(combinations)("design $design, $theme", ({ design, theme, tokens }
     expect(formatHex(background)).toBe(themeColors[design][theme]);
   });
 });
+
+/** The mountain's own tokens (features/mountain/mountain.css), per preset in light and dark. */
+const mountainCss = readFileSync(
+  new URL("../features/mountain/mountain.css", import.meta.url),
+  "utf8",
+);
+const mountains = designs.flatMap((preset) => {
+  const light = declarations(mountainCss, `[data-mountain="${preset}"]`);
+  const dark = new Map([
+    ...light,
+    ...declarations(mountainCss, `[data-theme="dark"] [data-mountain="${preset}"]`),
+  ]);
+  return [
+    { preset, theme: "light", tokens: light },
+    { preset, theme: "dark", tokens: dark },
+  ] as const;
+});
+
+describe.each(mountains)("mountain $preset, $theme", ({ tokens }) => {
+  it.each([
+    ["--mtn-fg", "--mtn-bg"],
+    ["--mtn-card-fg", "--mtn-card"],
+    ["--mtn-muted-fg", "--mtn-card"],
+    ["--mtn-route-fg", "--mtn-route"],
+  ] as const)("%s on %s reaches 4.5:1", (text, surface) => {
+    expect(wcagContrast(colour(tokens, text), colour(tokens, surface))).toBeGreaterThanOrEqual(4.5);
+  });
+
+  // The route lines on the still map are how the routes are told apart.
+  it("draws the route lines at 3:1 against the map", () => {
+    expect(
+      wcagContrast(colour(tokens, "--mtn-route"), colour(tokens, "--mtn-bg")),
+    ).toBeGreaterThanOrEqual(3);
+  });
+});

@@ -14,7 +14,11 @@ const firstWord = `${brand.first} `;
 export function Wordmark() {
   return (
     <span className="flex items-center gap-2.5">
-      <svg aria-hidden="true" className="design-c:hidden size-7 shrink-0" viewBox="0 0 40 40">
+      <svg
+        aria-hidden="true"
+        className="design-c:hidden design-a:max-[22.5rem]:hidden size-7 shrink-0"
+        viewBox="0 0 40 40"
+      >
         <g className="design-a:inline hidden" fill="currentColor">
           <circle cx="20" cy="9" r="7" />
           <circle cx="31" cy="20" r="7" />
@@ -39,10 +43,13 @@ export function Wordmark() {
   );
 }
 
-/** "Moshi, Tanzania" beside the wordmark on wide screens (Survey sheet and Summit night). */
+/**
+ * "Moshi, Tanzania" beside the wordmark on wide screens (Survey sheet and Summit night), until
+ * the header's inline navigation needs the room.
+ */
 export function WordmarkPlace() {
   return (
-    <span className="text-muted-foreground design-b:lg:inline design-c:eyebrow design-c:lg:inline hidden shrink-0 text-xs">
+    <span className="text-muted-foreground design-b:lg:max-xl:inline design-c:eyebrow design-c:lg:max-xl:inline hidden shrink-0 text-xs">
       {m.wordmark_place()}
     </span>
   );

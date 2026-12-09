@@ -19,7 +19,8 @@ export default defineConfig({
   },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
-    { name: "mobile", use: { ...devices["Pixel 7"] } },
+    // The accessibility matrix sets its own viewports, so one browser runs it.
+    { name: "mobile", use: { ...devices["Pixel 7"] }, testIgnore: /(?:a11y|keyboard)\.spec\.ts$/u },
   ],
   webServer: {
     command: "pnpm build && node .output/server/index.mjs",
