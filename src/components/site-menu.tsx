@@ -11,7 +11,7 @@ const loadSheet = () => import("./menu-sheet.tsx");
  * (`menu-sheet.tsx`). The page renders a stand-in button until the first press, which opens the
  * sheet; its code loads once the page is idle, or at that press. The menu closes on navigation.
  */
-export function MobileMenu() {
+export function SiteMenu() {
   const [open, setOpen] = useState(false);
   const [focused, setFocused] = useState(false);
   const [pressed, setPressed] = useState(false);

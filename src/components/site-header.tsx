@@ -1,9 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { m } from "#/paraglide/messages.js";
 import { LanguageSwitch } from "./language-switch.tsx";
-import { MobileMenu } from "./mobile-menu.tsx";
 import { primaryLinks } from "./nav-links.ts";
 import { Pindo } from "./pindo.tsx";
+import { SiteMenu } from "./site-menu.tsx";
 import { ThemeSwitch } from "./theme-switch.tsx";
 import { Wordmark, WordmarkPlace } from "./wordmark.tsx";
 
@@ -45,7 +45,7 @@ export function SiteHeader() {
         <div className="header-plate design-a:ps-1 flex shrink-0 items-center gap-1">
           <LanguageSwitch />
           <ThemeSwitch />
-          <MobileMenu />
+          <SiteMenu />
         </div>
       </div>
     </header>
