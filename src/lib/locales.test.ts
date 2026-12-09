@@ -6,7 +6,6 @@ import {
   nativeNames,
   ogLocales,
   preferredLocale,
-  prefixLocale,
   scriptFonts,
   shortLabel,
   textDirection,
@@ -67,19 +66,6 @@ describe("scriptFonts", () => {
     );
     expect(scriptFonts.vi).toBeUndefined();
     expect(scriptFonts.ru).toBeUndefined();
-  });
-});
-
-describe("prefixLocale", () => {
-  it("reads the language prefix of a path", () => {
-    expect(prefixLocale("/de/impressum")).toBe("de");
-    expect(prefixLocale("/zh-Hant")).toBe("zh-Hant");
-  });
-
-  it("finds none for English and for paths that only start like a code", () => {
-    expect(prefixLocale("/")).toBeUndefined();
-    expect(prefixLocale("/en/impressum")).toBeUndefined();
-    expect(prefixLocale("/deals")).toBeUndefined();
   });
 });
 

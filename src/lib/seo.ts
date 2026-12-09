@@ -1,6 +1,5 @@
 import { loadSeo } from "#/content/load.ts";
 import type { PageMeta, SeoText } from "#/content/text.ts";
-import { designOf } from "#/lib/design-prefixes.ts";
 import { ogLocales } from "#/lib/locales.ts";
 import { ogImagePath, ogImageSize, pageUrl } from "#/lib/page-urls.ts";
 import { company, siteOrigin } from "#/lib/site.ts";
@@ -65,16 +64,6 @@ export function breadcrumbTrail(path: string, name: string): Linked[] {
   ];
 }
 
-/**
- * What a route can change about the head: `noindex` for a page search engines should leave out
- * (a design preview), and the base-locale path its canonical and hreflang point to instead of
- * its own.
- */
-export type SeoOverrides = {
-  readonly robots?: "noindex";
-  readonly canonicalPath?: string;
-};
-
 /** What a page says about itself to search engines and link previews. */
 export type SeoPage = {
   /** The page's path in the base locale, such as `/` or `/kilimanjaro/faq`. */
@@ -82,17 +71,7 @@ export type SeoPage = {
   readonly meta: PageMeta;
   /** JSON-LD nodes, written as one `@graph`. */
   readonly structuredData?: readonly JsonLd[];
-  readonly overrides?: SeoOverrides;
 };
-
-/**
- * The overrides for a page at `pathname` as the browser sees it: a design-prefixed page
- * (`/kanga/…`, `/de/survey/…`) is `noindex`; its canonical and hreflang already point at the
- * unprefixed page, because heads are built from the unprefixed path.
- */
-export function seoOverridesFor(pathname: string): SeoOverrides {
-  return designOf(pathname) === undefined ? {} : { robots: "noindex" };
-}
 
 function socialMeta(page: SeoPage, locale: Locale) {
   const image = `${siteOrigin}${ogImagePath(page.path)}`;
@@ -129,11 +108,6 @@ export function scriptJson(value: unknown): string {
  * `?design=b` never become pages of their own.
  */
 export function seoHead(page: SeoPage, locale: Locale) {
-  const target = page.overrides?.canonicalPath ?? page.path;
-  const robots =
-    page.overrides?.robots === undefined
-      ? []
-      : [{ name: "robots", content: page.overrides.robots }];
   const scripts =
     page.structuredData === undefined || page.structuredData.length === 0
       ? []
@@ -150,18 +124,17 @@ export function seoHead(page: SeoPage, locale: Locale) {
     meta: [
       { title: documentTitle(page.meta.title) },
       { name: "description", content: page.meta.description },
-      ...robots,
-      ...socialMeta({ ...page, path: target }, locale),
+      ...socialMeta(page, locale),
     ],
     scripts,
     links: [
-      { rel: "canonical", href: pageUrl(target, locale) },
+      { rel: "canonical", href: pageUrl(page.path, locale) },
       ...locales.map((other) => ({
         rel: "alternate",
         hrefLang: other,
-        href: pageUrl(target, other),
+        href: pageUrl(page.path, other),
       })),
-      { rel: "alternate", hrefLang: "x-default", href: pageUrl(target, baseLocale) },
+      { rel: "alternate", hrefLang: "x-default", href: pageUrl(page.path, baseLocale) },
     ],
   };
 }
@@ -175,7 +148,7 @@ export type PageGraph = (meta: PageMeta, locale: Locale) => readonly JsonLd[];
  * The graph always holds the website, the company and, on deeper pages, the breadcrumbs; `graph`
  * adds what is particular to the page.
  */
-export async function pageSeo(path: string, graph?: PageGraph, overrides?: SeoOverrides) {
+export async function pageSeo(path: string, graph?: PageGraph) {
   const locale = getLocale();
   const meta = pageMeta(await loadSeo(locale), path);
   const trail = breadcrumbTrail(path, meta.title);
@@ -184,12 +157,7 @@ export async function pageSeo(path: string, graph?: PageGraph, overrides?: SeoOv
     ...(trail.length === 0 ? [] : [breadcrumbList(trail, locale)]),
     ...(graph === undefined ? [] : graph(meta, locale)),
   ];
-  return seoHead(
-    overrides === undefined
-      ? { path, meta, structuredData }
-      : { path, meta, structuredData, overrides },
-    locale,
-  );
+  return seoHead({ path, meta, structuredData }, locale);
 }
 
 /** The head of a page that search engines should not index, such as a lab page. */

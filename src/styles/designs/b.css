@@ -48,9 +48,7 @@
   --ring: oklch(0.55 0.11 235);
   --route: oklch(0.56 0.22 27);
   --ink-rule: oklch(0.2 0.01 250);
-  --glacier: oklch(0.55 0.11 235);
   --contour: oklch(0.52 0.08 55);
-  --contour-index: oklch(0.45 0.085 55);
   --zone-cultivation: oklch(0.95 0.03 125);
   --zone-forest: oklch(0.93 0.045 140);
   --zone-moorland: oklch(0.93 0.05 85);
@@ -95,9 +93,7 @@
   --ring: oklch(0.74 0.09 230);
   --route: oklch(0.68 0.19 28);
   --ink-rule: oklch(0.93 0.01 90 / 0.7);
-  --glacier: oklch(0.74 0.09 230);
   --contour: oklch(0.6 0.06 60);
-  --contour-index: oklch(0.7 0.065 60);
   --zone-cultivation: oklch(0.21 0.022 130);
   --zone-forest: oklch(0.22 0.03 150);
   --zone-moorland: oklch(0.23 0.03 80);

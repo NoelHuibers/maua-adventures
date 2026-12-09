@@ -10,7 +10,6 @@
 :root {
   --focus-width: 2px;
   --focus-offset: 3px;
-  --header-height: 4.25rem;
 
   /*
    * The light/dark switch is a physical control and sits a little raised, with an inset track

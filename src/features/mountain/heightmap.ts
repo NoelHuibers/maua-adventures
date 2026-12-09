@@ -74,11 +74,6 @@ export function worldY(metres: number, exaggeration: number): number {
   return ((metres - terrainFacts.minM) / metresPerUnit) * exaggeration;
 }
 
-/** Elevation in metres of a world height; the inverse of `worldY`. */
-export function metresAt(y: number, exaggeration: number): number {
-  return (y / exaggeration) * metresPerUnit + terrainFacts.minM;
-}
-
 /** World position of map coordinates at an elevation. */
 export function toWorld(
   x: number,

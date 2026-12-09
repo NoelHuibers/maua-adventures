@@ -4,7 +4,6 @@ import {
   clamp01,
   damp,
   drawnShare,
-  holdProgress,
   phase,
   reachedCount,
   slotProgress,
@@ -43,15 +42,6 @@ describe("route progress", () => {
     expect(activeRoute(0.45, 7, timeline)).toBe(2);
     expect(activeRoute(0.95, 7, timeline)).toBe(6);
     expect(activeRoute(0.5, 0, timeline)).toBe(-1);
-  });
-
-  it("holds a route at a point where it is fully drawn and still the active one", () => {
-    for (let index = 0; index < 7; index += 1) {
-      const p = holdProgress(index, 7, timeline);
-      expect(drawnShare(p, index, 7, timeline)).toBe(1);
-      expect(activeRoute(p, 7, timeline)).toBe(index);
-      expect(drawnShare(p, index + 1, 7, timeline)).toBe(0);
-    }
   });
 });
 

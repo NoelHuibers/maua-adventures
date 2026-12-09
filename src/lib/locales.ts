@@ -1,4 +1,4 @@
-import { baseLocale, type Locale, locales } from "#/paraglide/runtime.js";
+import { type Locale, locales } from "#/paraglide/runtime.js";
 
 /** The name of each language in itself, for the language switch. */
 export const nativeNames: Readonly<Record<Locale, string>> = {
@@ -79,12 +79,6 @@ export const scriptFonts: Readonly<Partial<Record<Locale, string>>> = {
   zh: "chinese-simplified",
   "zh-Hant": "chinese-traditional",
 };
-
-/** The locale whose URL prefix is the first segment of `path`, if any. English has none. */
-export function prefixLocale(path: string): Locale | undefined {
-  const first = path.split("/")[1] ?? "";
-  return locales.find((locale) => locale !== baseLocale && locale === first);
-}
 
 /** Whether `value` is one of the site's locales. */
 export function isSiteLocale(value: string | undefined): value is Locale {
