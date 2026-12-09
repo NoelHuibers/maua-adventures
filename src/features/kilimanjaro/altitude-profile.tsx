@@ -1,5 +1,6 @@
 import { useId, useState } from "react";
 import type { ProfilePoint } from "#/content/kilimanjaro/climbs.ts";
+import { campName } from "#/content/kilimanjaro/place-names.ts";
 import { formatMetres } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
@@ -48,7 +49,7 @@ export function AltitudeProfile({ points }: { readonly points: readonly ProfileP
       : m.profile_readout({
           altitude: formatMetres(locale, current.altM),
           day: String(current.day),
-          place: current.name,
+          place: campName(locale, current.id),
         });
 
   const nearest = (clientX: number, box: DOMRect) => {
@@ -126,7 +127,7 @@ export function AltitudeProfile({ points }: { readonly points: readonly ProfileP
               className={i === active ? "fill-foreground stroke-card" : "fill-primary stroke-card"}
               cx={xOf(p.x)}
               cy={yOf(p.altM)}
-              key={`${p.x}-${p.name}`}
+              key={`${p.x}-${p.id}`}
               r={i === active ? 6 : 4}
               strokeWidth={2}
             />
@@ -138,7 +139,7 @@ export function AltitudeProfile({ points }: { readonly points: readonly ProfileP
               x={xOf(peak.x)}
               y={yOf(peak.altM) - 12}
             >
-              <tspan>{peak.name}</tspan>
+              <tspan>{campName(locale, peak.id)}</tspan>
               <tspan dx={6}>{formatMetres(locale, peak.altM)}</tspan>
             </text>
           )}
@@ -188,10 +189,10 @@ export function AltitudeProfile({ points }: { readonly points: readonly ProfileP
           </thead>
           <tbody>
             {points.map((p) => (
-              <tr className="border-b last:border-0" key={`${p.x}-${p.name}`}>
+              <tr className="border-b last:border-0" key={`${p.x}-${p.id}`}>
                 <td className="py-1.5">{p.day}</td>
                 <th className="py-1.5 text-start font-normal" scope="row">
-                  {p.name}
+                  {campName(locale, p.id)}
                 </th>
                 <td className="py-1.5 text-end">{formatMetres(locale, p.altM)}</td>
               </tr>

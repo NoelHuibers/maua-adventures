@@ -2,7 +2,7 @@ import { type PerspectiveCamera, SRGBColorSpace, Vector3 } from "three";
 import { formatOklch, mixOklch, type Oklch } from "../css-color.ts";
 import type { MountainPreset } from "../presets.ts";
 import { activeRoute, drawnShare, reachedCount, smoothstep, type Timeline } from "../progress.ts";
-import { labelledStops } from "../route-paths.ts";
+import { labelledStops, type RouteStop } from "../route-paths.ts";
 import type { SceneStatus } from "../scene-types.ts";
 import { familyOf, type World } from "./build-world.ts";
 import { type Area, applyPose } from "./camera-rig.ts";
@@ -31,6 +31,8 @@ export type FrameInput = {
   readonly host: HTMLElement;
   readonly overlay: Overlay;
   readonly altitude: (metres: number) => string;
+  /** A stop's name in the page's language. */
+  readonly stopName: (stop: RouteStop) => string;
   /** Seconds since the scene started, for the headlamps of the first screen. */
   readonly seconds: number;
 };
@@ -112,12 +114,15 @@ function drawLabels(input: FrameInput, line: RouteLine | undefined, drawn: numbe
     inArea(line.stops[index], input),
   );
   input.overlay.setLabels(
-    labelled.map((index) => ({
-      key: `${line.route.slug}:${index}`,
-      name: stops[index]?.name ?? "",
-      altitude: input.altitude(stops[index]?.altitude ?? 0),
-      summit: stops[index]?.kind === "summit",
-    })),
+    labelled.map((index) => {
+      const stop = stops[index];
+      return {
+        key: `${line.route.slug}:${index}`,
+        name: stop === undefined ? "" : input.stopName(stop),
+        altitude: input.altitude(stop?.altitude ?? 0),
+        summit: stop?.kind === "summit",
+      };
+    }),
   );
   const markers = stops
     .slice(0, reached)
@@ -129,7 +134,7 @@ function drawLabels(input: FrameInput, line: RouteLine | undefined, drawn: numbe
   );
 }
 
-function latestStop(line: RouteLine | undefined, drawn: number) {
+function latestStop(input: FrameInput, line: RouteLine | undefined, drawn: number) {
   if (line === undefined || drawn <= 0) {
     return null;
   }
@@ -141,7 +146,7 @@ function latestStop(line: RouteLine | undefined, drawn: number) {
     ),
   );
   const stop = reached.findLast((candidate) => candidate.kind !== "pass");
-  return stop === undefined ? null : { name: stop.name, altitude: stop.altitude };
+  return stop === undefined ? null : { name: input.stopName(stop), altitude: stop.altitude };
 }
 
 function nightSky(input: FrameInput, active: RouteLine | undefined, drawn: number): boolean {
@@ -207,7 +212,7 @@ export function drawFrame(input: FrameInput): FrameOutput {
   return {
     status: {
       active: activeLine === undefined ? null : familyOf(activeLine),
-      stop: latestStop(activeLine, drawn),
+      stop: latestStop(input, activeLine, drawn),
     },
     walking,
     draws,

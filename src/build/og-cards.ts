@@ -59,8 +59,8 @@ function tourCard(section: string, tour: Tour, titles: Readonly<Record<string, s
 }
 
 /**
- * The social image of every page. The text on the images is English (route and park names
- * read the same in every language); the `og:image:alt` of each page is in the page's language.
+ * The social image of every page. The text on the images is English, one image for every
+ * language; the `og:image:alt` of each page is in the page's language.
  * `tourTitles` are the English titles of the treks, safaris and day trips by path.
  */
 export function ogCards(

@@ -4,7 +4,7 @@ import { designHref, useDesign } from "#/lib/design.ts";
 import { cn } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
-import { primaryVariant, type RouteFamily, routeFamilies } from "./route-index.ts";
+import { familyName, primaryVariant, type RouteFamily, routeFamilies } from "./route-index.ts";
 import { daysText } from "./route-text.ts";
 import type { SceneStatus } from "./scene-types.ts";
 
@@ -39,7 +39,7 @@ function RouteCard({
   const { prefix } = useDesign();
   return (
     <div className="flex flex-col gap-2">
-      <h3 className="heading text-[clamp(1.6rem,1.1rem+2.2vw,2.6rem)]">{family.name}</h3>
+      <h3 className="heading text-[clamp(1.6rem,1.1rem+2.2vw,2.6rem)]">{familyName(family)}</h3>
       <p className="text-mtn-muted-fg text-sm">
         {daysText(family)}
         {stop === null ? null : (
@@ -62,7 +62,10 @@ function RouteCard({
         {family.variants.length > 1
           ? family.variants.map((variant) => (
               <a
-                aria-label={m.mountain_variant_label({ route: family.name, days: variant.days })}
+                aria-label={m.mountain_variant_label({
+                  route: familyName(family),
+                  days: variant.days,
+                })}
                 className={cn(
                   action,
                   "border-mtn-border hover:bg-mtn-fg/8 border px-3 font-medium",
@@ -106,7 +109,7 @@ function RouteList({ selected, onSelect }: Pick<RoutePanelProps, "selected" | "o
     >
       <ul className="mtn-route-list mtn-wide:mx-0 mtn-wide:grid mtn-wide:grid-cols-2 mtn-wide:overflow-visible mtn-wide:px-0 -mx-4 flex snap-x [scrollbar-width:none] gap-1.5 overflow-x-auto px-4 pb-1">
         {routeFamilies.map((family) => (
-          <li className="shrink-0 snap-start" key={family.id}>
+          <li className="mtn-wide:last:odd:col-span-2 shrink-0 snap-start" key={family.id}>
             <ToggleGroupItem
               className="group focus-visible:focus-ring border-mtn-border/40 hover:border-mtn-border aria-pressed:bg-mtn-route aria-pressed:text-mtn-route-fg h-auto min-h-11 w-full justify-start gap-2 rounded-[3px] border px-3 text-start font-semibold transition-colors hover:bg-transparent hover:text-current aria-pressed:border-transparent"
               value={family.id}
@@ -115,7 +118,7 @@ function RouteList({ selected, onSelect }: Pick<RoutePanelProps, "selected" | "o
                 aria-hidden="true"
                 className="bg-mtn-route group-aria-pressed:bg-mtn-route-fg h-0.75 w-4 rounded-full"
               />
-              {family.name}
+              {familyName(family)}
             </ToggleGroupItem>
           </li>
         ))}

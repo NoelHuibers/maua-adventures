@@ -1,4 +1,5 @@
 import { altitudeProfile } from "#/content/kilimanjaro/climbs.ts";
+import { campName } from "#/content/kilimanjaro/place-names.ts";
 import type { ClimbVariant } from "#/content/kilimanjaro/variants.ts";
 import type { PageMeta, TourText } from "#/content/text.ts";
 import type { Tour } from "#/content/tours.ts";
@@ -10,9 +11,9 @@ function knownPrices(tiers: readonly { readonly usd: number | null }[]): number[
 }
 
 /** The places a climb passes in walking order, each once in a row (a camp ends one day and starts the next). */
-export function climbPlaces(climb: ClimbVariant): string[] {
+export function climbPlaces(climb: ClimbVariant, locale: string): string[] {
   return altitudeProfile(climb)
-    .map((point) => point.name)
+    .map((point) => campName(locale, point.id))
     .filter((name, index, names) => names[index - 1] !== name);
 }
 
@@ -25,7 +26,7 @@ export function climbGraph(climb: ClimbVariant, name: string) {
         name,
         description: meta.description,
         prices: knownPrices(climb.prices),
-        itinerary: climbPlaces(climb),
+        itinerary: climbPlaces(climb, locale),
       },
       locale,
     ),

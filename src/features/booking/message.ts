@@ -2,7 +2,7 @@ import type { PriceTier } from "#/content/types.ts";
 
 /** What the visitor filled in on the booking sheet. */
 export type BookingRequest = {
-  /** The trip as it reads on the page, e.g. "Lemosho Route, 8 days". */
+  /** The trip, e.g. "Lemosho Route, 8 days" or "Маршрут Лемошо (Lemosho), 8 дней". */
   readonly trip: string;
   /** Preferred start date, already formatted for the visitor's language; empty when not given. */
   readonly date: string;

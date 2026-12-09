@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { altitudeProfile } from "#/content/kilimanjaro/climbs.ts";
 import type { ClimbVariant } from "#/content/kilimanjaro/variants.ts";
 import { BookingSheet } from "#/features/booking/booking-sheet.tsx";
+import { familyName } from "#/features/mountain/route-index.ts";
 import { formatDays } from "#/lib/format.ts";
 import { cn } from "#/lib/utils.ts";
 import { m } from "#/paraglide/messages.js";
@@ -53,7 +54,10 @@ export function LengthLinks({
       {summary.climbs.map((climb) => (
         <li key={climb.slug}>
           <Link
-            aria-label={m.mountain_variant_label({ route: summary.family.name, days: climb.days })}
+            aria-label={m.mountain_variant_label({
+              route: familyName(summary.family),
+              days: climb.days,
+            })}
             className="focus-visible:focus-ring hover:bg-muted inline-flex min-h-11 items-center rounded-(--control-radius) px-3 text-sm font-semibold shadow-[inset_0_0_0_1.5px_currentColor]"
             params={{ slug: climb.slug }}
             to="/kilimanjaro/$slug"

@@ -1,3 +1,5 @@
+import { localRouteName } from "#/content/kilimanjaro/place-names.ts";
+import { getLocale } from "#/paraglide/runtime.js";
 import poster from "./poster-data.json" with { type: "json" };
 
 /** A length of a route: its own page, named by the number of days on the mountain. */
@@ -13,6 +15,7 @@ export type RouteVariant = {
  */
 export type RouteFamily = {
   readonly id: string;
+  /** The English name; pages show `familyName`. */
   readonly name: string;
   readonly variants: readonly RouteVariant[];
 };
@@ -28,6 +31,11 @@ export const routeFamilies: readonly RouteFamily[] = [
     variants: variants.map(({ slug, days, href }) => ({ slug, days, href })),
   };
 });
+
+/** A route's name in the page's language: "Lemosho", "Лемошо". */
+export function familyName(family: RouteFamily): string {
+  return localRouteName(getLocale(), family.id, family.name);
+}
 
 /** The variant a family's line and its "Open route" link stand for: the first in routes.json. */
 export function primaryVariant(family: RouteFamily): RouteVariant {

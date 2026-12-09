@@ -12,8 +12,8 @@ import {
 
 /**
  * The seven Kilimanjaro routes Maua sells, by the `routeSlug` of `public/terrain/routes.json`.
- * `name` is the English name (social images, enquiries); pages show `routeName`, which puts
- * `short` into the word for "route" of the page's language.
+ * `name` is the English name (social images); pages show `climbLabel`, which puts `short`, or
+ * its Cyrillic form on Russian and Ukrainian pages (`place-names.ts`), into the word for "route".
  */
 export const climbRoutes = {
   lemosho: { name: "Lemosho Route", short: "Lemosho", sleep: "tent" },
@@ -22,7 +22,7 @@ export const climbRoutes = {
   shira: { name: "Shira Route", short: "Shira", sleep: "tent" },
   rongai: { name: "Rongai Route", short: "Rongai", sleep: "tent" },
   umbwe: { name: "Umbwe Route", short: "Umbwe", sleep: "tent" },
-  /** A name on its own, the same in every language (docs/glossary.md). */
+  /** A name on its own, without the word for "route". */
   "northern-circuit": { name: "Northern Circuit", short: null, sleep: "tent" },
 } as const;
 

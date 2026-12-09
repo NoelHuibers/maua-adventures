@@ -2,8 +2,10 @@ import { ArrowRightIcon } from "@phosphor-icons/react/dist/ssr/ArrowRight";
 import { Link } from "@tanstack/react-router";
 import { useId } from "react";
 import { Picture } from "#/components/picture.tsx";
+import { campName } from "#/content/kilimanjaro/place-names.ts";
 import type { MediaName } from "#/content/types.ts";
 import { MountainSection } from "#/features/mountain/mountain-section.tsx";
+import { familyName } from "#/features/mountain/route-index.ts";
 import { formatKm } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
@@ -35,7 +37,7 @@ function WaysUp() {
             >
               <span className="flex items-center justify-between gap-3">
                 <span className="heading text-[clamp(1.2rem,1rem+0.8vw,1.6rem)]">
-                  {summary.family.name}
+                  {familyName(summary.family)}
                 </span>
                 <ArrowRightIcon
                   aria-hidden="true"
@@ -46,7 +48,7 @@ function WaysUp() {
               <span className="night-way-facts figures">
                 <span>{summaryDays(summary)}</span>
                 <span>{formatKm(locale, summary.walkedKm)}</span>
-                <span>{summary.gate}</span>
+                <span>{summary.gate === undefined ? "" : campName(locale, summary.gate)}</span>
                 <span>{fromPrice(summary.from)}</span>
               </span>
               <MiniProfile className="night-way-profile" climb={climb} />

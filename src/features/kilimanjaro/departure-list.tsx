@@ -8,7 +8,7 @@ import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import { BookingSheet } from "../booking/booking-sheet.tsx";
 import type { BookingHandle, BookingOption } from "../booking/booking-types.ts";
-import { climbLabel } from "./labels.ts";
+import { climbLabel, climbTrip } from "./labels.ts";
 
 const idOf = (d: Departure) => `${d.route}-${d.days}-days`;
 
@@ -23,6 +23,7 @@ export function DepartureList({ departures }: { readonly departures: readonly De
     (d) => ({
       id: idOf(d),
       label: climbLabel(locale, d),
+      trip: climbTrip(locale, d),
       tiers: climbOf(d.route, d.days)?.prices ?? null,
     }),
   );

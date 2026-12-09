@@ -25,8 +25,8 @@ times, days, numbers of people and animals.
 | nl | je | Informal, as Dutch and Flemish travel companies write; *u* sounds distant on a travel site. *Jij*/*jouw* only for stress. Legal pages use *je* too. “…” quotes |
 | pl | impersonal, *Państwo* where the reader must be addressed | No *ty* or *wy* in prose. Impersonal phrasing (*można*, *warto*, *trzeba*, *idzie się*) by default; itineraries in the first person plural, as the group walks together (*odbieramy Państwa z hotelu*, *podchodzimy*, *nocujemy*); *Państwo* with third-person plural verbs where the reader must be named (*zobaczą Państwo*). Short buttons and UI hints keep the plain imperative (*Zarezerwuj*, *Wybierz*). Latin names are declined where the Latin form takes Polish endings (*z Arushy*, *na Zanzibarze*, *Pemby*); names that do not (Moshi, Kilimanjaro, Serengeti) stay unchanged. „…” quotes |
 | tr | siz | Suffixes join a Latin name with an apostrophe ’ (*Moshi’den*, *Barafu Camp’e*, *Uhuru Peak’e*), following the pronunciation. Month names in lower case outside a date (*ocak–mart*). Route names take *rotası* (*Machame rotası*); Masai for the people (*Masailer*), but Maasai Mara stays. “…” quotes |
-| ru | вы (lower case) | Latin names do not decline: put a generic noun before them to carry the case (*город Moshi*, *маршрут Machame*, *кратер Ngorongoro*) or phrase around them. Floors follow Russian use (ground floor = первый этаж). «…» quotes |
-| uk | ви (lower case) | Ukrainian, not Russian, wording and spelling (*сходження*, *мапа*, *трекінг*, apostrophe ’ in *п’ять*, *в’їзд*). Latin names do not decline, as in ru. Where Cyrillic is used for countries and peoples, take the Ukrainian forms (*Танзанія*, *Кенія*, *масаї*). Floors as in ru. «…» quotes |
+| ru | вы (lower case) | Place names in Cyrillic, declined like any Russian noun (*из Аруши*, *на Занзибаре*, *к Стелла-Пойнту*); see [Russian and Ukrainian](#russian-and-ukrainian-names-in-cyrillic). Floors follow Russian use (ground floor = первый этаж). «…» quotes |
+| uk | ви (lower case) | Ukrainian, not Russian, wording and spelling (*сходження*, *мапа*, *трекінг*, apostrophe ’ in *п’ять*, *в’їзд*). Place names in Cyrillic with Ukrainian letters and endings (*з Аруші*, *на Занзібарі*, *до Стелла-Пойнта*); see [Russian and Ukrainian](#russian-and-ukrainian-names-in-cyrillic). Countries and peoples in the Ukrainian forms (*Танзанія*, *Кенія*, *масаї*). Floors as in ru. «…» quotes |
 | ar | Modern Standard Arabic, polite plural (*أنتم*: *تصلون*, *يمكنكم*) | Neutral MSA, no dialect. Every name in the list below stays in Latin script inside the Arabic sentence; a generic Arabic noun in front carries the grammar (*مسار Lemosho*, *فوهة Ngorongoro*), and *و* joins straight onto a Latin name (*وMount Meru*). Short buttons use the plural imperative (*احجزوا*) or a verbal noun (*الحجز*). Leopard is *نمر*, cheetah *فهد*. «…» quotes. Text is right to left; write no direction marks by hand |
 | hi | आप | Plain modern Hindi as a travel magazine writes it, with the English loanwords Hindi speakers use (रूट, पोर्टर, गाइड, टेंट, ट्रेक, कैंप) rather than formal Sanskrit coinages. Nukta for borrowed sounds (ज़्यादा, सफ़ारी, फ़ीट, तारीख़). Every name in the list below stays in Latin script and the postposition follows as a separate word (*Moshi से*, *Lemosho रूट पर*); countries and peoples in Devanagari (*तंज़ानिया*, *केन्या*, *मासाई*). Sentences end with ।. Floors as in British English (*भूतल*, *पहली मंज़िल*). “…” quotes |
 | id | Anda | *Anda* with a capital A. Plain, friendly travel Indonesian, no slang. *jalur* in lower case before a name (*jalur Lemosho*), capital only at the start of a sentence. Generic place words that belong to a name are capitalised (*Kawah Ngorongoro*, *Danau Momella*, *Air Terjun Materuni*). “…” quotes |
@@ -39,8 +39,10 @@ times, days, numbers of people and animals.
 
 ## Names that stay as they are
 
-Write these exactly as in English, in Latin script, in every language. Phrase the sentence so
-the name needs no inflection where your grammar would change it.
+Write these exactly as in English, in Latin script, in every language except Russian and
+Ukrainian, which write them in Cyrillic (see
+[Russian and Ukrainian](#russian-and-ukrainian-names-in-cyrillic)). Phrase the sentence so the
+name needs no inflection where your grammar would change it.
 
 - **Brand**: Maua Adventures. The motto "One dream. One team." stays in English.
 - **Towns and regions**: Moshi, Arusha, Karatu, Mto wa Mbu, Marangu (village), Nale Moru,
@@ -86,6 +88,236 @@ Kersten, Furtwängler keep their names). See the table.
 
 Countries and peoples are translated: Tanzania, Kenya, the Maasai, the Chagga, Swahili.
 
+## Russian and Ukrainian: names in Cyrillic
+
+Russian and Ukrainian readers expect place names in their own script, and a Latin name cannot
+take a case ending. So ru and uk write the names above in Cyrillic and decline them like any
+other noun. Every other language keeps the Latin rule.
+
+**How to spell a name.** Use the established spelling where the language has one
+(Килиманджаро, Занзибар, Серенгети, Нгоронгоро, Дар-эс-Салам / Дар-ес-Салам, Ханс Мейер /
+Ганс Маєр). Otherwise transcribe by sound, the same way every time: Swahili *h* is х in both
+languages (Хоромбо), English *h* in a person's name is х in Russian and г in Ukrainian
+(Хемингуэй / Гемінгвей), and the parts of a foreign compound are joined with hyphens
+(Стоун-Таун, Лава-Тауэр / Лава-Тауер, Стелла-Пойнт). Ukrainian uses its own letters (і, ї, є,
+the apostrophe ’) and never copies the Russian spelling.
+
+**How to decline it.** Names now take case endings (*из Аруши*, *на Занзибаре*, *у
+Лава-Тауэра*; *з Аруші*, *на Занзібарі*, *біля Лава-Тауера*). Names ending in -и, -у, -о, -е
+do not decline (*в Моши*, *из Серенгети*, *маршрут Лемошо*). -Пойнт and -Тауэр/-Тауер decline
+as masculine nouns (*к Стелла-Пойнту*, *до Стелла-Пойнта*). A name after a generic noun stays
+in the nominative (*к воротам Мвека*, *в лагере Каранга*). Drop a generic noun that was only
+there to carry the case (*в Моши*, not *в городе Моши*), and keep one where Russian or
+Ukrainian would use it anyway (*гора Меру*, *озеро Натрон*, *ворота Лондоросси*, *лагерь
+Барафу*).
+
+**What stays in Latin script:**
+
+- The brand Maua Adventures and the motto "One dream. One team.".
+- Company, organisation and product names: KINAPA, KIATO, Kilimanjaro Porters Assistance
+  Project, Exim Bank, Safari Blue, SafariBookings, Moivaro Tented Camp, Fanaka Hotel, Zanzibar
+  Palace, The Swahili House, Toyota Land Cruiser, Universities' Mission to Central Africa, and
+  beer brands (Serengeti, Safari, Kilimanjaro, Tusker).
+- E-mail addresses, URLs, slugs and codes (JRO, USD, TZS).
+- The Swahili kanga sayings on the kanga home page, which are quotations marked `lang="sw"`
+  and have the translation next to them.
+
+**What is written in Cyrillic:**
+
+- Towns, regions, islands and mountains: Моши / Моші, Аруша, Занзибар / Занзібар, гора Меру.
+- Routes: "Route" is маршрут before the name (*маршрут Лемошо*). Northern Circuit and Southern
+  Circuit are translated: Северный круговой маршрут / Північний круговий маршрут, Южный
+  круговой маршрут / Південний круговий маршрут. Western Breach is Западный пролом / Західний
+  пролом.
+- Gates, camps and huts: a Russian or Ukrainian noun in front (ворота, лагерь / табір, хижина
+  / хатина, кемпинг / кемпінг) and the name transcribed (*лагерь Барафу*, *хижина Кибо*). A
+  name that is a plain description is translated (*лагерь Третья пещера*, *последний источник
+  воды*).
+- Landmarks, parks and areas: пик Ухуру, национальный парк Тарангире, природоохранная зона
+  Нгоронгоро.
+- Peoples, well-known people and team members: масаи / масаї, чагга, Эрнест Хемингуэй /
+  Ернест Гемінгвей, Джексон Чарльз. Team names are transcribed as they are
+  pronounced.
+- Swahili words: in Cyrillic, with the explanation in brackets as before (*поле-поле
+  («медленно» на суахили)*, *поле-поле («повільно» мовою суахілі)*).
+
+The office address is in Cyrillic in the footer and on the contact page (`company_address`).
+The legal pages and the structured data keep the postal address in Latin, as the post office
+needs it. Social images (Open Graph cards) are one English set for every language.
+
+The names the site builds in code (routes, camps and stops on the mountain, the altitude
+profile, day titles) come from `src/content/kilimanjaro/place-names.ts`. Keep it in step with
+this table. The booking message adds the English route name in brackets (*Маршрут Лемошо
+(Lemosho), 8 дней*) so the staff in Moshi know the trip.
+
+| English | ru | uk |
+| --- | --- | --- |
+| Moshi | Моши | Моші |
+| Arusha | Аруша | Аруша |
+| Karatu | Карату | Карату |
+| Mto wa Mbu | Мто-ва-Мбу | Мто-ва-Мбу |
+| Nale Moru | Нале-Мору | Нале-Мору |
+| Ngare Sero | Нгаре-Серо | Нгаре-Серо |
+| Shanti Town | Шанти-Таун | Шанті-Таун |
+| Hai District | округ Хаи | округ Хаї |
+| Dar es Salaam | Дар-эс-Салам | Дар-ес-Салам |
+| Loliondo | Лолиондо | Лоліондо |
+| Kogatende | Когатенде | Когатенде |
+| Seronera | Серонера | Серонера |
+| Lobo | Лобо | Лобо |
+| Fumba | Фумба | Фумба |
+| Paje | Паже | Паже |
+| Jambiani | Джамбиани | Джамбіані |
+| Kiwengwa | Кивенгва | Ківенгва |
+| Nungwi | Нунгви | Нунгві |
+| Matemwe | Матемве | Матемве |
+| Kendwa | Кендва | Кендва |
+| Pongwe | Понгве | Понгве |
+| Stone Town | Стоун-Таун | Стоун-Таун |
+| Muscat | Маскат | Маскат |
+| Mdawi | Мдави | Мдаві |
+| Uru | Уру | Уру |
+| Mbokomu | Мбокому | Мбокому |
+| Kidia | Кидиа | Кідіа |
+| Zanzibar | Занзибар | Занзібар |
+| Unguja | Унгуджа | Унгуджа |
+| Pemba | Пемба | Пемба |
+| Mnemba Island | остров Мнемба | острів Мнемба |
+| Prison Island | остров Призон | острів Призон |
+| Kilimanjaro | Килиманджаро | Кіліманджаро |
+| Kibo | Кибо | Кібо |
+| Mawenzi | Мавензи | Мавензі |
+| Mount Meru | гора Меру | гора Меру |
+| Little Meru | Малая Меру | Мала Меру |
+| Socialist Peak | пик Социалист | пік Соціаліст |
+| Rhino Point | Райно-Пойнт | Райно-Пойнт |
+| Ol Doinyo Lengai | Ол-Доиньо-Ленгаи | Ол-Доіньо-Ленгаї |
+| Olmoti | Олмоти | Олмоті |
+| Empakaai | Эмпакаи | Емпакаї |
+| Lent Hills | холмы Лент | пагорби Лент |
+| Little Lent Hill | холм Литл-Лент | пагорб Літл-Лент |
+| Shira Ridge | хребет Шира | хребет Шира |
+| Buffalo Ridge | хребет Баффало | хребет Баффало |
+| Pare Mountains | горы Паре | гори Паре |
+| Lemosho | Лемошо | Лемошо |
+| Machame | Мачаме | Мачаме |
+| Marangu | Марангу | Марангу |
+| Rongai | Ронгаи | Ронгаї |
+| Shira | Шира | Шира |
+| Umbwe | Умбве | Умбве |
+| Mweka | Мвека | Мвека |
+| Northern Circuit | Северный круговой маршрут | Північний круговий маршрут |
+| Southern Circuit | Южный круговой маршрут | Південний круговий маршрут |
+| Western Breach | Западный пролом | Західний пролом |
+| Whiskey Route | маршрут «Виски» | маршрут «Віскі» |
+| Londorossi Gate | ворота Лондоросси | ворота Лондороссі |
+| Lemosho Gate | ворота Лемошо | ворота Лемошо |
+| Machame Gate | ворота Мачаме | ворота Мачаме |
+| Marangu Gate | ворота Марангу | ворота Марангу |
+| Mweka Gate | ворота Мвека | ворота Мвека |
+| Umbwe Gate | ворота Умбве | ворота Умбве |
+| Shira Gate | ворота Шира | ворота Шира |
+| Momella Gate | ворота Момелла | ворота Момелла |
+| Nalemoru Gate | ворота Налемору | ворота Налемору |
+| Lemosho Glades | поляна Лемошо | галявина Лемошо |
+| Big Tree Camp | лагерь Биг-Три | табір Біг-Трі |
+| Mti Mkubwa | Мти-Мкубва | Мті-Мкубва |
+| Simba Camp | лагерь Симба | табір Сімба |
+| Shira 1 Camp | лагерь Шира 1 | табір Шира 1 |
+| Shira 2 Camp | лагерь Шира 2 | табір Шира 2 |
+| Moir Camp | лагерь Моир | табір Моїр |
+| Moir Hut | хижина Моир | хатина Моїр |
+| Buffalo Camp | лагерь Баффало | табір Баффало |
+| Pofu Camp | лагерь Пофу | табір Пофу |
+| Third Cave Camp | лагерь Третья пещера | табір Третя печера |
+| Second Cave Camp | лагерь Вторая пещера | табір Друга печера |
+| School Hut | хижина Скул | хатина Скул |
+| Outward Bound Hut | хижина Аутворд-Баунд | хатина Аутворд-Баунд |
+| Barranco Camp | лагерь Барранко | табір Барранко |
+| Karanga Camp | лагерь Каранга | табір Каранга |
+| Barafu Camp | лагерь Барафу | табір Барафу |
+| Millennium Camp | лагерь Миллениум | табір Міленіум |
+| Arrow Glacier Camp | лагерь Эрроу-Глейшер | табір Ерроу-Глейшер |
+| Crater Camp | лагерь Кратер | табір Кратер |
+| Mandara Hut | хижина Мандара | хатина Мандара |
+| Horombo Hut | хижина Хоромбо | хатина Хоромбо |
+| Kibo Hut | хижина Кибо | хатина Кібо |
+| Mawenzi Tarn Hut | хижина Мавензи-Тарн | хатина Мавензі-Тарн |
+| Miriakamba Hut | хижина Мириакамба | хатина Міріакамба |
+| Saddle Hut | хижина Саддл | хатина Саддл |
+| Twiga Campsite | кемпинг Твига | кемпінг Твіга |
+| Lobo Campsite | кемпинг Лобо | кемпінг Лобо |
+| Seronera Campsite | кемпинг Серонера | кемпінг Серонера |
+| Simba A Campsite | кемпинг Симба А | кемпінг Сімба А |
+| Fanaka Campsite | кемпинг Фанака | кемпінг Фанака |
+| Uhuru Peak | пик Ухуру | пік Ухуру |
+| Stella Point | Стелла-Пойнт | Стелла-Пойнт |
+| Gilman’s Point | Гилманс-Пойнт | Гілманс-Пойнт |
+| Lava Tower | Лава-Тауэр | Лава-Тауер |
+| Shark’s Tooth | Акулий Зуб | Акулячий Зуб |
+| Great Barranco Wall | Большая стена Барранко | Велика стіна Барранко |
+| Barranco Wall | стена Барранко | стіна Барранко |
+| Hans Meyer Cave | пещера Ханса Мейера | печера Ганса Маєра |
+| Last Water Point | последний источник воды | останнє джерело води |
+| Kikelewa Caves | пещеры Кикелева | печери Кікелева |
+| Maundi Crater | кратер Маунди | кратер Маунді |
+| Mawenzi Tarn | озеро Мавензи-Тарн | озеро Мавензі-Тарн |
+| Ash Pit | Пепельная яма | Попелова яма |
+| Mgongo wa Tembo | Мгонго-ва-Тембо | Мгонго-ва-Тембо |
+| Maio Falls | водопад Майо | водоспад Майо |
+| Engero Sero | Энгеро-Серо | Енгеро-Серо |
+| Serengeti National Park | национальный парк Серенгети | національний парк Серенгеті |
+| Serengeti | Серенгети | Серенгеті |
+| Tarangire National Park | национальный парк Тарангире | національний парк Тарангіре |
+| Tarangire | Тарангире | Тарангіре |
+| Lake Manyara National Park | национальный парк Озеро Маньяра | національний парк Озеро Маньяра |
+| Lake Manyara | озеро Маньяра | озеро Маньяра |
+| Lake Natron | озеро Натрон | озеро Натрон |
+| Arusha National Park | национальный парк Аруша | національний парк Аруша |
+| Kilimanjaro National Park | национальный парк Килиманджаро | національний парк Кіліманджаро |
+| Ngorongoro Conservation Area | природоохранная зона Нгоронгоро | природоохоронна територія Нгоронгоро |
+| Ngorongoro Highlands | нагорье Нгоронгоро | нагір’я Нгоронгоро |
+| Crater Highlands | Нагорье кратеров | Нагір’я кратерів |
+| Ngorongoro | Нгоронгоро | Нгоронгоро |
+| Kilimanjaro International Airport | международный аэропорт Килиманджаро | міжнародний аеропорт Кіліманджаро |
+| Mara River | река Мара | річка Мара |
+| Maasai Mara | Масаи-Мара | Масаї-Мара |
+| Olduvai Gorge | ущелье Олдувай | ущелина Олдувай |
+| Hippo Pool | пруд Хиппо-Пул | ставок Гіппо-Пул |
+| Shifting Sands | Движущиеся пески | Рухомі піски |
+| Jozani Forest | лес Джозани | ліс Джозані |
+| Menai Bay | залив Менай | затока Менай |
+| Amboseli | Амбосели | Амбоселі |
+| Chemka Hot Springs | горячие источники Чемка | гарячі джерела Чемка |
+| Materuni | Матеруни | Матеруні |
+| Palace Museum | Дворцовый музей | Палацовий музей |
+| National Museum | Национальный музей | Національний музей |
+| Beit el Amani | Бейт-эль-Амани | Бейт-ель-Амані |
+| Ernest Hemingway | Эрнест Хемингуэй | Ернест Гемінгвей |
+| Jackson Charles | Джексон Чарльз | Джексон Чарльз |
+| Lilian Kilenga | Лилиан Киленга | Ліліан Кіленга |
+| Justine Valentino | Джастин Валентино | Джастін Валентино |
+| Fadhir Hamza | Фадхир Хамза | Фадхір Хамза |
+| Chrispin Augustino | Криспин Аугустино | Кріспін Аугустіно |
+| Emmanuel Magoma | Эммануэль Магома | Еммануель Магома |
+| Omary Mduli | Омари Мдули | Омарі Мдулі |
+| pole pole | поле-поле | поле-поле |
+| nyama choma | ньяма-чома | ньяма-чома |
+| ugali | угали | угалі |
+| chapati | чапати | чапаті |
+| kachumbari | качумбари | качумбарі |
+| mchicha | мчича | мчича |
+| ndizi nyama | ндизи-ньяма | ндізі-ньяма |
+| mahindi maharage | махинди-махараге | махінді-махараге |
+| mbege | мбеге | мбеге |
+| Hans Meyer | Ханс Мейер | Ганс Маєр |
+| Louis and Mary Leakey | Луис и Мэри Лики | Луїс і Мері Лікі |
+| Seyyid Said | султан Саид ибн Султан | султан Саїд ібн Султан |
+| Furtwängler (glacier) | ледник Фуртвенглер | льодовик Фуртвенглер |
+| Kersten (glacier) | ледник Керстен | льодовик Керстен |
+| Heim (glacier) | ледник Хайм | льодовик Гайм |
+| the Chagga | чагга | чагга |
+
 ## Terms with a fixed translation
 
 Use these every time, so a climber who reads the FAQ and a route page meets the same word.
@@ -99,7 +331,7 @@ Later locales fill their column.
 | Swahili | Swahili | swahili | suajili | swahili | suaíli | Swahili | suahili | Svahili, Svahilice (language) | суахили | суахілі | السواحيلية | स्वाहिली | Swahili, bahasa Swahili | tiếng Swahili, Swahili | สวาฮีลี, ภาษาสวาฮีลี | スワヒリ語 | 스와힐리어 | 斯瓦希里语 | 史瓦希里語 |
 | climb (noun) | Besteigung | ascension | ascenso | scalata | escalada | beklimming | wejście | tırmanış | восхождение | сходження | تسلّق | चढ़ाई | pendakian | chuyến leo | การปีน, ทริปปีนเขา | 登山 | 등반 | 登山 | 登山 |
 | trek, trekking | Trekking, Tour | trek | trekking | trekking | trekking | trektocht | trekking | yürüyüş, trekking | треккинг | трекінг | رحلة مشي | ट्रेक, ट्रेकिंग | trekking | trekking | เดินป่า | トレッキング | 트레킹 | 徒步 | 健行 |
-| route (on Kilimanjaro) | Route (die Lemosho-Route) | voie (la voie Lemosho) | ruta (la ruta Lemosho) | via (la via Lemosho) | rota (a rota Lemosho) | route (de Lemosho-route) | szlak (szlak Lemosho) | rota (Lemosho rotası) | маршрут (маршрут Lemosho) | маршрут (маршрут Lemosho) | مسار (مسار Lemosho) | रूट (Lemosho रूट) | jalur (jalur Lemosho) | cung đường (cung Lemosho) | เส้นทาง (เส้นทาง Lemosho) | ルート（Lemoshoルート） | 루트(Lemosho 루트) | 路线（Lemosho路线） | 路線（Lemosho路線） |
+| route (on Kilimanjaro) | Route (die Lemosho-Route) | voie (la voie Lemosho) | ruta (la ruta Lemosho) | via (la via Lemosho) | rota (a rota Lemosho) | route (de Lemosho-route) | szlak (szlak Lemosho) | rota (Lemosho rotası) | маршрут (маршрут Лемошо) | маршрут (маршрут Лемошо) | مسار (مسار Lemosho) | रूट (Lemosho रूट) | jalur (jalur Lemosho) | cung đường (cung Lemosho) | เส้นทาง (เส้นทาง Lemosho) | ルート（Lemoshoルート） | 루트(Lemosho 루트) | 路线（Lemosho路线） | 路線（Lemosho路線） |
 | itinerary | Reiseverlauf | programme | itinerario | programma | roteiro | reisschema | plan, program | program | программа | програма | برنامج الرحلة | कार्यक्रम | rencana perjalanan | lịch trình | แผนการเดินทาง, กำหนดการ | 日程 | 일정 | 行程 | 行程 |
 | guide / mountain guide | Guide / Bergführer | guide / guide de montagne | guía / guía de montaña | guida / guida di montagna | guia / guia de montanha | gids / berggids | przewodnik / przewodnik górski | rehber / dağ rehberi | гид / горный гид | гід / гірський гід | مرشد / مرشد جبلي | गाइड / पहाड़ी गाइड | pemandu / pemandu gunung | hướng dẫn viên / hướng dẫn viên leo núi | ไกด์ / ไกด์ภูเขา | ガイド / 山岳ガイド | 가이드 / 산악 가이드 | 向导 / 高山向导 | 嚮導 / 高山嚮導 |
 | assistant guide | Assistenz-Guide | guide adjoint | guía asistente | guida assistente | guia assistente | assistent-gids | asystent przewodnika | yardımcı rehber | помощник гида | помічник гіда | مرشد مساعد | सहायक गाइड | asisten pemandu | hướng dẫn viên phụ | ผู้ช่วยไกด์ | アシスタントガイド | 보조 가이드 | 助理向导 | 助理嚮導 |
@@ -122,17 +354,17 @@ Later locales fill their column.
 | crater rim | Kraterrand | bord du cratère | borde del cráter | bordo del cratere | borda da cratera | kraterrand | krawędź krateru | krater kenarı | край кратера | край кратера | حافة الفوهة | क्रेटर का किनारा | bibir kawah | vành miệng núi lửa | ขอบปากปล่อง | クレーターの縁 | 분화구 가장자리 | 火山口边缘 | 火山口邊緣 |
 | crater floor | Kraterboden | fond du cratère | fondo del cráter | fondo del cratere | fundo da cratera | kraterbodem | dno krateru | krater tabanı | дно кратера | дно кратера | قاع الفوهة | क्रेटर का तल | dasar kawah | đáy miệng núi lửa | ก้นปล่อง | クレーターの底 | 분화구 바닥 | 火山口底部 | 火山口底部 |
 | scree | Geröll | éboulis | pedrera | ghiaione | cascalho | puin, puinhelling | piarg | kayşat | осыпь | осип | الركام الصخري | ढीले पत्थर (स्क्री) | kerikil lepas | đá vụn | ลาดหินร่วน | ガレ場 | 너덜(길), 너덜 비탈 | 碎石坡 | 碎石坡 |
-| the Saddle (Kibo–Mawenzi) | der Sattel | la Selle | el Saddle | la Sella | a Sela | het Zadel | Siodło (the Saddle) | Saddle | седловина (Saddle) | сідловина (Saddle) | السرج (Saddle) | Saddle | Saddle | Saddle | Saddle | 鞍部（Saddle） | 안부(Saddle) | 鞍部 | 鞍部 |
+| the Saddle (Kibo–Mawenzi) | der Sattel | la Selle | el Saddle | la Sella | a Sela | het Zadel | Siodło (the Saddle) | Saddle | седловина | сідловина | السرج (Saddle) | Saddle | Saddle | Saddle | Saddle | 鞍部（Saddle） | 안부(Saddle) | 鞍部 | 鞍部 |
 | rainforest | Regenwald | forêt tropicale | bosque lluvioso | foresta pluviale | floresta tropical | regenwoud | las deszczowy | yağmur ormanı | тропический лес | тропічний ліс | الغابة المطيرة | वर्षावन | hutan hujan | rừng mưa | ป่าฝน | 熱帯雨林 | 열대우림 | 雨林 | 雨林 |
 | heath / moorland | Heide / Moorland | bruyère / lande | brezal / páramo | brughiera / landa | urzal / charneca | heide / hoogveen | wrzosowiska | fundalık / turbalık | вересковые пустоши | вересові пустища | الخلنج / الأراضي الخلنجية | हीथ / मूरलैंड | semak belukar / padang | thạch nam / đồng hoang | ทุ่งเฮเทอร์ / ทุ่งมัวร์ | ヒース / 荒れ地 | 히스 / 황야 | 石楠灌丛 / 高沼地 | 石楠灌叢 / 高沼地 |
 | alpine (high) desert | alpine Wüste | désert alpin | desierto alpino | deserto alpino | deserto alpino | alpiene woestijn | pustynia wysokogórska | alpin çöl | альпийская пустыня | альпійська пустеля | الصحراء الألبية | अल्पाइन रेगिस्तान | gurun alpin | sa mạc núi cao | ทะเลทรายอัลไพน์ | 高山砂漠 | 고산 사막 | 高山荒漠 | 高山荒漠 |
-| Shira Plateau | Shira-Plateau | plateau de Shira | meseta de Shira | altopiano di Shira | planalto de Shira | Shira-plateau | płaskowyż Shira | Shira Platosu | плато Shira | плато Shira | هضبة Shira | Shira पठार | Dataran Tinggi Shira | cao nguyên Shira | ที่ราบสูง Shira | Shira高原 | Shira 고원 | Shira高原 | Shira高原 |
-| Barranco Valley | Barranco-Tal | vallée du Barranco | valle del Barranco | valle del Barranco | vale do Barranco | Barranco-vallei | dolina Barranco | Barranco Vadisi | долина Barranco | долина Barranco | وادي Barranco | Barranco घाटी | Lembah Barranco | thung lũng Barranco | หุบเขา Barranco | Barranco渓谷 | Barranco 계곡 | Barranco山谷 | Barranco山谷 |
+| Shira Plateau | Shira-Plateau | plateau de Shira | meseta de Shira | altopiano di Shira | planalto de Shira | Shira-plateau | płaskowyż Shira | Shira Platosu | плато Шира | плато Шира | هضبة Shira | Shira पठार | Dataran Tinggi Shira | cao nguyên Shira | ที่ราบสูง Shira | Shira高原 | Shira 고원 | Shira高原 | Shira高原 |
+| Barranco Valley | Barranco-Tal | vallée du Barranco | valle del Barranco | valle del Barranco | vale do Barranco | Barranco-vallei | dolina Barranco | Barranco Vadisi | долина Барранко | долина Барранко | وادي Barranco | Barranco घाटी | Lembah Barranco | thung lũng Barranco | หุบเขา Barranco | Barranco渓谷 | Barranco 계곡 | Barranco山谷 | Barranco山谷 |
 | Northern Icefields | nördliche Eisfelder | champs de glace du nord | campos de hielo del norte | campi di ghiaccio settentrionali | campos de gelo do norte | noordelijke ijsvelden | północne pola lodowe | Kuzey Buz Alanları | северные ледяные поля | північні льодові поля | الحقول الجليدية الشمالية | उत्तरी बर्फ़ के मैदान | Ladang Es Utara | các cánh đồng băng phía bắc | ลานน้ำแข็งด้านเหนือ | 北氷原 | 북쪽 빙원 | 北部冰原 | 北部冰原 |
-| Ngorongoro Crater | Ngorongoro-Krater | cratère du Ngorongoro | cráter del Ngorongoro | cratere di Ngorongoro | cratera de Ngorongoro | Ngorongoro-krater | krater Ngorongoro | Ngorongoro Krateri | кратер Ngorongoro | кратер Ngorongoro | فوهة Ngorongoro | Ngorongoro क्रेटर | Kawah Ngorongoro | miệng núi lửa Ngorongoro | ปล่องภูเขาไฟ Ngorongoro | Ngorongoroクレーター | Ngorongoro 분화구 | Ngorongoro火山口 | Ngorongoro火山口 |
+| Ngorongoro Crater | Ngorongoro-Krater | cratère du Ngorongoro | cráter del Ngorongoro | cratere di Ngorongoro | cratera de Ngorongoro | Ngorongoro-krater | krater Ngorongoro | Ngorongoro Krateri | кратер Нгоронгоро | кратер Нгоронгоро | فوهة Ngorongoro | Ngorongoro क्रेटर | Kawah Ngorongoro | miệng núi lửa Ngorongoro | ปล่องภูเขาไฟ Ngorongoro | Ngorongoroクレーター | Ngorongoro 분화구 | Ngorongoro火山口 | Ngorongoro火山口 |
 | Rift Valley | Rift Valley (Großer Grabenbruch) | vallée du Rift | valle del Rift | Rift Valley | vale do Rift | Riftvallei | Wielki Rów Afrykański | Rift Vadisi | Рифтовая долина (Великая рифтовая долина) | Рифтова долина (Велика рифтова долина) | الوادي المتصدع | रिफ़्ट घाटी (ग्रेट रिफ़्ट घाटी) | Lembah Rift | thung lũng Rift (Đại Thung lũng Rift) | หุบเขาทรุด (หุบเขาทรุดใหญ่) | 大地溝帯 | 리프트 밸리 (그레이트 리프트 밸리) | 大裂谷（东非大裂谷） | 大裂谷（東非大裂谷） |
-| Momella Lakes | Momella-Seen | lacs Momella | lagos Momella | laghi Momella | lagos Momella | Momella-meren | jeziora Momella | Momella gölleri | озёра Momella | озера Momella | بحيرات Momella | Momella झीलें | Danau Momella | các hồ Momella | ทะเลสาบ Momella | Momella湖群 | Momella 호수 | Momella湖群 | Momella湖群 |
-| Materuni Waterfalls | Materuni-Wasserfälle | cascades de Materuni | cascadas de Materuni | cascate di Materuni | cascatas de Materuni | Materuni-watervallen | wodospady Materuni | Materuni şelaleleri | водопады Materuni | водоспади Materuni | شلالات Materuni | Materuni झरने | Air Terjun Materuni | thác Materuni | น้ำตก Materuni | Materuniの滝 | Materuni 폭포 | Materuni瀑布 | Materuni瀑布 |
+| Momella Lakes | Momella-Seen | lacs Momella | lagos Momella | laghi Momella | lagos Momella | Momella-meren | jeziora Momella | Momella gölleri | озёра Момелла | озера Момелла | بحيرات Momella | Momella झीलें | Danau Momella | các hồ Momella | ทะเลสาบ Momella | Momella湖群 | Momella 호수 | Momella湖群 | Momella湖群 |
+| Materuni Waterfalls | Materuni-Wasserfälle | cascades de Materuni | cascadas de Materuni | cascate di Materuni | cascatas de Materuni | Materuni-watervallen | wodospady Materuni | Materuni şelaleleri | водопады Матеруни | водоспади Матеруні | شلالات Materuni | Materuni झरने | Air Terjun Materuni | thác Materuni | น้ำตก Materuni | Materuniの滝 | Materuni 폭포 | Materuni瀑布 | Materuni瀑布 |
 | park fees | Parkgebühren | droits du parc | tasas del parque | tasse del parco | taxas do parque | parkgelden | opłaty parkowe | park ücretleri | парковые сборы | паркові збори | رسوم المتنزهات | पार्क शुल्क | biaya taman nasional | phí vườn quốc gia | ค่าธรรมเนียมอุทยาน | 国立公園入園料 | 국립공원 입장료 | 公园费 | 公園費 |
 | entrance fees | Eintrittsgebühren | droits d'entrée | tasas de entrada | tasse d'ingresso | taxas de entrada | entreegelden | opłaty za wstęp | giriş ücretleri | входные сборы | вхідні збори | رسوم الدخول | प्रवेश शुल्क | biaya masuk | phí vào cổng | ค่าเข้า | 入園料、入場料 | 입장료 | 门票 | 門票 |
 | camping fees | Campinggebühren | frais de camping | tasas de acampada | tasse di campeggio | taxas de camping | kampeergelden | opłaty campingowe | kamp ücretleri | сборы за кемпинг | збори за кемпінг | رسوم التخييم | कैंपिंग शुल्क | biaya berkemah | phí cắm trại | ค่าแคมป์ | キャンプ料 | 캠핑 요금 | 露营费 | 露營費 |

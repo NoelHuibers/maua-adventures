@@ -51,7 +51,7 @@ function ContactPage() {
           <MapPinIcon aria-hidden="true" className="text-primary size-7" />
           <h2 className="text-lg font-semibold">{m.contact_office()}</h2>
           <p className="text-muted-foreground text-sm">{company.legalName}</p>
-          <p className="font-medium">{company.address}</p>
+          <p className="font-medium">{m.company_address()}</p>
           <div className="flex flex-wrap gap-x-4">
             <a className={linkClass} href={socialUrl("instagram")} rel="noopener">
               {m.social_instagram()}
