@@ -29,15 +29,15 @@ type Props = {
 };
 
 function facts(locale: string, tour: Tour): [string, string][] {
+  const list: [string, string][] = [];
+  if (tour.days !== null && tour.days >= 2) {
+    list.push([m.fact_days(), formatDays(locale, tour.totalDays ?? tour.days)]);
+  }
   const from = tourPriceFrom(tour);
-  return [
-    ...(tour.days === null || tour.days < 2
-      ? []
-      : [[m.fact_days(), formatDays(locale, tour.totalDays ?? tour.days)] as [string, string]]),
-    ...(from === undefined
-      ? []
-      : [[m.fact_price_from(), formatUsd(locale, from)] as [string, string]]),
-  ];
+  if (from !== undefined) {
+    list.push([m.fact_price_from(), formatUsd(locale, from)]);
+  }
+  return list;
 }
 
 /** One option per comfort level, so the visitor sees the price of the one they pick. */

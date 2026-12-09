@@ -26,7 +26,7 @@ export function documentTitle(title: string): string {
 }
 
 /** The title and description of the page at `path`; every page of the site has both. */
-export function pageMeta(text: SeoText, path: string): PageMeta {
+function pageMeta(text: SeoText, path: string): PageMeta {
   const meta = text[path];
   if (meta === undefined) {
     throw new Error(`No title and description for ${path} in seo.json`);

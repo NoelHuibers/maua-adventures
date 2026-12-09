@@ -72,6 +72,9 @@ export function LengthLinks({
 
 const profileW = 240;
 const profileH = 56;
+/** The altitudes the line spans, from below the lowest gate to above Uhuru Peak. */
+const profileFloorM = 1500;
+const profileSpanM = 4500;
 
 /**
  * A route's altitude against its days as a small line, the one measured graph of Summit night;
@@ -89,7 +92,7 @@ export function MiniProfile({
   const path = points
     .map((point, index) => {
       const x = (point.x / days) * profileW;
-      const y = profileH - 2 - ((point.altM - 1500) / 4500) * (profileH - 4);
+      const y = profileH - 2 - ((point.altM - profileFloorM) / profileSpanM) * (profileH - 4);
       return `${index === 0 ? "M" : "L"}${x.toFixed(1)} ${y.toFixed(1)}`;
     })
     .join("");

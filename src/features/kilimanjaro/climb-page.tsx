@@ -33,16 +33,17 @@ type Props = {
 };
 
 function facts(locale: string, climb: ClimbVariant): [string, string][] {
-  const from = priceFrom(climb);
-  return [
+  const list: [string, string][] = [
     [m.fact_days_on_mountain(), formatDays(locale, climb.days)],
     [m.fact_total_days(), formatDays(locale, climb.totalDays)],
     [m.fact_distance(), formatKm(locale, climb.walkedKm)],
     [m.fact_highest_camp(), formatMetres(locale, highestCamp(climb))],
-    ...(from === undefined
-      ? []
-      : [[m.fact_price_from(), formatUsd(locale, from)] as [string, string]]),
   ];
+  const from = priceFrom(climb);
+  if (from !== undefined) {
+    list.push([m.fact_price_from(), formatUsd(locale, from)]);
+  }
+  return list;
 }
 
 /** Other lengths of the same route, as links. */

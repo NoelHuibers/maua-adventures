@@ -123,7 +123,7 @@ export function TeamSection({
 }
 
 /** The link to the about page under the team. */
-export function TeamLink({ className }: { readonly className?: string }) {
+function TeamLink({ className }: { readonly className?: string }) {
   return (
     <Link
       className={cn(
