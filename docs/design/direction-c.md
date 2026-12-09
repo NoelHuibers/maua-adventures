@@ -16,11 +16,11 @@ red on a warm mountain.
   around midnight … We should be on the crater rim at Stella Point (5739m) as the first rays
   of the sun hit us … Another hour's walking takes us to the summit, Uhuru Peak (5895m)"
   (`content/data/kilimanjaro-routes.json`, Lemosho day 8). Every climber who books is buying
-  that night. Nobody else's site can be more literal about it, because it is Maua's text.
+  that night, and the page tells it in Maua's own words.
 - The visitor's real question is "can I do this, and with whom". Summit night is where both
   are answered: it is the hard part, and it is the part where the guide matters. The page
   shows the hard part plainly (time, altitude, cold, dark) instead of hiding it behind sunset
-  photos, which is what an operator you can trust would do.
+  photos.
 - The imagery we have is documentary and people-first, with no clean photograph of Kibo
   (`PRODUCT.md`, Evidence on Hand). This direction does not need one: the mountain is drawn
   from the real heightmap (`public/terrain/`), and the photos appear as film frames between the
@@ -28,14 +28,14 @@ red on a warm mountain.
   `4e0a7253.jpg` (a climber writing by his tent below snow), `4e0a6972-1.jpeg` (a climber in
   cloud), `mauar2.jpg` (Karanga Camp sign with the south face).
 - The red routes, the clickable mountain and the WhatsApp action are the product; the night
-  is only the light they are shown in.
+  is the setting they are shown in.
 
 ## 3. Direction contract
 
 - **THESIS:** The home page is one summit night, midnight to sunrise, scrubbed by scroll: the
   page ground is the sky and changes with the clock, and the routes are walked by headlamps
-  up a real model of Kibo. It refuses the category default: a sunset hero photo with "Climb
-  Kilimanjaro" and a row of equal route cards.
+  up a real model of Kibo. It avoids the usual sunset hero photo with "Climb Kilimanjaro"
+  and a row of equal route cards.
 - **OWN-WORLD:** Night indigo `oklch(0.16 0.035 275)` moving through violet and dawn rose to
   apricot `oklch(0.79 0.12 62)` and morning ice-blue. Headlamp warm white for points of light,
   one signal red for routes and the primary action. Anybody ultra-expanded light caps for
@@ -57,13 +57,13 @@ red on a warm mountain.
 - **FORM:** grounded alternate, candidate 2 of 7 (my ordered list: survey sheet, summit night,
   park signboards, kanga cloth, expedition logbook, vegetation-zone plate, Tingatinga),
   seed:9f6ba49c35b73a61.
-- **FINISH:** unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+- **FINISH:** the build is done after the finish review, its verdict, DESIGN.md, and a provenance note for every shipped raster image.
 
 ## 4. Raises and challenger verdicts
 
-The roll dealt six catalog challengers. None beat this direction on both audience
-identification and product clarity; each was declined. Three gave a discipline this direction
-now carries:
+Impeccable's draw offered six other worlds from its catalogue. None beat this direction on both
+audience identification and product clarity, so each was declined. Three gave a rule this
+direction now follows:
 
 - **Raise from the viewfinder HUD (declined):** readouts are ranked one per corner and the
   centre stays empty for the subject. Clock top-left, route top-right, altitude bottom-left,
@@ -83,7 +83,7 @@ Verdicts for the rest, one line each:
 - **Breton ornament program:** declined; a pattern grammar belongs to a craft world
   (direction A), not to a night lit by headlamps.
 - **ASCII live render:** declined; glyph-density tone would turn the real mountain into a
-  gimmick and fail the reader who wants the route, not the effect.
+  gimmick for a reader who came for the route.
 
 ## 5. Tokens
 
@@ -433,12 +433,11 @@ From `docs/conventions.md` and `pick-ui-library`:
 **Risks.**
 
 - **A dark first screen for a holiday company.** Some visitors expect sun and smiling
-  summit photos. The page earns the dark by turning to dawn, but the first impression is
-  night. The light theme ("the morning after") answers this for people whose OS is light.
+  summit photos. The page turns to dawn as you scroll, but the first impression is night. The light theme ("the morning after") answers this for people whose OS is light.
 - **A long pinned scroll.** Eight to nine screens of climb can feel like being held. The skip
   button, the visible clock and the fast scrubbing keep it bearable; analytics should tell us
   whether people reach the route list.
-- **The clock is a story, not a schedule.** Times are from Maua's own Lemosho text and differ
+- **The clock shows a typical night.** Times are from Maua's own Lemosho text and differ
   per route (Marangu and Rongai summit from Kibo Hut via Gilman's Point). The labels say
   "around"; the route pages give the real day plans.
 - **Text over a live render.** Legibility depends on the camera framing at every width; each

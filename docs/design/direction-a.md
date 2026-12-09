@@ -1,6 +1,6 @@
 # Direction A: Kanga
 
-**The home page is a printed cloth. Its border is a pattern of small Kibos and flowers, its central field is the mountain printed in indigo halftone, and its saying is the climbers' rule: *Pole pole ndio mwendo*, slowly, slowly is the way.**
+The home page is a printed cloth. Its border is a pattern of small Kibos and flowers, its central field is the mountain printed in indigo halftone, and its saying is the climbers' rule: *Pole pole ndio mwendo*, slowly, slowly is the way.
 
 Comp: [`comps/direction-a.html`](comps/direction-a.html) (open from the file system; needs network for fonts, GSAP and three).
 Screenshots: `comps/shots/direction-a-*.png` (desktop 1440×900 and mobile 390×844, hero, routes mid-draw, dark).
@@ -11,31 +11,31 @@ Screenshots: `comps/shots/direction-a-*.png` (desktop 1440×900 and mobile 390×
 
 ## 2. Why it fits Maua
 
-- Maua is a Tanzanian company in Moshi, owned by a former porter (`docs/design/PRODUCT.md`). A world taken from an everyday Tanzanian object says "local operator" without a single flag, mask or safari-sunset cliché, and a reseller in Nairobi or London cannot wear it convincingly.
+- Maua is a Tanzanian company in Moshi, owned by a former porter (`docs/design/PRODUCT.md`). A look taken from an everyday Tanzanian object marks Maua as a local operator without flags, masks or safari sunsets, and a reseller in Nairobi or London could not use it convincingly.
 - The phrase every Kilimanjaro climber hears from their guide is *pole pole*. Putting it in the jina strip makes the first line of the site the first lesson of the climb, in Swahili with its English translation beside it.
 - *Maua* means flower. The flower is in the border unit and the corners, once, as a print motif; it is never a logo pun.
 - The photos we have are documentary snapshots (`docs/design/PRODUCT.md`): good people, harsh light, no clean shot of Kibo. Kanga does not need a hero photograph. The mountain is drawn from the real terrain data in the cloth's own technique (two-ink halftone), and the photos appear later as framed prints on the cloth, where snapshot quality reads as honest.
-- A drenched turmeric page is the opposite of the category's dusk-orange summit photo with white text. It is memorable on a phone in a hotel lobby, and it survives bad photos.
+- Most operators open with a dusk-orange summit photo and white text. A drenched turmeric page looks nothing like that, stands out on a phone in a hotel lobby, and does not depend on good photos.
 
 ## 3. Direction contract
 
-- **THESIS:** The page is a kanga: border, field and saying. It refuses the category default of a full-bleed summit photo with a headline and three route cards; the mountain is printed, not photographed.
+- **THESIS:** The page is a kanga: border, field and saying. It avoids the usual full-bleed summit photo with a headline and three route cards; the mountain is printed in halftone.
 - **OWN-WORLD:** Turmeric cloth printed in indigo, with cloth-white strips for reading and a single red reserved for the route being shown and the action. Borders repeat a Kibo-and-flower unit in whole units only. Display type is wide, heavy capitals like a printed saying (Unbounded); reading type is a plain humanist sans (Onest). Corners square, rules double, no shadows except the theme switch.
 - **STORY:** The visitor learns that Maua is a Moshi company whose guides started as porters, sees all seven routes drawn on the real mountain one after another, picks one, sees its camps, length options and price range, and sends a prefilled WhatsApp message.
 - **FIRST VIEWPORT:** Full-height cloth. Header plates set into the top border (wordmark left, nav centre, language and theme right). The upper field shows Kilimanjaro from directly above, printed in indigo halftone with white snow. A cloth-white jina strip with a double rule spans the lower field: "POLE POLE NDIO MWENDO." in heavy capitals on the left with "Slowly, slowly is the way." under it; on the right one sentence of offer and two actions, red "Plan your climb on WhatsApp" and outlined "Choose a route". The bottom border carries a name plate, "Kilimanjaro · 5,895 m".
 - **FORM:** Kanga cloth as page structure; assigned, candidate 4 of 7, seed:9f6ba49c35b73a61.
-- **FINISH:** unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+- **FINISH:** the build is done after the finish review, its verdict, DESIGN.md, and a provenance note for every shipped raster image.
 
 ## 4. Raises and challenger verdicts
 
-The roll dealt six catalog challengers. None beat Kanga on both axes (audience identification, product clarity); all six were declined. Three of them lend a discipline:
+Impeccable's draw offered six other worlds from its catalogue. None beat Kanga on both audience identification and product clarity, so all six were declined. Three of them lend a rule:
 
 - **Raise from the Breton ornament program (declined):** the border repeats in whole units at every width. `background-repeat: round` scales the unit so a whole number fits; a half Kibo at the edge never appears. The vertical border is the same unit turned a quarter.
 - **Raise from the chromatophore skin language (declined):** one colour signals. Red is only the route currently drawn or hovered and the primary action. Routes already drawn are printed back in the field ink (indigo, or turmeric in dark mode).
 - **Raise from the tensegrity column (declined):** labels are pinned to their points on leader lines. Each label is a small cloth-white plate with a 1.25 px rule, tied to a stamp on the route by a straight line, and carries the camp's name and altitude in tabular figures.
-- Viewfinder HUD: declined; a camera overlay says "filmed", the cloth says "made here".
+- Viewfinder HUD: declined; a camera overlay suggests film footage, where the cloth suggests something made locally.
 - ASCII live render: declined; it would turn the mountain into text art and loses the Tanzanian reading.
-- Oscilloscope bench: declined; an instrument world for a holiday purchase reads as cold.
+- Oscilloscope bench: declined; a world of instruments feels cold for a holiday purchase.
 
 ## 5. Tokens
 
@@ -105,9 +105,9 @@ The Swahili saying always stays in Latin type with `lang="sw"`; only its transla
 
 Principles:
 
-1. **The cloth stays still; the print moves.** Borders, plates and strips never animate their position. Motion happens inside the field: the camera lifts, the ink of a route runs.
-2. **One thing draws at a time.** Exactly one route is red and moving; the rest are printed.
-3. **Scroll is the hand.** Route drawing is scrubbed, never on a timer, so a visitor can stop on any route and go back.
+1. Borders, plates and strips never animate their position. Motion happens inside the field: the camera lifts, the ink of a route runs.
+2. One route draws at a time. It is red and moving; the rest are printed.
+3. Scroll drives the drawing. Routes are scrubbed, never on a timer, so a visitor can stop on any route and go back.
 4. Content is visible by default (no entrance fades on load). Eases are `power2.inOut` for the camera, `power3.out` for text swaps, `none` for line drawing.
 
 Home page choreography (GSAP 3.15 + ScrollTrigger, as built in the comp):
@@ -222,7 +222,7 @@ From the conventions and `pick-ui-library`:
 - **shadcn on Base UI** for the language panel, the mobile menu (a sheet that slides from the top border) and the enquiry strip's popover table. Restyled to plates and double rules.
 - **GSAP + ScrollTrigger** for the pinned sequence (already in the stack).
 - **React Three Fiber + drei** for the scene; drei only for `useTexture`-free loading helpers and `Line` if tubes become too heavy on phones.
-- **NumberFlow** for the price total when the group size changes: earned, because the number is the decision. Not in `docs/conventions.md` yet, so **ask before adding**.
+- **NumberFlow** for the price total when the group size changes, because the total is what the visitor decides on. Not in `docs/conventions.md` yet, so **ask before adding**.
 - Nothing else. No Motion: CSS transitions cover hover and the chips.
 
 ## 15. Risks and what Noel must decide

@@ -47,10 +47,10 @@ who started as a porter, became a camp manager and then a guide. The guides in t
 the people who will walk with you: Justine, Omary, Fadhil (spelling to confirm). The name is
 Swahili for "flower". A Nairobi or London reseller cannot truthfully say any of that.
 
-The new site can show something the competition does not: every route as a real line on a
-real model of the mountain, drawn from open elevation data and OpenStreetMap
-(`public/terrain/`), so a visitor sees where Lemosho starts, where it meets Machame, and why
-the Barranco Wall is on day four.
+Unlike other operators' sites, the new site shows every route as a real line on a real model
+of the mountain, drawn from open elevation data and OpenStreetMap (`public/terrain/`),
+so a visitor sees where Lemosho starts, where it meets Machame, and why the Barranco Wall is
+on day four.
 
 ## Operating Context
 

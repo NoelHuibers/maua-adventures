@@ -491,8 +491,8 @@ uppercase, 70 % opacity). Current language: `bg-primary text-primary-foreground`
 `aria-current="true"`; others `hover:bg-secondary`. Each link has `lang` and `hreflang` set to
 its locale, so screen readers pronounce the name in its own language.
 
-**No** flags (languages are not countries), **no** search field, **no** arrow-key navigation
-inside the list (Tab moves through the links). The only hint about the browser's language is
+No flags (languages are not countries), no search field, no arrow-key navigation inside the
+list (Tab moves through the links). The only hint about the browser's language is
 the small suggestion note described below; it never moves the visitor by itself.
 
 **Behaviour.**
