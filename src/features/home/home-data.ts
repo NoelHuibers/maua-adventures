@@ -1,4 +1,4 @@
-import { camps } from "#/content/kilimanjaro/camps.ts";
+import { type CampId, camps } from "#/content/kilimanjaro/camps.ts";
 import { climbs, priceFrom } from "#/content/kilimanjaro/climbs.ts";
 import {
   type ClimbRouteId,
@@ -9,7 +9,7 @@ import { dayTrips, safaris, type Tour, tourPriceFrom, treks } from "#/content/to
 import type { MediaName } from "#/content/types.ts";
 import type { BookingOption } from "#/features/booking/booking-types.ts";
 import { whatsappUrl } from "#/features/booking/message.ts";
-import { climbLabel } from "#/features/kilimanjaro/labels.ts";
+import { climbLabel, climbTrip } from "#/features/kilimanjaro/labels.ts";
 import { type RouteFamily, routeFamilies } from "#/features/mountain/route-index.ts";
 import { company } from "#/lib/site.ts";
 import { m } from "#/paraglide/messages.js";
@@ -22,14 +22,14 @@ export type RouteSummary = {
   /** The lowest listed price of any of its lengths. */
   readonly from: number | undefined;
   /** Where the walking starts. */
-  readonly gate: string;
+  readonly gate: CampId | undefined;
   /** The camp summit night starts from. */
-  readonly summitBase: string;
+  readonly summitBase: CampId | undefined;
   /** Kilometres walked on the longest length. */
   readonly walkedKm: number;
   readonly sleep: "tent" | "hut";
   /** The camps slept in on the longest length, in order, with their altitudes. */
-  readonly nights: readonly { readonly name: string; readonly altM: number }[];
+  readonly nights: readonly { readonly id: CampId; readonly altM: number }[];
 };
 
 function isRoute(id: string): id is ClimbRouteId {
@@ -38,10 +38,9 @@ function isRoute(id: string): id is ClimbRouteId {
 
 function nightsOf(climb: ClimbVariant) {
   return climb.itinerary.flatMap((day) => {
-    const camp = day.to === undefined || day.kind === "arrival" ? undefined : camps[day.to];
-    return camp === undefined || camp.altM === null || day.kind === "departure"
-      ? []
-      : [{ name: camp.name, altM: camp.altM }];
+    const id = day.kind === "arrival" || day.kind === "departure" ? undefined : day.to;
+    const altM = id === undefined ? null : camps[id].altM;
+    return id === undefined || altM === null ? [] : [{ id, altM }];
   });
 }
 
@@ -64,8 +63,8 @@ function summarise(family: RouteFamily): RouteSummary[] {
       id,
       climbs: own,
       from: prices.length === 0 ? undefined : Math.min(...prices),
-      gate: firstWalk?.from === undefined ? "" : camps[firstWalk.from].name,
-      summitBase: summitDay?.from === undefined ? "" : camps[summitDay.from].name,
+      gate: firstWalk?.from,
+      summitBase: summitDay?.from,
       walkedKm: longest.walkedKm,
       sleep: climbRoutes[id].sleep,
       nights: nightsOf(longest).slice(0, -1),
@@ -86,6 +85,7 @@ export function climbOptions(locale: string): readonly BookingOption[] {
   return climbs.map((climb) => ({
     id: climb.slug,
     label: climbLabel(locale, climb),
+    trip: climbTrip(locale, climb),
     tiers: climb.prices,
   }));
 }

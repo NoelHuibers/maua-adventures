@@ -67,6 +67,16 @@ it("the message is written in the visitor's language", async ({ page }) => {
   expect(text).toContain("/ja/kilimanjaro/lemosho-8-days");
 });
 
+it("a Russian message names the route in Cyrillic and in Latin for the staff", async ({ page }) => {
+  await page.goto("/ru/kilimanjaro/lemosho-8-days?book=1");
+  const sheet = page.getByRole("dialog");
+  await expect(sheet).toBeVisible();
+  await expect(sheet.getByRole("combobox")).toHaveText("Маршрут Лемошо, 8\u00a0дней");
+  const href = (await sheet.locator('a[href^="https://wa.me/"]').getAttribute("href")) ?? "";
+  const text = new URL(href).searchParams.get("text") ?? "";
+  expect(text).toContain("Тур: Маршрут Лемошо (Lemosho), 8 дней");
+});
+
 it("a safari offers each comfort level with its own price", async ({ page }) => {
   await page.goto("/safaris/wildebeest-migration-8-days?book=1");
   const sheet = page.getByRole("dialog", { name: "Book your trip" });

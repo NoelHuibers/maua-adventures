@@ -1,10 +1,12 @@
 import { useFrame, useThree } from "@react-three/fiber";
 import { type RefObject, useEffect, useMemo, useRef } from "react";
 import { PerspectiveCamera } from "three";
+import { localPlaceName } from "#/content/kilimanjaro/place-names.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
 import { presetSettings } from "../presets.ts";
 import { damp } from "../progress.ts";
+import type { RouteStop } from "../route-paths.ts";
 import type { SceneProps, SceneStatus } from "../scene-types.ts";
 import { buildWorld } from "./build-world.ts";
 import type { Area } from "./camera-rig.ts";
@@ -120,6 +122,10 @@ export function SceneWorld(props: WorldProps) {
     const format = new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 0 });
     return (metres: number) => m.mountain_altitude({ altitude: format.format(metres) });
   }, []);
+  const stopName = useMemo(() => {
+    const locale = getLocale();
+    return (stop: RouteStop) => localPlaceName(locale, stop.key, stop.name);
+  }, []);
 
   useFrame((state, delta) => {
     if (!(camera instanceof PerspectiveCamera)) {
@@ -152,6 +158,7 @@ export function SceneWorld(props: WorldProps) {
       host,
       overlay: pointer.overlay,
       altitude,
+      stopName,
       seconds: current.seconds,
     });
     draws.current = output.draws;

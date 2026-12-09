@@ -66,9 +66,10 @@ export function BookingDialog({ options, request }: Props) {
   const usd = tiers === null ? undefined : priceForGroup(tiers, state.group);
   const price = usd === undefined ? "" : formatUsd(locale, usd);
   const labels = bookingLabels();
+  const trip = option?.trip ?? option?.label ?? "";
   const message = bookingMessage(
     {
-      trip: option?.label ?? "",
+      trip,
       date: state.date === "" ? "" : formatDate(locale, state.date),
       groupSize: state.group,
       price,
@@ -103,7 +104,7 @@ export function BookingDialog({ options, request }: Props) {
           </a>
           <a
             className={cn("bg-secondary text-secondary-foreground border", actionClass)}
-            href={mailtoUrl(company.email, labels.subject(option?.label ?? ""), message)}
+            href={mailtoUrl(company.email, labels.subject(trip), message)}
           >
             {m.booking_email()}
           </a>

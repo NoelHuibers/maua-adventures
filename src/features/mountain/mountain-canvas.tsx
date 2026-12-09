@@ -6,7 +6,7 @@ import { m } from "#/paraglide/messages.js";
 import { MountainPoster } from "./mountain-poster.tsx";
 import type { MountainPreset } from "./presets.ts";
 import type { ProgressStore } from "./progress-store.ts";
-import { familyOfVariant, routeFamilies } from "./route-index.ts";
+import { familyName, familyOfVariant, routeFamilies } from "./route-index.ts";
 import type { SceneStatus } from "./scene-types.ts";
 import { useStage } from "./use-stage.ts";
 
@@ -48,7 +48,8 @@ function hrefOf(family: string, route: string | undefined): string | undefined {
 }
 
 function nameOf(family: string): string {
-  return routeFamilies.find((candidate) => candidate.id === family)?.name ?? family;
+  const found = routeFamilies.find((candidate) => candidate.id === family);
+  return found === undefined ? family : familyName(found);
 }
 
 /** Selection is controlled when `selected` is given, else kept here. */

@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
+import { campName } from "#/content/kilimanjaro/place-names.ts";
 import type { KilimanjaroText } from "#/content/text.ts";
-import type { RouteFamily } from "#/features/mountain/route-index.ts";
+import { familyName, type RouteFamily } from "#/features/mountain/route-index.ts";
 import { formatKm, formatMetres } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
 import { getLocale } from "#/paraglide/runtime.js";
@@ -30,14 +31,17 @@ export function RouteLedger({
   }
   const route = text.routes[summary.id];
   const facts = [
-    [m.fact_start(), summary.gate],
-    [m.home_fact_summit(), summary.summitBase],
+    [m.fact_start(), summary.gate === undefined ? "" : campName(locale, summary.gate)],
+    [
+      m.home_fact_summit(),
+      summary.summitBase === undefined ? "" : campName(locale, summary.summitBase),
+    ],
     [m.fact_distance(), formatKm(locale, summary.walkedKm)],
     [m.fact_price_from(), fromPrice(summary.from)],
   ] as const;
   return (
     <div className="ledger flex flex-col gap-2 sm:gap-3">
-      <h3 className="heading text-[clamp(1.5rem,0.9rem+3vw,3.2rem)]">{family.name}</h3>
+      <h3 className="heading text-[clamp(1.5rem,0.9rem+3vw,3.2rem)]">{familyName(family)}</h3>
       <p className="text-sm font-semibold opacity-85">
         {summaryDays(summary)}
         <span aria-hidden="true" className="mx-1.5 before:content-['·']" />
@@ -53,8 +57,8 @@ export function RouteLedger({
       {profile ? <MiniProfile className="ledger-profile text-route h-10" climb={climb} /> : null}
       <ol className="ledger-nights">
         {summary.nights.map((night) => (
-          <li key={night.name}>
-            {night.name}
+          <li key={night.id}>
+            {campName(locale, night.id)}
             <span>{formatMetres(locale, night.altM)}</span>
           </li>
         ))}
