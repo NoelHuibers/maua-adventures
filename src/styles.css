@@ -150,6 +150,22 @@
     }
   }
   /* biome-ignore-end lint/complexity/noImportantStyles: reduced motion must beat utility classes */
+
+  /*
+   * Forced colours drop backgrounds, which is all that marks a pressed toggle or the current
+   * page in a list of links; system colours mark them instead.
+   */
+  @media (forced-colors: active) {
+    [aria-pressed="true"] {
+      background: Highlight;
+      color: HighlightText;
+      forced-color-adjust: none;
+    }
+
+    a[aria-current]:not([aria-current="false"]) {
+      text-decoration: underline 2px;
+    }
+  }
 }
 
 /* The prerendered home page holds every direction; only the one on <html> shows. */
