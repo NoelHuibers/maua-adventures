@@ -73,7 +73,11 @@ export function SiteFooter() {
       <Pindo edge="top" />
       <div className="footer-grid mx-auto max-w-6xl px-4 sm:px-6">
         <div className="footer-brand">
-          <Link aria-label={m.logo_alt()} className="focus-visible:focus-ring self-start" to="/">
+          <Link
+            aria-label={m.logo_alt()}
+            className="focus-visible:focus-ring flex min-h-11 items-center self-start"
+            to="/"
+          >
             <Wordmark />
           </Link>
           <p className="footer-muted max-w-[36ch] text-sm text-pretty">{m.footer_about()}</p>
