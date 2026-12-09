@@ -9,12 +9,13 @@ here.
 
 ## Where things are
 
-| Read this               | For                                                                                                     |
-| ----------------------- | ------------------------------------------------------------------------------------------------------- |
-| `docs/conventions.md`   | How the repository is set up, where every rule comes from, the decisions taken                          |
-| `docs/reference/`       | Verbatim code and text from Noel's other repositories (theme switch, language switch, SEO, legal texts) |
-| `content/`              | The scraped text, data and image index of the old site. Read it, never edit it                          |
-| `src/styles/tokens.css` | Every colour, radius and font. A design direction replaces this file                                    |
+| Read this               | For                                                                                                                |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `docs/conventions.md`   | How the repository is set up, where every rule comes from, the decisions taken                                     |
+| `docs/reference/`       | Verbatim code and text from Noel's other repositories (theme switch, language switch, SEO, legal texts)            |
+| `content/`              | The scraped text, data and image index of the old site. Read it, never edit it                                     |
+| `src/styles/tokens.css` | Every colour, radius and font. A design direction replaces this file                                               |
+| `graphify-out/`         | Local knowledge graph of the repo (not in Git). Ask it with `/graphify query`; rebuild with `/graphify . --update` |
 
 ## How work flows
 

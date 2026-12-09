@@ -35,3 +35,6 @@ blob-report
 *.log
 *.tsbuildinfo
 .env*
+
+# graphify knowledge graph (rebuild with /graphify)
+graphify-out/

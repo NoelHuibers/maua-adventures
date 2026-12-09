@@ -654,7 +654,8 @@ From Hashi (`src/seo.rs`, `docs/seo.md`) and Entwirren (`src/site/page-head.ts`,
 - **Design previews** (`/kanga/…`, `/survey/…`, `/summit-night/…`, with or without a locale)
   are noindex with the canonical and alternates of the plain page, are not in the sitemap and
   are not blocked in robots.txt (noindex only works on pages crawlers may fetch).
-  `designPrefixes` and `stripDesignPrefix()` in `src/lib/design-prefixes.ts`. `/designs/*` and
+  The design slugs and path helpers (`designPathPattern`, `splitDesign()`) are in
+  `src/lib/design.ts`. `/designs/*` and
   `/lab/*` are noindex too, by meta and by an `X-Robots-Tag` header on Vercel.
 - **noindex** on the 404 page (and any thank-you page); they have no canonical (Hashi).
 - **Moved pages.** The site replaces mauaadventures.com: list every old URL with its new one
@@ -839,7 +840,7 @@ a proprietary repo with Codex next to Claude, not a rule to copy.
   scripts, the Hungarian style rules, tablet size limits (1024×768).
 - **Entwirren**: the sign-in gate, Keycloak, the chat and harness API, the CSP nonce machinery
   (add a CSP later on its own issue), tag-based releases with `VERSION` and Vercel's `main`
-  deploys switched off, the proprietary licence, the Codex/Claude split, graphify, skills kept
+  deploys switched off, the proprietary licence, the Codex/Claude split, a committed graphify graph (it stays local and ignored here), skills kept
   out of Git, exact version pins.
 - **rhenania and Inklings**: Next.js and its generated AGENTS.md block, conventional commits,
   release-please, the PR-title workflow, lefthook, knip, multi-tenant database scripts.
