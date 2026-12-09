@@ -3,8 +3,8 @@ import { useDesign } from "#/lib/design.ts";
 import { m } from "#/paraglide/messages.js";
 
 /**
- * The 3D mountain on the Kilimanjaro overview, in the look of the page's design direction. It spans the full width because its frame sticks while the
- * routes draw.
+ * The 3D mountain on the Kilimanjaro overview, in the look of the page's design direction. It
+ * spans the full width because its frame sticks while the routes draw.
  */
 export function MountainSlot() {
   const { design } = useDesign();

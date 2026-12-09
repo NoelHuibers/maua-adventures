@@ -3,7 +3,7 @@ import { climbBySlug } from "#/content/kilimanjaro/climbs.ts";
 import { loadClimb, loadKilimanjaro } from "#/content/load.ts";
 import { ClimbPage } from "#/features/kilimanjaro/climb-page.tsx";
 import { climbLabel } from "#/features/kilimanjaro/labels.ts";
-import { bookSearch } from "#/lib/page-head.ts";
+import { bookSearch } from "#/lib/book-search.ts";
 import { pageSeo } from "#/lib/seo.ts";
 import { climbGraph } from "#/lib/trip-graph.ts";
 import { getLocale } from "#/paraglide/runtime.js";

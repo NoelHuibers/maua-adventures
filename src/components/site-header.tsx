@@ -1,17 +1,18 @@
 import { Link } from "@tanstack/react-router";
 import { m } from "#/paraglide/messages.js";
 import { LanguageSwitch } from "./language-switch.tsx";
-import { MobileMenu } from "./mobile-menu.tsx";
 import { primaryLinks } from "./nav-links.ts";
 import { Pindo } from "./pindo.tsx";
+import { SiteMenu } from "./site-menu.tsx";
 import { ThemeSwitch } from "./theme-switch.tsx";
 import { Wordmark, WordmarkPlace } from "./wordmark.tsx";
 
 /**
  * The sticky header on every page: wordmark, navigation, then the language and theme switches and
  * the menu button last, in that order at every width (mirrored in Arabic). From `xl` the main
- * sections are also inline links; the menu holds every page and the design directions. In Kanga the header is the cloth's printed top border and its parts
- * sit on cloth-white plates (`header-plate`).
+ * sections are also inline links; the menu holds every page and the design directions. In Kanga
+ * the header is the cloth's printed top border and its parts sit on cloth-white plates
+ * (`header-plate`).
  */
 export function SiteHeader() {
   return (
@@ -45,7 +46,7 @@ export function SiteHeader() {
         <div className="header-plate design-a:ps-1 flex shrink-0 items-center gap-1">
           <LanguageSwitch />
           <ThemeSwitch />
-          <MobileMenu />
+          <SiteMenu />
         </div>
       </div>
     </header>

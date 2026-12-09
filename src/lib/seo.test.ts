@@ -1,15 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { SeoText } from "#/content/text.ts";
 import { locales } from "#/paraglide/runtime.js";
-import {
-  breadcrumbTrail,
-  descriptionLimit,
-  documentTitle,
-  scriptJson,
-  seoHead,
-  seoOverridesFor,
-  titleLimit,
-} from "./seo.ts";
+import { scriptJson } from "./script-json.ts";
+import { breadcrumbTrail, descriptionLimit, documentTitle, seoHead, titleLimit } from "./seo.ts";
 import { siteOrigin } from "./site.ts";
 import { sitePages } from "./site-pages.ts";
 
@@ -136,32 +129,6 @@ describe("seoHead", () => {
     });
     expect(head.scripts).toEqual([]);
     expect(scriptJson("<")).toBe('"\\u003c"');
-  });
-});
-
-describe("design previews", () => {
-  const meta = { title: "Safaris", description: "Safaris from Moshi." };
-
-  it("are noindex and point canonical and hreflang at the unprefixed page", () => {
-    const overrides = seoOverridesFor("/de/kanga/safaris");
-    expect(overrides).toEqual({ robots: "noindex" });
-    const head = seoHead({ path: "/safaris", meta, overrides }, "de");
-    expect(head.meta).toContainEqual({ name: "robots", content: "noindex" });
-    expect(head.links[0]?.href).toBe(`${siteOrigin}/de/safaris`);
-    for (const link of head.links) {
-      expect(link.href).not.toMatch(/kanga|survey|summit-night/u);
-    }
-  });
-
-  it("leave unprefixed pages indexable", () => {
-    expect(seoOverridesFor("/de/safaris")).toEqual({});
-    const head = seoHead({ path: "/safaris", meta }, "en");
-    expect(head.meta.some((tag) => "name" in tag && tag.name === "robots")).toBe(false);
-  });
-
-  it("can point the canonical at another page", () => {
-    const head = seoHead({ path: "/x", meta, overrides: { canonicalPath: "/safaris" } }, "fr");
-    expect(head.links[0]?.href).toBe(`${siteOrigin}/fr/safaris`);
   });
 });
 

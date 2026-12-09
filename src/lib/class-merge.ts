@@ -1,5 +1,6 @@
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { twMerge } from "tailwind-merge";
+import { scriptJson } from "./script-json.ts";
 
 /**
  * Merging Tailwind classes (`cn`) needs a large rule table, which the browser takes tens of
@@ -66,8 +67,7 @@ export function mergeClasses(classes: string): string {
 
 /**
  * The script that hands the page's merges to the browser. It goes after the page's content, which
- * is rendered by then, and before the app's scripts. The JSON escapes `<`, so no class can close
- * the script element.
+ * is rendered by then, and before the app's scripts.
  */
 export const mergesScript = createIsomorphicFn()
   .server(() => {
@@ -80,7 +80,6 @@ export const mergesScript = createIsomorphicFn()
         merged[classes] = result;
       }
     }
-    const json = JSON.stringify({ same, merged }).replaceAll("<", String.raw`\u003c`);
-    return `self.${globalName}=${json}`;
+    return `self.${globalName}=${scriptJson({ same, merged })}`;
   })
   .client(() => "");

@@ -4,8 +4,8 @@
 //
 // Output: public/media/<name>-<width>.avif and .webp for every image in src/content/media.ts,
 // at 480, 720, 960 and 1600 px wide (2400 for hero images), never wider than the original, and
-// src/content/media-manifest.json with each image's widths and size. Originals not listed in media.ts are skipped. Existing outputs are reused, so
-// delete a file to rebuild it.
+// src/content/media-manifest.json with each image's widths and size. Originals not listed in
+// media.ts are skipped. Existing outputs are reused, so delete a file to rebuild it.
 import { access, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";

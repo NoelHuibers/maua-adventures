@@ -33,11 +33,6 @@ function rectOf(left: number, top: number, anchor: LabelAnchor): Rect {
   return { left, top, right: left + anchor.width, bottom: top + anchor.height };
 }
 
-/**
- * Places label plates next to their points on leader lines: to the right unless that leaves
- * the area, alternately above and below, nudged until no plate covers another plate or a
- * point, and kept inside `width` × `height`.
- */
 /** Labels go to the right of their point unless they only fit on the left. */
 function sideOf(anchor: LabelAnchor, width: number): 1 | -1 {
   const rightFits = anchor.x + reach + anchor.width <= width - margin;
@@ -45,6 +40,11 @@ function sideOf(anchor: LabelAnchor, width: number): 1 | -1 {
   return rightFits || !leftFits ? 1 : -1;
 }
 
+/**
+ * Places label plates next to their points on leader lines: to the right unless that leaves
+ * the area, alternately above and below, nudged until no plate covers another plate or a
+ * point, and kept inside `width` × `height`.
+ */
 export function placeLabels(
   anchors: readonly LabelAnchor[],
   width: number,

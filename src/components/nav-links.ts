@@ -40,11 +40,3 @@ export const planLinks: readonly NavLink[] = [
   { to: "/kilimanjaro/join-a-group", label: () => m.nav_join() },
   { to: "/travel-documents", label: () => m.nav_travel_documents() },
 ];
-
-/** About the company: in the footer. */
-export const companyLinks: readonly NavLink[] = [
-  { to: "/about", label: () => m.nav_about() },
-  { to: "/community", label: () => m.nav_community() },
-  { to: "/contact", label: () => m.nav_contact() },
-  { to: "/terms", label: () => m.nav_terms() },
-];

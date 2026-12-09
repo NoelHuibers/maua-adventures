@@ -127,7 +127,10 @@ function RouteList({ selected, onSelect }: Pick<RoutePanelProps, "selected" | "o
   );
 }
 
-/** The data credits. Phones scrolling the routes show them under the section instead (mountain.css). */
+/**
+ * The data credits. Phones scrolling the routes show them under the section instead
+ * (mountain.css).
+ */
 export function Attribution({ className }: { readonly className: string }) {
   return (
     <p className={cn("text-[11px] leading-snug", className)}>
@@ -144,7 +147,10 @@ export function Attribution({ className }: { readonly className: string }) {
   );
 }
 
-/** The panel beside (wide screens) or below (phones) the mountain: the route card, the list and the credits. */
+/**
+ * The panel beside (wide screens) or below (phones) the mountain: the route card, the list and
+ * the credits.
+ */
 export function RoutePanel(props: RoutePanelProps) {
   const family = routeFamilies.find((candidate) => candidate.id === props.focus);
   return (

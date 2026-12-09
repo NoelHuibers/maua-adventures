@@ -20,6 +20,12 @@ export type PriceTier = {
 
 export type Meal = "breakfast" | "lunch" | "dinner";
 
+/** Full board. */
+export const allMeals: readonly Meal[] = ["breakfast", "lunch", "dinner"];
+
+/** The last day of a trip, which ends before dinner. */
+export const breakfastLunch: readonly Meal[] = ["breakfast", "lunch"];
+
 /** Where the night is spent. */
 export type Sleep = "tent" | "hut" | "hotel" | "lodge";
 
@@ -35,7 +41,10 @@ export type PriceRow = {
 
 export type { MediaName } from "./media.ts";
 
-/** Group sizes the old site prices: Kilimanjaro by 1, 2–3, 4–5, 6+; everything else by 1, 2–4, 5–7, 8–10. */
+/**
+ * Group sizes the old site prices: Kilimanjaro by 1, 2–3, 4–5, 6+; everything else by 1, 2–4,
+ * 5–7, 8–10.
+ */
 export const climbGroups = [
   [1, 1],
   [2, 3],
@@ -49,6 +58,16 @@ export const tourGroups = [
   [5, 7],
   [8, 10],
 ] as const;
+
+/** The prices of `priceTiers` that Maua publishes, without the ones it still has to confirm. */
+export function knownPrices(priceTiers: readonly PriceTier[]): number[] {
+  return priceTiers.flatMap((tier) => (tier.usd === null ? [] : [tier.usd]));
+}
+
+/** The lowest of `prices`, the "from" price; undefined when there are none. */
+export function lowestPrice(prices: readonly number[]): number | undefined {
+  return prices.length === 0 ? undefined : Math.min(...prices);
+}
 
 /** Price tiers from the old site's four columns, in the order of `groups`. */
 export function tiers(

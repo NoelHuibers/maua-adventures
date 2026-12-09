@@ -1,3 +1,5 @@
+import type { PreparationSlug } from "./preparation.ts";
+
 /**
  * The shapes of the words in `src/content/locales/<locale>/`. Facts (numbers, slugs, prices)
  * live in the TypeScript next to this file; the JSON files hold only what a translator changes.
@@ -100,17 +102,11 @@ export type PackingText = {
   }[];
 };
 
-export type PreparationTopic =
-  | "when-to-climb"
-  | "which-route"
-  | "how-many-days"
-  | "physical-training";
-
 export type PreparationText = {
   readonly intro: string;
   readonly pages: Readonly<
     Record<
-      PreparationTopic,
+      PreparationSlug,
       { readonly title: string; readonly summary: string; readonly text: string }
     >
   >;

@@ -1,4 +1,4 @@
-import type { Meal, ReviewId, Sleep } from "../types.ts";
+import { allMeals, breakfastLunch, type Meal, type ReviewId, type Sleep } from "../types.ts";
 import type { CampId } from "./camps.ts";
 
 /** What a day of a climb is for. */
@@ -26,8 +26,6 @@ type Extra = {
   readonly review?: ReviewId;
 };
 
-const allMeals: readonly Meal[] = ["breakfast", "lunch", "dinner"];
-
 /** Distance in km and walking time in hours (shortest, longest) as Maua gives them; null if not. */
 export type Walking = readonly [number | null, readonly [number, number] | null];
 
@@ -46,7 +44,7 @@ function walk(
     to,
     ...(km === null ? {} : { km }),
     ...(hours === null ? {} : { hours }),
-    meals: kind === "descent" ? ["breakfast", "lunch"] : allMeals,
+    meals: kind === "descent" ? breakfastLunch : allMeals,
     sleep: kind === "descent" ? "hotel" : "tent",
     ...extra,
   };

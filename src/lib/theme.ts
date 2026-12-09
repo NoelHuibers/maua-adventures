@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 
 /** The modes a visitor can pin. Without a pinned mode the page follows the operating system. */
-export const themeModes = ["light", "dark"] as const;
+const themeModes = ["light", "dark"] as const;
 
 /** The mode the page is drawn in, set as data-theme on the root element. */
 export type ThemeMode = (typeof themeModes)[number];

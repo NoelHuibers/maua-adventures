@@ -1,7 +1,7 @@
 import type { PriceTier } from "#/content/types.ts";
 
 /** What the visitor filled in on the booking sheet. */
-export type BookingRequest = {
+export type BookingDetails = {
   /** The trip, e.g. "Lemosho Route, 8 days" or "Маршрут Лемошо (Lemosho), 8 дней". */
   readonly trip: string;
   /** Preferred start date, already formatted for the visitor's language; empty when not given. */
@@ -34,18 +34,18 @@ export function priceForGroup(tiers: readonly PriceTier[], size: number): number
 }
 
 /** The message text, one line per field the visitor filled in; lines end with "\n". */
-export function bookingMessage(request: BookingRequest, labels: BookingLabels): string {
+export function bookingMessage(details: BookingDetails, labels: BookingLabels): string {
   const lines = [
     labels.greeting,
     "",
-    labels.trip(request.trip),
-    request.date === "" ? undefined : labels.date(request.date),
-    labels.groupSize(String(request.groupSize)),
-    request.price === "" ? undefined : labels.price(request.price),
-    request.name.trim() === "" ? undefined : labels.name(request.name.trim()),
-    ...(request.message.trim() === "" ? [] : ["", request.message.trim()]),
+    labels.trip(details.trip),
+    details.date === "" ? undefined : labels.date(details.date),
+    labels.groupSize(String(details.groupSize)),
+    details.price === "" ? undefined : labels.price(details.price),
+    details.name.trim() === "" ? undefined : labels.name(details.name.trim()),
+    ...(details.message.trim() === "" ? [] : ["", details.message.trim()]),
     "",
-    labels.page(request.pageUrl),
+    labels.page(details.pageUrl),
   ];
   return lines.filter((line) => line !== undefined).join("\n");
 }

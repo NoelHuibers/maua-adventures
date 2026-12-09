@@ -37,7 +37,7 @@ export async function cardFonts(root: string, cards: readonly OgCard[]): Promise
 }
 
 /** The widest resized WebP of a photo in public/media, the best source for a 1200 px image. */
-export async function photoFile(root: string, name: string): Promise<string> {
+async function photoFile(root: string, name: string): Promise<string> {
   const media = join(root, "public/media");
   const widths = (await readdir(media))
     .map((file) => new RegExp(`^${name}-(\\d+)\\.webp$`, "u").exec(file)?.[1])

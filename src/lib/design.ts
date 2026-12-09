@@ -1,6 +1,5 @@
 import { useRouterState } from "@tanstack/react-router";
-import type { DesignPrefix } from "#/lib/design-prefixes.ts";
-import { deLocalizeHref, localizeHref } from "#/paraglide/runtime.js";
+import { deLocalizeHref, locales, localizeHref } from "#/paraglide/runtime.js";
 
 /**
  * The three design directions (docs/design/direction-*.md). Each is a whole copy of the site
@@ -21,12 +20,18 @@ export const DEFAULT_DESIGN: Design = "a";
  */
 export const DESIGN_SITES = true;
 
-/** The path segment of each direction. */
-export const designSlugs: Readonly<Record<Design, DesignPrefix>> = {
+/**
+ * The path segment of each direction. The prefixed pages are previews: every one is `noindex`,
+ * its canonical and hreflang point at the unprefixed page, and the sitemap lists none of them.
+ */
+const designSlugs = {
   a: "kanga",
   b: "survey",
   c: "summit-night",
-};
+} as const satisfies Readonly<Record<Design, string>>;
+
+/** A regular expression source that matches every design-prefixed path, for Vercel's routes. */
+export const designPathPattern = `^/(?:(?:${locales.join("|")})/)?(?:${designs.map((design) => designSlugs[design]).join("|")})(?:/.*)?$`;
 
 const anyOrigin = "https://maua.invalid";
 const trailingSlashes = /\/+$/u;

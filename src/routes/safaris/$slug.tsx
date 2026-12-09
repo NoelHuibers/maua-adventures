@@ -2,7 +2,7 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { loadSafaris, loadTour } from "#/content/load.ts";
 import { safaris, tourBySlug } from "#/content/tours.ts";
 import { TourPage } from "#/features/trips/tour-page.tsx";
-import { bookSearch } from "#/lib/page-head.ts";
+import { bookSearch } from "#/lib/book-search.ts";
 import { pageSeo } from "#/lib/seo.ts";
 import { tourGraph } from "#/lib/trip-graph.ts";
 import { m } from "#/paraglide/messages.js";

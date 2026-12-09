@@ -6,6 +6,7 @@ import { createProgressStore, type ProgressStore } from "./progress-store.ts";
 import type { RouteFamily } from "./route-index.ts";
 import { Attribution, RoutePanel } from "./route-panel.tsx";
 import type { SceneStatus } from "./scene-types.ts";
+import type { ScrollDriver } from "./scroll-driver.ts";
 
 /** Props of the mountain section. */
 export type MountainSectionProps = {
@@ -42,7 +43,7 @@ function useScrollProgress(
     if (!active || section === null || frame === null) {
       return;
     }
-    let driver: { readonly refresh: () => void; readonly kill: () => void } | undefined;
+    let driver: ScrollDriver | undefined;
     let current = true;
     import("./scroll-driver.ts")
       .then(({ driveProgress }) => {

@@ -23,7 +23,7 @@ import { IncludeLists } from "../trips/include-lists.tsx";
 import { PriceTable } from "../trips/price-table.tsx";
 import { AltitudeProfile } from "./altitude-profile.tsx";
 import { ClimbItinerary } from "./climb-itinerary.tsx";
-import { climbLabel, climbTrip } from "./labels.ts";
+import { climbLabel, climbOption } from "./labels.ts";
 
 type Props = {
   readonly climb: ClimbVariant;
@@ -33,16 +33,17 @@ type Props = {
 };
 
 function facts(locale: string, climb: ClimbVariant): [string, string][] {
-  const from = priceFrom(climb);
-  return [
+  const list: [string, string][] = [
     [m.fact_days_on_mountain(), formatDays(locale, climb.days)],
     [m.fact_total_days(), formatDays(locale, climb.totalDays)],
     [m.fact_distance(), formatKm(locale, climb.walkedKm)],
     [m.fact_highest_camp(), formatMetres(locale, highestCamp(climb))],
-    ...(from === undefined
-      ? []
-      : [[m.fact_price_from(), formatUsd(locale, from)] as [string, string]]),
   ];
+  const from = priceFrom(climb);
+  if (from !== undefined) {
+    list.push([m.fact_price_from(), formatUsd(locale, from)]);
+  }
+  return list;
 }
 
 /** Other lengths of the same route, as links. */
@@ -75,12 +76,7 @@ export function ClimbPage({ climb, text, shared, book }: Props) {
   const sheet = useRef<BookingHandle>(null);
   const route = shared.routes[climb.route];
   const options = [climb, ...variantsOf(climb.route).filter((c) => c.slug !== climb.slug)].map(
-    (c) => ({
-      id: c.slug,
-      label: climbLabel(locale, c),
-      trip: climbTrip(locale, c),
-      tiers: c.prices,
-    }),
+    (c) => climbOption(locale, c),
   );
   return (
     <>

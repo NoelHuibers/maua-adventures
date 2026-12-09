@@ -1,5 +1,6 @@
 import { createIsomorphicFn, createServerOnlyFn } from "@tanstack/react-start";
 import { baseLocale, getLocale, type Locale } from "#/paraglide/runtime.js";
+import { scriptJson } from "./script-json.ts";
 
 /**
  * The words of one language by message key, as in `messages/<locale>.json`: plain text with
@@ -34,16 +35,12 @@ const serverFiles = createServerOnlyFn(() =>
   import.meta.glob<Catalog>("../../messages/*.json", { eager: true, import: "default" }),
 );
 
-/**
- * The script that hands the page language's catalog to the browser before the app starts. The
- * JSON escapes `<`, so no text can close the script element.
- */
+/** The script that hands the page language's catalog to the browser before the app starts. */
 export const catalogScript = createIsomorphicFn()
   .server((locale: Locale) => {
     const files = serverFiles();
     const catalog = withFallback(files[fileOf(baseLocale)], files[fileOf(locale)]);
-    const json = JSON.stringify({ [locale]: catalog }).replaceAll("<", String.raw`\u003c`);
-    return `self.${globalName}=${json}`;
+    return `self.${globalName}=${scriptJson({ [locale]: catalog })}`;
   })
   .client((_locale: Locale) => "");
 

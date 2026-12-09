@@ -168,17 +168,6 @@
   }
 }
 
-/* The prerendered home page holds every direction; only the one on <html> shows. */
-.home-variant {
-  display: none;
-}
-
-[data-design="a"] [data-home="a"],
-[data-design="b"] [data-home="b"],
-[data-design="c"] [data-home="c"] {
-  display: block;
-}
-
 /*
  * A Swahili saying or an English title set into a right-to-left page reads left to right, so
  * its full stop stays at the end; it keeps the page's alignment.

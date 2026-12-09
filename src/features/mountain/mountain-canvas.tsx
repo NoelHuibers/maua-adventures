@@ -97,7 +97,6 @@ export function MountainCanvas(props: MountainCanvasProps) {
     select(family);
     setAnnouncement(family === null ? "" : m.mountain_selected({ route: nameOf(family) }));
   };
-  const failed = () => fail();
   const shown = stage.kind === "3d" && ready;
   const { onStage } = props;
   const still = stage.kind === "still";
@@ -129,7 +128,7 @@ export function MountainCanvas(props: MountainCanvasProps) {
         />
       </div>
       {stage.kind === "3d" && stage.Scene !== null && host && area && overlay ? (
-        <CatchBoundary errorComponent={() => null} getResetKey={() => preset} onCatch={failed}>
+        <CatchBoundary errorComponent={() => null} getResetKey={() => preset} onCatch={fail}>
           <div
             aria-hidden="true"
             className={cn(
@@ -141,7 +140,7 @@ export function MountainCanvas(props: MountainCanvasProps) {
               area={area}
               heightmap={stage.heightmap}
               host={host}
-              onFail={failed}
+              onFail={fail}
               onHover={(family) => {
                 setHovered(family);
                 props.onHover?.(family);

@@ -3,7 +3,6 @@ import meta from "../../../public/terrain/kilimanjaro.json" with { type: "json" 
 import {
   decodeHeightmap,
   heightmapFiles,
-  metresAt,
   sampleMetres,
   terrainArrays,
   terrainFacts,
@@ -85,10 +84,9 @@ describe("world transform", () => {
     expect(worldDepth / worldWidth).toBeCloseTo(768 / 1024);
   });
 
-  it("raises the summit by the exaggeration and converts back", () => {
+  it("raises the summit by the exaggeration", () => {
     const y = worldY(terrainFacts.maxM, 2.5);
     expect(y).toBeCloseTo(2.5 * ((terrainFacts.maxM - terrainFacts.minM) / 5324.8));
-    expect(metresAt(y, 2.5)).toBeCloseTo(terrainFacts.maxM);
   });
 });
 

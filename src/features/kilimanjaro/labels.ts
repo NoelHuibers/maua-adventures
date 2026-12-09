@@ -1,6 +1,7 @@
 import { localRouteName } from "#/content/kilimanjaro/place-names.ts";
 import type { ClimbRouteId, ClimbVariant } from "#/content/kilimanjaro/variants.ts";
 import { climbRoutes } from "#/content/kilimanjaro/variants.ts";
+import type { BookingOption } from "#/features/booking/booking-types.ts";
 import { formatDays } from "#/lib/format.ts";
 import { m } from "#/paraglide/messages.js";
 
@@ -36,4 +37,14 @@ export function climbTrip(locale: string, climb: Climb): string {
     route: routeLabel(climb.route, local === english ? local : `${local} (${english})`),
     days: formatDays(locale, climb.days),
   });
+}
+
+/** A climb as an option of the booking sheet, with its prices. */
+export function climbOption(locale: string, climb: ClimbVariant): BookingOption {
+  return {
+    id: climb.slug,
+    label: climbLabel(locale, climb),
+    trip: climbTrip(locale, climb),
+    tiers: climb.prices,
+  };
 }

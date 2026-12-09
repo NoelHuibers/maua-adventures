@@ -52,12 +52,6 @@ export function activeRoute(p: number, count: number, timeline: Timeline): numbe
   return Math.min(count - 1, Math.floor((p - timeline.start) / slotLength(count, timeline)));
 }
 
-/** The progress at the middle of route `index`'s hold, where it is drawn and still alone. */
-export function holdProgress(index: number, count: number, timeline: Timeline): number {
-  const slot = slotLength(count, timeline);
-  return timeline.start + (index + (timeline.draw + 1) / 2) * slot;
-}
-
 /**
  * How many waypoints the drawing has passed. `fractions` are the waypoints' positions along the
  * route (0..1, ascending); a waypoint counts once the line reaches it.

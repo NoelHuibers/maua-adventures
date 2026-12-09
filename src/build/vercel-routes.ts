@@ -1,4 +1,4 @@
-import { designPathPattern } from "#/lib/design-prefixes.ts";
+import { designPathPattern } from "#/lib/design.ts";
 import { joinDatePage, legacyPages } from "#/lib/legacy-redirects.ts";
 import { localeCookie, unprefixedPagePath } from "#/lib/locale-routing.ts";
 import { locales } from "#/paraglide/runtime.js";
@@ -62,10 +62,11 @@ const assetCache = `public, max-age=${7 * day}, stale-while-revalidate=${day}`;
 
 /**
  * Headers Vercel adds before it serves anything (`continue` lets the request go on to the file):
- * `noindex` for the lab, the design prototypes and the design-prefixed previews, the usual hardening for every response
- * (no MIME sniffing, no framing, a short referrer, no plugins, no base-tag hijacking), and a
- * week of caching for the photos, brand files and social images, whose names do not change with
- * their content. `/assets/` already gets a year (immutable) from nitro, as its names carry a hash.
+ * `noindex` for the lab, the design prototypes and the design-prefixed previews, the usual
+ * hardening for every response (no MIME sniffing, no framing, a short referrer, no plugins, no
+ * base-tag hijacking), and a week of caching for the photos, brand files and social images,
+ * whose names do not change with their content. `/assets/` already gets a year (immutable) from
+ * nitro, as its names carry a hash.
  */
 export function headerRoutes(): readonly VercelRoute[] {
   return [
