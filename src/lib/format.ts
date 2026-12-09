@@ -63,6 +63,6 @@ export function formatGroup(locale: string, min: number, max: number | null): st
 /**
  * A script for the document head: a worker makes one Intl format and quits. The first format a
  * page makes sets up the browser's locale data, some 20 ms; that set-up is shared with the
- * page, so the main thread no longer pays it in the middle of hydration.
+ * page, so the main thread does not pay it in the middle of hydration.
  */
 export const intlWarmUpScript = `try{new Worker(URL.createObjectURL(new Blob(["new Intl.NumberFormat().format(0);close()"],{type:"text/javascript"})))}catch{}`;

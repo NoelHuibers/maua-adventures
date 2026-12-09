@@ -7,7 +7,10 @@ import { knownPrices } from "#/content/types.ts";
 import { itemList, type JsonLd, type Linked, touristTrip } from "#/lib/structured-data.ts";
 import type { Locale } from "#/paraglide/runtime.js";
 
-/** The places a climb passes in walking order, each once in a row (a camp ends one day and starts the next). */
+/**
+ * The places a climb passes in walking order, each once in a row (a camp ends one day and starts
+ * the next).
+ */
 export function climbPlaces(climb: ClimbVariant, locale: string): string[] {
   return altitudeProfile(climb)
     .map((point) => campName(locale, point.id))

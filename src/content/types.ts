@@ -41,7 +41,10 @@ export type PriceRow = {
 
 export type { MediaName } from "./media.ts";
 
-/** Group sizes the old site prices: Kilimanjaro by 1, 2–3, 4–5, 6+; everything else by 1, 2–4, 5–7, 8–10. */
+/**
+ * Group sizes the old site prices: Kilimanjaro by 1, 2–3, 4–5, 6+; everything else by 1, 2–4,
+ * 5–7, 8–10.
+ */
 export const climbGroups = [
   [1, 1],
   [2, 3],

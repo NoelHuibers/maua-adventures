@@ -10,8 +10,9 @@ import { Wordmark, WordmarkPlace } from "./wordmark.tsx";
 /**
  * The sticky header on every page: wordmark, navigation, then the language and theme switches and
  * the menu button last, in that order at every width (mirrored in Arabic). From `xl` the main
- * sections are also inline links; the menu holds every page and the design directions. In Kanga the header is the cloth's printed top border and its parts
- * sit on cloth-white plates (`header-plate`).
+ * sections are also inline links; the menu holds every page and the design directions. In Kanga
+ * the header is the cloth's printed top border and its parts sit on cloth-white plates
+ * (`header-plate`).
  */
 export function SiteHeader() {
   return (
